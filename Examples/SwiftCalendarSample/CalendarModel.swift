@@ -15,10 +15,24 @@ import Observation
 import GoogleAPIClientForRESTCore
 import GoogleAPIClientForREST_Calendar
 
+struct CalendarEvent: Sendable {
+  let identifier: String?
+  let summary: String?
+  let start: Date?
+  let isAllDay: Bool
+
+  init(_ event: GTLRCalendar_Event) {
+    identifier = event.identifier
+    summary = event.summary
+    isAllDay = event.start?.date != nil
+    start = event.start?.date?.date ?? event.start?.dateTime?.date
+  }
+}
+
 @MainActor
 @Observable
 final class CalendarModel {
-  private(set) var events: [GTLRCalendar_Event] = []
+  private(set) var events: [CalendarEvent] = []
   private(set) var isLoading = false
   private(set) var error: String?
   private var nextPageToken: String?
@@ -72,15 +86,20 @@ final class CalendarModel {
     query.orderBy = "startTime"
     query.maxResults = 20
     query.pageToken = pageToken
-    ticket = service.executeQuery(query) { [weak self] _, object, error in
+    ticket = service.executeQuery(query) { @Sendable [weak self] _, object, error in
+      // Copy the Objective-C response into values before crossing executors.
+      let page = object as? GTLRCalendar_Events
+      let events = page.map { ($0.items ?? []).map(CalendarEvent.init) }
+      let nextPageToken = page?.nextPageToken.flatMap { $0.isEmpty ? nil : $0 }
+      let errorMessage = error?.localizedDescription
       Task { @MainActor [weak self] in
         guard let self, self.requestID == id else { return }
         self.ticket = nil
-        if let error {
-          self.error = error.localizedDescription
-        } else if let page = object as? GTLRCalendar_Events {
-          self.events.append(contentsOf: page.items ?? [])
-          self.nextPageToken = page.nextPageToken.flatMap { $0.isEmpty ? nil : $0 }
+        if let errorMessage {
+          self.error = errorMessage
+        } else if let events {
+          self.events.append(contentsOf: events)
+          self.nextPageToken = nextPageToken
         } else {
           self.error = "Calendar returned an unexpected response. Please try again."
         }
@@ -89,20 +108,20 @@ final class CalendarModel {
     }
   }
 
-  static func startDescription(for event: GTLRCalendar_Event, timeZone: TimeZone = .current,
+  static func startDescription(for event: CalendarEvent, timeZone: TimeZone = .current,
                                locale: Locale = .autoupdatingCurrent) -> String {
     let formatter = DateFormatter()
     formatter.locale = locale
     formatter.dateStyle = .medium
-    if let allDay = event.start?.date {
+    guard let start = event.start else { return "No start time" }
+    if event.isAllDay {
       formatter.timeZone = TimeZone(secondsFromGMT: 0)
-      return "All day · \(formatter.string(from: allDay.date))"
+      return "All day · \(formatter.string(from: start))"
     }
-    guard let start = event.start?.dateTime else { return "No start time" }
     formatter.timeZone = timeZone
     formatter.timeStyle = .short
-    return formatter.string(from: start.date)
+    return formatter.string(from: start)
   }
 
-  deinit { ticket?.cancel() }
+  isolated deinit { ticket?.cancel() }
 }

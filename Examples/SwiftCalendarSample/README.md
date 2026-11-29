@@ -24,7 +24,8 @@ calendar data. It is a teaching sample, not a production application.
 5. Tap **Sign In**, authorize read-only Calendar access, and view your upcoming
    events. Tap **Load More** for another page of up to 20 events.
 
-The app requires iOS 17 or later and uses Observation with main-actor models. Configuration placeholders are intentionally
+The app requires iOS 17 or later and Xcode 26 or later (Swift 6.2). It uses Swift 6
+language mode, Observation, and main-actor models. Configuration placeholders are intentionally
 unusable until replaced. Client IDs are public identifiers; do not add a client
 secret, access token, or refresh token to the project or logs.
 
@@ -42,7 +43,9 @@ saved session when changing OAuth clients.
   read-only scope, restores/saves a GTMAppAuth session, and handles callback URLs.
 - `CalendarModel.swift`: creates a real `GTLRCalendarQuery_EventsList` and executes
   it with `GTLRCalendarService`. It retains the time boundary across pages,
-  preserves earlier results after a page error, and ignores stale completions.
+  copies response events into immutable Swift values before transferring them to
+  the main actor, preserves earlier results after a page error, and ignores stale
+  completions.
 - `CalendarView.swift`: renders timed/all-day events and empty/error/loading states.
 
 The sample deliberately leaves automatic pagination off. Refresh starts a new

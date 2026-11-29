@@ -43,6 +43,25 @@ struct CalendarModelTests {
   }
 
   @Test
+  func testEventsAreCopiedBeforeUpdatingModel() async {
+    let service = GTLRCalendarService()
+    let model = CalendarModel(service: service)
+    let event = GTLRCalendar_Event()
+    event.identifier = "original"
+    event.summary = "Original title"
+    service.testBlock = { _, respond in
+      let page = GTLRCalendar_Events()
+      page.items = [event]
+      respond(page, nil)
+    }
+    await finishRequest(model) { model.refresh() }
+    event.identifier = "changed"
+    event.summary = "Changed title"
+    #expect(model.events.first?.identifier == "original")
+    #expect(model.events.first?.summary == "Original title")
+  }
+
+  @Test
   func testNextPageKeepsStartTimeAndAppendsEvents() async {
     let service = GTLRCalendarService()
     var now = Date(timeIntervalSince1970: 1_700_000_000)
@@ -185,7 +204,7 @@ struct CalendarModelTests {
     event.start = GTLRCalendar_EventDateTime()
     event.start?.date = GTLRDateTime(rfc3339String: "2026-10-11")
     for hours in [-12, 14] {
-      #expect(CalendarModel.startDescription(for: event,
+      #expect(CalendarModel.startDescription(for: CalendarEvent(event),
         timeZone: TimeZone(secondsFromGMT: hours * 3600)!, locale: Locale(identifier: "en_US")) ==
         "All day · Oct 11, 2026")
     }
@@ -193,7 +212,7 @@ struct CalendarModelTests {
 
   @Test
   func testMissingStartTimeHasReadableFallback() async {
-    #expect(CalendarModel.startDescription(for: GTLRCalendar_Event()) == "No start time")
+    #expect(CalendarModel.startDescription(for: CalendarEvent(GTLRCalendar_Event())) == "No start time")
   }
 
   private func finishRequest(_ model: CalendarModel, action: () -> Void) async {
