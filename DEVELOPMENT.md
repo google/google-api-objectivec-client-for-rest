@@ -66,17 +66,6 @@ To update the version number and push a release:
 
 1.  Examine what has changed; determine the appropriate new version number.
 
-1.  Update the version number.
-
-    Run the `update_version.py` script to update the appropriate files with the
-    new version number, by passing in the new version (must be in X.Y.Z format).
-
-    ```sh
-    ./update_version.py 3.2.1
-    ```
-
-    Submit the changes to the repo.
-
 1.  Create a release on Github.
 
     Top left of the [project's release page](https://github.com/google/google-api-objectivec-client-for-rest/releases)
