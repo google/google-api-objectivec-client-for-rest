@@ -14,8 +14,8 @@ file for how to contribute to this project.
 
 ## Updating `Sources/GeneratedServices`
 
-To support CocoaPods and SwiftPM, `Sources/GeneratedServices` gets updated with
-the current state of the services from time to time. This is done by running:
+To support SwiftPM, `Sources/GeneratedServices` gets updated with the current
+state of the services from time to time. This is done by running:
 
 ```sh
 Tools/GenerateCheckedInServices
@@ -90,21 +90,3 @@ To update the version number and push a release:
     _Generate release notes_ button in the toolbar is a good starting point and
     just updating as need for more/less detail (dropping comments about CI,
     updating the version number, etc.).
-
-1.  Publish the CocoaPod.
-
-    NOTE: You must be a registered owner of the podspec and be "logged in" from
-    the CocoaPods pov locally to do this. The general google account for pods is
-    and owner and can be used for releases.
-
-    ```sh
-    pod trunk push --skip-import-validation --skip-tests GoogleAPIClientForREST.podspec
-    ```
-
-    NOTE: Since validations are run on CI during every PR/commit, they are skipped here
-    because publish takes a long time. And M2 based MBP can take > 1 hour to do this
-    because of all of the subspecs and because the pod supports all of Apple platforms.
-    
-    The tests are skipped because Cocoapods has had issues with running watchOS tests
-    based on the local machines config. Those are also covered in github CI, so this
-    should be good.
