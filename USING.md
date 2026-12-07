@@ -38,35 +38,6 @@ obtained from the [Developer Console](https://console.developers.google.com/).
 
 ### Adding the Library to a Project
 
-#### Integration via CocoaPods
-
-**NOTE***: CocoaPods is spinning down in 2026,
-[announcement](https://blog.cocoapods.org/CocoaPods-Specs-Repo/), so it is in
-your interest to move to Swift Package Manager (SwiftPM) before then.
-
-If you are building from CocoaPods, just use the pod provided, `GoogleAPIClientForREST`. 
-
-The `Core` subspec includes the common parts of the library. There is also a
-subspec for each service API provided, such as Calendar and Drive. Your project
-can just depend on one or more service subspecs, and the core library files will
-be built as well.
-
-See the
-[podspec file](https://github.com/google/google-api-objectivec-client-for-rest/blob/main/GoogleAPIClientForREST.podspec)
-for the subspec names.
-
-For example, if you needed the _Drive_ apis, you'd just need to add:
-
-```
-pod 'GoogleAPIClientForREST/Drive'
-```
-
-To your `Podfile` and run `pod install`.
-
-If you are generating code for your own APIs, then add
-`pod 'GoogleAPIClientForREST/Core'` to get the supporting runtime and then
-manually add the generated sources to your Xcode project.
-
 #### Integration via Swift Package Manager (SwiftPM)
 
 Refer to the Xcode docs for how to add SwiftPM based dependences to the Xcode UI
@@ -89,11 +60,8 @@ the generated sources to your Xcode project.
 
 ### `#import`s and `@import`s
 
-Since CocoaPods and SwiftPM use different models for how things are built, the
-module names for `@import` directives will be specific to each packaging system.
-
-However, if consuming this library via Objective-C, all the packages export
-their headers as _GoogleAPIClientForREST/HEADER.h_, so you can always `#import`
+If consuming this library via Objective-C, all the package exports
+its headers as _GoogleAPIClientForREST/HEADER.h_, so you can always `#import`
 them as a framework import and that will work with either packaging system,
 i.e. - `#import <GoogleAPIClientForREST/GTLRService.h` and
 `#import <GoogleAPIClientForREST/GTLRYouTube.h`.

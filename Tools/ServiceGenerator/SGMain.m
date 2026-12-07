@@ -59,15 +59,11 @@ static ArgInfo optionalFlags[] = {
   },
   { "--gtlrFrameworkName NAME",
     "Will generate sources that include GTLR's headers as if they are in a"
-    " framework with the given name.  If you are using GTLR via CocoaPods,"
-    " you'll likely want to pass \"GoogleAPIClientForREST\" as the value for"
-    " this."
+    " framework with the given name."
   },
   { "--gtlrModularFramework NAME",
     "Will generate sources that include GTLR's headers as a modular import"
-    " (`@import`) with the given name.  If you are using GTLR via CocoaPods,"
-    " you'll likely want to pass \"GoogleAPIClientForREST\" as the value for"
-    " this. If you are using SwiftPM, you likely want"
+    " (`@import`) with the given name.  If you are using SwiftPM, you likely want"
     " \"GoogleAPIClientForRESTCore\" as the value."
   },
   { "--gtlrImportPrefix PREFIX",
