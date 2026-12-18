@@ -4034,6 +4034,14 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkSecurity_WildfireVerdictChangeReq
 /** Optional. Settings for the endpoint. */
 @property(nonatomic, strong, nullable) GTLRNetworkSecurity_FirewallEndpointEndpointSettings *endpointSettings;
 
+/**
+ *  Optional. Immutable. The resource name of the KMS key used for CMEK
+ *  encryption. If no key is specified, Google-managed encryption keys are used.
+ *  The key must be in the same region as the endpoint. Format:
+ *  `projects/{project}/locations/{location}/keyRings/{key_ring}/cryptoKeys/{key}`.
+ */
+@property(nonatomic, copy, nullable) NSString *kmsKey;
+
 /** Optional. Labels as key-value pairs. */
 @property(nonatomic, strong, nullable) GTLRNetworkSecurity_FirewallEndpoint_Labels *labels;
 
@@ -5662,6 +5670,13 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkSecurity_WildfireVerdictChangeReq
  *  method again using the value of `next_page_token` as `page_token`.
  */
 @property(nonatomic, copy, nullable) NSString *nextPageToken;
+
+/**
+ *  Unordered list. Unreachable resources. Populated when the request opts into
+ *  `return_partial_success` and reading across collections e.g. when attempting
+ *  to list all resources across all supported locations.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *unreachable;
 
 @end
 
@@ -8129,8 +8144,8 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkSecurity_WildfireVerdictChangeReq
 /**
  *  Required. Name of the resource. Name is of the form
  *  projects/{project}/locations/{location}/tlsInspectionPolicies/{tls_inspection_policy}
- *  tls_inspection_policy should match the
- *  pattern:(^[a-z]([a-z0-9-]{0,61}[a-z0-9])?$).
+ *  tls_inspection_policy should match the pattern:
+ *  `(^[a-z]([a-z0-9-]{0,61}[a-z0-9])?$)`.
  */
 @property(nonatomic, copy, nullable) NSString *name;
 

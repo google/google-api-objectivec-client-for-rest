@@ -31,6 +31,7 @@
 @class GTLRNetworkManagement_ConnectivityTest_Labels;
 @class GTLRNetworkManagement_DeliverInfo;
 @class GTLRNetworkManagement_DirectVpcEgressConnectionInfo;
+@class GTLRNetworkManagement_DirectVpcIngressConnectionInfo;
 @class GTLRNetworkManagement_DropInfo;
 @class GTLRNetworkManagement_EdgeLocation;
 @class GTLRNetworkManagement_EffectiveVpcFlowLogsConfig;
@@ -46,6 +47,7 @@
 @class GTLRNetworkManagement_GkeNetworkPolicyInfo;
 @class GTLRNetworkManagement_GkeNetworkPolicySkippedInfo;
 @class GTLRNetworkManagement_GkePodInfo;
+@class GTLRNetworkManagement_GoogleManagedServiceInfo;
 @class GTLRNetworkManagement_GoogleServiceInfo;
 @class GTLRNetworkManagement_Host;
 @class GTLRNetworkManagement_HttpBody_Extensions_Item;
@@ -80,6 +82,7 @@
 @class GTLRNetworkManagement_RedisClusterInfo;
 @class GTLRNetworkManagement_RedisInstanceInfo;
 @class GTLRNetworkManagement_RouteInfo;
+@class GTLRNetworkManagement_ServerlessEndpointInfo;
 @class GTLRNetworkManagement_ServerlessExternalConnectionInfo;
 @class GTLRNetworkManagement_ServerlessNegInfo;
 @class GTLRNetworkManagement_SingleEdgeResponse;
@@ -468,6 +471,13 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_AuditLogConfig_LogType
 // GTLRNetworkManagement_DeliverInfo.googleServiceType
 
 /**
+ *  Chrome Enterprise Premium secure gateway.
+ *  https://cloud.google.com/vpc/docs/routes#cep-secure-gateway
+ *
+ *  Value: "CHROME_ENTERPRISE_PREMIUM"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_DeliverInfo_GoogleServiceType_ChromeEnterprisePremium;
+/**
  *  Connectivity from Cloud DNS to forwarding targets or alternate name servers
  *  that use private routing.
  *  https://cloud.google.com/dns/docs/zones/forwarding-zones#firewall-rules
@@ -534,7 +544,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_DeliverInfo_Target_Clo
  */
 FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_DeliverInfo_Target_CloudRunJob;
 /**
- *  Target is a Cloud Run revision. Used only for return traces.
+ *  Target is a Cloud Run revision.
  *
  *  Value: "CLOUD_RUN_REVISION"
  */
@@ -947,8 +957,9 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_DropInfo_Cause_HybridS
  */
 FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_DropInfo_Cause_HybridSubnetRegionMismatch;
 /**
- *  Matching ingress firewall rules by network tags for packets sent via
- *  serverless VPC direct egress is unsupported. Behavior is undefined.
+ *  Matching ingress firewall rules by network tags or service accounts for
+ *  packets sent via serverless VPC direct egress is unsupported. Behavior is
+ *  undefined.
  *  https://cloud.google.com/run/docs/configuring/vpc-direct-vpc#limitations
  *
  *  Value: "INGRESS_FIREWALL_TAGS_UNSUPPORTED_BY_DIRECT_VPC_EGRESS"
@@ -1344,6 +1355,15 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_DropInfo_Cause_RouteWr
  */
 FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_DropInfo_Cause_RoutingLoop;
 /**
+ *  Egress SMTP traffic (TCP port 25) to external IP addresses via the default
+ *  internet gateway is blocked. See [Blocked and limited
+ *  traffic](https://cloud.google.com/firewall/docs/firewalls#blockedtraffic)
+ *  for more details.
+ *
+ *  Value: "SMTP_EGRESS_BLOCKED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_DropInfo_Cause_SmtpEgressBlocked;
+/**
  *  Packet could be dropped because hybrid endpoint like a VPN gateway or
  *  Interconnect is not allowed to send traffic to the Internet.
  *
@@ -1518,7 +1538,9 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_EffectiveVpcFlowLogsCo
 // GTLRNetworkManagement_EffectiveVpcFlowLogsConfig.metadata
 
 /**
- *  Include only custom fields (specified in metadata_fields).
+ *  Include only custom fields (specified in metadata_fields). If
+ *  metadata_fields is empty, only base fields are exported (matching
+ *  EXCLUDE_ALL_METADATA).
  *
  *  Value: "CUSTOM_METADATA"
  */
@@ -2029,8 +2051,61 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_GkeNetworkPolicySkippe
 FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_GkeNetworkPolicySkippedInfo_Reason_ReasonUnspecified;
 
 // ----------------------------------------------------------------------------
+// GTLRNetworkManagement_GoogleManagedServiceInfo.serviceType
+
+/**
+ *  Cloud SQL Instance.
+ *
+ *  Value: "CLOUD_SQL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_GoogleManagedServiceInfo_ServiceType_CloudSql;
+/**
+ *  Datastream Private Connection.
+ *
+ *  Value: "DATASTREAM_PRIVATE_CONNECTION"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_GoogleManagedServiceInfo_ServiceType_DatastreamPrivateConnection;
+/**
+ *  DMS Private Connection.
+ *
+ *  Value: "DMS_PRIVATE_CONNECTION"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_GoogleManagedServiceInfo_ServiceType_DmsPrivateConnection;
+/**
+ *  GKE Cluster control plane.
+ *
+ *  Value: "GKE_CLUSTER_CONTROL_PLANE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_GoogleManagedServiceInfo_ServiceType_GkeClusterControlPlane;
+/**
+ *  Redis Cluster.
+ *
+ *  Value: "REDIS_CLUSTER"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_GoogleManagedServiceInfo_ServiceType_RedisCluster;
+/**
+ *  Redis Instance.
+ *
+ *  Value: "REDIS_INSTANCE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_GoogleManagedServiceInfo_ServiceType_RedisInstance;
+/**
+ *  Service type is unspecified.
+ *
+ *  Value: "SERVICE_TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_GoogleManagedServiceInfo_ServiceType_ServiceTypeUnspecified;
+
+// ----------------------------------------------------------------------------
 // GTLRNetworkManagement_GoogleServiceInfo.googleServiceType
 
+/**
+ *  Chrome Enterprise Premium secure gateway.
+ *  https://cloud.google.com/vpc/docs/routes#cep-secure-gateway
+ *
+ *  Value: "CHROME_ENTERPRISE_PREMIUM"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_GoogleServiceInfo_GoogleServiceType_ChromeEnterprisePremium;
 /**
  *  Connectivity from Cloud DNS to forwarding targets or alternate name servers
  *  that use private routing.
@@ -2995,6 +3070,22 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_RouteInfo_RouteType_St
 FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_RouteInfo_RouteType_Subnet;
 
 // ----------------------------------------------------------------------------
+// GTLRNetworkManagement_ServerlessEndpointInfo.endpointType
+
+/**
+ *  Cloud Run worker pool revision.
+ *
+ *  Value: "CLOUD_RUN_WORKER_POOL_REVISION"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_ServerlessEndpointInfo_EndpointType_CloudRunWorkerPoolRevision;
+/**
+ *  Unused default value.
+ *
+ *  Value: "SERVERLESS_ENDPOINT_TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_ServerlessEndpointInfo_EndpointType_ServerlessEndpointTypeUnspecified;
+
+// ----------------------------------------------------------------------------
 // GTLRNetworkManagement_SingleEdgeResponse.result
 
 /**
@@ -3095,6 +3186,12 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_Step_State_ArriveAtExt
  */
 FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_Step_State_ArriveAtGkePod;
 /**
+ *  Forwarding state: arriving at a Google-managed service endpoint.
+ *
+ *  Value: "ARRIVE_AT_GOOGLE_MANAGED_SERVICE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_Step_State_ArriveAtGoogleManagedService;
+/**
  *  Forwarding state: arriving at a hybrid subnet. Appropriate routing
  *  configuration will be determined here.
  *
@@ -3119,6 +3216,12 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_Step_State_ArriveAtInt
  *  Value: "ARRIVE_AT_INTERNAL_LOAD_BALANCER"
  */
 FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_Step_State_ArriveAtInternalLoadBalancer GTLR_DEPRECATED;
+/**
+ *  Forwarding state: arriving at a serverless endpoint.
+ *
+ *  Value: "ARRIVE_AT_SERVERLESS_ENDPOINT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_Step_State_ArriveAtServerlessEndpoint;
 /**
  *  Forwarding state: arriving at a VPC connector.
  *
@@ -3184,6 +3287,13 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_Step_State_NgfwPacketI
  *  Value: "PROXY_CONNECTION"
  */
 FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_Step_State_ProxyConnection;
+/**
+ *  Forwarding state: resolving the destination IP address for a Cloud Run
+ *  endpoint using Direct VPC ingress.
+ *
+ *  Value: "RESOLVE_DIRECT_VPC_INGRESS_DESTINATION_IP_ADDRESS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_Step_State_ResolveDirectVpcIngressDestinationIpAddress;
 /**
  *  Forwarding state: for packets originating from a serverless endpoint
  *  forwarded through public (external) connectivity.
@@ -3483,7 +3593,9 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_VpcFlowLogsConfig_Cros
 // GTLRNetworkManagement_VpcFlowLogsConfig.metadata
 
 /**
- *  Include only custom fields (specified in metadata_fields).
+ *  Include only custom fields (specified in metadata_fields). If
+ *  metadata_fields is empty, only base fields are exported (matching
+ *  EXCLUDE_ALL_METADATA).
  *
  *  Value: "CUSTOM_METADATA"
  */
@@ -3824,8 +3936,8 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the resource that caused the abort. Format: *
- *  `projects/{project_id}/global/networks/{network_id}` (VPC network) *
- *  `projects/{project_id}/zones/{zone}/instances/{instance_id}` (VM instance)
+ *  `projects/{project}/global/networks/{network}` (VPC network) *
+ *  `projects/{project}/zones/{zone}/instances/{instance}` (VM instance)
  */
 @property(nonatomic, copy, nullable) NSString *resourceUri;
 
@@ -3863,7 +3975,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the App Engine version. Format:
- *  `apps/{app_id}/services/{service_id}/versions/{version_id}`
+ *  `apps/{app}/services/{service}/versions/{version}`
  */
 @property(nonatomic, copy, nullable) NSString *uri;
 
@@ -4053,7 +4165,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the Cloud Function. Format:
- *  `projects/{project_id}/locations/{location}/functions/{function_id}`
+ *  `projects/{project}/locations/{location}/functions/{function}`
  */
 @property(nonatomic, copy, nullable) NSString *uri;
 
@@ -4080,7 +4192,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the Cloud Run job. Format:
- *  `projects/{project_id}/locations/{location}/jobs/{job_id}`
+ *  `projects/{project}/locations/{location}/jobs/{job}`
  */
 @property(nonatomic, copy, nullable) NSString *uri;
 
@@ -4107,6 +4219,13 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
  */
 @property(nonatomic, copy, nullable) NSString *uri;
 
+/**
+ *  Output only. The URI of the worker pool that the revision belongs to. The
+ *  format is: projects/{project}/locations/{location}/workerPools/{workerPool}.
+ *  Mutually exclusive with service_uri.
+ */
+@property(nonatomic, copy, nullable) NSString *workerPoolUri;
+
 @end
 
 
@@ -4130,21 +4249,21 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of Cloud Run service this revision belongs to. Format:
- *  `projects/{project_id}/locations/{location}/services/{service_id}` Mutually
+ *  `projects/{project}/locations/{location}/services/{service}` Mutually
  *  exclusive with `worker_pool_uri`.
  */
 @property(nonatomic, copy, nullable) NSString *serviceUri;
 
 /**
  *  URI of the Cloud Run revision. Format:
- *  `projects/{project_id}/locations/{location}/revisions/{revision_id}`
+ *  `projects/{project}/locations/{location}/revisions/{revision}`
  */
 @property(nonatomic, copy, nullable) NSString *uri;
 
 /**
  *  URI of Cloud Run worker pool this revision belongs to. Format:
- *  `projects/{project_id}/locations/{location}/workerPools/{worker_pool_id}`
- *  Mutually exclusive with `service_uri`.
+ *  `projects/{project}/locations/{location}/workerPools/{worker_pool}` Mutually
+ *  exclusive with `service_uri`.
  */
 @property(nonatomic, copy, nullable) NSString *workerPoolUri;
 
@@ -4304,6 +4423,10 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
  *  applicable).
  *
  *  Likely values:
+ *    @arg @c kGTLRNetworkManagement_DeliverInfo_GoogleServiceType_ChromeEnterprisePremium
+ *        Chrome Enterprise Premium secure gateway.
+ *        https://cloud.google.com/vpc/docs/routes#cep-secure-gateway (Value:
+ *        "CHROME_ENTERPRISE_PREMIUM")
  *    @arg @c kGTLRNetworkManagement_DeliverInfo_GoogleServiceType_CloudDns
  *        Connectivity from Cloud DNS to forwarding targets or alternate name
  *        servers that use private routing.
@@ -4363,8 +4486,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
  *    @arg @c kGTLRNetworkManagement_DeliverInfo_Target_CloudRunJob Target is a
  *        Cloud Run Job. Used only for return traces. (Value: "CLOUD_RUN_JOB")
  *    @arg @c kGTLRNetworkManagement_DeliverInfo_Target_CloudRunRevision Target
- *        is a Cloud Run revision. Used only for return traces. (Value:
- *        "CLOUD_RUN_REVISION")
+ *        is a Cloud Run revision. (Value: "CLOUD_RUN_REVISION")
  *    @arg @c kGTLRNetworkManagement_DeliverInfo_Target_CloudSqlInstance Target
  *        is a Cloud SQL instance. (Value: "CLOUD_SQL_INSTANCE")
  *    @arg @c kGTLRNetworkManagement_DeliverInfo_Target_DatastreamPrivateConnection
@@ -4425,7 +4547,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the VPC network for direct egress. Format:
- *  `projects/{project_id}/global/networks/{network_id}`
+ *  `projects/{project}/global/networks/{network}`
  */
 @property(nonatomic, copy, nullable) NSString *networkUri;
 
@@ -4440,7 +4562,40 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the subnetwork for direct egress. Format:
- *  `projects/{project_id}/regions/{region}/subnetworks/{subnetwork_id}`
+ *  `projects/{project}/regions/{region}/subnetworks/{subnetwork}`
+ */
+@property(nonatomic, copy, nullable) NSString *subnetworkUri;
+
+@end
+
+
+/**
+ *  For display only. Metadata associated with resolving an endpoint supporting
+ *  direct VPC ingress.
+ */
+@interface GTLRNetworkManagement_DirectVpcIngressConnectionInfo : GTLRObject
+
+/** URI of the endpoint to which the destination IP address is resolved. */
+@property(nonatomic, copy, nullable) NSString *endpointUri;
+
+/**
+ *  URI of the VPC network for direct ingress. Format:
+ *  `projects/{project}/global/networks/{network}`
+ */
+@property(nonatomic, copy, nullable) NSString *networkUri;
+
+/** Region in which the Direct VPC ingress is deployed. */
+@property(nonatomic, copy, nullable) NSString *region;
+
+/** Selected destination IP address, from the selected IP range. */
+@property(nonatomic, copy, nullable) NSString *selectedIpAddress;
+
+/** Selected IP range. */
+@property(nonatomic, copy, nullable) NSString *selectedIpRange;
+
+/**
+ *  URI of the subnetwork for direct ingress. Format:
+ *  `projects/{project}/regions/{region}/subnetworks/{subnetwork}`
  */
 @property(nonatomic, copy, nullable) NSString *subnetworkUri;
 
@@ -4611,8 +4766,9 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
  *        from the region of the next hop of the route matched within this
  *        hybrid subnet. (Value: "HYBRID_SUBNET_REGION_MISMATCH")
  *    @arg @c kGTLRNetworkManagement_DropInfo_Cause_IngressFirewallTagsUnsupportedByDirectVpcEgress
- *        Matching ingress firewall rules by network tags for packets sent via
- *        serverless VPC direct egress is unsupported. Behavior is undefined.
+ *        Matching ingress firewall rules by network tags or service accounts
+ *        for packets sent via serverless VPC direct egress is unsupported.
+ *        Behavior is undefined.
  *        https://cloud.google.com/run/docs/configuring/vpc-direct-vpc#limitations
  *        (Value: "INGRESS_FIREWALL_TAGS_UNSUPPORTED_BY_DIRECT_VPC_EGRESS")
  *    @arg @c kGTLRNetworkManagement_DropInfo_Cause_InstanceNotRunning Packet is
@@ -4821,6 +4977,11 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
  *        (Value: "ROUTE_WRONG_NETWORK")
  *    @arg @c kGTLRNetworkManagement_DropInfo_Cause_RoutingLoop Packet is stuck
  *        in a routing loop. (Value: "ROUTING_LOOP")
+ *    @arg @c kGTLRNetworkManagement_DropInfo_Cause_SmtpEgressBlocked Egress
+ *        SMTP traffic (TCP port 25) to external IP addresses via the default
+ *        internet gateway is blocked. See [Blocked and limited
+ *        traffic](https://cloud.google.com/firewall/docs/firewalls#blockedtraffic)
+ *        for more details. (Value: "SMTP_EGRESS_BLOCKED")
  *    @arg @c kGTLRNetworkManagement_DropInfo_Cause_TrafficFromHybridEndpointToInternetDisallowed
  *        Packet could be dropped because hybrid endpoint like a VPN gateway or
  *        Interconnect is not allowed to send traffic to the Internet. (Value:
@@ -4877,8 +5038,10 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the resource that caused the drop. Format: *
- *  `projects/{project_id}/global/firewalls/{firewall_id}` (firewall rule) *
- *  `projects/{project_id}/global/routes/{route_id}` (route)
+ *  `projects/{project}/global/firewalls/{firewall}` (firewall rule) *
+ *  `projects/{project}/global/routes/{route}` (subnet, static or peering subnet
+ *  route) * `projects/{project}/locations/{location}/policyBasedRoutes/{route}`
+ *  (policy-based route)
  */
 @property(nonatomic, copy, nullable) NSString *resourceUri;
 
@@ -4990,8 +5153,9 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
  *
  *  Likely values:
  *    @arg @c kGTLRNetworkManagement_EffectiveVpcFlowLogsConfig_Metadata_CustomMetadata
- *        Include only custom fields (specified in metadata_fields). (Value:
- *        "CUSTOM_METADATA")
+ *        Include only custom fields (specified in metadata_fields). If
+ *        metadata_fields is empty, only base fields are exported (matching
+ *        EXCLUDE_ALL_METADATA). (Value: "CUSTOM_METADATA")
  *    @arg @c kGTLRNetworkManagement_EffectiveVpcFlowLogsConfig_Metadata_ExcludeAllMetadata
  *        Exclude all metadata fields. (Value: "EXCLUDE_ALL_METADATA")
  *    @arg @c kGTLRNetworkManagement_EffectiveVpcFlowLogsConfig_Metadata_IncludeAllMetadata
@@ -5004,7 +5168,9 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  Custom metadata fields to include in the reported VPC flow logs. Can only be
- *  specified if "metadata" was set to CUSTOM_METADATA.
+ *  specified if "metadata" was set to CUSTOM_METADATA. If empty when "metadata"
+ *  is CUSTOM_METADATA, only base fields are exported (matching
+ *  EXCLUDE_ALL_METADATA).
  */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *metadataFields;
 
@@ -5121,8 +5287,9 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  A [Cloud Run](https://cloud.google.com/run)
- *  [revision](https://cloud.google.com/run/docs/reference/rest/v1/namespaces.revisions/get)
- *  Applicable only to source endpoint.
+ *  [revision](https://cloud.google.com/run/docs/reference/rest/v1/namespaces.revisions/get).
+ *  Applicable to source endpoints for Cloud Run service and worker pool
+ *  revisions, and to destination endpoints for Cloud Run worker pool revisions.
  */
 @property(nonatomic, strong, nullable) GTLRNetworkManagement_CloudRunRevisionEndpoint *cloudRunRevision;
 
@@ -5330,7 +5497,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the network where this packet is sent to. Format:
- *  `projects/{project_id}/global/networks/{network_id}`
+ *  `projects/{project}/global/networks/{network}`
  */
 @property(nonatomic, copy, nullable) NSString *destinationNetworkUri;
 
@@ -5352,7 +5519,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the network where this packet originates from. Format:
- *  `projects/{project_id}/global/networks/{network_id}`
+ *  `projects/{project}/global/networks/{network}`
  */
 @property(nonatomic, copy, nullable) NSString *sourceNetworkUri;
 
@@ -5517,11 +5684,11 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 /**
  *  The URI of the firewall policy that this rule is associated with. This field
  *  is not applicable to VPC firewall rules and implied VPC firewall rules.
- *  Format: * `locations/global/firewallPolicies/{policy_id}` (hierarchical
- *  policy) * `projects/{project_id}/global/firewallPolicies/{policy_id}`
- *  (global network firewall policy) *
- *  `projects/{project_id}/regions/{region}/firewallPolicies/{policy_id}`
- *  (regional network firewall policy)
+ *  Format: * `locations/global/firewallPolicies/{policy}` (hierarchical policy)
+ *  * `projects/{project}/global/firewallPolicies/{policy}` (global network
+ *  firewall policy) *
+ *  `projects/{project}/regions/{region}/firewallPolicies/{policy}` (regional
+ *  network firewall policy)
  */
 @property(nonatomic, copy, nullable) NSString *policyUri;
 
@@ -5557,9 +5724,15 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 @property(nonatomic, copy, nullable) NSString *targetType;
 
 /**
- *  The URI of the firewall rule in format
- *  "projects/{project}/global/firewalls/{firewall}". This field is not
- *  applicable to implied VPC firewall rules.
+ *  The URI of the firewall rule in format *
+ *  `locations/global/firewallPolicies/{policy}/priority/{priority}`
+ *  (hierarchical policy) *
+ *  `projects/{project}/global/firewallPolicies/{policy}/priority/{priority}`
+ *  (global network firewall policy) *
+ *  `projects/{project}/regions/{region}/firewallPolicies/{policy}/priority/{priority}`
+ *  (regional network firewall policy) *
+ *  `projects/{project}/global/firewalls/{firewall}` (VPC firewall rule). This
+ *  field is not applicable to implied VPC firewall rules.
  */
 @property(nonatomic, copy, nullable) NSString *uri;
 
@@ -5576,8 +5749,8 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the resource that the packet is forwarded to. Format: *
- *  `projects/{project_id}/global/networks/{network_id}` (VPC peering network) *
- *  `projects/{project_id}/regions/{region}/vpnGateways/{vpn_gateway_id}` (VPN
+ *  `projects/{project}/global/networks/{network}` (VPC peering network) *
+ *  `projects/{project}/regions/{region}/vpnGateways/{vpn_gateway}` (VPN
  *  gateway)
  */
 @property(nonatomic, copy, nullable) NSString *resourceUri;
@@ -5762,14 +5935,14 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the GKE cluster network. Format:
- *  `projects/{project_id}/global/networks/{network_id}`
+ *  `projects/{project}/global/networks/{network}`
  */
 @property(nonatomic, copy, nullable) NSString *clusterNetworkUri;
 
 /**
  *  URI of the GKE cluster. Format: *
- *  `projects/{project_id}/locations/{location}/clusters/{cluster_id}` (regional
- *  cluster) * `projects/{project_id}/zones/{zone}/clusters/{cluster_id}` (zonal
+ *  `projects/{project}/locations/{location}/clusters/{cluster}` (regional
+ *  cluster) * `projects/{project}/zones/{zone}/clusters/{cluster}` (zonal
  *  cluster)
  */
 @property(nonatomic, copy, nullable) NSString *clusterUri;
@@ -5863,7 +6036,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the network containing the GKE Pod. Format:
- *  `projects/{project_id}/global/networks/{network_id}`
+ *  `projects/{project}/global/networks/{network}`
  */
 @property(nonatomic, copy, nullable) NSString *networkUri;
 
@@ -5874,6 +6047,54 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
  *  `projects/{project}/zones/{zone}/clusters/{cluster}/k8s/namespaces/{namespace}/pods/{pod}`
  */
 @property(nonatomic, copy, nullable) NSString *podUri;
+
+@end
+
+
+/**
+ *  For display only. Metadata associated with ARRIVE_AT_GOOGLE_MANAGED_SERVICE
+ *  state.
+ */
+@interface GTLRNetworkManagement_GoogleManagedServiceInfo : GTLRObject
+
+/** IP address of the Google-managed service endpoint (if relevant). */
+@property(nonatomic, copy, nullable) NSString *ipAddress;
+
+/**
+ *  URI of the Google-managed service endpoint network (if relevant). Format:
+ *  `projects/{project}/global/networks/{network}`
+ */
+@property(nonatomic, copy, nullable) NSString *networkUri;
+
+/**
+ *  Type of a Google-managed service.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRNetworkManagement_GoogleManagedServiceInfo_ServiceType_CloudSql
+ *        Cloud SQL Instance. (Value: "CLOUD_SQL")
+ *    @arg @c kGTLRNetworkManagement_GoogleManagedServiceInfo_ServiceType_DatastreamPrivateConnection
+ *        Datastream Private Connection. (Value:
+ *        "DATASTREAM_PRIVATE_CONNECTION")
+ *    @arg @c kGTLRNetworkManagement_GoogleManagedServiceInfo_ServiceType_DmsPrivateConnection
+ *        DMS Private Connection. (Value: "DMS_PRIVATE_CONNECTION")
+ *    @arg @c kGTLRNetworkManagement_GoogleManagedServiceInfo_ServiceType_GkeClusterControlPlane
+ *        GKE Cluster control plane. (Value: "GKE_CLUSTER_CONTROL_PLANE")
+ *    @arg @c kGTLRNetworkManagement_GoogleManagedServiceInfo_ServiceType_RedisCluster
+ *        Redis Cluster. (Value: "REDIS_CLUSTER")
+ *    @arg @c kGTLRNetworkManagement_GoogleManagedServiceInfo_ServiceType_RedisInstance
+ *        Redis Instance. (Value: "REDIS_INSTANCE")
+ *    @arg @c kGTLRNetworkManagement_GoogleManagedServiceInfo_ServiceType_ServiceTypeUnspecified
+ *        Service type is unspecified. (Value: "SERVICE_TYPE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *serviceType;
+
+/**
+ *  URI of the Google-managed service. For example: *
+ *  `"projects/{project}/instances/{instance}"` (Cloud SQL) *
+ *  `"projects/{project}/locations/{location}/instances/{instance}"` (Redis
+ *  Instance)
+ */
+@property(nonatomic, copy, nullable) NSString *serviceUri;
 
 @end
 
@@ -5891,6 +6112,10 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
  *  Recognized type of a Google Service.
  *
  *  Likely values:
+ *    @arg @c kGTLRNetworkManagement_GoogleServiceInfo_GoogleServiceType_ChromeEnterprisePremium
+ *        Chrome Enterprise Premium secure gateway.
+ *        https://cloud.google.com/vpc/docs/routes#cep-secure-gateway (Value:
+ *        "CHROME_ENTERPRISE_PREMIUM")
  *    @arg @c kGTLRNetworkManagement_GoogleServiceInfo_GoogleServiceType_CloudDns
  *        Connectivity from Cloud DNS to forwarding targets or alternate name
  *        servers that use private routing.
@@ -6028,7 +6253,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the hybrid subnet. Format:
- *  `projects/{project_id}/regions/{region}/subnetworks/{subnetwork_id}`
+ *  `projects/{project}/regions/{region}/subnetworks/{subnetwork}`
  */
 @property(nonatomic, copy, nullable) NSString *uri;
 
@@ -6108,7 +6333,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the Cloud Router to be used for dynamic routing. Format:
- *  `projects/{project_id}/regions/{region}/routers/{router_id}`
+ *  `projects/{project}/regions/{region}/routers/{router}`
  */
 @property(nonatomic, copy, nullable) NSString *cloudRouterUri;
 
@@ -6117,7 +6342,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the Interconnect. Format:
- *  `projects/{project_id}/global/interconnects/{interconnect_id}`
+ *  `projects/{project}/global/interconnects/{interconnect}`
  */
 @property(nonatomic, copy, nullable) NSString *interconnectUri;
 
@@ -6152,7 +6377,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the Interconnect attachment. Format:
- *  `projects/{project_id}/regions/{region}/interconnectAttachments/{attachment_id}`
+ *  `projects/{project}/regions/{region}/interconnectAttachments/{attachment}`
  */
 @property(nonatomic, copy, nullable) NSString *uri;
 
@@ -6492,12 +6717,10 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the backend instance or network endpoint. Format: *
- *  `projects/{project_id}/zones/{zone}/instances/{instance_id}` (instance) *
- *  `projects/{project_id}/zones/{zone}/networkEndpointGroups/{neg_id}` (zonal
- *  NEG) *
- *  `projects/{project_id}/regions/{region}/networkEndpointGroups/{neg_id}`
- *  (regional NEG) *
- *  `projects/{project_id}/global/networkEndpointGroups/{neg_id}` (global NEG)
+ *  `projects/{project}/zones/{zone}/instances/{instance}` (instance) *
+ *  `projects/{project}/zones/{zone}/networkEndpointGroups/{neg}` (zonal NEG) *
+ *  `projects/{project}/regions/{region}/networkEndpointGroups/{neg}` (regional
+ *  NEG) * `projects/{project}/global/networkEndpointGroups/{neg}` (global NEG)
  */
 @property(nonatomic, copy, nullable) NSString *uri;
 
@@ -6560,9 +6783,9 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the health check attached to this backend (if applicable). Format: *
- *  `projects/{project_id}/global/healthChecks/{health_check_id}` *
- *  `projects/{project_id}/regions/{region}/healthChecks/{health_check_id}` *
- *  `projects/{project_id}/global/httpHealthChecks/{health_check_id}` (legacy)
+ *  `projects/{project}/global/healthChecks/{health_check}` *
+ *  `projects/{project}/regions/{region}/healthChecks/{health_check}` *
+ *  `projects/{project}/global/httpHealthChecks/{health_check}` (legacy)
  */
 @property(nonatomic, copy, nullable) NSString *healthCheckUri;
 
@@ -6588,12 +6811,10 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the network endpoint group this backend belongs to (if applicable)
- *  Format: *
- *  `projects/{project_id}/zones/{zone}/networkEndpointGroups/{neg_id}` (zonal
- *  NEG) *
- *  `projects/{project_id}/regions/{region}/networkEndpointGroups/{neg_id}`
- *  (regional NEG) *
- *  `projects/{project_id}/global/networkEndpointGroups/{neg_id}` (global NEG)
+ *  Format: * `projects/{project}/zones/{zone}/networkEndpointGroups/{neg}`
+ *  (zonal NEG) *
+ *  `projects/{project}/regions/{region}/networkEndpointGroups/{neg}` (regional
+ *  NEG) * `projects/{project}/global/networkEndpointGroups/{neg}` (global NEG)
  */
 @property(nonatomic, copy, nullable) NSString *networkEndpointGroupUri;
 
@@ -6637,10 +6858,10 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the backend associated with the load balancer. Format: *
- *  `projects/{project_id}/regions/{region}/backendServices/{backend_service_id}`
- *  * `projects/{project_id}/global/backendServices/{backend_service_id}` *
- *  `projects/{project_id}/regions/{region}/targetPools/{target_pool_id}` *
- *  `projects/{project_id}/zones/{zone}/targetInstances/{target_instance_id}`
+ *  `projects/{project}/regions/{region}/backendServices/{backend_service}` *
+ *  `projects/{project}/global/backendServices/{backend_service}` *
+ *  `projects/{project}/regions/{region}/targetPools/{target_pool}` *
+ *  `projects/{project}/zones/{zone}/targetInstances/{target_instance}`
  */
 @property(nonatomic, copy, nullable) NSString *backendUri;
 
@@ -6885,7 +7106,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the VPC network where NAT translation takes place. Format:
- *  `projects/{project_id}/global/networks/{network_id}`
+ *  `projects/{project}/global/networks/{network}`
  */
 @property(nonatomic, copy, nullable) NSString *networkUri;
 
@@ -6936,7 +7157,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the Cloud Router. Only valid when type is CLOUD_NAT. Format:
- *  `projects/{project_id}/regions/{region}/routers/{router_id}`
+ *  `projects/{project}/regions/{region}/routers/{router}`
  */
 @property(nonatomic, copy, nullable) NSString *routerUri;
 
@@ -7217,7 +7438,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 /**
  *  URI of the security profile group associated with this firewall packet
  *  inspection. Format:
- *  `organizations/{organization_id}/locations/global/securityProfileGroups/{security_profile_group_id}`
+ *  `organizations/{organization}/locations/global/securityProfileGroups/{security_profile_group}`
  */
 @property(nonatomic, copy, nullable) NSString *securityProfileGroupUri;
 
@@ -7438,7 +7659,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the Private Connection in format
- *  "projects/{project_id}/locations/{location}/privateConnections/{private_connection_id}"
+ *  "projects/{project}/locations/{location}/privateConnections/{private_connection}"
  */
 @property(nonatomic, copy, nullable) NSString *uri;
 
@@ -7592,7 +7813,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the VPC network where connection is proxied. Format:
- *  `projects/{project_id}/global/networks/{network_id}`
+ *  `projects/{project}/global/networks/{network}`
  */
 @property(nonatomic, copy, nullable) NSString *networkUri;
 
@@ -7644,7 +7865,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the proxy subnet. Format:
- *  `projects/{project_id}/regions/{region}/subnetworks/{subnetwork_id}`
+ *  `projects/{project}/regions/{region}/subnetworks/{subnetwork}`
  */
 @property(nonatomic, copy, nullable) NSString *subnetUri;
 
@@ -7754,7 +7975,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the network containing the Redis Cluster endpoints in format
- *  "projects/{project_id}/global/networks/{network_id}".
+ *  "projects/{project}/global/networks/{network}".
  */
 @property(nonatomic, copy, nullable) NSString *networkUri;
 
@@ -7763,7 +7984,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of a Redis Cluster in format
- *  "projects/{project_id}/locations/{location}/clusters/{cluster_id}"
+ *  "projects/{project}/locations/{location}/clusters/{cluster}"
  */
 @property(nonatomic, copy, nullable) NSString *uri;
 
@@ -7845,7 +8066,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 /**
  *  For PEERING_SUBNET and PEERING_DYNAMIC routes that are advertised by NCC
  *  Hub, the URI of the corresponding route in NCC Hub's routing table. Format:
- *  `projects/{project_id}/locations/global/hubs/{hub_id}/routeTables/{route_table_id}/routes/{route_id}`
+ *  `projects/{project}/locations/global/hubs/{hub}/routeTables/{route_table}/routes/{route}`
  */
 @property(nonatomic, copy, nullable) NSString *nccHubRouteUri;
 
@@ -7943,8 +8164,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  For PEERING_SUBNET and PEERING_STATIC routes, the URI of the originating
- *  SUBNET/STATIC route. Format:
- *  `projects/{project_id}/global/routes/{route_id}`
+ *  SUBNET/STATIC route. Format: `projects/{project}/global/routes/{route}`
  */
 @property(nonatomic, copy, nullable) NSString *originatingRouteUri;
 
@@ -8019,11 +8239,53 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 @property(nonatomic, strong, nullable) NSArray<NSString *> *srcPortRanges;
 
 /**
- *  URI of a route in format "projects/{project}/global/routes/{route}". SUBNET,
- *  STATIC, PEERING_SUBNET (only for peering network) and POLICY_BASED routes
- *  only.
+ *  For SUBNET, STATIC and PEERING_SUBNET (only for peering network) URI of a
+ *  route in format "projects/{project}/global/routes/{route}". For POLICY_BASED
+ *  routes URI of a route in format
+ *  "projects/{project}/locations/{location}/policyBasedRoutes/{route}". Not set
+ *  for other route types.
  */
 @property(nonatomic, copy, nullable) NSString *uri;
+
+@end
+
+
+/**
+ *  For display only. Metadata associated with ARRIVE_AT_SERVERLESS_ENDPOINT
+ *  state.
+ */
+@interface GTLRNetworkManagement_ServerlessEndpointInfo : GTLRObject
+
+/**
+ *  Type of the serverless endpoint.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRNetworkManagement_ServerlessEndpointInfo_EndpointType_CloudRunWorkerPoolRevision
+ *        Cloud Run worker pool revision. (Value:
+ *        "CLOUD_RUN_WORKER_POOL_REVISION")
+ *    @arg @c kGTLRNetworkManagement_ServerlessEndpointInfo_EndpointType_ServerlessEndpointTypeUnspecified
+ *        Unused default value. (Value: "SERVERLESS_ENDPOINT_TYPE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *endpointType;
+
+/** IP address of the serverless endpoint. */
+@property(nonatomic, copy, nullable) NSString *ipAddress;
+
+/**
+ *  URI of the serverless endpoint network. Format:
+ *  `projects/{project}/global/networks/{network}`
+ */
+@property(nonatomic, copy, nullable) NSString *networkUri;
+
+/**
+ *  URI of the serverless endpoint. Currently only Cloud Run worker pool
+ *  revisions are supported, in format:
+ *  `projects/{project}/locations/{location}/revisions/{revision}`
+ */
+@property(nonatomic, copy, nullable) NSString *uri;
+
+/** URI of the worker pool that is parent to the revision (if relevant). */
+@property(nonatomic, copy, nullable) NSString *workerPoolUri;
 
 @end
 
@@ -8263,6 +8525,9 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 /** Display information of a serverless direct VPC egress connection. */
 @property(nonatomic, strong, nullable) GTLRNetworkManagement_DirectVpcEgressConnectionInfo *directVpcEgressConnection;
 
+/** Display information of a serverless direct VPC ingress connection. */
+@property(nonatomic, strong, nullable) GTLRNetworkManagement_DirectVpcIngressConnectionInfo *directVpcIngressConnection;
+
 /** Display information of a DMS Private Connection. */
 @property(nonatomic, strong, nullable) GTLRNetworkManagement_PrivateConnectionInfo *dmsPrivateConnection;
 
@@ -8299,6 +8564,9 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /** Display information of a Google Kubernetes Engine Pod. */
 @property(nonatomic, strong, nullable) GTLRNetworkManagement_GkePodInfo *gkePod;
+
+/** Display information of a Google-managed service. */
+@property(nonatomic, strong, nullable) GTLRNetworkManagement_GoogleManagedServiceInfo *googleManagedService;
 
 /** Display information of a Google service */
 @property(nonatomic, strong, nullable) GTLRNetworkManagement_GoogleServiceInfo *googleService;
@@ -8350,6 +8618,9 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 /** Display information of a Compute Engine route. */
 @property(nonatomic, strong, nullable) GTLRNetworkManagement_RouteInfo *route;
 
+/** Display information of a Serverless endpoint. */
+@property(nonatomic, strong, nullable) GTLRNetworkManagement_ServerlessEndpointInfo *serverlessEndpoint;
+
 /** Display information of a serverless public (external) connection. */
 @property(nonatomic, strong, nullable) GTLRNetworkManagement_ServerlessExternalConnectionInfo *serverlessExternalConnection;
 
@@ -8390,6 +8661,9 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
  *        (Value: "ARRIVE_AT_EXTERNAL_LOAD_BALANCER")
  *    @arg @c kGTLRNetworkManagement_Step_State_ArriveAtGkePod Forwarding state:
  *        arriving at a GKE Pod. (Value: "ARRIVE_AT_GKE_POD")
+ *    @arg @c kGTLRNetworkManagement_Step_State_ArriveAtGoogleManagedService
+ *        Forwarding state: arriving at a Google-managed service endpoint.
+ *        (Value: "ARRIVE_AT_GOOGLE_MANAGED_SERVICE")
  *    @arg @c kGTLRNetworkManagement_Step_State_ArriveAtHybridSubnet Forwarding
  *        state: arriving at a hybrid subnet. Appropriate routing configuration
  *        will be determined here. (Value: "ARRIVE_AT_HYBRID_SUBNET")
@@ -8402,6 +8676,9 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
  *    @arg @c kGTLRNetworkManagement_Step_State_ArriveAtInternalLoadBalancer
  *        Forwarding state: arriving at a Compute Engine internal load balancer.
  *        (Value: "ARRIVE_AT_INTERNAL_LOAD_BALANCER")
+ *    @arg @c kGTLRNetworkManagement_Step_State_ArriveAtServerlessEndpoint
+ *        Forwarding state: arriving at a serverless endpoint. (Value:
+ *        "ARRIVE_AT_SERVERLESS_ENDPOINT")
  *    @arg @c kGTLRNetworkManagement_Step_State_ArriveAtVpcConnector Forwarding
  *        state: arriving at a VPC connector. (Value: "ARRIVE_AT_VPC_CONNECTOR")
  *    @arg @c kGTLRNetworkManagement_Step_State_ArriveAtVpnGateway Forwarding
@@ -8429,6 +8706,10 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
  *    @arg @c kGTLRNetworkManagement_Step_State_ProxyConnection Transition
  *        state: original connection is terminated and a new proxied connection
  *        is initiated. (Value: "PROXY_CONNECTION")
+ *    @arg @c kGTLRNetworkManagement_Step_State_ResolveDirectVpcIngressDestinationIpAddress
+ *        Forwarding state: resolving the destination IP address for a Cloud Run
+ *        endpoint using Direct VPC ingress. (Value:
+ *        "RESOLVE_DIRECT_VPC_INGRESS_DESTINATION_IP_ADDRESS")
  *    @arg @c kGTLRNetworkManagement_Step_State_ServerlessExternalConnection
  *        Forwarding state: for packets originating from a serverless endpoint
  *        forwarded through public (external) connectivity. (Value:
@@ -8649,7 +8930,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of a VPC connector. Format:
- *  `projects/{project_id}/locations/{location}/connectors/{connector_id}`
+ *  `projects/{project}/locations/{location}/connectors/{connector}`
  */
 @property(nonatomic, copy, nullable) NSString *uri;
 
@@ -8760,8 +9041,9 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
  *
  *  Likely values:
  *    @arg @c kGTLRNetworkManagement_VpcFlowLogsConfig_Metadata_CustomMetadata
- *        Include only custom fields (specified in metadata_fields). (Value:
- *        "CUSTOM_METADATA")
+ *        Include only custom fields (specified in metadata_fields). If
+ *        metadata_fields is empty, only base fields are exported (matching
+ *        EXCLUDE_ALL_METADATA). (Value: "CUSTOM_METADATA")
  *    @arg @c kGTLRNetworkManagement_VpcFlowLogsConfig_Metadata_ExcludeAllMetadata
  *        Exclude all metadata fields. (Value: "EXCLUDE_ALL_METADATA")
  *    @arg @c kGTLRNetworkManagement_VpcFlowLogsConfig_Metadata_IncludeAllMetadata
@@ -8774,7 +9056,9 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  Optional. Custom metadata fields to include in the reported VPC flow logs.
- *  Can only be specified if "metadata" was set to CUSTOM_METADATA.
+ *  Can only be specified if "metadata" was set to CUSTOM_METADATA. If empty
+ *  when "metadata" is CUSTOM_METADATA, only base fields are exported (matching
+ *  EXCLUDE_ALL_METADATA).
  */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *metadataFields;
 
@@ -8869,7 +9153,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the VPC network where the VPN gateway is configured. Format:
- *  `projects/{project_id}/global/networks/{network_id}`
+ *  `projects/{project}/global/networks/{network}`
  */
 @property(nonatomic, copy, nullable) NSString *networkUri;
 
@@ -8878,9 +9162,9 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the VPN gateway. Format: *
- *  `projects/{project_id}/regions/{region}/vpnGateways/{vpn_gateway_id}` (HA
- *  VPN gateway) *
- *  `projects/{project_id}/regions/{region}/targetVpnGateways/{target_vpn_gateway_id}`
+ *  `projects/{project}/regions/{region}/vpnGateways/{vpn_gateway}` (HA VPN
+ *  gateway) *
+ *  `projects/{project}/regions/{region}/targetVpnGateways/{target_vpn_gateway}`
  *  (Classic VPN gateway)
  */
 @property(nonatomic, copy, nullable) NSString *uri;
@@ -8889,7 +9173,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
  *  URI of the VPN tunnel associated with the VPN gateway. There may be multiple
  *  VPN tunnels configured on a VPN gateway, and only the one relevant to the
  *  test is displayed. Format:
- *  `projects/{project_id}/regions/{region}/vpnTunnels/{vpn_tunnel_id}`
+ *  `projects/{project}/regions/{region}/vpnTunnels/{vpn_tunnel}`
  */
 @property(nonatomic, copy, nullable) NSString *vpnTunnelUri;
 
@@ -8906,7 +9190,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the VPC network where the VPN tunnel is configured. Format:
- *  `projects/{project_id}/global/networks/{network_id}`
+ *  `projects/{project}/global/networks/{network}`
  */
 @property(nonatomic, copy, nullable) NSString *networkUri;
 
@@ -8915,10 +9199,9 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of a VPN gateway at remote end of the tunnel. Format: *
- *  `projects/{project_id}/regions/{region}/vpnGateways/{vpn_gateway_id}` (GCP
- *  HA VPN gateway) *
- *  `projects/{project_id}/global/peerVpnGateways/{peer_vpn_gateway_id}` (GCP
- *  peer VPN gateway)
+ *  `projects/{project}/regions/{region}/vpnGateways/{vpn_gateway}` (GCP HA VPN
+ *  gateway) * `projects/{project}/global/peerVpnGateways/{peer_vpn_gateway}`
+ *  (GCP peer VPN gateway)
  */
 @property(nonatomic, copy, nullable) NSString *remoteGateway;
 
@@ -8942,9 +9225,9 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the VPN gateway at local end of the tunnel. Format: *
- *  `projects/{project_id}/regions/{region}/vpnGateways/{vpn_gateway_id}` (HA
- *  VPN gateway) *
- *  `projects/{project_id}/regions/{region}/targetVpnGateways/{target_vpn_gateway_id}`
+ *  `projects/{project}/regions/{region}/vpnGateways/{vpn_gateway}` (HA VPN
+ *  gateway) *
+ *  `projects/{project}/regions/{region}/targetVpnGateways/{target_vpn_gateway}`
  *  (Classic VPN gateway)
  */
 @property(nonatomic, copy, nullable) NSString *sourceGateway;
@@ -8954,7 +9237,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_W
 
 /**
  *  URI of the VPN tunnel. Format:
- *  `projects/{project_id}/regions/{region}/vpnTunnels/{vpn_tunnel_id}`
+ *  `projects/{project}/regions/{region}/vpnTunnels/{vpn_tunnel}`
  */
 @property(nonatomic, copy, nullable) NSString *uri;
 

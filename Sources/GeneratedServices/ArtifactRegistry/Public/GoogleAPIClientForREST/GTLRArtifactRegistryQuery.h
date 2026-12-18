@@ -2148,7 +2148,6 @@ FOUNDATION_EXTERN NSString * const kGTLRArtifactRegistryViewVersionViewUnspecifi
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeArtifactRegistryCloudPlatform
- *    @c kGTLRAuthScopeArtifactRegistryCloudPlatformReadOnly
  */
 @interface GTLRArtifactRegistryQuery_ProjectsLocationsRepositoriesPrewarmArtifact : GTLRArtifactRegistryQuery
 
@@ -2307,7 +2306,6 @@ FOUNDATION_EXTERN NSString * const kGTLRArtifactRegistryViewVersionViewUnspecifi
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeArtifactRegistryCloudPlatform
- *    @c kGTLRAuthScopeArtifactRegistryCloudPlatformReadOnly
  */
 @interface GTLRArtifactRegistryQuery_ProjectsLocationsRepositoriesRemovePrewarmedArtifact : GTLRArtifactRegistryQuery
 

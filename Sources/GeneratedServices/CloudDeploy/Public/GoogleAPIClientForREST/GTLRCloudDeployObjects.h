@@ -2565,7 +2565,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDeploy_WeeklyWindow_DaysOfWeek_Wedn
 @property(nonatomic, strong, nullable) GTLRCloudDeploy_Automation_Labels *labels;
 
 /**
- *  Output only. Name of the `Automation`. Format is
+ *  Identifier. Name of the `Automation`. Format is
  *  `projects/{project}/locations/{location}/deliveryPipelines/{delivery_pipeline}/automations/{automation}`.
  */
 @property(nonatomic, copy, nullable) NSString *name;

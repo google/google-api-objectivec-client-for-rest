@@ -54,6 +54,11 @@
 @class GTLRDataform_GcsRepositorySnapshotDestination;
 @class GTLRDataform_GcsRepositorySnapshotMetadata;
 @class GTLRDataform_GitRemoteSettings;
+@class GTLRDataform_GraphEdgeTable;
+@class GTLRDataform_GraphEndpoint;
+@class GTLRDataform_GraphField;
+@class GTLRDataform_GraphLabel;
+@class GTLRDataform_GraphNodeTable;
 @class GTLRDataform_IncrementalLoadMode;
 @class GTLRDataform_IncrementalTableConfig;
 @class GTLRDataform_Interval;
@@ -74,6 +79,7 @@
 @class GTLRDataform_Policy;
 @class GTLRDataform_PolicyName;
 @class GTLRDataform_PrivateResourceMetadata;
+@class GTLRDataform_PropertyGraph;
 @class GTLRDataform_Relation;
 @class GTLRDataform_Relation_AdditionalOptions;
 @class GTLRDataform_RelationDescriptor;
@@ -177,6 +183,28 @@ FOUNDATION_EXTERN NSString * const kGTLRDataform_GitRemoteSettings_TokenStatus_T
 FOUNDATION_EXTERN NSString * const kGTLRDataform_GitRemoteSettings_TokenStatus_Valid;
 
 // ----------------------------------------------------------------------------
+// GTLRDataform_InvocationConfig.effectiveLineageEmissionMode
+
+/**
+ *  Suppress OpenLineage events for this invocation.
+ *
+ *  Value: "DISABLED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDataform_InvocationConfig_EffectiveLineageEmissionMode_Disabled;
+/**
+ *  Emit OpenLineage events for this invocation.
+ *
+ *  Value: "ENABLED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDataform_InvocationConfig_EffectiveLineageEmissionMode_Enabled;
+/**
+ *  Default. Yaml value from `workflow_settings.yaml` is used.
+ *
+ *  Value: "LINEAGE_EMISSION_MODE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDataform_InvocationConfig_EffectiveLineageEmissionMode_LineageEmissionModeUnspecified;
+
+// ----------------------------------------------------------------------------
 // GTLRDataform_InvocationConfig.executionMode
 
 /**
@@ -204,6 +232,28 @@ FOUNDATION_EXTERN NSString * const kGTLRDataform_InvocationConfig_ExecutionMode_
  *  Value: "UNIT_TESTS_ONLY"
  */
 FOUNDATION_EXTERN NSString * const kGTLRDataform_InvocationConfig_ExecutionMode_UnitTestsOnly;
+
+// ----------------------------------------------------------------------------
+// GTLRDataform_InvocationConfig.lineageEmissionMode
+
+/**
+ *  Suppress OpenLineage events for this invocation.
+ *
+ *  Value: "DISABLED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDataform_InvocationConfig_LineageEmissionMode_Disabled;
+/**
+ *  Emit OpenLineage events for this invocation.
+ *
+ *  Value: "ENABLED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDataform_InvocationConfig_LineageEmissionMode_Enabled;
+/**
+ *  Default. Yaml value from `workflow_settings.yaml` is used.
+ *
+ *  Value: "LINEAGE_EMISSION_MODE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDataform_InvocationConfig_LineageEmissionMode_LineageEmissionModeUnspecified;
 
 // ----------------------------------------------------------------------------
 // GTLRDataform_InvocationConfig.queryPriority
@@ -799,6 +849,15 @@ FOUNDATION_EXTERN NSString * const kGTLRDataform_WorkflowInvocationAction_State_
 @property(nonatomic, copy, nullable) NSString *defaultSchema;
 
 /**
+ *  Output only. Whether OpenLineage events are emitted for actions in this
+ *  workflow. Reflects the `lineage.enabled` setting from
+ *  `workflow_settings.yaml`.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *lineageEnabled;
+
+/**
  *  Optional. The pipeline options which defines the pipeline type and path
  *  within the Git repository.
  */
@@ -1125,6 +1184,9 @@ FOUNDATION_EXTERN NSString * const kGTLRDataform_WorkflowInvocationAction_State_
 
 /** The database operations executed by this action. */
 @property(nonatomic, strong, nullable) GTLRDataform_Operations *operations;
+
+/** The property graph created by this action. */
+@property(nonatomic, strong, nullable) GTLRDataform_PropertyGraph *propertyGraph;
 
 /** The database relation created/updated by this action. */
 @property(nonatomic, strong, nullable) GTLRDataform_Relation *relation;
@@ -1756,6 +1818,134 @@ FOUNDATION_EXTERN NSString * const kGTLRDataform_WorkflowInvocationAction_State_
 
 
 /**
+ *  An edge table entry in the property graph schema.
+ */
+@interface GTLRDataform_GraphEdgeTable : GTLRObject
+
+/** Backing table. */
+@property(nonatomic, strong, nullable) GTLRDataform_Target *dataSource;
+
+/** Destination endpoint. */
+@property(nonatomic, strong, nullable) GTLRDataform_GraphEndpoint *destination;
+
+/** Edge table name. */
+@property(nonatomic, copy, nullable) NSString *edgeName;
+
+/** Key columns. */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *keys;
+
+/** Attached labels. */
+@property(nonatomic, strong, nullable) NSArray<GTLRDataform_GraphLabel *> *labels;
+
+/** Source endpoint. */
+@property(nonatomic, strong, nullable) GTLRDataform_GraphEndpoint *source;
+
+@end
+
+
+/**
+ *  Join specification linking an edge table to a node table.
+ */
+@interface GTLRDataform_GraphEndpoint : GTLRObject
+
+/** Join columns on the edge table. */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *edgeColumns;
+
+/** Referenced node table name. */
+@property(nonatomic, copy, nullable) NSString *node;
+
+/** Join columns on the node table. */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *nodeColumns;
+
+@end
+
+
+/**
+ *  A field exposed by a label.
+ */
+@interface GTLRDataform_GraphField : GTLRObject
+
+/**
+ *  Human-readable description of the field.
+ *
+ *  Remapped to 'descriptionProperty' to avoid NSObject's 'description'.
+ */
+@property(nonatomic, copy, nullable) NSString *descriptionProperty;
+
+/** Optional SQL expression. If empty, maps to a source column. */
+@property(nonatomic, copy, nullable) NSString *expression;
+
+/** Field name. */
+@property(nonatomic, copy, nullable) NSString *fieldName;
+
+/** Alternative names for the field. */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *synonyms;
+
+@end
+
+
+/**
+ *  A label attached to a node table or edge table.
+ */
+@interface GTLRDataform_GraphLabel : GTLRObject
+
+/**
+ *  If true, expose all source columns as fields.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *allColumns;
+
+/**
+ *  Human-readable description of the label.
+ *
+ *  Remapped to 'descriptionProperty' to avoid NSObject's 'description'.
+ */
+@property(nonatomic, copy, nullable) NSString *descriptionProperty;
+
+/** Columns to exclude when all_columns is true. */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *excludedColumns;
+
+/** Fields exposed by this label. */
+@property(nonatomic, strong, nullable) NSArray<GTLRDataform_GraphField *> *fields;
+
+/**
+ *  Whether this is the default label for its container.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *isDefault;
+
+/** Label name. */
+@property(nonatomic, copy, nullable) NSString *labelName;
+
+/** Alternative names for the label. */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *synonyms;
+
+@end
+
+
+/**
+ *  A node table entry in the property graph schema.
+ */
+@interface GTLRDataform_GraphNodeTable : GTLRObject
+
+/** Backing table. */
+@property(nonatomic, strong, nullable) GTLRDataform_Target *dataSource;
+
+/** Key columns. */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *keys;
+
+/** Attached labels. */
+@property(nonatomic, strong, nullable) NSArray<GTLRDataform_GraphLabel *> *labels;
+
+/** Node table name. */
+@property(nonatomic, copy, nullable) NSString *nodeName;
+
+@end
+
+
+/**
  *  Contains metadata about the IAM policy override for a given Dataform
  *  resource. If is_active is true, this the policy encoded in iam_policy_name
  *  is the source of truth for this resource. Will be provided in internal ESV2
@@ -1892,6 +2082,22 @@ FOUNDATION_EXTERN NSString * const kGTLRDataform_WorkflowInvocationAction_State_
 @property(nonatomic, strong, nullable) NSNumber *concurrentActionsLimit;
 
 /**
+ *  Output only. Indicates whether OpenLineage events are emitted for actions in
+ *  this workflow invocation. Reflects the resolved emission state (from
+ *  `workflow_settings.yaml` and `lineage_emission_mode`).
+ *
+ *  Likely values:
+ *    @arg @c kGTLRDataform_InvocationConfig_EffectiveLineageEmissionMode_Disabled
+ *        Suppress OpenLineage events for this invocation. (Value: "DISABLED")
+ *    @arg @c kGTLRDataform_InvocationConfig_EffectiveLineageEmissionMode_Enabled
+ *        Emit OpenLineage events for this invocation. (Value: "ENABLED")
+ *    @arg @c kGTLRDataform_InvocationConfig_EffectiveLineageEmissionMode_LineageEmissionModeUnspecified
+ *        Default. Yaml value from `workflow_settings.yaml` is used. (Value:
+ *        "LINEAGE_EMISSION_MODE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *effectiveLineageEmissionMode;
+
+/**
  *  Optional. Configuration for end user authentication. Do not set if
  *  `service_account` is used.
  */
@@ -1925,6 +2131,21 @@ FOUNDATION_EXTERN NSString * const kGTLRDataform_WorkflowInvocationAction_State_
 
 /** Optional. The set of action identifiers to include. */
 @property(nonatomic, strong, nullable) NSArray<GTLRDataform_Target *> *includedTargets;
+
+/**
+ *  Optional. Override for OpenLineage emission (set on an invocation or a
+ *  WorkflowConfig).
+ *
+ *  Likely values:
+ *    @arg @c kGTLRDataform_InvocationConfig_LineageEmissionMode_Disabled
+ *        Suppress OpenLineage events for this invocation. (Value: "DISABLED")
+ *    @arg @c kGTLRDataform_InvocationConfig_LineageEmissionMode_Enabled Emit
+ *        OpenLineage events for this invocation. (Value: "ENABLED")
+ *    @arg @c kGTLRDataform_InvocationConfig_LineageEmissionMode_LineageEmissionModeUnspecified
+ *        Default. Yaml value from `workflow_settings.yaml` is used. (Value:
+ *        "LINEAGE_EMISSION_MODE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *lineageEmissionMode;
 
 /**
  *  Optional. Specifies the priority for query execution in BigQuery. More
@@ -2813,6 +3034,42 @@ FOUNDATION_EXTERN NSString * const kGTLRDataform_WorkflowInvocationAction_State_
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *userScoped;
+
+@end
+
+
+/**
+ *  Represents a BigQuery property graph action. Defines a graph schema over one
+ *  or more source tables (node tables) joined by relationship tables (edge
+ *  tables), rendered as a CREATE PROPERTY GRAPH DDL statement.
+ */
+@interface GTLRDataform_PropertyGraph : GTLRObject
+
+/** A list of actions that this action depends on. */
+@property(nonatomic, strong, nullable) NSArray<GTLRDataform_Target *> *dependencyTargets;
+
+/**
+ *  Human-readable description of the property graph.
+ *
+ *  Remapped to 'descriptionProperty' to avoid NSObject's 'description'.
+ */
+@property(nonatomic, copy, nullable) NSString *descriptionProperty;
+
+/**
+ *  Whether this action is disabled (i.e. should not be run).
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *disabled;
+
+/** Edge tables in the property graph. */
+@property(nonatomic, strong, nullable) NSArray<GTLRDataform_GraphEdgeTable *> *edges;
+
+/** Rendered CREATE PROPERTY GRAPH DDL body. */
+@property(nonatomic, copy, nullable) NSString *graphBody;
+
+/** Node tables in the property graph. */
+@property(nonatomic, strong, nullable) NSArray<GTLRDataform_GraphNodeTable *> *nodes;
 
 @end
 

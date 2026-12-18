@@ -2408,6 +2408,9 @@ FOUNDATION_EXTERN NSString * const kGTLRGKEOnPrem_VmwareNodePool_State_Stopping;
 /** The worker node pool upgrade policy. */
 @property(nonatomic, strong, nullable) GTLRGKEOnPrem_BareMetalNodePoolUpgradePolicy *upgradePolicy;
 
+/** Output only. The validation check for the node pool. */
+@property(nonatomic, strong, nullable) GTLRGKEOnPrem_ValidationCheck *validationCheck;
+
 @end
 
 

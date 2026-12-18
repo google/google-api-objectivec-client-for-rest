@@ -133,6 +133,7 @@
 @class GTLRBigtableAdmin_UpdateAuthorizedViewRequest;
 @class GTLRBigtableAdmin_UpdateLogicalViewRequest;
 @class GTLRBigtableAdmin_UpdateMemoryLayerRequest;
+@class GTLRBigtableAdmin_UpdateNodeScalingFactorRequest;
 
 // Generated comments include content from the discovery document; avoid them
 // causing warnings since clang's checks are some what arbitrary.
@@ -665,6 +666,30 @@ FOUNDATION_EXTERN NSString * const kGTLRBigtableAdmin_TableProgress_State_Pendin
 /** Value: "STATE_UNSPECIFIED" */
 FOUNDATION_EXTERN NSString * const kGTLRBigtableAdmin_TableProgress_State_StateUnspecified;
 
+// ----------------------------------------------------------------------------
+// GTLRBigtableAdmin_UpdateNodeScalingFactorRequest.nodeScalingFactor
+
+/**
+ *  The cluster is running with a scaling factor of 1.
+ *
+ *  Value: "NODE_SCALING_FACTOR_1X"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigtableAdmin_UpdateNodeScalingFactorRequest_NodeScalingFactor_NodeScalingFactor1x;
+/**
+ *  The cluster is running with a scaling factor of 2. All node count values
+ *  must be in increments of 2 with this scaling factor enabled, otherwise an
+ *  INVALID_ARGUMENT error will be returned.
+ *
+ *  Value: "NODE_SCALING_FACTOR_2X"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigtableAdmin_UpdateNodeScalingFactorRequest_NodeScalingFactor_NodeScalingFactor2x;
+/**
+ *  No node scaling specified. Defaults to NODE_SCALING_FACTOR_1X.
+ *
+ *  Value: "NODE_SCALING_FACTOR_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigtableAdmin_UpdateNodeScalingFactorRequest_NodeScalingFactor_NodeScalingFactorUnspecified;
+
 /**
  *  A configuration object describing how Cloud Bigtable should treat traffic
  *  from a particular end user application.
@@ -870,8 +895,9 @@ FOUNDATION_EXTERN NSString * const kGTLRBigtableAdmin_TableProgress_State_StateU
 @property(nonatomic, strong, nullable) NSArray<NSString *> *locations;
 
 /**
- *  Required. How long the automated backups should be retained. Values must be
- *  at least 3 days and at most 90 days.
+ *  Optional. How long the automated backups should be retained. Values must be
+ *  at least 3 days and at most 90 days. Required unless automated backups are
+ *  disabled.
  */
 @property(nonatomic, strong, nullable) GTLRDuration *retentionPeriod;
 
@@ -2295,14 +2321,6 @@ FOUNDATION_EXTERN NSString * const kGTLRBigtableAdmin_TableProgress_State_StateU
  *  Configuration of a memory layer.
  */
 @interface GTLRBigtableAdmin_GoogleBigtableAdminV2MemoryLayerMemoryConfig : GTLRObject
-
-/**
- *  Output only. Reporting the current size of the memory layer in GiB.
- *
- *  Uses NSNumber of intValue.
- */
-@property(nonatomic, strong, nullable) NSNumber *storageSizeGib;
-
 @end
 
 
@@ -4114,11 +4132,33 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *backup;
 
 /**
+ *  Optional. Properties of the table to be restored. Only the fields specified
+ *  in update_mask will be used to set the restored table's properties.
+ */
+@property(nonatomic, strong, nullable) GTLRBigtableAdmin_Table *table;
+
+/**
  *  Required. The id of the table to create and restore to. This table must not
  *  already exist. The `table_id` appended to `parent` forms the full table name
  *  of the form `projects//instances//tables/`.
  */
 @property(nonatomic, copy, nullable) NSString *tableId;
+
+/**
+ *  Optional. The list of fields to set on the new table. A mask specifying
+ *  which fields (e.g. `deletion_protection`) in the `table` field should be
+ *  set. This mask is relative to the `table` field, not to the request message.
+ *  The wildcard (*) path is currently not supported. Currently RestoreTable
+ *  only supports the following fields for modification: *
+ *  `deletion_protection`: Defaults to `false` if not set. *
+ *  `automated_backup_policy`: Defaults to no automated backup policy if not
+ *  set. Output-only fields in the mask will be ignored. If any other field not
+ *  listed above is included in `update_mask`, it will result in an
+ *  INVALID_ARGUMENT error.
+ *
+ *  String format is a comma-separated list of fields.
+ */
+@property(nonatomic, copy, nullable) NSString *updateMask;
 
 @end
 
@@ -4324,8 +4364,8 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) GTLRBigtableAdmin_AutomatedBackupPolicy *automatedBackupPolicy;
 
 /**
- *  If specified, enable the change stream on this table. Otherwise, the change
- *  stream is disabled and the change stream is not retained.
+ *  If specified, enables the change stream on every cluster of this table with
+ *  the given retention. If unset, no table-level change stream is configured.
  */
 @property(nonatomic, strong, nullable) GTLRBigtableAdmin_ChangeStreamConfig *changeStreamConfig;
 
@@ -4357,7 +4397,8 @@ GTLR_DEPRECATED
 /**
  *  Output only. The effective automated backup policy applied to the table.
  *  This represents the policy actually in effect, which may be a system-default
- *  policy if the user has not explicitly configured one. Views: `SCHEMA_VIEW`,
+ *  policy if the user has not explicitly configured one. If automated backups
+ *  are disabled, only `disabled` is set to `true`. Views: `SCHEMA_VIEW`,
  *  `FULL`.
  */
 @property(nonatomic, strong, nullable) GTLRBigtableAdmin_AutomatedBackupPolicy *effectiveAutomatedBackupPolicy;
@@ -4940,6 +4981,55 @@ GTLR_DEPRECATED
  *  String format is a comma-separated list of fields.
  */
 @property(nonatomic, copy, nullable) NSString *updateMask;
+
+@end
+
+
+/**
+ *  The metadata for the LRO returned by UpdateNodeScalingFactor.
+ */
+@interface GTLRBigtableAdmin_UpdateNodeScalingFactorMetadata : GTLRObject
+
+/** The time at which the operation failed or was completed successfully. */
+@property(nonatomic, strong, nullable) GTLRDateTime *finishTime;
+
+/** The original request for UpdateNodeScalingFactor. */
+@property(nonatomic, strong, nullable) GTLRBigtableAdmin_UpdateNodeScalingFactorRequest *originalRequest;
+
+/** The time at which the original request was received. */
+@property(nonatomic, strong, nullable) GTLRDateTime *requestTime;
+
+@end
+
+
+/**
+ *  Request message for BigtableInstanceAdmin.UpdateNodeScalingFactor.
+ */
+@interface GTLRBigtableAdmin_UpdateNodeScalingFactorRequest : GTLRObject
+
+/**
+ *  Required. The unique name of the cluster to update. Values are of the form
+ *  `projects/{project}/instances/{instance}/clusters/{cluster}`.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Required. The node scaling factor to set for the cluster.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRBigtableAdmin_UpdateNodeScalingFactorRequest_NodeScalingFactor_NodeScalingFactor1x
+ *        The cluster is running with a scaling factor of 1. (Value:
+ *        "NODE_SCALING_FACTOR_1X")
+ *    @arg @c kGTLRBigtableAdmin_UpdateNodeScalingFactorRequest_NodeScalingFactor_NodeScalingFactor2x
+ *        The cluster is running with a scaling factor of 2. All node count
+ *        values must be in increments of 2 with this scaling factor enabled,
+ *        otherwise an INVALID_ARGUMENT error will be returned. (Value:
+ *        "NODE_SCALING_FACTOR_2X")
+ *    @arg @c kGTLRBigtableAdmin_UpdateNodeScalingFactorRequest_NodeScalingFactor_NodeScalingFactorUnspecified
+ *        No node scaling specified. Defaults to NODE_SCALING_FACTOR_1X. (Value:
+ *        "NODE_SCALING_FACTOR_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *nodeScalingFactor;
 
 @end
 

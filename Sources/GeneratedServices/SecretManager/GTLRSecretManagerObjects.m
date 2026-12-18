@@ -20,6 +20,13 @@ NSString * const kGTLRSecretManager_AuditLogConfig_LogType_DataRead = @"DATA_REA
 NSString * const kGTLRSecretManager_AuditLogConfig_LogType_DataWrite = @"DATA_WRITE";
 NSString * const kGTLRSecretManager_AuditLogConfig_LogType_LogTypeUnspecified = @"LOG_TYPE_UNSPECIFIED";
 
+// GTLRSecretManager_Backup.state
+NSString * const kGTLRSecretManager_Backup_State_Active        = @"ACTIVE";
+NSString * const kGTLRSecretManager_Backup_State_Creating      = @"CREATING";
+NSString * const kGTLRSecretManager_Backup_State_Failed        = @"FAILED";
+NSString * const kGTLRSecretManager_Backup_State_StateUnspecified = @"STATE_UNSPECIFIED";
+NSString * const kGTLRSecretManager_Backup_State_Updating      = @"UPDATING";
+
 // GTLRSecretManager_ManagedRotationStatus.state
 NSString * const kGTLRSecretManager_ManagedRotationStatus_State_Active = @"ACTIVE";
 NSString * const kGTLRSecretManager_ManagedRotationStatus_State_Inactive = @"INACTIVE";
@@ -32,6 +39,11 @@ NSString * const kGTLRSecretManager_Secret_SecretType_CloudSqlDbCredentials = @"
 NSString * const kGTLRSecretManager_Secret_SecretType_Other    = @"OTHER";
 NSString * const kGTLRSecretManager_Secret_SecretType_OtherDbCredentials = @"OTHER_DB_CREDENTIALS";
 NSString * const kGTLRSecretManager_Secret_SecretType_SecretTypeUnspecified = @"SECRET_TYPE_UNSPECIFIED";
+
+// GTLRSecretManager_Secret.state
+NSString * const kGTLRSecretManager_Secret_State_StateActive   = @"STATE_ACTIVE";
+NSString * const kGTLRSecretManager_Secret_State_StateRestoring = @"STATE_RESTORING";
+NSString * const kGTLRSecretManager_Secret_State_StateUnspecified = @"STATE_UNSPECIFIED";
 
 // GTLRSecretManager_SecretVersion.state
 NSString * const kGTLRSecretManager_SecretVersion_State_Destroyed = @"DESTROYED";
@@ -112,6 +124,36 @@ NSString * const kGTLRSecretManager_SecretVersion_State_StateUnspecified = @"STA
 
 @implementation GTLRSecretManager_AutomaticStatus
 @dynamic customerManagedEncryption;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSecretManager_Backup
+//
+
+@implementation GTLRSecretManager_Backup
+@dynamic createTime, ETag, labels, name, sourceSecret, sourceSecretCreateTime,
+         state, updateTime, versionCount;
+
++ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
+  return @{ @"ETag" : @"etag" };
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSecretManager_Backup_Labels
+//
+
+@implementation GTLRSecretManager_Backup_Labels
+
++ (Class)classForAdditionalProperties {
+  return [NSString class];
+}
+
 @end
 
 
@@ -244,6 +286,29 @@ NSString * const kGTLRSecretManager_SecretVersion_State_StateUnspecified = @"STA
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRSecretManager_ListBackupsResponse
+//
+
+@implementation GTLRSecretManager_ListBackupsResponse
+@dynamic backups, nextPageToken, unreachable;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"backups" : [GTLRSecretManager_Backup class],
+    @"unreachable" : [NSString class]
+  };
+  return map;
+}
+
++ (NSString *)collectionItemsKey {
+  return @"backups";
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRSecretManager_ListLocationsResponse
 //
 
@@ -259,6 +324,29 @@ NSString * const kGTLRSecretManager_SecretVersion_State_StateUnspecified = @"STA
 
 + (NSString *)collectionItemsKey {
   return @"locations";
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSecretManager_ListOperationsResponse
+//
+
+@implementation GTLRSecretManager_ListOperationsResponse
+@dynamic nextPageToken, operations, unreachable;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"operations" : [GTLRSecretManager_Operation class],
+    @"unreachable" : [NSString class]
+  };
+  return map;
+}
+
++ (NSString *)collectionItemsKey {
+  return @"operations";
 }
 
 @end
@@ -490,6 +578,16 @@ NSString * const kGTLRSecretManager_SecretVersion_State_StateUnspecified = @"STA
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRSecretManager_RestoreBackupRequest
+//
+
+@implementation GTLRSecretManager_RestoreBackupRequest
+@dynamic destinationSecretId, destinationSecretParent, kmsKeyName;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRSecretManager_RotateSecretRequest
 //
 
@@ -514,8 +612,8 @@ NSString * const kGTLRSecretManager_SecretVersion_State_StateUnspecified = @"STA
 
 @implementation GTLRSecretManager_Secret
 @dynamic annotations, createTime, customerManagedEncryption, ETag, expireTime,
-         labels, name, policyMember, replication, rotation, secretType, tags,
-         topics, ttl, versionAliases, versionDestroyTtl;
+         labels, name, policyMember, replication, rotation, secretType, state,
+         tags, topics, ttl, versionAliases, versionDestroyTtl;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"ETag" : @"etag" };

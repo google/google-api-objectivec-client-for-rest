@@ -449,6 +449,87 @@ NSString * const kGTLRSQLAdminViewDetailed                     = @"DETAILED";
 
 @end
 
+@implementation GTLRSQLAdminQuery_CustomerManagedCertificatesDelete
+
+@dynamic certificateBundle, instance, project;
+
++ (instancetype)queryWithProject:(NSString *)project
+                        instance:(NSString *)instance
+               certificateBundle:(NSString *)certificateBundle {
+  NSArray *pathParams = @[
+    @"certificateBundle", @"instance", @"project"
+  ];
+  NSString *pathURITemplate = @"v1/projects/{project}/instances/{instance}/customerManagedCertificates/{certificateBundle}";
+  GTLRSQLAdminQuery_CustomerManagedCertificatesDelete *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"DELETE"
+                       pathParameterNames:pathParams];
+  query.project = project;
+  query.instance = instance;
+  query.certificateBundle = certificateBundle;
+  query.expectedObjectClass = [GTLRSQLAdmin_Operation class];
+  query.loggingName = @"sql.customerManagedCertificates.delete";
+  return query;
+}
+
+@end
+
+@implementation GTLRSQLAdminQuery_CustomerManagedCertificatesList
+
+@dynamic instance, project;
+
++ (instancetype)queryWithProject:(NSString *)project
+                        instance:(NSString *)instance {
+  NSArray *pathParams = @[
+    @"instance", @"project"
+  ];
+  NSString *pathURITemplate = @"v1/projects/{project}/instances/{instance}/customerManagedCertificates";
+  GTLRSQLAdminQuery_CustomerManagedCertificatesList *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:nil
+                       pathParameterNames:pathParams];
+  query.project = project;
+  query.instance = instance;
+  query.expectedObjectClass = [GTLRSQLAdmin_ListCustomerManagedCertificatesResponse class];
+  query.loggingName = @"sql.customerManagedCertificates.list";
+  return query;
+}
+
+@end
+
+@implementation GTLRSQLAdminQuery_CustomerManagedCertificatesUpdate
+
+@dynamic certificateBundle, instance, project;
+
++ (instancetype)queryWithObject:(GTLRSQLAdmin_UpdateCustomerManagedCertificateRequest *)object
+                        project:(NSString *)project
+                       instance:(NSString *)instance
+              certificateBundle:(NSString *)certificateBundle {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[
+    @"certificateBundle", @"instance", @"project"
+  ];
+  NSString *pathURITemplate = @"v1/projects/{project}/instances/{instance}/customerManagedCertificates/{certificateBundle}";
+  GTLRSQLAdminQuery_CustomerManagedCertificatesUpdate *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"PATCH"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.project = project;
+  query.instance = instance;
+  query.certificateBundle = certificateBundle;
+  query.expectedObjectClass = [GTLRSQLAdmin_Operation class];
+  query.loggingName = @"sql.customerManagedCertificates.update";
+  return query;
+}
+
+@end
+
 @implementation GTLRSQLAdminQuery_DatabasesDelete
 
 @dynamic database, instance, location, project;
@@ -879,6 +960,37 @@ NSString * const kGTLRSQLAdminViewDetailed                     = @"DETAILED";
   query.instance = instance;
   query.expectedObjectClass = [GTLRSQLAdmin_SqlInstancesExecuteSqlResponse class];
   query.loggingName = @"sql.instances.executeSql";
+  return query;
+}
+
+@end
+
+@implementation GTLRSQLAdminQuery_InstancesExecuteSqlReadOnly
+
+@dynamic instance, location, project;
+
++ (instancetype)queryWithObject:(GTLRSQLAdmin_ExecuteSqlReadOnlyPayload *)object
+                        project:(NSString *)project
+                       instance:(NSString *)instance {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[
+    @"instance", @"project"
+  ];
+  NSString *pathURITemplate = @"v1/projects/{project}/instances/{instance}/executeSqlReadOnly";
+  GTLRSQLAdminQuery_InstancesExecuteSqlReadOnly *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"POST"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.project = project;
+  query.instance = instance;
+  query.expectedObjectClass = [GTLRSQLAdmin_SqlInstancesExecuteSqlReadOnlyResponse class];
+  query.loggingName = @"sql.instances.executeSqlReadOnly";
   return query;
 }
 
@@ -1452,6 +1564,29 @@ NSString * const kGTLRSQLAdminViewDetailed                     = @"DETAILED";
 
 @end
 
+@implementation GTLRSQLAdminQuery_InstancesStart
+
+@dynamic instance, location, project;
+
++ (instancetype)queryWithProject:(NSString *)project
+                        instance:(NSString *)instance {
+  NSArray *pathParams = @[
+    @"instance", @"project"
+  ];
+  NSString *pathURITemplate = @"v1/projects/{project}/instances/{instance}:start";
+  GTLRSQLAdminQuery_InstancesStart *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"POST"
+                       pathParameterNames:pathParams];
+  query.project = project;
+  query.instance = instance;
+  query.expectedObjectClass = [GTLRSQLAdmin_Operation class];
+  query.loggingName = @"sql.instances.start";
+  return query;
+}
+
+@end
+
 @implementation GTLRSQLAdminQuery_InstancesStartReplica
 
 @dynamic instance, location, project;
@@ -1470,6 +1605,29 @@ NSString * const kGTLRSQLAdminViewDetailed                     = @"DETAILED";
   query.instance = instance;
   query.expectedObjectClass = [GTLRSQLAdmin_Operation class];
   query.loggingName = @"sql.instances.startReplica";
+  return query;
+}
+
+@end
+
+@implementation GTLRSQLAdminQuery_InstancesStop
+
+@dynamic instance, location, project;
+
++ (instancetype)queryWithProject:(NSString *)project
+                        instance:(NSString *)instance {
+  NSArray *pathParams = @[
+    @"instance", @"project"
+  ];
+  NSString *pathURITemplate = @"v1/projects/{project}/instances/{instance}:stop";
+  GTLRSQLAdminQuery_InstancesStop *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"POST"
+                       pathParameterNames:pathParams];
+  query.project = project;
+  query.instance = instance;
+  query.expectedObjectClass = [GTLRSQLAdmin_Operation class];
+  query.loggingName = @"sql.instances.stop";
   return query;
 }
 
@@ -1720,6 +1878,37 @@ NSString * const kGTLRSQLAdminViewDetailed                     = @"DETAILED";
   query.instance = instance;
   query.expectedObjectClass = [GTLRSQLAdmin_Operation class];
   query.loggingName = @"sql.projects.instances.performDiskShrink";
+  return query;
+}
+
+@end
+
+@implementation GTLRSQLAdminQuery_ProjectsInstancesReconcileNetworking
+
+@dynamic instance, project;
+
++ (instancetype)queryWithObject:(GTLRSQLAdmin_SqlInstancesReconcileNetworkingRequest *)object
+                        project:(NSString *)project
+                       instance:(NSString *)instance {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[
+    @"instance", @"project"
+  ];
+  NSString *pathURITemplate = @"v1/projects/{project}/instances/{instance}:reconcileNetworking";
+  GTLRSQLAdminQuery_ProjectsInstancesReconcileNetworking *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"POST"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.project = project;
+  query.instance = instance;
+  query.expectedObjectClass = [GTLRSQLAdmin_Operation class];
+  query.loggingName = @"sql.projects.instances.reconcileNetworking";
   return query;
 }
 

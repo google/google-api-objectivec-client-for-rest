@@ -670,7 +670,7 @@ FOUNDATION_EXTERN NSString * const kGTLRConfigDeploymentReferencePolicyIgnoreDep
 @end
 
 /**
- *  Deletes Terraform state file in a given deployment.
+ *  Deletes state file in a given deployment.
  *
  *  Method: config.projects.locations.deployments.deleteState
  *
@@ -688,7 +688,7 @@ FOUNDATION_EXTERN NSString * const kGTLRConfigDeploymentReferencePolicyIgnoreDep
 /**
  *  Fetches a @c GTLRConfig_Empty.
  *
- *  Deletes Terraform state file in a given deployment.
+ *  Deletes state file in a given deployment.
  *
  *  @param object The @c GTLRConfig_DeleteStatefileRequest to include in the
  *    query.
@@ -733,7 +733,7 @@ FOUNDATION_EXTERN NSString * const kGTLRConfigDeploymentReferencePolicyIgnoreDep
 @end
 
 /**
- *  Exports Terraform state file from a given deployment.
+ *  Exports state file from a given deployment.
  *
  *  Method: config.projects.locations.deployments.exportState
  *
@@ -752,7 +752,7 @@ FOUNDATION_EXTERN NSString * const kGTLRConfigDeploymentReferencePolicyIgnoreDep
 /**
  *  Fetches a @c GTLRConfig_Statefile.
  *
- *  Exports Terraform state file from a given deployment.
+ *  Exports state file from a given deployment.
  *
  *  @param object The @c GTLRConfig_ExportDeploymentStatefileRequest to include
  *    in the query.
@@ -847,8 +847,8 @@ FOUNDATION_EXTERN NSString * const kGTLRConfigDeploymentReferencePolicyIgnoreDep
 @end
 
 /**
- *  Imports Terraform state file in a given deployment. The state file does not
- *  take effect until the Deployment has been unlocked.
+ *  Imports state file in a given deployment. The state file does not take
+ *  effect until the Deployment has been unlocked.
  *
  *  Method: config.projects.locations.deployments.importState
  *
@@ -867,8 +867,8 @@ FOUNDATION_EXTERN NSString * const kGTLRConfigDeploymentReferencePolicyIgnoreDep
 /**
  *  Fetches a @c GTLRConfig_Statefile.
  *
- *  Imports Terraform state file in a given deployment. The state file does not
- *  take effect until the Deployment has been unlocked.
+ *  Imports state file in a given deployment. The state file does not take
+ *  effect until the Deployment has been unlocked.
  *
  *  @param object The @c GTLRConfig_ImportStatefileRequest to include in the
  *    query.
@@ -1041,7 +1041,7 @@ FOUNDATION_EXTERN NSString * const kGTLRConfigDeploymentReferencePolicyIgnoreDep
 @end
 
 /**
- *  Exports Terraform state file from a given revision.
+ *  Exports state file from a given revision.
  *
  *  Method: config.projects.locations.deployments.revisions.exportState
  *
@@ -1060,7 +1060,7 @@ FOUNDATION_EXTERN NSString * const kGTLRConfigDeploymentReferencePolicyIgnoreDep
 /**
  *  Fetches a @c GTLRConfig_Statefile.
  *
- *  Exports Terraform state file from a given revision.
+ *  Exports state file from a given revision.
  *
  *  @param object The @c GTLRConfig_ExportRevisionStatefileRequest to include in
  *    the query.

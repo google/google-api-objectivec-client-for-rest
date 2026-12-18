@@ -76,7 +76,6 @@ NS_ASSUME_NONNULL_BEGIN
  *    @c kGTLRAuthScopeDataPortabilityNestCameraVideo
  *    @c kGTLRAuthScopeDataPortabilityNestStore
  *    @c kGTLRAuthScopeDataPortabilityNestUser
- *    @c kGTLRAuthScopeDataPortabilityOrderReservePurchasesReservations
  *    @c kGTLRAuthScopeDataPortabilityPixelDeviceData
  *    @c kGTLRAuthScopeDataPortabilityPlayDevices
  *    @c kGTLRAuthScopeDataPortabilityPlayGrouping
@@ -172,7 +171,6 @@ NS_ASSUME_NONNULL_BEGIN
  *    @c kGTLRAuthScopeDataPortabilityNestCameraVideo
  *    @c kGTLRAuthScopeDataPortabilityNestStore
  *    @c kGTLRAuthScopeDataPortabilityNestUser
- *    @c kGTLRAuthScopeDataPortabilityOrderReservePurchasesReservations
  *    @c kGTLRAuthScopeDataPortabilityPixelDeviceData
  *    @c kGTLRAuthScopeDataPortabilityPlayDevices
  *    @c kGTLRAuthScopeDataPortabilityPlayGrouping
@@ -281,7 +279,6 @@ NS_ASSUME_NONNULL_BEGIN
  *    @c kGTLRAuthScopeDataPortabilityNestCameraVideo
  *    @c kGTLRAuthScopeDataPortabilityNestStore
  *    @c kGTLRAuthScopeDataPortabilityNestUser
- *    @c kGTLRAuthScopeDataPortabilityOrderReservePurchasesReservations
  *    @c kGTLRAuthScopeDataPortabilityPixelDeviceData
  *    @c kGTLRAuthScopeDataPortabilityPlayDevices
  *    @c kGTLRAuthScopeDataPortabilityPlayGrouping
@@ -387,7 +384,6 @@ NS_ASSUME_NONNULL_BEGIN
  *    @c kGTLRAuthScopeDataPortabilityNestCameraVideo
  *    @c kGTLRAuthScopeDataPortabilityNestStore
  *    @c kGTLRAuthScopeDataPortabilityNestUser
- *    @c kGTLRAuthScopeDataPortabilityOrderReservePurchasesReservations
  *    @c kGTLRAuthScopeDataPortabilityPixelDeviceData
  *    @c kGTLRAuthScopeDataPortabilityPlayDevices
  *    @c kGTLRAuthScopeDataPortabilityPlayGrouping
@@ -498,7 +494,6 @@ NS_ASSUME_NONNULL_BEGIN
  *    @c kGTLRAuthScopeDataPortabilityNestCameraVideo
  *    @c kGTLRAuthScopeDataPortabilityNestStore
  *    @c kGTLRAuthScopeDataPortabilityNestUser
- *    @c kGTLRAuthScopeDataPortabilityOrderReservePurchasesReservations
  *    @c kGTLRAuthScopeDataPortabilityPixelDeviceData
  *    @c kGTLRAuthScopeDataPortabilityPlayDevices
  *    @c kGTLRAuthScopeDataPortabilityPlayGrouping
@@ -598,7 +593,6 @@ NS_ASSUME_NONNULL_BEGIN
  *    @c kGTLRAuthScopeDataPortabilityNestCameraVideo
  *    @c kGTLRAuthScopeDataPortabilityNestStore
  *    @c kGTLRAuthScopeDataPortabilityNestUser
- *    @c kGTLRAuthScopeDataPortabilityOrderReservePurchasesReservations
  *    @c kGTLRAuthScopeDataPortabilityPixelDeviceData
  *    @c kGTLRAuthScopeDataPortabilityPlayDevices
  *    @c kGTLRAuthScopeDataPortabilityPlayGrouping

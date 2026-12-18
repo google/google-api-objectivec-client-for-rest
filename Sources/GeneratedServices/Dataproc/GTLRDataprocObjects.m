@@ -185,6 +185,12 @@ NSString * const kGTLRDataproc_JupyterConfig_Kernel_KernelUnspecified = @"KERNEL
 NSString * const kGTLRDataproc_JupyterConfig_Kernel_Python     = @"PYTHON";
 NSString * const kGTLRDataproc_JupyterConfig_Kernel_Scala      = @"SCALA";
 
+// GTLRDataproc_KubernetesJobOperationMetadata.operationType
+NSString * const kGTLRDataproc_KubernetesJobOperationMetadata_OperationType_Create = @"CREATE";
+NSString * const kGTLRDataproc_KubernetesJobOperationMetadata_OperationType_Delete = @"DELETE";
+NSString * const kGTLRDataproc_KubernetesJobOperationMetadata_OperationType_KubernetesJobOperationTypeUnspecified = @"KUBERNETES_JOB_OPERATION_TYPE_UNSPECIFIED";
+NSString * const kGTLRDataproc_KubernetesJobOperationMetadata_OperationType_Update = @"UPDATE";
+
 // GTLRDataproc_LoggingConfig_DriverLogLevels.driverLogLevel
 NSString * const kGTLRDataproc_LoggingConfig_DriverLogLevels_DriverLogLevel_All = @"ALL";
 NSString * const kGTLRDataproc_LoggingConfig_DriverLogLevels_DriverLogLevel_Debug = @"DEBUG";
@@ -195,6 +201,11 @@ NSString * const kGTLRDataproc_LoggingConfig_DriverLogLevels_DriverLogLevel_Leve
 NSString * const kGTLRDataproc_LoggingConfig_DriverLogLevels_DriverLogLevel_Off = @"OFF";
 NSString * const kGTLRDataproc_LoggingConfig_DriverLogLevels_DriverLogLevel_Trace = @"TRACE";
 NSString * const kGTLRDataproc_LoggingConfig_DriverLogLevels_DriverLogLevel_Warn = @"WARN";
+
+// GTLRDataproc_McpToolVisibility.visibilityEnforcementStrategy
+NSString * const kGTLRDataproc_McpToolVisibility_VisibilityEnforcementStrategy_Combine = @"COMBINE";
+NSString * const kGTLRDataproc_McpToolVisibility_VisibilityEnforcementStrategy_Override = @"OVERRIDE";
+NSString * const kGTLRDataproc_McpToolVisibility_VisibilityEnforcementStrategy_VisibilityEnforcementStrategyUnspecified = @"VISIBILITY_ENFORCEMENT_STRATEGY_UNSPECIFIED";
 
 // GTLRDataproc_Metric.metricSource
 NSString * const kGTLRDataproc_Metric_MetricSource_Flink       = @"FLINK";
@@ -1604,6 +1615,16 @@ NSString * const kGTLRDataproc_YarnApplication_State_Submitted = @"SUBMITTED";
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRDataproc_FieldVisibility
+//
+
+@implementation GTLRDataproc_FieldVisibility
+@dynamic restriction, selector;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRDataproc_FlexibleInstanceGroupConfig
 //
 
@@ -2294,6 +2315,43 @@ NSString * const kGTLRDataproc_YarnApplication_State_Submitted = @"SUBMITTED";
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRDataproc_KubernetesJobOperationMetadata
+//
+
+@implementation GTLRDataproc_KubernetesJobOperationMetadata
+@dynamic createTime, descriptionProperty, doneTime, kubernetesJob,
+         kubernetesJobUuid, labels, operationType, warnings;
+
++ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
+  return @{ @"descriptionProperty" : @"description" };
+}
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"warnings" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRDataproc_KubernetesJobOperationMetadata_Labels
+//
+
+@implementation GTLRDataproc_KubernetesJobOperationMetadata_Labels
+
++ (Class)classForAdditionalProperties {
+  return [NSString class];
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRDataproc_KubernetesSoftwareConfig
 //
 
@@ -2577,6 +2635,24 @@ NSString * const kGTLRDataproc_YarnApplication_State_Submitted = @"SUBMITTED";
 @implementation GTLRDataproc_ManagedGroupConfig
 @dynamic instanceGroupManagerName, instanceGroupManagerUri,
          instanceTemplateName;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRDataproc_McpToolVisibility
+//
+
+@implementation GTLRDataproc_McpToolVisibility
+@dynamic fieldVisibility, visibilityEnforcementStrategy, visibilityRestriction;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"fieldVisibility" : [GTLRDataproc_FieldVisibility class]
+  };
+  return map;
+}
+
 @end
 
 

@@ -20,8 +20,15 @@
 NS_ASSUME_NONNULL_BEGIN
 
 // ----------------------------------------------------------------------------
-// Authorization scope
+// Authorization scopes
 
+/**
+ *  Authorization scope: See, edit, configure, and delete your Google Cloud
+ *  Assured Workloads data and see the email address for your Google Account
+ *
+ *  Value "https://www.googleapis.com/auth/assuredworkloads"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAuthScopeAssuredworkloads;
 /**
  *  Authorization scope: See, edit, configure, and delete your Google Cloud data
  *  and see the email address for your Google Account.
@@ -29,6 +36,13 @@ NS_ASSUME_NONNULL_BEGIN
  *  Value "https://www.googleapis.com/auth/cloud-platform"
  */
 FOUNDATION_EXTERN NSString * const kGTLRAuthScopeAssuredworkloadsCloudPlatform;
+/**
+ *  Authorization scope: See your Google Cloud Assured Workloads data and the
+ *  email address of your Google Account
+ *
+ *  Value "https://www.googleapis.com/auth/assuredworkloads.readonly"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAuthScopeAssuredworkloadsReadonly;
 
 // ----------------------------------------------------------------------------
 //   GTLRAssuredworkloadsService

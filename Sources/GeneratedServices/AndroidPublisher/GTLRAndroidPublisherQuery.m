@@ -3641,6 +3641,37 @@ NSString * const kGTLRAndroidPublisherLatencyToleranceProductUpdateLatencyTolera
 
 @end
 
+@implementation GTLRAndroidPublisherQuery_PurchasesSubscriptionsv2Activateoffertargeting
+
+@dynamic packageName, purchaseToken;
+
++ (instancetype)queryWithObject:(GTLRAndroidPublisher_ActivateOfferTargetingRequest *)object
+                    packageName:(NSString *)packageName
+                  purchaseToken:(NSString *)purchaseToken {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[
+    @"packageName", @"purchaseToken"
+  ];
+  NSString *pathURITemplate = @"androidpublisher/v3/applications/{packageName}/purchases/subscriptionsv2/tokens/{purchaseToken}:activateOfferTargeting";
+  GTLRAndroidPublisherQuery_PurchasesSubscriptionsv2Activateoffertargeting *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"POST"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.packageName = packageName;
+  query.purchaseToken = purchaseToken;
+  query.expectedObjectClass = [GTLRAndroidPublisher_ActivateOfferTargetingResponse class];
+  query.loggingName = @"androidpublisher.purchases.subscriptionsv2.activateoffertargeting";
+  return query;
+}
+
+@end
+
 @implementation GTLRAndroidPublisherQuery_PurchasesSubscriptionsv2Cancel
 
 @dynamic packageName, token;
@@ -3667,6 +3698,68 @@ NSString * const kGTLRAndroidPublisherLatencyToleranceProductUpdateLatencyTolera
   query.token = token;
   query.expectedObjectClass = [GTLRAndroidPublisher_CancelSubscriptionPurchaseResponse class];
   query.loggingName = @"androidpublisher.purchases.subscriptionsv2.cancel";
+  return query;
+}
+
+@end
+
+@implementation GTLRAndroidPublisherQuery_PurchasesSubscriptionsv2Cancelplantransition
+
+@dynamic packageName, token;
+
++ (instancetype)queryWithObject:(GTLRAndroidPublisher_CancelPlanTransitionRequest *)object
+                    packageName:(NSString *)packageName
+                          token:(NSString *)token {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[
+    @"packageName", @"token"
+  ];
+  NSString *pathURITemplate = @"androidpublisher/v3/applications/{packageName}/purchases/subscriptionsv2/tokens/{token}:cancelPlanTransition";
+  GTLRAndroidPublisherQuery_PurchasesSubscriptionsv2Cancelplantransition *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"POST"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.packageName = packageName;
+  query.token = token;
+  query.expectedObjectClass = [GTLRAndroidPublisher_CancelPlanTransitionResponse class];
+  query.loggingName = @"androidpublisher.purchases.subscriptionsv2.cancelplantransition";
+  return query;
+}
+
+@end
+
+@implementation GTLRAndroidPublisherQuery_PurchasesSubscriptionsv2Deactivateoffertargeting
+
+@dynamic packageName, purchaseToken;
+
++ (instancetype)queryWithObject:(GTLRAndroidPublisher_DeactivateOfferTargetingRequest *)object
+                    packageName:(NSString *)packageName
+                  purchaseToken:(NSString *)purchaseToken {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[
+    @"packageName", @"purchaseToken"
+  ];
+  NSString *pathURITemplate = @"androidpublisher/v3/applications/{packageName}/purchases/subscriptionsv2/tokens/{purchaseToken}:deactivateOfferTargeting";
+  GTLRAndroidPublisherQuery_PurchasesSubscriptionsv2Deactivateoffertargeting *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"POST"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.packageName = packageName;
+  query.purchaseToken = purchaseToken;
+  query.expectedObjectClass = [GTLRAndroidPublisher_DeactivateOfferTargetingResponse class];
+  query.loggingName = @"androidpublisher.purchases.subscriptionsv2.deactivateoffertargeting";
   return query;
 }
 
@@ -3752,6 +3845,37 @@ NSString * const kGTLRAndroidPublisherLatencyToleranceProductUpdateLatencyTolera
   query.token = token;
   query.expectedObjectClass = [GTLRAndroidPublisher_RevokeSubscriptionPurchaseResponse class];
   query.loggingName = @"androidpublisher.purchases.subscriptionsv2.revoke";
+  return query;
+}
+
+@end
+
+@implementation GTLRAndroidPublisherQuery_PurchasesSubscriptionsv2Scheduleplantransition
+
+@dynamic packageName, token;
+
++ (instancetype)queryWithObject:(GTLRAndroidPublisher_SchedulePlanTransitionRequest *)object
+                    packageName:(NSString *)packageName
+                          token:(NSString *)token {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[
+    @"packageName", @"token"
+  ];
+  NSString *pathURITemplate = @"androidpublisher/v3/applications/{packageName}/purchases/subscriptionsv2/tokens/{token}:schedulePlanTransition";
+  GTLRAndroidPublisherQuery_PurchasesSubscriptionsv2Scheduleplantransition *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"POST"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.packageName = packageName;
+  query.token = token;
+  query.expectedObjectClass = [GTLRAndroidPublisher_SchedulePlanTransitionResponse class];
+  query.loggingName = @"androidpublisher.purchases.subscriptionsv2.scheduleplantransition";
   return query;
 }
 

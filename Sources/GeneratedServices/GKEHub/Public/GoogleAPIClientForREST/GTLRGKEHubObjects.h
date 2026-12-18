@@ -122,6 +122,7 @@
 // causing warnings since clang's checks are some what arbitrary.
 #pragma clang diagnostic push
 #pragma clang diagnostic ignored "-Wdocumentation"
+#pragma clang diagnostic ignored "-Wdeprecated-declarations"
 
 NS_ASSUME_NONNULL_BEGIN
 
@@ -1576,6 +1577,13 @@ FOUNDATION_EXTERN NSString * const kGTLRGKEHub_ServiceMeshCondition_Code_Missing
  *  Value: "MODERNIZATION_ABORTED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGKEHub_ServiceMeshCondition_Code_ModernizationAborted;
+/**
+ *  Access Approval is enabled on the fleet, preventing Google-driven
+ *  modernization.
+ *
+ *  Value: "MODERNIZATION_ACCESS_APPROVAL_ENABLED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGKEHub_ServiceMeshCondition_Code_ModernizationAccessApprovalEnabled;
 /**
  *  Modernization of a cluster is awaiting manual restart of workloads. The
  *  customer must restart these workloads to complete modernization.
@@ -3662,8 +3670,14 @@ FOUNDATION_EXTERN NSString * const kGTLRGKEHub_WorkloadIdentityIdentityProviderS
  */
 @property(nonatomic, strong, nullable) GTLRGKEHub_Origin *origin;
 
-/** Policycontroller-specific FeatureSpec. */
-@property(nonatomic, strong, nullable) GTLRGKEHub_PolicyControllerSpec *policycontroller;
+/**
+ *  Deprecated: Use Kubernetes ValidatingAdmissionPolicies, Pod Security
+ *  Admission, or self-managed OPA Gatekeeper instead. Policy Controller reaches
+ *  end of support on December 31, 2027. For migration steps, see
+ *  https://cloud.google.com/kubernetes-engine/docs/deprecations/policy-controller.
+ *  Policycontroller-specific FeatureSpec.
+ */
+@property(nonatomic, strong, nullable) GTLRGKEHub_PolicyControllerSpec *policycontroller GTLR_DEPRECATED;
 
 /** Rbacrolebindingactuation-specific FeatureSpec. */
 @property(nonatomic, strong, nullable) GTLRGKEHub_RBACRoleBindingActuationSpec *rbacrolebindingactuation;
@@ -3698,8 +3712,14 @@ FOUNDATION_EXTERN NSString * const kGTLRGKEHub_WorkloadIdentityIdentityProviderS
 /** Metering state */
 @property(nonatomic, strong, nullable) GTLRGKEHub_MeteringState *metering;
 
-/** Policy Controller state */
-@property(nonatomic, strong, nullable) GTLRGKEHub_PolicyControllerState *policycontroller;
+/**
+ *  Deprecated: Use Kubernetes ValidatingAdmissionPolicies, Pod Security
+ *  Admission, or self-managed OPA Gatekeeper instead. Policy Controller reaches
+ *  end of support on December 31, 2027. For migration steps, see
+ *  https://cloud.google.com/kubernetes-engine/docs/deprecations/policy-controller.
+ *  Policy Controller state
+ */
+@property(nonatomic, strong, nullable) GTLRGKEHub_PolicyControllerState *policycontroller GTLR_DEPRECATED;
 
 /** RBAC Role Binding Actuation state */
 @property(nonatomic, strong, nullable) GTLRGKEHub_RBACRoleBindingActuationState *rbacrolebindingactuation;
@@ -4989,9 +5009,14 @@ FOUNDATION_EXTERN NSString * const kGTLRGKEHub_WorkloadIdentityIdentityProviderS
 
 
 /**
+ *  Deprecated: Use Kubernetes ValidatingAdmissionPolicies, Pod Security
+ *  Admission, or self-managed OPA Gatekeeper instead. Policy Controller reaches
+ *  end of support on December 31, 2027. For migration steps, see
+ *  https://cloud.google.com/kubernetes-engine/docs/deprecations/policy-controller.
  *  **Policy Controller**: Configuration for a single cluster. Intended to
  *  parallel the PolicyController CR.
  */
+GTLR_DEPRECATED
 @interface GTLRGKEHub_PolicyControllerSpec : GTLRObject
 
 /** Policy Controller configuration for the cluster. */
@@ -5004,8 +5029,13 @@ FOUNDATION_EXTERN NSString * const kGTLRGKEHub_WorkloadIdentityIdentityProviderS
 
 
 /**
+ *  Deprecated: Use Kubernetes ValidatingAdmissionPolicies, Pod Security
+ *  Admission, or self-managed OPA Gatekeeper instead. Policy Controller reaches
+ *  end of support on December 31, 2027. For migration steps, see
+ *  https://cloud.google.com/kubernetes-engine/docs/deprecations/policy-controller.
  *  **Policy Controller**: State for a single cluster.
  */
+GTLR_DEPRECATED
 @interface GTLRGKEHub_PolicyControllerState : GTLRObject
 
 /**
@@ -5354,6 +5384,9 @@ FOUNDATION_EXTERN NSString * const kGTLRGKEHub_WorkloadIdentityIdentityProviderS
  *    @arg @c kGTLRGKEHub_ServiceMeshCondition_Code_ModernizationAborted
  *        Modernization is aborted for a cluster. (Value:
  *        "MODERNIZATION_ABORTED")
+ *    @arg @c kGTLRGKEHub_ServiceMeshCondition_Code_ModernizationAccessApprovalEnabled
+ *        Access Approval is enabled on the fleet, preventing Google-driven
+ *        modernization. (Value: "MODERNIZATION_ACCESS_APPROVAL_ENABLED")
  *    @arg @c kGTLRGKEHub_ServiceMeshCondition_Code_ModernizationAwaitingManualWorkloadRestart
  *        Modernization of a cluster is awaiting manual restart of workloads.
  *        The customer must restart these workloads to complete modernization.

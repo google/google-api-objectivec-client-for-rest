@@ -77,6 +77,13 @@ NSString * const kGTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1Bot_Bo
 NSString * const kGTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1Bot_BotType_ContentScraper = @"CONTENT_SCRAPER";
 NSString * const kGTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1Bot_BotType_SearchIndexer = @"SEARCH_INDEXER";
 
+// GTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1BotVerificationInfo.verificationLevel
+NSString * const kGTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1BotVerificationInfo_VerificationLevel_SelfIdentified = @"SELF_IDENTIFIED";
+NSString * const kGTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1BotVerificationInfo_VerificationLevel_Suspected = @"SUSPECTED";
+NSString * const kGTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1BotVerificationInfo_VerificationLevel_Undeclared = @"UNDECLARED";
+NSString * const kGTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1BotVerificationInfo_VerificationLevel_VerificationLevelUnspecified = @"VERIFICATION_LEVEL_UNSPECIFIED";
+NSString * const kGTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1BotVerificationInfo_VerificationLevel_Verified = @"VERIFIED";
+
 // GTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1ChallengeRuleChallengeOutcome.difficulty
 NSString * const kGTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1ChallengeRuleChallengeOutcome_Difficulty_Balance = @"BALANCE";
 NSString * const kGTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1ChallengeRuleChallengeOutcome_Difficulty_ChallengeSecurityPreferenceUnspecified = @"CHALLENGE_SECURITY_PREFERENCE_UNSPECIFIED";
@@ -377,7 +384,17 @@ NSString * const kGTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1WebKey
 //
 
 @implementation GTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1Bot
-@dynamic botType, name;
+@dynamic botType, name, verificationInfo;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1BotVerificationInfo
+//
+
+@implementation GTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1BotVerificationInfo
+@dynamic verificationLevel;
 @end
 
 
@@ -1071,11 +1088,12 @@ NSString * const kGTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1WebKey
 //
 
 @implementation GTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1RiskAnalysis
-@dynamic challenge, extendedVerdictReasons, lastChallengeType, reasons, score,
-         verifiedBots;
+@dynamic challenge, detectedBots, extendedVerdictReasons, lastChallengeType,
+         reasons, score, verifiedBots;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
+    @"detectedBots" : [GTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1Bot class],
     @"extendedVerdictReasons" : [NSString class],
     @"reasons" : [NSString class],
     @"verifiedBots" : [GTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1Bot class]

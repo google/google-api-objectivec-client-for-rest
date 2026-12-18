@@ -242,13 +242,6 @@ FOUNDATION_EXTERN NSString * const kGTLRAuthScopeDataPortabilityNestStore;
  */
 FOUNDATION_EXTERN NSString * const kGTLRAuthScopeDataPortabilityNestUser;
 /**
- *  Authorization scope: Move a copy of your food purchase and reservation
- *  activity
- *
- *  Value "https://www.googleapis.com/auth/dataportability.order_reserve.purchases_reservations"
- */
-FOUNDATION_EXTERN NSString * const kGTLRAuthScopeDataPortabilityOrderReservePurchasesReservations;
-/**
  *  Authorization scope: Usage and diagnostic data from your Pixel devices.
  *
  *  Value "https://www.googleapis.com/auth/dataportability.pixel.device_data"

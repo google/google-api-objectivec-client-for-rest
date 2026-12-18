@@ -1002,7 +1002,10 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseAppHosting_Rollout_State_Succeed
 
 /**
  *  Optional. A field that, if true, indicates that incoming request logs are
- *  disabled for this backend. Incoming request logs are enabled by default.
+ *  disabled for this backend. Incoming request logs are enabled by default. See
+ *  [Firebase
+ *  documentation](https://firebase.google.com/docs/app-hosting/logging) for
+ *  more details.
  *
  *  Uses NSNumber of boolValue.
  */

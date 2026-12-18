@@ -527,7 +527,7 @@ FOUNDATION_EXTERN NSString * const kGTLRManagedKafka_UpdateSchemaModeRequest_Mod
 
 /**
  *  Required. The ACL entries that apply to the resource pattern. The maximum
- *  number of allowed entries 100.
+ *  number of allowed entries is 1000.
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRManagedKafka_AclEntry *> *aclEntries;
 
@@ -793,7 +793,7 @@ FOUNDATION_EXTERN NSString * const kGTLRManagedKafka_UpdateSchemaModeRequest_Mod
  *  `bootstrap-nol2mecj8p94jhx2ge2rg54579a.c0aad26f.europe-west1.managedkafka.s.cloud.goog`
  *  - `bootstrap.my-cluster.us-central1.managedkafka.my-project.cloud.goog` The
  *  port number is omitted so clients can connect to their target listener (for
- *  example, `:9092` for TLS or `:9094` for mTLS).
+ *  example, `:9092` for TLS or `:9192` for mTLS).
  */
 @property(nonatomic, copy, nullable) NSString *bootstrapAddress;
 
@@ -1999,7 +1999,9 @@ FOUNDATION_EXTERN NSString * const kGTLRManagedKafka_UpdateSchemaModeRequest_Mod
 
 /**
  *  Optional. The rebalance behavior for the cluster. When not specified,
- *  defaults to `NO_REBALANCE`.
+ *  defaults to `AUTO_REBALANCE_ON_SCALE_UP`. Clusters created before July 2026
+ *  defaulted to `NO_REBALANCE` if created without a gcloud, Terraform, or Cloud
+ *  Console client.
  *
  *  Likely values:
  *    @arg @c kGTLRManagedKafka_RebalanceConfig_Mode_AutoRebalanceOnScaleUp

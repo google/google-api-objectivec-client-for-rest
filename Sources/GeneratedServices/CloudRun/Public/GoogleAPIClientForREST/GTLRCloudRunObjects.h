@@ -37,6 +37,7 @@
 @class GTLRCloudRun_GoogleCloudRunV2ContainerOverride;
 @class GTLRCloudRun_GoogleCloudRunV2ContainerPort;
 @class GTLRCloudRun_GoogleCloudRunV2ContainerStatus;
+@class GTLRCloudRun_GoogleCloudRunV2CpuScaling;
 @class GTLRCloudRun_GoogleCloudRunV2DockerBuild;
 @class GTLRCloudRun_GoogleCloudRunV2EmptyDirVolumeSource;
 @class GTLRCloudRun_GoogleCloudRunV2EnvVar;
@@ -48,7 +49,6 @@
 @class GTLRCloudRun_GoogleCloudRunV2ExecutionTemplate;
 @class GTLRCloudRun_GoogleCloudRunV2ExecutionTemplate_Annotations;
 @class GTLRCloudRun_GoogleCloudRunV2ExecutionTemplate_Labels;
-@class GTLRCloudRun_GoogleCloudRunV2FilestoreVolumeSource;
 @class GTLRCloudRun_GoogleCloudRunV2GCSVolumeSource;
 @class GTLRCloudRun_GoogleCloudRunV2GRPCAction;
 @class GTLRCloudRun_GoogleCloudRunV2HTTPGetAction;
@@ -143,6 +143,7 @@
 @class GTLRCloudRun_GoogleDevtoolsCloudbuildV1InlineSecret;
 @class GTLRCloudRun_GoogleDevtoolsCloudbuildV1InlineSecret_EnvMap;
 @class GTLRCloudRun_GoogleDevtoolsCloudbuildV1MavenArtifact;
+@class GTLRCloudRun_GoogleDevtoolsCloudbuildV1Metrics;
 @class GTLRCloudRun_GoogleDevtoolsCloudbuildV1NpmPackage;
 @class GTLRCloudRun_GoogleDevtoolsCloudbuildV1Oci;
 @class GTLRCloudRun_GoogleDevtoolsCloudbuildV1PoolOption;
@@ -1613,6 +1614,28 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudRun_GoogleCloudRunV2WorkerPoolRevis
 FOUNDATION_EXTERN NSString * const kGTLRCloudRun_GoogleCloudRunV2WorkerPoolRevisionTemplate_EncryptionKeyRevocationAction_Shutdown;
 
 // ----------------------------------------------------------------------------
+// GTLRCloudRun_GoogleCloudRunV2WorkerPoolScaling.scalingMode
+
+/**
+ *  Automatically scale between min and max instances.
+ *
+ *  Value: "AUTOMATIC"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudRun_GoogleCloudRunV2WorkerPoolScaling_ScalingMode_Automatic;
+/**
+ *  Scale to manual instance count.
+ *
+ *  Value: "MANUAL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudRun_GoogleCloudRunV2WorkerPoolScaling_ScalingMode_Manual;
+/**
+ *  Unspecified.
+ *
+ *  Value: "SCALING_MODE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudRun_GoogleCloudRunV2WorkerPoolScaling_ScalingMode_ScalingModeUnspecified;
+
+// ----------------------------------------------------------------------------
 // GTLRCloudRun_GoogleCloudRunV2WorkloadIdentityConfig.identityType
 
 /**
@@ -2394,7 +2417,15 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudRun_GoogleIamV1AuditLogConfig_LogTy
 /** Optional. Builds the source using Docker. */
 @property(nonatomic, strong, nullable) GTLRCloudRun_GoogleCloudRunV2BuildConfigurationDockerBuild *dockerBuild;
 
-/** Required. Artifact Registry URI to store the built image. */
+/** Optional. Environment variables for the build. */
+@property(nonatomic, strong, nullable) NSArray<GTLRCloudRun_GoogleCloudRunV2EnvVar *> *environmentVariables;
+
+/**
+ *  Optional. Stores the built image in the given Artifact Registry repository.
+ *  When not specified, Cloud Run will generate an Artifact Registry repository.
+ *  The user is responsible for managing the repository, cleaning up images, and
+ *  setting deletion policy.
+ */
 @property(nonatomic, copy, nullable) NSString *imageRepositoryUri;
 
 /**
@@ -2423,20 +2454,25 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudRun_GoogleIamV1AuditLogConfig_LogTy
 /** Optional. Cache image URI. */
 @property(nonatomic, copy, nullable) NSString *cacheImageUri;
 
-/** Optional. Environment variables for the build. */
-@property(nonatomic, strong, nullable) GTLRCloudRun_GoogleCloudRunV2BuildConfigurationBuildpacksBuild_EnvironmentVariables *environmentVariables;
+/**
+ *  Optional. Deprecated: Use environment_variables in BuildConfiguration
+ *  instead.
+ */
+@property(nonatomic, strong, nullable) GTLRCloudRun_GoogleCloudRunV2BuildConfigurationBuildpacksBuild_EnvironmentVariables *environmentVariables GTLR_DEPRECATED;
 
 @end
 
 
 /**
- *  Optional. Environment variables for the build.
+ *  Optional. Deprecated: Use environment_variables in BuildConfiguration
+ *  instead.
  *
  *  @note This class is documented as having more properties of NSString. Use @c
  *        -additionalJSONKeys and @c -additionalPropertyForName: to get the list
  *        of properties and then fetch them; or @c -additionalProperties to
  *        fetch them all at once.
  */
+GTLR_DEPRECATED
 @interface GTLRCloudRun_GoogleCloudRunV2BuildConfigurationBuildpacksBuild_EnvironmentVariables : GTLRObject
 @end
 
@@ -2676,10 +2712,16 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudRun_GoogleIamV1AuditLogConfig_LogTy
  */
 @property(nonatomic, copy, nullable) NSString *instanceReason;
 
-/** Last time the condition transitioned from one status to another. */
+/**
+ *  Output only. Last time the condition transitioned from one status to
+ *  another.
+ */
 @property(nonatomic, strong, nullable) GTLRDateTime *lastTransitionTime;
 
-/** Human readable message indicating details about the current status. */
+/**
+ *  Output only. Human readable message indicating details about the current
+ *  status.
+ */
 @property(nonatomic, copy, nullable) NSString *message;
 
 /**
@@ -2778,7 +2820,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudRun_GoogleIamV1AuditLogConfig_LogTy
 @property(nonatomic, copy, nullable) NSString *revisionReason;
 
 /**
- *  How to interpret failures of this condition, one of Error, Warning, Info
+ *  Output only. How to interpret failures of this condition, one of Error,
+ *  Warning, Info
  *
  *  Likely values:
  *    @arg @c kGTLRCloudRun_GoogleCloudRunV2Condition_Severity_Error Error
@@ -2793,7 +2836,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudRun_GoogleIamV1AuditLogConfig_LogTy
 @property(nonatomic, copy, nullable) NSString *severity;
 
 /**
- *  State of the condition.
+ *  Output only. State of the condition.
  *
  *  Likely values:
  *    @arg @c kGTLRCloudRun_GoogleCloudRunV2Condition_State_ConditionFailed
@@ -2815,8 +2858,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudRun_GoogleIamV1AuditLogConfig_LogTy
 @property(nonatomic, copy, nullable) NSString *state;
 
 /**
- *  type is used to communicate the status of the reconciliation process. See
- *  also:
+ *  Output only. type is used to communicate the status of the reconciliation
+ *  process. See also:
  *  https://github.com/knative/serving/blob/main/docs/spec/errors.md#error-conditions-and-reporting
  *  Types common to all resources include: * "Ready": True when the Resource is
  *  ready.
@@ -3004,6 +3047,23 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudRun_GoogleIamV1AuditLogConfig_LogTy
 
 
 /**
+ *  Represents CPU-related scaling settings.
+ */
+@interface GTLRCloudRun_GoogleCloudRunV2CpuScaling : GTLRObject
+
+/**
+ *  Optional. Determines a threshold for CPU utilization before scaling begins.
+ *  Accepted values are between `0.1` and `0.90` (inclusive) or `0.0` to disable
+ *  CPU utilization as threshold for scaling.
+ *
+ *  Uses NSNumber of floatValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *cpuUtilization;
+
+@end
+
+
+/**
  *  Build the source using Docker. This means the source has a Dockerfile.
  */
 @interface GTLRCloudRun_GoogleCloudRunV2DockerBuild : GTLRObject
@@ -3011,16 +3071,16 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudRun_GoogleIamV1AuditLogConfig_LogTy
 
 
 /**
- *  In memory (tmpfs) ephemeral storage. It is ephemeral in the sense that when
- *  the sandbox is taken down, the data is destroyed with it (it does not
- *  persist across sandbox runs).
+ *  Represents in-memory (tmpfs) or disk-backed ephemeral storage. It is
+ *  ephemeral in the sense that when the sandbox is taken down, the data is
+ *  destroyed with it (it does not persist across sandbox runs).
  */
 @interface GTLRCloudRun_GoogleCloudRunV2EmptyDirVolumeSource : GTLRObject
 
 /**
- *  The medium on which the data is stored. Acceptable values today is only
- *  MEMORY or none. When none, the default will currently be backed by memory
- *  but could change over time. +optional
+ *  The medium on which the data is stored. Acceptable values are `MEMORY`,
+ *  `DISK`, or unset (`MEDIUM_UNSPECIFIED`). When unset, the default is
+ *  currently memory-backed but could change over time.
  *
  *  Likely values:
  *    @arg @c kGTLRCloudRun_GoogleCloudRunV2EmptyDirVolumeSource_Medium_Disk
@@ -3040,10 +3100,10 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudRun_GoogleIamV1AuditLogConfig_LogTy
  *  applicable for memory medium. The maximum usage on memory medium EmptyDir
  *  would be the minimum value between the SizeLimit specified here and the sum
  *  of memory limits of all containers. The default is nil which means that the
- *  limit is undefined. More info:
- *  https://cloud.google.com/run/docs/configuring/in-memory-volumes#configure-volume.
- *  Info in Kubernetes:
- *  https://kubernetes.io/docs/concepts/storage/volumes/#emptydir
+ *  limit is undefined. For more information, see [Configure in-memory volume
+ *  mounts](https://cloud.google.com/run/docs/configuring/in-memory-volumes#configure-volume)
+ *  and the [Kubernetes `emptyDir` volume
+ *  documentation](https://kubernetes.io/docs/concepts/storage/volumes/#emptydir).
  */
 @property(nonatomic, copy, nullable) NSString *sizeLimit;
 
@@ -3576,20 +3636,6 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudRun_GoogleIamV1AuditLogConfig_LogTy
  *        State unspecified. (Value: "OPERATION_STATE_UNSPECIFIED")
  */
 @property(nonatomic, copy, nullable) NSString *operationState;
-
-@end
-
-
-/**
- *  Represents a volume backed by a Filestore instance.
- */
-@interface GTLRCloudRun_GoogleCloudRunV2FilestoreVolumeSource : GTLRObject
-
-/**
- *  Required. The resource name of the Filestore volume. Format:
- *  `projects/{project}/locations/{location}/volumePools/{volume_pool}/volumes/{volume}`
- */
-@property(nonatomic, copy, nullable) NSString *volume;
 
 @end
 
@@ -6838,9 +6884,6 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudRun_GoogleIamV1AuditLogConfig_LogTy
 /** Ephemeral storage used as a shared volume. */
 @property(nonatomic, strong, nullable) GTLRCloudRun_GoogleCloudRunV2EmptyDirVolumeSource *emptyDir;
 
-/** Optional. Represents a volume backed by a Filestore instance. */
-@property(nonatomic, strong, nullable) GTLRCloudRun_GoogleCloudRunV2FilestoreVolumeSource *filestore;
-
 /** Persistent storage backed by a Google Cloud Storage bucket. */
 @property(nonatomic, strong, nullable) GTLRCloudRun_GoogleCloudRunV2GCSVolumeSource *gcs;
 
@@ -7405,12 +7448,45 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudRun_GoogleIamV1AuditLogConfig_LogTy
  */
 @interface GTLRCloudRun_GoogleCloudRunV2WorkerPoolScaling : GTLRObject
 
+/** Optional. The CPU scaling settings for the worker pool. */
+@property(nonatomic, strong, nullable) GTLRCloudRun_GoogleCloudRunV2CpuScaling *cpuScaling;
+
 /**
  *  Optional. The total number of instances in manual scaling mode.
  *
  *  Uses NSNumber of intValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *manualInstanceCount;
+
+/**
+ *  Optional. The maximum count of instances distributed among revisions based
+ *  on the specified instance split percentages.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *maxInstanceCount;
+
+/**
+ *  Optional. The minimum count of instances distributed among revisions based
+ *  on the specified instance split percentages.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *minInstanceCount;
+
+/**
+ *  Optional. The scaling mode for the worker pool.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRCloudRun_GoogleCloudRunV2WorkerPoolScaling_ScalingMode_Automatic
+ *        Automatically scale between min and max instances. (Value:
+ *        "AUTOMATIC")
+ *    @arg @c kGTLRCloudRun_GoogleCloudRunV2WorkerPoolScaling_ScalingMode_Manual
+ *        Scale to manual instance count. (Value: "MANUAL")
+ *    @arg @c kGTLRCloudRun_GoogleCloudRunV2WorkerPoolScaling_ScalingMode_ScalingModeUnspecified
+ *        Unspecified. (Value: "SCALING_MODE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *scalingMode;
 
 @end
 
@@ -8021,6 +8097,9 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudRun_GoogleIamV1AuditLogConfig_LogTy
  */
 @property(nonatomic, copy, nullable) NSString *machineType;
 
+/** Optional. Custom build metrics configuration. */
+@property(nonatomic, strong, nullable) GTLRCloudRun_GoogleDevtoolsCloudbuildV1Metrics *metrics;
+
 /**
  *  Optional. Specification for execution on a `WorkerPool`. See [running builds
  *  in a private
@@ -8036,13 +8115,11 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudRun_GoogleIamV1AuditLogConfig_LogTy
 @property(nonatomic, copy, nullable) NSString *pubsubTopic;
 
 /**
- *  Optional. Ranked list (earlier items have higher priority) of Machine Series
- *  to consider when provisioning Worker VMs. A concrete machine type will be
- *  selected based on machine availability in the given region. This field must
- *  be empty for the Build to be eligible to be paired with a pre-provisioned
- *  worker VM.
+ *  Optional. Deprecated: Use
+ *  PrivatePoolV1Config.WorkerConfig.ranked_machine_series instead. This field
+ *  has no effect.
  */
-@property(nonatomic, strong, nullable) NSArray<NSString *> *rankedMachineSeries;
+@property(nonatomic, strong, nullable) NSArray<NSString *> *rankedMachineSeries GTLR_DEPRECATED;
 
 /**
  *  Requested verifiability options.
@@ -8840,6 +8917,20 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudRun_GoogleIamV1AuditLogConfig_LogTy
  *  Maven `version` value used when uploading the artifact to Artifact Registry.
  */
 @property(nonatomic, copy, nullable) NSString *version;
+
+@end
+
+
+/**
+ *  Configuration for custom build metrics.
+ */
+@interface GTLRCloudRun_GoogleDevtoolsCloudbuildV1Metrics : GTLRObject
+
+/**
+ *  Optional. Configures the rate at which metrics are sampled during a build.
+ *  Valid values are between 5s to 60s.
+ */
+@property(nonatomic, strong, nullable) GTLRDuration *samplingInterval;
 
 @end
 

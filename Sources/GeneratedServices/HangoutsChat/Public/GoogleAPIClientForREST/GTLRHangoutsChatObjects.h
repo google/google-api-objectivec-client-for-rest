@@ -31,6 +31,7 @@
 @class GTLRHangoutsChat_Audience;
 @class GTLRHangoutsChat_Button;
 @class GTLRHangoutsChat_CalendarEventLinkData;
+@class GTLRHangoutsChat_CancelStream;
 @class GTLRHangoutsChat_Card;
 @class GTLRHangoutsChat_CardAction;
 @class GTLRHangoutsChat_CardHeader;
@@ -113,6 +114,7 @@
 @class GTLRHangoutsChat_GoogleAppsCardV1Validation;
 @class GTLRHangoutsChat_GoogleAppsCardV1Widget;
 @class GTLRHangoutsChat_GoogleAppsCardV1Widgets;
+@class GTLRHangoutsChat_GoogleChatV1Icon;
 @class GTLRHangoutsChat_GoogleChatV1Section;
 @class GTLRHangoutsChat_Group;
 @class GTLRHangoutsChat_HostAppDataSourceMarkup;
@@ -167,10 +169,15 @@
 @class GTLRHangoutsChat_SpaceUpdatedEventData;
 @class GTLRHangoutsChat_Status;
 @class GTLRHangoutsChat_Status_Details_Item;
+@class GTLRHangoutsChat_Step;
+@class GTLRHangoutsChat_Steps;
+@class GTLRHangoutsChat_StreamContentChunk;
 @class GTLRHangoutsChat_StringInputs;
+@class GTLRHangoutsChat_SystemCommandMetadata;
 @class GTLRHangoutsChat_TextButton;
 @class GTLRHangoutsChat_TextParagraph;
 @class GTLRHangoutsChat_Thread;
+@class GTLRHangoutsChat_ThreadMetadata;
 @class GTLRHangoutsChat_TimeInput;
 @class GTLRHangoutsChat_TimeZone;
 @class GTLRHangoutsChat_UpdatedWidget;
@@ -811,6 +818,13 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_DeprecatedEvent_Type_Messag
  */
 FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_DeprecatedEvent_Type_RemovedFromSpace;
 /**
+ *  A user invokes a system command, such as cancelling an active stream
+ *  message.
+ *
+ *  Value: "SYSTEM_COMMAND"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_DeprecatedEvent_Type_SystemCommand;
+/**
  *  Default value for the enum. DO NOT USE.
  *
  *  Value: "UNSPECIFIED"
@@ -1083,16 +1097,19 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_GoogleAppsCardV1Column_Hori
 // GTLRHangoutsChat_GoogleAppsCardV1Column.horizontalSizeStyle
 
 /**
- *  Default value. Column fills the available space, up to 70% of the card's
- *  width. If both columns are set to `FILL_AVAILABLE_SPACE`, each column fills
- *  50% of the space.
+ *  Default value. Column fills the space that the other columns don't use. If
+ *  both columns are set to `FILL_AVAILABLE_SPACE`, each column fills 50% of the
+ *  space.
  *
  *  Value: "FILL_AVAILABLE_SPACE"
  */
 FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_GoogleAppsCardV1Column_HorizontalSizeStyle_FillAvailableSpace;
 /**
- *  Column fills the least amount of space possible and no more than 30% of the
- *  card's width.
+ *  Column fills a smaller, fixed share of the card's width, about a third. The
+ *  exact share varies by client, and the column doesn't shrink to fit narrow
+ *  content, so a column with small content, such as an icon, can leave empty
+ *  space. [Developer Preview](https://developers.google.com/workspace/preview):
+ *  To size a column to its content, use `FILL_CONTENT`.
  *
  *  Value: "FILL_MINIMUM_SPACE"
  */
@@ -2147,6 +2164,28 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_Space_PredefinedPermissionS
 FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_Space_PredefinedPermissionSettings_PredefinedPermissionSettingsUnspecified;
 
 // ----------------------------------------------------------------------------
+// GTLRHangoutsChat_Space.sessionState
+
+/**
+ *  Space does not have session support.
+ *
+ *  Value: "NOT_SUPPORTED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_Space_SessionState_NotSupported;
+/**
+ *  Unspecified. Don't use.
+ *
+ *  Value: "SPACE_SESSION_STATE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_Space_SessionState_SpaceSessionStateUnspecified;
+/**
+ *  Space supports session based on threads.
+ *
+ *  Value: "THREAD"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_Space_SessionState_Thread;
+
+// ----------------------------------------------------------------------------
 // GTLRHangoutsChat_Space.spaceHistoryState
 
 /**
@@ -2319,6 +2358,34 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_SpaceNotificationSetting_No
  *  Value: "OFF"
  */
 FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_SpaceNotificationSetting_NotificationSetting_Off;
+
+// ----------------------------------------------------------------------------
+// GTLRHangoutsChat_StreamMessage.markupSyntax
+
+/**
+ *  Uses Google Chat's markup syntax. See
+ *  https://developers.google.com/workspace/chat/format-messages#format-texts
+ *  for more information.
+ *
+ *  Value: "MARKUP_SYNTAX_CHAT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_StreamMessage_MarkupSyntax_MarkupSyntaxChat;
+/**
+ *  Uses Markdown syntax. This syntax is based on the
+ *  [CommonMark](https://commonmark.org/help/) specification, with additional
+ *  extensions. See
+ *  https://developers.google.com/workspace/chat/format-messages#format-texts
+ *  for more information.
+ *
+ *  Value: "MARKUP_SYNTAX_MARKDOWN"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_StreamMessage_MarkupSyntax_MarkupSyntaxMarkdown;
+/**
+ *  Represents the unspecified value.
+ *
+ *  Value: "MARKUP_SYNTAX_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_StreamMessage_MarkupSyntax_MarkupSyntaxUnspecified;
 
 // ----------------------------------------------------------------------------
 // GTLRHangoutsChat_User.type
@@ -2793,6 +2860,30 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_WorkflowDataSourceMarkup_Ty
 
 
 /**
+ *  Request message for appending content to a stream message.
+ */
+@interface GTLRHangoutsChat_AppendStreamMessageContentRequest : GTLRObject
+
+/**
+ *  Required. Token for appending the next chunk of content, obtained from the
+ *  `next_chunk_token` field of the previous stream response.
+ */
+@property(nonatomic, copy, nullable) NSString *chunkToken;
+
+/**
+ *  Optional. Updated plain-text progress status for the stream message. Maximum
+ *  length is 250 characters. If omitted or empty, the existing `progress_text`
+ *  is preserved.
+ */
+@property(nonatomic, copy, nullable) NSString *progressText;
+
+/** Required. A list of chunks to append to the message. */
+@property(nonatomic, strong, nullable) NSArray<GTLRHangoutsChat_StreamContentChunk *> *streamContentChunks;
+
+@end
+
+
+/**
  *  A GIF image that's specified by a URL.
  */
 @interface GTLRHangoutsChat_AttachedGif : GTLRObject
@@ -2987,6 +3078,21 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_WorkflowDataSourceMarkup_Ty
  *  of the linked Calendar event.
  */
 @property(nonatomic, copy, nullable) NSString *eventId;
+
+@end
+
+
+/**
+ *  Command for cancelling an active stream message.
+ */
+@interface GTLRHangoutsChat_CancelStream : GTLRObject
+
+/**
+ *  Required. The resource name of the stream message on which the cancel
+ *  command was performed. Format:
+ *  `spaces/{space}/streamMessages/{stream_message}`
+ */
+@property(nonatomic, copy, nullable) NSString *streamMessage;
 
 @end
 
@@ -3305,6 +3411,34 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_WorkflowDataSourceMarkup_Ty
 
 
 /**
+ *  Request message for committing a stream message.
+ */
+@interface GTLRHangoutsChat_CommitStreamMessageRequest : GTLRObject
+
+/**
+ *  Required. Token for committing the stream message, obtained from the
+ *  `next_chunk_token` field of the previous stream response.
+ */
+@property(nonatomic, copy, nullable) NSString *chunkToken;
+
+/** Optional. Any final chunks to append before finalizing the message. */
+@property(nonatomic, strong, nullable) NSArray<GTLRHangoutsChat_StreamContentChunk *> *streamContentChunks;
+
+@end
+
+
+/**
+ *  Response message for committing a stream message.
+ */
+@interface GTLRHangoutsChat_CommitStreamMessageResponse : GTLRObject
+
+/** The finalized message. */
+@property(nonatomic, strong, nullable) GTLRHangoutsChat_Message *message;
+
+@end
+
+
+/**
  *  The common event object is the portion of the overall event object that
  *  carries general, host-independent information to the add-on from the user's
  *  client. This information includes details such as the user's locale, host
@@ -3415,15 +3549,20 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_WorkflowDataSourceMarkup_Ty
  *  [`actionParameters`](https://developers.google.com/workspace/add-ons/reference/rpc/google.apps.card.v1#google.apps.card.v1.Action.ActionParameter)
  *  or
  *  [`Action.setParameters()`](https://developers.google.com/apps-script/reference/card-service/action#setparametersparameters).
- *  **Developer Preview:** For [add-ons that extend Google
- *  Chat](https://developers.google.com/workspace/add-ons/chat), to suggest
- *  items based on what the users type in multiselect menus, use the value of
- *  the `"autocomplete_widget_query"` key
- *  (`event.commonEventObject.parameters["autocomplete_widget_query"]`). You can
- *  use this value to query a database and suggest selectable items to users as
- *  they type. For details, see [Collect and process information from Google
- *  Chat
+ *  In addition to developer-supplied parameters, the system populates the
+ *  following keys for specific widget interactions: *
+ *  `autocomplete_widget_query`: **Developer Preview:** For [add-ons that extend
+ *  Google Chat](https://developers.google.com/workspace/add-ons/chat), when
+ *  users type in a `SelectionInput` configured with an `external_data_source`,
+ *  the value of
+ *  `event.commonEventObject.parameters["autocomplete_widget_query"]` contains
+ *  the user's query string. You can use this value to query a database and
+ *  suggest selectable items to users as they type. For details, see [Collect
+ *  and process information from Google Chat
  *  users](https://developers.google.com/workspace/add-ons/chat/collect-information).
+ *  * `grid_item_identifier`: When a user clicks a `GridItem` inside a `Grid`
+ *  widget that has an `on_click` callback, the clicked item's `GridItem.id` is
+ *  passed in `event.commonEventObject.parameters["grid_item_identifier"]`.
  */
 @property(nonatomic, strong, nullable) GTLRHangoutsChat_CommonEventObject_Parameters *parameters;
 
@@ -3533,15 +3672,20 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_WorkflowDataSourceMarkup_Ty
  *  [`actionParameters`](https://developers.google.com/workspace/add-ons/reference/rpc/google.apps.card.v1#google.apps.card.v1.Action.ActionParameter)
  *  or
  *  [`Action.setParameters()`](https://developers.google.com/apps-script/reference/card-service/action#setparametersparameters).
- *  **Developer Preview:** For [add-ons that extend Google
- *  Chat](https://developers.google.com/workspace/add-ons/chat), to suggest
- *  items based on what the users type in multiselect menus, use the value of
- *  the `"autocomplete_widget_query"` key
- *  (`event.commonEventObject.parameters["autocomplete_widget_query"]`). You can
- *  use this value to query a database and suggest selectable items to users as
- *  they type. For details, see [Collect and process information from Google
- *  Chat
+ *  In addition to developer-supplied parameters, the system populates the
+ *  following keys for specific widget interactions: *
+ *  `autocomplete_widget_query`: **Developer Preview:** For [add-ons that extend
+ *  Google Chat](https://developers.google.com/workspace/add-ons/chat), when
+ *  users type in a `SelectionInput` configured with an `external_data_source`,
+ *  the value of
+ *  `event.commonEventObject.parameters["autocomplete_widget_query"]` contains
+ *  the user's query string. You can use this value to query a database and
+ *  suggest selectable items to users as they type. For details, see [Collect
+ *  and process information from Google Chat
  *  users](https://developers.google.com/workspace/add-ons/chat/collect-information).
+ *  * `grid_item_identifier`: When a user clicks a `GridItem` inside a `Grid`
+ *  widget that has an `on_click` callback, the clicked item's `GridItem.id` is
+ *  passed in `event.commonEventObject.parameters["grid_item_identifier"]`.
  *
  *  @note This class is documented as having more properties of NSString. Use @c
  *        -additionalJSONKeys and @c -additionalPropertyForName: to get the list
@@ -3854,6 +3998,12 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_WorkflowDataSourceMarkup_Ty
 @property(nonatomic, strong, nullable) GTLRHangoutsChat_Space *space;
 
 /**
+ *  Metadata about a system command triggered by a user, such as cancelling an
+ *  active stream message.
+ */
+@property(nonatomic, strong, nullable) GTLRHangoutsChat_SystemCommandMetadata *systemCommandMetadata;
+
+/**
  *  The thread in which the user interacted with the Chat app. This could be in
  *  a new thread created by a newly sent message. This field is populated if the
  *  interaction event is associated with a specific message or thread.
@@ -3931,6 +4081,9 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_WorkflowDataSourceMarkup_Ty
  *        the Chat app before the administrator, the Chat app remains installed
  *        for the user and the Chat app doesn't receive a `REMOVED_FROM_SPACE`
  *        interaction event. (Value: "REMOVED_FROM_SPACE")
+ *    @arg @c kGTLRHangoutsChat_DeprecatedEvent_Type_SystemCommand A user
+ *        invokes a system command, such as cancelling an active stream message.
+ *        (Value: "SYSTEM_COMMAND")
  *    @arg @c kGTLRHangoutsChat_DeprecatedEvent_Type_Unspecified Default value
  *        for the enum. DO NOT USE. (Value: "UNSPECIFIED")
  *    @arg @c kGTLRHangoutsChat_DeprecatedEvent_Type_WidgetUpdated A user
@@ -4047,6 +4200,12 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_WorkflowDataSourceMarkup_Ty
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRHangoutsChat_CitedSource *> *citedSources;
 
+/**
+ *  Optional. A component that displays the steps taken by a Chat app to
+ *  generate the message.
+ */
+@property(nonatomic, strong, nullable) GTLRHangoutsChat_Steps *steps;
+
 @end
 
 
@@ -4081,7 +4240,8 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_WorkflowDataSourceMarkup_Ty
 
 
 /**
- *  The number of people who reacted to a message with a specific emoji.
+ *  The number of users and Chat apps that reacted to a message with a specific
+ *  emoji.
  */
 @interface GTLRHangoutsChat_EmojiReactionSummary : GTLRObject
 
@@ -4868,12 +5028,17 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_WorkflowDataSourceMarkup_Ty
  *
  *  Likely values:
  *    @arg @c kGTLRHangoutsChat_GoogleAppsCardV1Column_HorizontalSizeStyle_FillAvailableSpace
- *        Default value. Column fills the available space, up to 70% of the
- *        card's width. If both columns are set to `FILL_AVAILABLE_SPACE`, each
- *        column fills 50% of the space. (Value: "FILL_AVAILABLE_SPACE")
+ *        Default value. Column fills the space that the other columns don't
+ *        use. If both columns are set to `FILL_AVAILABLE_SPACE`, each column
+ *        fills 50% of the space. (Value: "FILL_AVAILABLE_SPACE")
  *    @arg @c kGTLRHangoutsChat_GoogleAppsCardV1Column_HorizontalSizeStyle_FillMinimumSpace
- *        Column fills the least amount of space possible and no more than 30%
- *        of the card's width. (Value: "FILL_MINIMUM_SPACE")
+ *        Column fills a smaller, fixed share of the card's width, about a
+ *        third. The exact share varies by client, and the column doesn't shrink
+ *        to fit narrow content, so a column with small content, such as an
+ *        icon, can leave empty space. [Developer
+ *        Preview](https://developers.google.com/workspace/preview): To size a
+ *        column to its content, use `FILL_CONTENT`. (Value:
+ *        "FILL_MINIMUM_SPACE")
  *    @arg @c kGTLRHangoutsChat_GoogleAppsCardV1Column_HorizontalSizeStyle_HorizontalSizeStyleUnspecified
  *        Don't use. Unspecified. (Value: "HORIZONTAL_SIZE_STYLE_UNSPECIFIED")
  */
@@ -5334,7 +5499,9 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_WorkflowDataSourceMarkup_Ty
 
 /**
  *  A user-specified identifier for this grid item. This identifier is returned
- *  in the parent grid's `onClick` callback parameters.
+ *  in the parent grid's `onClick` callback parameters under the key
+ *  `"grid_item_identifier"`
+ *  (`CommonEventObject.parameters["grid_item_identifier"]`).
  *
  *  identifier property maps to 'id' in JSON (to avoid Objective C's 'id').
  */
@@ -5852,7 +6019,11 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_WorkflowDataSourceMarkup_Ty
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRHangoutsChat_GoogleAppsCardV1DataSourceConfig *> *dataSourceConfigs;
 
-/** An external data source, such as a relational database. */
+/**
+ *  An external data source, such as a relational database. When users type in
+ *  the widget, the query string is passed to this action in
+ *  `CommonEventObject.parameters["autocomplete_widget_query"]`.
+ */
 @property(nonatomic, strong, nullable) GTLRHangoutsChat_GoogleAppsCardV1Action *externalDataSource;
 
 /**
@@ -6583,6 +6754,27 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_WorkflowDataSourceMarkup_Ty
 
 
 /**
+ *  An icon displayed in a prompt or thread.
+ */
+@interface GTLRHangoutsChat_GoogleChatV1Icon : GTLRObject
+
+/**
+ *  Optional. The alternative text of this icon that's used for accessibility.
+ */
+@property(nonatomic, copy, nullable) NSString *altText;
+
+/**
+ *  Displays one of the [Google Material Icons](https://fonts.google.com/icons).
+ *  For example, to display a [checkbox
+ *  icon](https://fonts.google.com/icons?selected=Material%20Symbols%20Outlined%3Acheck_box%3AFILL%400%3Bwght%40400%3BGRAD%400%3Bopsz%4048),
+ *  use ``` "material_icon": { "name": "check_box" } ```
+ */
+@property(nonatomic, strong, nullable) GTLRHangoutsChat_GoogleAppsCardV1MaterialIcon *materialIcon;
+
+@end
+
+
+/**
  *  Represents a [section](https://support.google.com/chat/answer/16059854) in
  *  Google Chat. Sections help users organize their spaces. There are two types
  *  of sections: 1. **System Sections:** These are predefined sections managed
@@ -7160,6 +7352,34 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_WorkflowDataSourceMarkup_Ty
  *        subscripting on this class.
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRHangoutsChat_Space *> *spaces;
+
+@end
+
+
+/**
+ *  Response message for ListThreads.
+ *
+ *  @note This class supports NSFastEnumeration and indexed subscripting over
+ *        its "threads" property. If returned as the result of a query, it
+ *        should support automatic pagination (when @c shouldFetchNextPages is
+ *        enabled).
+ */
+@interface GTLRHangoutsChat_ListThreadsResponse : GTLRCollectionObject
+
+/**
+ *  A token that can be sent as `pageToken` to retrieve the next page of
+ *  results. If empty, there are no subsequent pages.
+ */
+@property(nonatomic, copy, nullable) NSString *nextPageToken;
+
+/**
+ *  List of threads. Ordered in reverse chronological order based on the thread
+ *  creation timestamp.
+ *
+ *  @note This property is used to support NSFastEnumeration and indexed
+ *        subscripting on this class.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRHangoutsChat_Thread *> *threads;
 
 @end
 
@@ -8166,7 +8386,12 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_WorkflowDataSourceMarkup_Ty
  */
 @property(nonatomic, copy, nullable) NSString *name;
 
-/** Output only. The user who created the reaction. */
+/**
+ *  Output only. The user who created the reaction. When a Chat app creates a
+ *  reaction with [app
+ *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-app),
+ *  the user `type` is `BOT`.
+ */
 @property(nonatomic, strong, nullable) GTLRHangoutsChat_User *user;
 
 @end
@@ -8933,6 +9158,25 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_WorkflowDataSourceMarkup_Ty
 @property(nonatomic, copy, nullable) NSString *predefinedPermissionSettings;
 
 /**
+ *  Output only. Timestamp at which the space's session support status becomes
+ *  supported. Unset if the space does not have session support enabled.
+ */
+@property(nonatomic, strong, nullable) GTLRDateTime *sessionEnableTime;
+
+/**
+ *  Output only. Session state of the space.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRHangoutsChat_Space_SessionState_NotSupported Space does not
+ *        have session support. (Value: "NOT_SUPPORTED")
+ *    @arg @c kGTLRHangoutsChat_Space_SessionState_SpaceSessionStateUnspecified
+ *        Unspecified. Don't use. (Value: "SPACE_SESSION_STATE_UNSPECIFIED")
+ *    @arg @c kGTLRHangoutsChat_Space_SessionState_Thread Space supports session
+ *        based on threads. (Value: "THREAD")
+ */
+@property(nonatomic, copy, nullable) NSString *sessionState;
+
+/**
  *  Optional. Whether the space is a DM between a Chat app and a single human.
  *
  *  Uses NSNumber of boolValue.
@@ -9372,6 +9616,160 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_WorkflowDataSourceMarkup_Ty
 
 
 /**
+ *  An individual step entry performed by a Chat app while generating a message.
+ */
+@interface GTLRHangoutsChat_Step : GTLRObject
+
+/**
+ *  Optional. Plain-text description of the step.
+ *
+ *  Remapped to 'descriptionProperty' to avoid NSObject's 'description'.
+ */
+@property(nonatomic, copy, nullable) NSString *descriptionProperty;
+
+/** Required. Plain-text title of the step. */
+@property(nonatomic, copy, nullable) NSString *title;
+
+@end
+
+
+/**
+ *  The set of items associated with a Chat message that identify how the
+ *  message was generated. A Chat app can use steps to display reasoning, tool
+ *  calls, or progress associated with generating a message.
+ */
+@interface GTLRHangoutsChat_Steps : GTLRObject
+
+/**
+ *  Required. The list of steps. A message can contain up to 1,000 steps. The
+ *  combined length of the `title` and `description` of all steps can't exceed
+ *  16,000 characters. If the steps exceed this limit, Chat keeps only the most
+ *  recent steps that fit within the limit and drops the older steps.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRHangoutsChat_Step *> *steps;
+
+@end
+
+
+/**
+ *  A chunk of content within a stream message.
+ */
+@interface GTLRHangoutsChat_StreamContentChunk : GTLRObject
+
+/**
+ *  Optional. An interactive widget that appears at the bottom of a message.
+ *  Only supported when committing a stream message. For details, see [Add
+ *  interactive widgets at the bottom of a
+ *  message](https://developers.google.com/workspace/chat/create-messages#add-accessory-widgets).
+ */
+@property(nonatomic, strong, nullable) GTLRHangoutsChat_AccessoryWidget *accessoryWidget;
+
+/**
+ *  Optional. A
+ *  [card](https://developers.google.com/workspace/chat/api/reference/rest/v1/cards).
+ *  Only supported when committing a stream message. To learn how to create a
+ *  message that contains cards, see [Send a
+ *  message](https://developers.google.com/workspace/chat/create-messages).
+ *  [Card builder](https://addons.gsuite.google.com/uikit/builder)
+ */
+@property(nonatomic, strong, nullable) GTLRHangoutsChat_CardWithId *card;
+
+/**
+ *  Optional. An inline citation referenced within the message text (via ``
+ *  tags) that renders as an interactive hover card. Only supported when the
+ *  stream message's `markup_syntax` is set to `MARKUP_SYNTAX_MARKDOWN`. If a
+ *  citation with a duplicate `id` is provided, it overwrites the existing
+ *  citation with the same `id`.
+ */
+@property(nonatomic, strong, nullable) GTLRHangoutsChat_Citation *citation;
+
+/**
+ *  Optional. A source to be displayed under the message as a footer link. Only
+ *  supported when committing a stream message.
+ */
+@property(nonatomic, strong, nullable) GTLRHangoutsChat_CitedSource *citedSource;
+
+/**
+ *  Optional. A step that the Chat app performed while generating the response,
+ *  such as a reasoning step or tool call.
+ */
+@property(nonatomic, strong, nullable) GTLRHangoutsChat_Step *step;
+
+/**
+ *  Optional. Text content of the stream message. Concatenated across append
+ *  requests and replaced when `stream_content_chunks` is included in an update
+ *  request. Supports Markdown formatting when `markup_syntax` is set to
+ *  `MARKUP_SYNTAX_MARKDOWN`.
+ */
+@property(nonatomic, copy, nullable) NSString *text;
+
+@end
+
+
+/**
+ *  A streaming message in a Google Chat space. Stream messages let Chat apps
+ *  display incremental progress updates, steps, citations, and text chunks
+ *  before committing a finalized message.
+ */
+@interface GTLRHangoutsChat_StreamMessage : GTLRObject
+
+/**
+ *  Optional. Specifies how the server interprets the stream content chunks.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRHangoutsChat_StreamMessage_MarkupSyntax_MarkupSyntaxChat Uses
+ *        Google Chat's markup syntax. See
+ *        https://developers.google.com/workspace/chat/format-messages#format-texts
+ *        for more information. (Value: "MARKUP_SYNTAX_CHAT")
+ *    @arg @c kGTLRHangoutsChat_StreamMessage_MarkupSyntax_MarkupSyntaxMarkdown
+ *        Uses Markdown syntax. This syntax is based on the
+ *        [CommonMark](https://commonmark.org/help/) specification, with
+ *        additional extensions. See
+ *        https://developers.google.com/workspace/chat/format-messages#format-texts
+ *        for more information. (Value: "MARKUP_SYNTAX_MARKDOWN")
+ *    @arg @c kGTLRHangoutsChat_StreamMessage_MarkupSyntax_MarkupSyntaxUnspecified
+ *        Represents the unspecified value. (Value: "MARKUP_SYNTAX_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *markupSyntax;
+
+/**
+ *  Identifier. Resource name of the stream message. Format:
+ *  `spaces/{space}/streamMessages/{stream_message}`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Optional. Token returned by the server for sequencing subsequent stream
+ *  requests. Pass this token as `chunk_token` when appending or committing
+ *  content, or populate `next_chunk_token` when updating the stream message.
+ */
+@property(nonatomic, copy, nullable) NSString *nextChunkToken;
+
+/**
+ *  Required. Plain-text progress status displayed for the active stream
+ *  message. Maximum length is 250 characters. Must be non-empty when creating a
+ *  stream message or when included in `update_mask` during an update.
+ */
+@property(nonatomic, copy, nullable) NSString *progressText;
+
+/**
+ *  Resource name of the message that the stream message is referencing, such as
+ *  the user message that invoked the Chat app. Must belong to the same space
+ *  and be accessible to the Chat app. The space must have threading enabled.
+ *  Format: `spaces/{space}/messages/{message}`
+ */
+@property(nonatomic, copy, nullable) NSString *referencedMessage;
+
+/**
+ *  Optional. Input only. A list of chunks that define the content of the stream
+ *  message.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRHangoutsChat_StreamContentChunk *> *streamContentChunks;
+
+@end
+
+
+/**
  *  Input parameter for regular widgets. For single-valued widgets, it is a
  *  single value list. For multi-valued widgets, such as checkbox, all the
  *  values are presented.
@@ -9380,6 +9778,17 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_WorkflowDataSourceMarkup_Ty
 
 /** An list of strings entered by the user. */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *value;
+
+@end
+
+
+/**
+ *  Metadata about a system command that is triggered by the user.
+ */
+@interface GTLRHangoutsChat_SystemCommandMetadata : GTLRObject
+
+/** Command for cancelling an active stream message. */
+@property(nonatomic, strong, nullable) GTLRHangoutsChat_CancelStream *cancelStream;
 
 @end
 
@@ -9437,6 +9846,37 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChat_WorkflowDataSourceMarkup_Ty
  *  thread `name` field instead.
  */
 @property(nonatomic, copy, nullable) NSString *threadKey;
+
+/**
+ *  Optional. Thread metadata for rendering and managing this thread as a
+ *  session. For details, see [Organize conversations into
+ *  sessions](https://developers.google.com/workspace/chat/sessions).
+ */
+@property(nonatomic, strong, nullable) GTLRHangoutsChat_ThreadMetadata *threadMetadata;
+
+@end
+
+
+/**
+ *  Thread metadata used to render and manage a session in Google Chat. Only
+ *  applicable to agentic features enabled apps.
+ */
+@interface GTLRHangoutsChat_ThreadMetadata : GTLRObject
+
+/**
+ *  Optional. Icon of the thread. An icon displayed next to the session title.
+ *  Only material icons are supported. If not specified, it defaults to the
+ *  [Notes](https://fonts.google.com/icons?selected=Material+Symbols+Outlined:notes)
+ *  Material Icon.
+ */
+@property(nonatomic, strong, nullable) GTLRHangoutsChat_GoogleChatV1Icon *icon;
+
+/**
+ *  Optional. Title of the thread. A title describing the session's topic. The
+ *  maximum length is 1024 characters. If not specified, it defaults to the
+ *  first message in the session.
+ */
+@property(nonatomic, copy, nullable) NSString *title;
 
 @end
 

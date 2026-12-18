@@ -28,6 +28,280 @@ NS_ASSUME_NONNULL_BEGIN
 // Constants - For some of the query classes' properties below.
 
 // ----------------------------------------------------------------------------
+// conditionParameterTypes
+
+/**
+ *  Array type.
+ *
+ *  Value: "ARRAY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesArray;
+/**
+ *  Big int type.
+ *
+ *  Value: "BIGINT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesBigint;
+/**
+ *  Binary type.
+ *
+ *  Value: "BINARY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesBinary;
+/**
+ *  Bit type.
+ *
+ *  Value: "BIT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesBit;
+/**
+ *  Blob type.
+ *
+ *  Value: "BLOB"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesBlob;
+/**
+ *  Boolean type.
+ *
+ *  Value: "BOOLEAN"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesBoolean;
+/**
+ *  Char type.
+ *
+ *  Value: "CHAR"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesChar;
+/**
+ *  Clob type.
+ *
+ *  Value: "CLOB"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesClob;
+/**
+ *  Datalink type.
+ *
+ *  Value: "DATALINK"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesDatalink;
+/**
+ *  Datatype unspecified.
+ *
+ *  Value: "DATA_TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesDataTypeUnspecified;
+/**
+ *  Date type.
+ *
+ *  Value: "DATE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesDate;
+/**
+ *  Deprecated Datetime type.
+ *
+ *  Value: "DATETIME"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesDatetime GTLR_DEPRECATED;
+/**
+ *  Decimal type.
+ *
+ *  Value: "DECIMAL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesDecimal;
+/**
+ *  Distinct type keyword.
+ *
+ *  Value: "DISTINCT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesDistinct;
+/**
+ *  Double type.
+ *
+ *  Value: "DOUBLE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesDouble;
+/**
+ *  Float type.
+ *
+ *  Value: "FLOAT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesFloat;
+/**
+ *  Deprecated Int type, use INTEGER type instead.
+ *
+ *  Value: "INT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesInt GTLR_DEPRECATED;
+/**
+ *  Integer type.
+ *
+ *  Value: "INTEGER"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesInteger;
+/**
+ *  Java object type.
+ *
+ *  Value: "JAVA_OBJECT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesJavaObject;
+/**
+ *  Deprecated Long type, use BIGINT type instead.
+ *
+ *  Value: "LONG"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesLong GTLR_DEPRECATED;
+/**
+ *  Long Nvarchar type.
+ *
+ *  Value: "LONGNVARCHAR"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesLongnvarchar;
+/**
+ *  Long Varbinary type.
+ *
+ *  Value: "LONGVARBINARY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesLongvarbinary;
+/**
+ *  Long varchar type.
+ *
+ *  Value: "LONGVARCHAR"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesLongvarchar;
+/**
+ *  Nchar type.
+ *
+ *  Value: "NCHAR"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesNchar;
+/**
+ *  Nclob type.
+ *
+ *  Value: "NCLOB"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesNclob;
+/**
+ *  Null type.
+ *
+ *  Value: "NULL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesNull;
+/**
+ *  Numeric type.
+ *
+ *  Value: "NUMERIC"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesNumeric;
+/**
+ *  Nvarchar type.
+ *
+ *  Value: "NVARCHAR"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesNvarchar;
+/**
+ *  Other type.
+ *
+ *  Value: "OTHER"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesOther;
+/**
+ *  Real type.
+ *
+ *  Value: "REAL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesReal;
+/**
+ *  Ref type.
+ *
+ *  Value: "REF"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesRef;
+/**
+ *  Ref_cursor type.
+ *
+ *  Value: "REF_CURSOR"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesRefCursor;
+/**
+ *  Row ID type.
+ *
+ *  Value: "ROWID"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesRowid;
+/**
+ *  Small int type.
+ *
+ *  Value: "SMALLINT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesSmallint;
+/**
+ *  SQLXML type.
+ *
+ *  Value: "SQLXML"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesSqlxml;
+/**
+ *  Deprecated string type, use VARCHAR type instead.
+ *
+ *  Value: "STRING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesString GTLR_DEPRECATED;
+/**
+ *  Struct type.
+ *
+ *  Value: "STRUCT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesStruct;
+/**
+ *  Time type.
+ *
+ *  Value: "TIME"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesTime;
+/**
+ *  Timestamp type.
+ *
+ *  Value: "TIMESTAMP"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesTimestamp;
+/**
+ *  Timestamp with timezone type.
+ *
+ *  Value: "TIMESTAMP_WITH_TIMEZONE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesTimestampWithTimezone;
+/**
+ *  Time with timezone type.
+ *
+ *  Value: "TIME_WITH_TIMEZONE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesTimeWithTimezone;
+/**
+ *  Tiny int type.
+ *
+ *  Value: "TINYINT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesTinyint;
+/**
+ *  Deprecated UUID type, use VARCHAR instead.
+ *
+ *  Value: "UUID"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesUuid GTLR_DEPRECATED;
+/**
+ *  Varbinary type.
+ *
+ *  Value: "VARBINARY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesVarbinary;
+/**
+ *  Varchar type.
+ *
+ *  Value: "VARCHAR"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConnectorsConditionParameterTypesVarchar;
+
+// ----------------------------------------------------------------------------
 // view
 
 /**
@@ -427,6 +701,108 @@ FOUNDATION_EXTERN NSString * const kGTLRConnectorsViewEntityTypeViewUnspecified;
 @interface GTLRConnectorsQuery_ProjectsLocationsConnectionsEntityTypesEntitiesDeleteEntitiesWithConditions : GTLRConnectorsQuery
 
 /**
+ *  Optional. Data types for each entry in `condition_parameter_values`. Must be
+ *  empty or the same length as `condition_parameter_values`; empty lists and
+ *  `DATA_TYPE_UNSPECIFIED` entries default to `VARCHAR`.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRConnectorsConditionParameterTypesDataTypeUnspecified Datatype
+ *        unspecified. (Value: "DATA_TYPE_UNSPECIFIED")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesInt Deprecated Int type, use
+ *        INTEGER type instead. (Value: "INT")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesSmallint Small int type.
+ *        (Value: "SMALLINT")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesDouble Double type. (Value:
+ *        "DOUBLE")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesDate Date type. (Value:
+ *        "DATE")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesDatetime Deprecated Datetime
+ *        type. (Value: "DATETIME")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesTime Time type. (Value:
+ *        "TIME")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesString Deprecated string
+ *        type, use VARCHAR type instead. (Value: "STRING")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesLong Deprecated Long type,
+ *        use BIGINT type instead. (Value: "LONG")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesBoolean Boolean type.
+ *        (Value: "BOOLEAN")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesDecimal Decimal type.
+ *        (Value: "DECIMAL")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesUuid Deprecated UUID type,
+ *        use VARCHAR instead. (Value: "UUID")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesBlob Blob type. (Value:
+ *        "BLOB")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesBit Bit type. (Value: "BIT")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesTinyint Tiny int type.
+ *        (Value: "TINYINT")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesInteger Integer type.
+ *        (Value: "INTEGER")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesBigint Big int type. (Value:
+ *        "BIGINT")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesFloat Float type. (Value:
+ *        "FLOAT")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesReal Real type. (Value:
+ *        "REAL")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesNumeric Numeric type.
+ *        (Value: "NUMERIC")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesChar Char type. (Value:
+ *        "CHAR")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesVarchar Varchar type.
+ *        (Value: "VARCHAR")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesLongvarchar Long varchar
+ *        type. (Value: "LONGVARCHAR")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesTimestamp Timestamp type.
+ *        (Value: "TIMESTAMP")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesNchar Nchar type. (Value:
+ *        "NCHAR")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesNvarchar Nvarchar type.
+ *        (Value: "NVARCHAR")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesLongnvarchar Long Nvarchar
+ *        type. (Value: "LONGNVARCHAR")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesNull Null type. (Value:
+ *        "NULL")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesOther Other type. (Value:
+ *        "OTHER")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesJavaObject Java object type.
+ *        (Value: "JAVA_OBJECT")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesDistinct Distinct type
+ *        keyword. (Value: "DISTINCT")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesStruct Struct type. (Value:
+ *        "STRUCT")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesArray Array type. (Value:
+ *        "ARRAY")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesClob Clob type. (Value:
+ *        "CLOB")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesRef Ref type. (Value: "REF")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesDatalink Datalink type.
+ *        (Value: "DATALINK")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesRowid Row ID type. (Value:
+ *        "ROWID")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesBinary Binary type. (Value:
+ *        "BINARY")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesVarbinary Varbinary type.
+ *        (Value: "VARBINARY")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesLongvarbinary Long Varbinary
+ *        type. (Value: "LONGVARBINARY")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesNclob Nclob type. (Value:
+ *        "NCLOB")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesSqlxml SQLXML type. (Value:
+ *        "SQLXML")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesRefCursor Ref_cursor type.
+ *        (Value: "REF_CURSOR")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesTimeWithTimezone Time with
+ *        timezone type. (Value: "TIME_WITH_TIMEZONE")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesTimestampWithTimezone
+ *        Timestamp with timezone type. (Value: "TIMESTAMP_WITH_TIMEZONE")
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *conditionParameterTypes;
+
+/**
+ *  Optional. Values bound, in order, to the `?` placeholders in `conditions`.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *conditionParameterValues;
+
+/**
  *  Required. Conditions to be used when deleting entities. From a proto
  *  standpoint, There are no restrictions on what can be passed using this
  *  field. The connector documentation should have information about what format
@@ -519,6 +895,108 @@ FOUNDATION_EXTERN NSString * const kGTLRConnectorsViewEntityTypeViewUnspecified;
  *    @c kGTLRAuthScopeConnectorsCloudPlatform
  */
 @interface GTLRConnectorsQuery_ProjectsLocationsConnectionsEntityTypesEntitiesList : GTLRConnectorsQuery
+
+/**
+ *  Optional. Data types for each entry in `condition_parameter_values`. Must be
+ *  empty or the same length as `condition_parameter_values`; empty lists and
+ *  `DATA_TYPE_UNSPECIFIED` entries default to `VARCHAR`.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRConnectorsConditionParameterTypesDataTypeUnspecified Datatype
+ *        unspecified. (Value: "DATA_TYPE_UNSPECIFIED")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesInt Deprecated Int type, use
+ *        INTEGER type instead. (Value: "INT")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesSmallint Small int type.
+ *        (Value: "SMALLINT")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesDouble Double type. (Value:
+ *        "DOUBLE")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesDate Date type. (Value:
+ *        "DATE")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesDatetime Deprecated Datetime
+ *        type. (Value: "DATETIME")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesTime Time type. (Value:
+ *        "TIME")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesString Deprecated string
+ *        type, use VARCHAR type instead. (Value: "STRING")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesLong Deprecated Long type,
+ *        use BIGINT type instead. (Value: "LONG")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesBoolean Boolean type.
+ *        (Value: "BOOLEAN")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesDecimal Decimal type.
+ *        (Value: "DECIMAL")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesUuid Deprecated UUID type,
+ *        use VARCHAR instead. (Value: "UUID")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesBlob Blob type. (Value:
+ *        "BLOB")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesBit Bit type. (Value: "BIT")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesTinyint Tiny int type.
+ *        (Value: "TINYINT")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesInteger Integer type.
+ *        (Value: "INTEGER")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesBigint Big int type. (Value:
+ *        "BIGINT")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesFloat Float type. (Value:
+ *        "FLOAT")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesReal Real type. (Value:
+ *        "REAL")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesNumeric Numeric type.
+ *        (Value: "NUMERIC")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesChar Char type. (Value:
+ *        "CHAR")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesVarchar Varchar type.
+ *        (Value: "VARCHAR")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesLongvarchar Long varchar
+ *        type. (Value: "LONGVARCHAR")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesTimestamp Timestamp type.
+ *        (Value: "TIMESTAMP")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesNchar Nchar type. (Value:
+ *        "NCHAR")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesNvarchar Nvarchar type.
+ *        (Value: "NVARCHAR")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesLongnvarchar Long Nvarchar
+ *        type. (Value: "LONGNVARCHAR")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesNull Null type. (Value:
+ *        "NULL")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesOther Other type. (Value:
+ *        "OTHER")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesJavaObject Java object type.
+ *        (Value: "JAVA_OBJECT")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesDistinct Distinct type
+ *        keyword. (Value: "DISTINCT")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesStruct Struct type. (Value:
+ *        "STRUCT")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesArray Array type. (Value:
+ *        "ARRAY")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesClob Clob type. (Value:
+ *        "CLOB")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesRef Ref type. (Value: "REF")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesDatalink Datalink type.
+ *        (Value: "DATALINK")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesRowid Row ID type. (Value:
+ *        "ROWID")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesBinary Binary type. (Value:
+ *        "BINARY")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesVarbinary Varbinary type.
+ *        (Value: "VARBINARY")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesLongvarbinary Long Varbinary
+ *        type. (Value: "LONGVARBINARY")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesNclob Nclob type. (Value:
+ *        "NCLOB")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesSqlxml SQLXML type. (Value:
+ *        "SQLXML")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesRefCursor Ref_cursor type.
+ *        (Value: "REF_CURSOR")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesTimeWithTimezone Time with
+ *        timezone type. (Value: "TIME_WITH_TIMEZONE")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesTimestampWithTimezone
+ *        Timestamp with timezone type. (Value: "TIMESTAMP_WITH_TIMEZONE")
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *conditionParameterTypes;
+
+/**
+ *  Optional. Values bound, in order, to the `?` placeholders in `conditions`.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *conditionParameterValues;
 
 /**
  *  Conditions to be used when listing entities. From a proto standpoint, There
@@ -637,6 +1115,108 @@ FOUNDATION_EXTERN NSString * const kGTLRConnectorsViewEntityTypeViewUnspecified;
  *    @c kGTLRAuthScopeConnectorsCloudPlatform
  */
 @interface GTLRConnectorsQuery_ProjectsLocationsConnectionsEntityTypesEntitiesUpdateEntitiesWithConditions : GTLRConnectorsQuery
+
+/**
+ *  Optional. Data types for each entry in `condition_parameter_values`. Must be
+ *  empty or the same length as `condition_parameter_values`; empty lists and
+ *  `DATA_TYPE_UNSPECIFIED` entries default to `VARCHAR`.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRConnectorsConditionParameterTypesDataTypeUnspecified Datatype
+ *        unspecified. (Value: "DATA_TYPE_UNSPECIFIED")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesInt Deprecated Int type, use
+ *        INTEGER type instead. (Value: "INT")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesSmallint Small int type.
+ *        (Value: "SMALLINT")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesDouble Double type. (Value:
+ *        "DOUBLE")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesDate Date type. (Value:
+ *        "DATE")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesDatetime Deprecated Datetime
+ *        type. (Value: "DATETIME")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesTime Time type. (Value:
+ *        "TIME")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesString Deprecated string
+ *        type, use VARCHAR type instead. (Value: "STRING")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesLong Deprecated Long type,
+ *        use BIGINT type instead. (Value: "LONG")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesBoolean Boolean type.
+ *        (Value: "BOOLEAN")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesDecimal Decimal type.
+ *        (Value: "DECIMAL")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesUuid Deprecated UUID type,
+ *        use VARCHAR instead. (Value: "UUID")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesBlob Blob type. (Value:
+ *        "BLOB")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesBit Bit type. (Value: "BIT")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesTinyint Tiny int type.
+ *        (Value: "TINYINT")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesInteger Integer type.
+ *        (Value: "INTEGER")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesBigint Big int type. (Value:
+ *        "BIGINT")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesFloat Float type. (Value:
+ *        "FLOAT")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesReal Real type. (Value:
+ *        "REAL")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesNumeric Numeric type.
+ *        (Value: "NUMERIC")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesChar Char type. (Value:
+ *        "CHAR")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesVarchar Varchar type.
+ *        (Value: "VARCHAR")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesLongvarchar Long varchar
+ *        type. (Value: "LONGVARCHAR")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesTimestamp Timestamp type.
+ *        (Value: "TIMESTAMP")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesNchar Nchar type. (Value:
+ *        "NCHAR")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesNvarchar Nvarchar type.
+ *        (Value: "NVARCHAR")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesLongnvarchar Long Nvarchar
+ *        type. (Value: "LONGNVARCHAR")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesNull Null type. (Value:
+ *        "NULL")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesOther Other type. (Value:
+ *        "OTHER")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesJavaObject Java object type.
+ *        (Value: "JAVA_OBJECT")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesDistinct Distinct type
+ *        keyword. (Value: "DISTINCT")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesStruct Struct type. (Value:
+ *        "STRUCT")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesArray Array type. (Value:
+ *        "ARRAY")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesClob Clob type. (Value:
+ *        "CLOB")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesRef Ref type. (Value: "REF")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesDatalink Datalink type.
+ *        (Value: "DATALINK")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesRowid Row ID type. (Value:
+ *        "ROWID")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesBinary Binary type. (Value:
+ *        "BINARY")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesVarbinary Varbinary type.
+ *        (Value: "VARBINARY")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesLongvarbinary Long Varbinary
+ *        type. (Value: "LONGVARBINARY")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesNclob Nclob type. (Value:
+ *        "NCLOB")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesSqlxml SQLXML type. (Value:
+ *        "SQLXML")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesRefCursor Ref_cursor type.
+ *        (Value: "REF_CURSOR")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesTimeWithTimezone Time with
+ *        timezone type. (Value: "TIME_WITH_TIMEZONE")
+ *    @arg @c kGTLRConnectorsConditionParameterTypesTimestampWithTimezone
+ *        Timestamp with timezone type. (Value: "TIMESTAMP_WITH_TIMEZONE")
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *conditionParameterTypes;
+
+/**
+ *  Optional. Values bound, in order, to the `?` placeholders in `conditions`.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *conditionParameterValues;
 
 /**
  *  Required. Conditions to be used when updating entities. From a proto

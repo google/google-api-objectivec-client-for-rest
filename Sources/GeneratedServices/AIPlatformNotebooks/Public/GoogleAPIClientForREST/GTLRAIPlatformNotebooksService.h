@@ -39,6 +39,13 @@ FOUNDATION_EXTERN NSString * const kGTLRAuthScopeAIPlatformNotebooks;
  *  Value "https://www.googleapis.com/auth/cloud-platform"
  */
 FOUNDATION_EXTERN NSString * const kGTLRAuthScopeAIPlatformNotebooksCloudPlatform;
+/**
+ *  Authorization scope: See your Google Cloud Agent Platform Workbench
+ *  Instances data and the email address of your Google Account
+ *
+ *  Value "https://www.googleapis.com/auth/notebooks.readonly"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAuthScopeAIPlatformNotebooksReadonly;
 
 // ----------------------------------------------------------------------------
 //   GTLRAIPlatformNotebooksService

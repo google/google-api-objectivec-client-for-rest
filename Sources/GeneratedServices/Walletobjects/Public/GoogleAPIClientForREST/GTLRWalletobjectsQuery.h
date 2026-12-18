@@ -34,6 +34,77 @@ NS_ASSUME_NONNULL_BEGIN
 @end
 
 /**
+ *  Returns analytics for a particular class over a requested date range.
+ *
+ *  Method: walletobjects.analytics.queryAnalytics
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeWalletobjectsWalletObjectIssuer
+ */
+@interface GTLRWalletobjectsQuery_AnalyticsQueryAnalytics : GTLRWalletobjectsQuery
+
+/**
+ *  Required. The ID of the class. Analytics data is queried on a per-class
+ *  basis. Class IDs should follow the format `issuerID.identifier` where
+ *  `issuerID` is issued by Google and `identifier` is chosen by you.
+ */
+@property(nonatomic, copy, nullable) NSString *classId;
+
+/**
+ *  Day of a month. Must be from 1 to 31 and valid for the year and month, or 0
+ *  to specify a year by itself or a year and month where the day isn't
+ *  significant.
+ */
+@property(nonatomic, assign) NSInteger endDateDay;
+
+/**
+ *  Month of a year. Must be from 1 to 12, or 0 to specify a year without a
+ *  month and day.
+ */
+@property(nonatomic, assign) NSInteger endDateMonth;
+
+/**
+ *  Year of the date. Must be from 1 to 9999, or 0 to specify a date without a
+ *  year.
+ */
+@property(nonatomic, assign) NSInteger endDateYear;
+
+/** Required. The ID of the issuer account. */
+@property(nonatomic, assign) long long issuerId;
+
+/**
+ *  Day of a month. Must be from 1 to 31 and valid for the year and month, or 0
+ *  to specify a year by itself or a year and month where the day isn't
+ *  significant.
+ */
+@property(nonatomic, assign) NSInteger startDateDay;
+
+/**
+ *  Month of a year. Must be from 1 to 12, or 0 to specify a year without a
+ *  month and day.
+ */
+@property(nonatomic, assign) NSInteger startDateMonth;
+
+/**
+ *  Year of the date. Must be from 1 to 9999, or 0 to specify a date without a
+ *  year.
+ */
+@property(nonatomic, assign) NSInteger startDateYear;
+
+/**
+ *  Fetches a @c GTLRWalletobjects_QueryAnalyticsResponse.
+ *
+ *  Returns analytics for a particular class over a requested date range.
+ *
+ *  @param issuerId Required. The ID of the issuer account.
+ *
+ *  @return GTLRWalletobjectsQuery_AnalyticsQueryAnalytics
+ */
++ (instancetype)queryWithIssuerId:(long long)issuerId;
+
+@end
+
+/**
  *  Adds a message to the event ticket class referenced by the given class ID.
  *
  *  Method: walletobjects.eventticketclass.addmessage

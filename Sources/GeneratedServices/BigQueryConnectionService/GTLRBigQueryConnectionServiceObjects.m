@@ -35,6 +35,16 @@ NSString * const kGTLRBigQueryConnectionService_ConnectorConfigurationTls_Mode_E
 NSString * const kGTLRBigQueryConnectionService_ConnectorConfigurationTls_Mode_EncryptVerifyNone = @"ENCRYPT_VERIFY_NONE";
 NSString * const kGTLRBigQueryConnectionService_ConnectorConfigurationTls_Mode_ModeUnspecified = @"MODE_UNSPECIFIED";
 
+// GTLRBigQueryConnectionService_McpProperties.allowedTools
+NSString * const kGTLRBigQueryConnectionService_McpProperties_AllowedTools_AllowedToolsUnspecified = @"ALLOWED_TOOLS_UNSPECIFIED";
+NSString * const kGTLRBigQueryConnectionService_McpProperties_AllowedTools_AllTools = @"ALL_TOOLS";
+NSString * const kGTLRBigQueryConnectionService_McpProperties_AllowedTools_ReadOnlyTools = @"READ_ONLY_TOOLS";
+
+// GTLRBigQueryConnectionService_OAuthConfig.grantType
+NSString * const kGTLRBigQueryConnectionService_OAuthConfig_GrantType_AuthorizationCode = @"AUTHORIZATION_CODE";
+NSString * const kGTLRBigQueryConnectionService_OAuthConfig_GrantType_ClientCredentials = @"CLIENT_CREDENTIALS";
+NSString * const kGTLRBigQueryConnectionService_OAuthConfig_GrantType_GrantTypeUnspecified = @"GRANT_TYPE_UNSPECIFIED";
+
 // ----------------------------------------------------------------------------
 //
 //   GTLRBigQueryConnectionService_AuditConfig
@@ -77,7 +87,7 @@ NSString * const kGTLRBigQueryConnectionService_ConnectorConfigurationTls_Mode_M
 //
 
 @implementation GTLRBigQueryConnectionService_AwsAccessRole
-@dynamic iamRoleId, identity;
+@dynamic iamRoleId, identity, serviceAccountId;
 @end
 
 
@@ -87,7 +97,7 @@ NSString * const kGTLRBigQueryConnectionService_ConnectorConfigurationTls_Mode_M
 //
 
 @implementation GTLRBigQueryConnectionService_AwsProperties
-@dynamic accessRole, crossCloudCacheOptions;
+@dynamic accessRole, crossCloudCacheOptions, serviceDirectoryService;
 @end
 
 
@@ -98,7 +108,8 @@ NSString * const kGTLRBigQueryConnectionService_ConnectorConfigurationTls_Mode_M
 
 @implementation GTLRBigQueryConnectionService_AzureProperties
 @dynamic application, clientId, crossCloudCacheOptions, customerTenantId,
-         federatedApplicationClientId, identity, objectId, redirectUri;
+         federatedApplicationClientId, identity, objectId, redirectUri,
+         serviceAccountId, serviceDirectoryService;
 @end
 
 
@@ -169,7 +180,7 @@ NSString * const kGTLRBigQueryConnectionService_ConnectorConfigurationTls_Mode_M
 @implementation GTLRBigQueryConnectionService_Connection
 @dynamic aws, azure, cloudResource, cloudSpanner, cloudSql, configuration,
          creationTime, descriptionProperty, friendlyName, hasCredential,
-         kmsKeyName, lastModifiedTime, name, salesforceDataCloud, spark;
+         kmsKeyName, lastModifiedTime, mcp, name, salesforceDataCloud, spark;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"descriptionProperty" : @"description" };
@@ -403,11 +414,41 @@ NSString * const kGTLRBigQueryConnectionService_ConnectorConfigurationTls_Mode_M
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRBigQueryConnectionService_McpProperties
+//
+
+@implementation GTLRBigQueryConnectionService_McpProperties
+@dynamic allowedTools, oauthConfig, serverUrl;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRBigQueryConnectionService_MetastoreServiceConfig
 //
 
 @implementation GTLRBigQueryConnectionService_MetastoreServiceConfig
 @dynamic metastoreService;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRBigQueryConnectionService_OAuthConfig
+//
+
+@implementation GTLRBigQueryConnectionService_OAuthConfig
+@dynamic authorizationUrl, clientId, clientSecret, clientSecretSet,
+         clientSecretVersion, consentUrl, grantType, redirectUrl, scopes,
+         tokenUrl;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"scopes" : [NSString class]
+  };
+  return map;
+}
+
 @end
 
 

@@ -324,7 +324,7 @@ NS_ASSUME_NONNULL_BEGIN
 @interface GTLRManagedServiceforMicrosoftActiveDirectoryConsumerAPIQuery_ProjectsLocationsGlobalDomainsBackupsPatch : GTLRManagedServiceforMicrosoftActiveDirectoryConsumerAPIQuery
 
 /**
- *  Output only. The unique name of the Backup in the form of
+ *  Identifier. The unique name of the Backup in the form of
  *  `projects/{project_id}/locations/global/domains/{domain_name}/backups/{name}`
  */
 @property(nonatomic, copy, nullable) NSString *name;
@@ -347,7 +347,7 @@ NS_ASSUME_NONNULL_BEGIN
  *  @param object The @c
  *    GTLRManagedServiceforMicrosoftActiveDirectoryConsumerAPI_Backup to include
  *    in the query.
- *  @param name Output only. The unique name of the Backup in the form of
+ *  @param name Identifier. The unique name of the Backup in the form of
  *    `projects/{project_id}/locations/global/domains/{domain_name}/backups/{name}`
  *
  *  @return GTLRManagedServiceforMicrosoftActiveDirectoryConsumerAPIQuery_ProjectsLocationsGlobalDomainsBackupsPatch
@@ -1706,7 +1706,7 @@ NS_ASSUME_NONNULL_BEGIN
 @interface GTLRManagedServiceforMicrosoftActiveDirectoryConsumerAPIQuery_ProjectsLocationsGlobalPeeringsPatch : GTLRManagedServiceforMicrosoftActiveDirectoryConsumerAPIQuery
 
 /**
- *  Output only. Unique name of the peering in this scope including projects and
+ *  Identifier. Unique name of the peering in this scope including projects and
  *  location using the form:
  *  `projects/{project_id}/locations/global/peerings/{peering_id}`.
  */
@@ -1730,7 +1730,7 @@ NS_ASSUME_NONNULL_BEGIN
  *  @param object The @c
  *    GTLRManagedServiceforMicrosoftActiveDirectoryConsumerAPI_Peering to
  *    include in the query.
- *  @param name Output only. Unique name of the peering in this scope including
+ *  @param name Identifier. Unique name of the peering in this scope including
  *    projects and location using the form:
  *    `projects/{project_id}/locations/global/peerings/{peering_id}`.
  *

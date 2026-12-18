@@ -2519,7 +2519,7 @@ NSString * const kGTLRDatabaseMigrationService_ValueListFilter_ValuePresentList_
 //
 
 @implementation GTLRDatabaseMigrationService_PostgresHomogeneousConfig
-@dynamic isNativeLogical, maxAdditionalSubscriptions;
+@dynamic isNativeLogical, maxAdditionalSubscriptions, skipBinaryReplication;
 @end
 
 
@@ -3189,7 +3189,7 @@ NSString * const kGTLRDatabaseMigrationService_ValueListFilter_ValuePresentList_
 //
 
 @implementation GTLRDatabaseMigrationService_SqlServerDagConfig
-@dynamic linkedServer, sourceAg;
+@dynamic linkedServer, sourceAg, useManualSeeding;
 @end
 
 

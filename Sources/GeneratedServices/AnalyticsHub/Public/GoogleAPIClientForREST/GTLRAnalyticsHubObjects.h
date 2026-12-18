@@ -1105,6 +1105,19 @@ FOUNDATION_EXTERN NSString * const kGTLRAnalyticsHub_Subscription_State_StateUns
 @interface GTLRAnalyticsHub_DcrExchangeConfig : GTLRObject
 
 /**
+ *  Optional. If true, this DCR is a secure DCR: every listing in this DCR is
+ *  hidden in the subscriber's linked dataset
+ *  (`Listing.allow_only_metadata_sharing` is set to true and cannot be
+ *  changed), so the shared tables and views can only be queried through
+ *  approved query templates. If false, listings follow the regular DCR
+ *  behavior. If not specified when the DCR is created, defaults to true. This
+ *  field cannot be updated.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *secureDcrEnabled;
+
+/**
  *  Output only. If True, when subscribing to this DCR, it will create only one
  *  linked dataset containing all resources shared within the cleanroom. If
  *  False, when subscribing to this DCR, it will create 1 linked dataset per

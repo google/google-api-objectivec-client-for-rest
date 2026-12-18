@@ -31,26 +31,27 @@ NS_ASSUME_NONNULL_BEGIN
 // cloudDeploymentType
 
 /**
- *  Deploys using Azure Bicep. Supported only for `AZURE_VM` deployments.
+ *  Deploys using Azure Bicep. Supported only for Azure VMs.
  *
  *  Value: "BICEP"
  */
 FOUNDATION_EXTERN NSString * const kGTLRNetworkManagementCloudDeploymentTypeBicep;
 /**
- *  Default value. If unspecified, defaults to `TERRAFORM` for `GCE_VM`, `BICEP`
- *  for `AZURE_VM`, and `CLOUD_FORMATION` for `AWS_EC2`.
+ *  Default value. If unspecified, defaults to `TERRAFORM` for Compute Engine
+ *  VMs, `BICEP` for Azure VMs, and `CLOUD_FORMATION` for AWS EC2 instances.
  *
  *  Value: "CLOUD_DEPLOYMENT_TYPE_UNSPECIFIED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRNetworkManagementCloudDeploymentTypeCloudDeploymentTypeUnspecified;
 /**
- *  Deploys using AWS Cloud Formation. Supported only for `AWS_EC2` deployments.
+ *  Deploys using AWS CloudFormation. Supported only for AWS EC2 instances.
  *
  *  Value: "CLOUD_FORMATION"
  */
 FOUNDATION_EXTERN NSString * const kGTLRNetworkManagementCloudDeploymentTypeCloudFormation;
 /**
- *  Deploys using Terraform.
+ *  Deploys using Terraform. Supported only for Compute Engine VMs, Azure VMs,
+ *  and AWS EC2 instances.
  *
  *  Value: "TERRAFORM"
  */
@@ -1558,24 +1559,35 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagementMonitoringPointTypeVmwa
 @property(nonatomic, copy, nullable) NSString *xPassword;
 
 /**
- *  Optional. The deployment type for Cloud Monitoring Points.
+ *  Optional. Specifies the deployment type for Cloud Monitoring Points.
+ *  Supported values: `TERRAFORM` for `GCE_VM`; `BICEP` or `TERRAFORM` for
+ *  `AZURE_VM`; and `CLOUD_FORMATION` or `TERRAFORM` for `AWS_EC2`. If
+ *  unspecified, defaults to `TERRAFORM`, `BICEP`, and `CLOUD_FORMATION`,
+ *  respectively. Leave it unspecified for other types.
  *
  *  Likely values:
  *    @arg @c kGTLRNetworkManagementCloudDeploymentTypeCloudDeploymentTypeUnspecified
- *        Default value. If unspecified, defaults to `TERRAFORM` for `GCE_VM`,
- *        `BICEP` for `AZURE_VM`, and `CLOUD_FORMATION` for `AWS_EC2`. (Value:
- *        "CLOUD_DEPLOYMENT_TYPE_UNSPECIFIED")
+ *        Default value. If unspecified, defaults to `TERRAFORM` for Compute
+ *        Engine VMs, `BICEP` for Azure VMs, and `CLOUD_FORMATION` for AWS EC2
+ *        instances. (Value: "CLOUD_DEPLOYMENT_TYPE_UNSPECIFIED")
  *    @arg @c kGTLRNetworkManagementCloudDeploymentTypeTerraform Deploys using
- *        Terraform. (Value: "TERRAFORM")
+ *        Terraform. Supported only for Compute Engine VMs, Azure VMs, and AWS
+ *        EC2 instances. (Value: "TERRAFORM")
  *    @arg @c kGTLRNetworkManagementCloudDeploymentTypeCloudFormation Deploys
- *        using AWS Cloud Formation. Supported only for `AWS_EC2` deployments.
+ *        using AWS CloudFormation. Supported only for AWS EC2 instances.
  *        (Value: "CLOUD_FORMATION")
  *    @arg @c kGTLRNetworkManagementCloudDeploymentTypeBicep Deploys using Azure
- *        Bicep. Supported only for `AZURE_VM` deployments. (Value: "BICEP")
+ *        Bicep. Supported only for Azure VMs. (Value: "BICEP")
  */
 @property(nonatomic, copy, nullable) NSString *cloudDeploymentType;
 
-/** Required. The hostname of the MonitoringPoint, e.g. "test-vm" */
+/**
+ *  Required. The hostname of the MonitoringPoint, for example `test-vm`. Must
+ *  contain only ASCII letters, digits, and hyphens. When
+ *  `monitoring_point_type` is `GCE_VM`, it must also be 1-40 characters long,
+ *  start with a lowercase letter, end with a lowercase letter or digit, and
+ *  contain no uppercase letters.
+ */
 @property(nonatomic, copy, nullable) NSString *hostname;
 
 /**
@@ -1623,9 +1635,11 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagementMonitoringPointTypeVmwa
 @property(nonatomic, copy, nullable) NSString *parent;
 
 /**
- *  Optional. For Google Cloud MPs, this field indicates whether the Monitoring
- *  Point is deployed in a Private Service Connect deployment. Not used for
- *  non-Google Cloud MPs.
+ *  Optional. Whether the MonitoringPoint connects to the provider through
+ *  private connectivity, such as Private Service Connect. If `true`, the
+ *  package for a `GCE_VM`, `AZURE_VM`, or `AWS_EC2` MonitoringPoint uses the
+ *  private endpoints of the provider; otherwise, it uses the public endpoints.
+ *  Not used for other types.
  */
 @property(nonatomic, assign) BOOL privateConnectivityEnabled;
 
@@ -1677,7 +1691,24 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagementMonitoringPointTypeVmwa
 @end
 
 /**
- *  Downloads an install script for a specific Container MonitoringPoint.
+ *  Downloads an install script for recreating a specific MonitoringPoint with
+ *  the same GUID. The returned file depends on how the MonitoringPoint is
+ *  deployed: * Docker or Podman container: a tar.gz file with Docker Compose
+ *  files. * Helm: a tar.gz file with Helm chart values files. * Compute Engine
+ *  VM: a zip file with a Terraform package. * Azure VM: a zip file with an
+ *  Azure Bicep package (default) or a Terraform package. * AWS EC2 instance: a
+ *  zip file with an AWS CloudFormation package (default) or a Terraform
+ *  package. A MonitoringPoint whose `deployment_type` is `DOCKER`, `PODMAN`, or
+ *  `HELM` gets a container or Helm package, even if it runs in a cloud.
+ *  Otherwise, `host.cloud_provider` (`GCP`, `Azure`, or `AWS`) determines
+ *  whether it is a Compute Engine VM, Azure VM, or AWS EC2 instance. Other
+ *  MonitoringPoints can't be recreated. Only MonitoringPoints whose
+ *  `connection_status` isn't `ONLINE` can be recreated; otherwise, the request
+ *  fails with `FAILED_PRECONDITION`. Before you deploy the recreated package,
+ *  delete or stop the original container or Helm release, or delete the
+ *  original VM, so that only one deployment connects with the GUID. The package
+ *  of a Compute Engine VM, Azure VM, or AWS EC2 instance names its cloud
+ *  resources after the hostname, which can't change.
  *
  *  Method: networkmanagement.projects.locations.networkMonitoringProviders.monitoringPoints.downloadRecreateInstallScript
  *
@@ -1686,7 +1717,39 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagementMonitoringPointTypeVmwa
  */
 @interface GTLRNetworkManagementQuery_ProjectsLocationsNetworkMonitoringProvidersMonitoringPointsDownloadRecreateInstallScript : GTLRNetworkManagementQuery
 
-/** Optional. The hostname of the MonitoringPoint, e.g. "test-vm" */
+/**
+ *  Optional. Specifies the deployment type for recreating a Compute Engine VM,
+ *  Azure VM, or AWS EC2 instance. Supported values: `TERRAFORM` for Compute
+ *  Engine VMs; `BICEP` or `TERRAFORM` for Azure VMs; and `CLOUD_FORMATION` or
+ *  `TERRAFORM` for AWS EC2 instances. If unspecified, defaults to `TERRAFORM`,
+ *  `BICEP`, and `CLOUD_FORMATION`, respectively. Must be unspecified for
+ *  container and Helm MonitoringPoints.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRNetworkManagementCloudDeploymentTypeCloudDeploymentTypeUnspecified
+ *        Default value. If unspecified, defaults to `TERRAFORM` for Compute
+ *        Engine VMs, `BICEP` for Azure VMs, and `CLOUD_FORMATION` for AWS EC2
+ *        instances. (Value: "CLOUD_DEPLOYMENT_TYPE_UNSPECIFIED")
+ *    @arg @c kGTLRNetworkManagementCloudDeploymentTypeTerraform Deploys using
+ *        Terraform. Supported only for Compute Engine VMs, Azure VMs, and AWS
+ *        EC2 instances. (Value: "TERRAFORM")
+ *    @arg @c kGTLRNetworkManagementCloudDeploymentTypeCloudFormation Deploys
+ *        using AWS CloudFormation. Supported only for AWS EC2 instances.
+ *        (Value: "CLOUD_FORMATION")
+ *    @arg @c kGTLRNetworkManagementCloudDeploymentTypeBicep Deploys using Azure
+ *        Bicep. Supported only for Azure VMs. (Value: "BICEP")
+ */
+@property(nonatomic, copy, nullable) NSString *cloudDeploymentType;
+
+/**
+ *  Optional. The hostname for the recreated MonitoringPoint, for example
+ *  `test-vm`. * Container or Helm MonitoringPoint: it keeps the existing
+ *  hostname unless you set a new one. A new hostname must contain only ASCII
+ *  letters, digits, and hyphens, and start with a letter or digit. It's
+ *  required if the existing hostname can't be used in the package. * Compute
+ *  Engine VM, Azure VM, or AWS EC2 instance: it always keeps the existing
+ *  hostname, like its GUID. A different hostname fails with `INVALID_ARGUMENT`.
+ */
 @property(nonatomic, copy, nullable) NSString *hostname;
 
 /**
@@ -1696,9 +1759,38 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkManagementMonitoringPointTypeVmwa
 @property(nonatomic, copy, nullable) NSString *name;
 
 /**
+ *  Optional. Whether the MonitoringPoint connects to the provider through
+ *  private connectivity, such as Private Service Connect. If `true`, the
+ *  package for a Compute Engine VM, Azure VM, or AWS EC2 instance uses the
+ *  private endpoints of the provider; otherwise, it uses the public endpoints.
+ *  It isn't taken from the existing MonitoringPoint, so set it again if that
+ *  MonitoringPoint uses private connectivity. Ignored for container and Helm
+ *  MonitoringPoints, whose packages have files for both the public and the
+ *  private endpoints.
+ */
+@property(nonatomic, assign) BOOL privateConnectivityEnabled;
+
+/**
  *  Fetches a @c GTLRNetworkManagement_HttpBody.
  *
- *  Downloads an install script for a specific Container MonitoringPoint.
+ *  Downloads an install script for recreating a specific MonitoringPoint with
+ *  the same GUID. The returned file depends on how the MonitoringPoint is
+ *  deployed: * Docker or Podman container: a tar.gz file with Docker Compose
+ *  files. * Helm: a tar.gz file with Helm chart values files. * Compute Engine
+ *  VM: a zip file with a Terraform package. * Azure VM: a zip file with an
+ *  Azure Bicep package (default) or a Terraform package. * AWS EC2 instance: a
+ *  zip file with an AWS CloudFormation package (default) or a Terraform
+ *  package. A MonitoringPoint whose `deployment_type` is `DOCKER`, `PODMAN`, or
+ *  `HELM` gets a container or Helm package, even if it runs in a cloud.
+ *  Otherwise, `host.cloud_provider` (`GCP`, `Azure`, or `AWS`) determines
+ *  whether it is a Compute Engine VM, Azure VM, or AWS EC2 instance. Other
+ *  MonitoringPoints can't be recreated. Only MonitoringPoints whose
+ *  `connection_status` isn't `ONLINE` can be recreated; otherwise, the request
+ *  fails with `FAILED_PRECONDITION`. Before you deploy the recreated package,
+ *  delete or stop the original container or Helm release, or delete the
+ *  original VM, so that only one deployment connects with the GUID. The package
+ *  of a Compute Engine VM, Azure VM, or AWS EC2 instance names its cloud
+ *  resources after the hostname, which can't change.
  *
  *  @param name Required. Resource name of the MonitoringPoint. Format:
  *    projects/{project}/locations/{location}/networkMonitoringProviders/{network_monitoring_provider}/monitoringPoints/{monitoring_point}

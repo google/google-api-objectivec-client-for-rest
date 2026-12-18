@@ -19,6 +19,8 @@
 @class GTLRSecretManager_AuditLogConfig;
 @class GTLRSecretManager_Automatic;
 @class GTLRSecretManager_AutomaticStatus;
+@class GTLRSecretManager_Backup;
+@class GTLRSecretManager_Backup_Labels;
 @class GTLRSecretManager_Binding;
 @class GTLRSecretManager_CloudSqlSingleUserCredentials;
 @class GTLRSecretManager_CustomerManagedEncryption;
@@ -28,6 +30,7 @@
 @class GTLRSecretManager_Location_Labels;
 @class GTLRSecretManager_Location_Metadata;
 @class GTLRSecretManager_ManagedRotationStatus;
+@class GTLRSecretManager_Operation;
 @class GTLRSecretManager_Operation_Metadata;
 @class GTLRSecretManager_Operation_Response;
 @class GTLRSecretManager_Policy;
@@ -88,6 +91,40 @@ FOUNDATION_EXTERN NSString * const kGTLRSecretManager_AuditLogConfig_LogType_Dat
  *  Value: "LOG_TYPE_UNSPECIFIED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRSecretManager_AuditLogConfig_LogType_LogTypeUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRSecretManager_Backup.state
+
+/**
+ *  The backup is active and can be used.
+ *
+ *  Value: "ACTIVE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSecretManager_Backup_State_Active;
+/**
+ *  The backup is being created.
+ *
+ *  Value: "CREATING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSecretManager_Backup_State_Creating;
+/**
+ *  The backup creation or update failed.
+ *
+ *  Value: "FAILED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSecretManager_Backup_State_Failed;
+/**
+ *  Backup state is unspecified.
+ *
+ *  Value: "STATE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSecretManager_Backup_State_StateUnspecified;
+/**
+ *  The backup is being updated.
+ *
+ *  Value: "UPDATING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSecretManager_Backup_State_Updating;
 
 // ----------------------------------------------------------------------------
 // GTLRSecretManager_ManagedRotationStatus.state
@@ -153,6 +190,29 @@ FOUNDATION_EXTERN NSString * const kGTLRSecretManager_Secret_SecretType_OtherDbC
  *  Value: "SECRET_TYPE_UNSPECIFIED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRSecretManager_Secret_SecretType_SecretTypeUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRSecretManager_Secret.state
+
+/**
+ *  Secret is in active state, usage is allowed.
+ *
+ *  Value: "STATE_ACTIVE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSecretManager_Secret_State_StateActive;
+/**
+ *  Secret is being restored from a backup. Operations on the secret and its
+ *  versions are restricted.
+ *
+ *  Value: "STATE_RESTORING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSecretManager_Secret_State_StateRestoring;
+/**
+ *  Not specified.
+ *
+ *  Value: "STATE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSecretManager_Secret_State_StateUnspecified;
 
 // ----------------------------------------------------------------------------
 // GTLRSecretManager_SecretVersion.state
@@ -308,6 +368,87 @@ FOUNDATION_EXTERN NSString * const kGTLRSecretManager_SecretVersion_State_StateU
  */
 @property(nonatomic, strong, nullable) GTLRSecretManager_CustomerManagedEncryptionStatus *customerManagedEncryption;
 
+@end
+
+
+/**
+ *  A Backup of a Secret. Backups are regional resources.
+ */
+@interface GTLRSecretManager_Backup : GTLRObject
+
+/** Output only. Time at which the backup resource was created. */
+@property(nonatomic, strong, nullable) GTLRDateTime *createTime;
+
+/**
+ *  Optional. Used for optimistic concurrency control as a way to help prevent
+ *  simultaneous updates of a backup from overwriting each other.
+ */
+@property(nonatomic, copy, nullable) NSString *ETag;
+
+/** Optional. Labels with user-defined metadata. */
+@property(nonatomic, strong, nullable) GTLRSecretManager_Backup_Labels *labels;
+
+/**
+ *  Identifier. Resource name of the backup. Format:
+ *  `projects/{project}/locations/{location}/backups/{backup}`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Required. Immutable. Resource name of the Secret that this backup is for.
+ *  The source Secret can be in a different region than the Backup. This field
+ *  is immutable after creation. Formats: -
+ *  `projects/{project}/locations/{location}/secrets/{secret}` (for regional
+ *  secrets) - `projects/{project}/secrets/{secret}` (for global secrets)
+ */
+@property(nonatomic, copy, nullable) NSString *sourceSecret;
+
+/**
+ *  Output only. Creation time of the source Secret at the moment the backup was
+ *  initiated.
+ */
+@property(nonatomic, strong, nullable) GTLRDateTime *sourceSecretCreateTime;
+
+/**
+ *  Output only. Current state of the Backup.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRSecretManager_Backup_State_Active The backup is active and
+ *        can be used. (Value: "ACTIVE")
+ *    @arg @c kGTLRSecretManager_Backup_State_Creating The backup is being
+ *        created. (Value: "CREATING")
+ *    @arg @c kGTLRSecretManager_Backup_State_Failed The backup creation or
+ *        update failed. (Value: "FAILED")
+ *    @arg @c kGTLRSecretManager_Backup_State_StateUnspecified Backup state is
+ *        unspecified. (Value: "STATE_UNSPECIFIED")
+ *    @arg @c kGTLRSecretManager_Backup_State_Updating The backup is being
+ *        updated. (Value: "UPDATING")
+ */
+@property(nonatomic, copy, nullable) NSString *state;
+
+/** Output only. Time at which the backup resource was last updated. */
+@property(nonatomic, strong, nullable) GTLRDateTime *updateTime;
+
+/**
+ *  Output only. Number of non-destroyed secret versions contained in this
+ *  backup.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *versionCount;
+
+@end
+
+
+/**
+ *  Optional. Labels with user-defined metadata.
+ *
+ *  @note This class is documented as having more properties of NSString. Use @c
+ *        -additionalJSONKeys and @c -additionalPropertyForName: to get the list
+ *        of properties and then fetch them; or @c -additionalProperties to
+ *        fetch them all at once.
+ */
+@interface GTLRSecretManager_Backup_Labels : GTLRObject
 @end
 
 
@@ -568,6 +709,36 @@ FOUNDATION_EXTERN NSString * const kGTLRSecretManager_SecretVersion_State_StateU
 
 
 /**
+ *  Response message for SecretOperationsService.ListBackups.
+ *
+ *  @note This class supports NSFastEnumeration and indexed subscripting over
+ *        its "backups" property. If returned as the result of a query, it
+ *        should support automatic pagination (when @c shouldFetchNextPages is
+ *        enabled).
+ */
+@interface GTLRSecretManager_ListBackupsResponse : GTLRCollectionObject
+
+/**
+ *  The list of Backups in the location.
+ *
+ *  @note This property is used to support NSFastEnumeration and indexed
+ *        subscripting on this class.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRSecretManager_Backup *> *backups;
+
+/** A token identifying a page of results the server should return. */
+@property(nonatomic, copy, nullable) NSString *nextPageToken;
+
+/**
+ *  Unordered list. Resource names of the unreachable locations. Format:
+ *  `projects/{project}/locations/{location}`
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *unreachable;
+
+@end
+
+
+/**
  *  The response message for Locations.ListLocations.
  *
  *  @note This class supports NSFastEnumeration and indexed subscripting over
@@ -587,6 +758,38 @@ FOUNDATION_EXTERN NSString * const kGTLRSecretManager_SecretVersion_State_StateU
 
 /** The standard List next-page token. */
 @property(nonatomic, copy, nullable) NSString *nextPageToken;
+
+@end
+
+
+/**
+ *  The response message for Operations.ListOperations.
+ *
+ *  @note This class supports NSFastEnumeration and indexed subscripting over
+ *        its "operations" property. If returned as the result of a query, it
+ *        should support automatic pagination (when @c shouldFetchNextPages is
+ *        enabled).
+ */
+@interface GTLRSecretManager_ListOperationsResponse : GTLRCollectionObject
+
+/** The standard List next-page token. */
+@property(nonatomic, copy, nullable) NSString *nextPageToken;
+
+/**
+ *  A list of operations that matches the specified filter in the request.
+ *
+ *  @note This property is used to support NSFastEnumeration and indexed
+ *        subscripting on this class.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRSecretManager_Operation *> *operations;
+
+/**
+ *  Unordered list. Unreachable resources. Populated when the request sets
+ *  `ListOperationsRequest.return_partial_success` and reads across collections.
+ *  For example, when attempting to list all resources across all supported
+ *  locations.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *unreachable;
 
 @end
 
@@ -1107,6 +1310,36 @@ FOUNDATION_EXTERN NSString * const kGTLRSecretManager_SecretVersion_State_StateU
 
 
 /**
+ *  Request message for SecretOperationsService.RestoreBackup.
+ */
+@interface GTLRSecretManager_RestoreBackupRequest : GTLRObject
+
+/**
+ *  Required. ID of the new Secret to be created from this backup. This must be
+ *  unique within the project. A secret ID is a string with a maximum length of
+ *  255 characters and can contain uppercase and lowercase letters, numerals,
+ *  and the hyphen (`-`) and underscore (`_`) characters.
+ */
+@property(nonatomic, copy, nullable) NSString *destinationSecretId;
+
+/**
+ *  Required. Parent of the new Secret to be created from this backup. Formats:
+ *  - `projects/{project}/locations/{location}` (for regional secrets) -
+ *  `projects/{project}` (for global secrets)
+ */
+@property(nonatomic, copy, nullable) NSString *destinationSecretParent;
+
+/**
+ *  Optional. The resource name of the Cloud KMS CryptoKey to be used to encrypt
+ *  the Secret. Format:
+ *  `projects/{project}/locations/{location}/keyRings/{key_ring}/cryptoKeys/{crypto_key}`
+ */
+@property(nonatomic, copy, nullable) NSString *kmsKeyName;
+
+@end
+
+
+/**
  *  Request message for SecretManagerService.RotateSecret.
  */
 @interface GTLRSecretManager_RotateSecretRequest : GTLRObject
@@ -1199,7 +1432,7 @@ FOUNDATION_EXTERN NSString * const kGTLRSecretManager_SecretVersion_State_StateU
 @property(nonatomic, strong, nullable) GTLRSecretManager_Secret_Labels *labels;
 
 /**
- *  Output only. The resource name of the Secret in the format `projects/ *
+ *  Identifier. The resource name of the Secret in the format `projects/ *
  *  /secrets/ *`.
  */
 @property(nonatomic, copy, nullable) NSString *name;
@@ -1250,6 +1483,20 @@ FOUNDATION_EXTERN NSString * const kGTLRSecretManager_SecretVersion_State_StateU
  *        SecretVersions. (Value: "SECRET_TYPE_UNSPECIFIED")
  */
 @property(nonatomic, copy, nullable) NSString *secretType;
+
+/**
+ *  Output only. The current state of the Secret.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRSecretManager_Secret_State_StateActive Secret is in active
+ *        state, usage is allowed. (Value: "STATE_ACTIVE")
+ *    @arg @c kGTLRSecretManager_Secret_State_StateRestoring Secret is being
+ *        restored from a backup. Operations on the secret and its versions are
+ *        restricted. (Value: "STATE_RESTORING")
+ *    @arg @c kGTLRSecretManager_Secret_State_StateUnspecified Not specified.
+ *        (Value: "STATE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *state;
 
 /**
  *  Optional. Input only. Immutable. Mapping of Tag keys/values directly bound

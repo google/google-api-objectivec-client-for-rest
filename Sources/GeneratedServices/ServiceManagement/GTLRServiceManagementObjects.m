@@ -102,6 +102,13 @@ NSString * const kGTLRServiceManagement_Field_Kind_TypeUint32  = @"TYPE_UINT32";
 NSString * const kGTLRServiceManagement_Field_Kind_TypeUint64  = @"TYPE_UINT64";
 NSString * const kGTLRServiceManagement_Field_Kind_TypeUnknown = @"TYPE_UNKNOWN";
 
+// GTLRServiceManagement_GoogleApiFieldInfo.format
+NSString * const kGTLRServiceManagement_GoogleApiFieldInfo_Format_FormatUnspecified = @"FORMAT_UNSPECIFIED";
+NSString * const kGTLRServiceManagement_GoogleApiFieldInfo_Format_Ipv4 = @"IPV4";
+NSString * const kGTLRServiceManagement_GoogleApiFieldInfo_Format_Ipv4OrIpv6 = @"IPV4_OR_IPV6";
+NSString * const kGTLRServiceManagement_GoogleApiFieldInfo_Format_Ipv6 = @"IPV6";
+NSString * const kGTLRServiceManagement_GoogleApiFieldInfo_Format_Uuid4 = @"UUID4";
+
 // GTLRServiceManagement_LabelDescriptor.valueType
 NSString * const kGTLRServiceManagement_LabelDescriptor_ValueType_Bool = @"BOOL";
 NSString * const kGTLRServiceManagement_LabelDescriptor_ValueType_Int64 = @"INT64";
@@ -1090,6 +1097,24 @@ NSString * const kGTLRServiceManagement_Type_Syntax_SyntaxProto3 = @"SYNTAX_PROT
 
 @implementation GTLRServiceManagement_GetPolicyOptions
 @dynamic requestedPolicyVersion;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRServiceManagement_GoogleApiFieldInfo
+//
+
+@implementation GTLRServiceManagement_GoogleApiFieldInfo
+@dynamic format, referencedTypes;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"referencedTypes" : [GTLRServiceManagement_TypeReference class]
+  };
+  return map;
+}
+
 @end
 
 
@@ -2163,6 +2188,16 @@ NSString * const kGTLRServiceManagement_Type_Syntax_SyntaxProto3 = @"SYNTAX_PROT
   return map;
 }
 
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRServiceManagement_TypeReference
+//
+
+@implementation GTLRServiceManagement_TypeReference
+@dynamic typeName;
 @end
 
 

@@ -11,10 +11,9 @@
 #import <GoogleAPIClientForREST/GTLRDeepReview.h>
 
 // ----------------------------------------------------------------------------
-// Authorization scopes
+// Authorization scope
 
 NSString * const kGTLRAuthScopeDeepReviewCloudPlatform = @"https://www.googleapis.com/auth/cloud-platform";
-NSString * const kGTLRAuthScopeDeepReviewDriveFile     = @"https://www.googleapis.com/auth/drive.file";
 
 // ----------------------------------------------------------------------------
 //   GTLRDeepReviewService

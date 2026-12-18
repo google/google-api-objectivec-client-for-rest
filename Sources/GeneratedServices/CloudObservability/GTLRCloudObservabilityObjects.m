@@ -12,6 +12,15 @@
 #import <GoogleAPIClientForREST/GTLRCloudObservabilityObjects.h>
 
 // ----------------------------------------------------------------------------
+// Constants
+
+// GTLRCloudObservability_Report.reportType
+NSString * const kGTLRCloudObservability_Report_ReportType_Html = @"HTML";
+NSString * const kGTLRCloudObservability_Report_ReportType_Pdf = @"PDF";
+NSString * const kGTLRCloudObservability_Report_ReportType_Png = @"PNG";
+NSString * const kGTLRCloudObservability_Report_ReportType_ReportTypeUnspecified = @"REPORT_TYPE_UNSPECIFIED";
+
+// ----------------------------------------------------------------------------
 //
 //   GTLRCloudObservability_Bucket
 //
@@ -199,6 +208,28 @@
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRCloudObservability_ListReportsResponse
+//
+
+@implementation GTLRCloudObservability_ListReportsResponse
+@dynamic nextPageToken, reports;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"reports" : [GTLRCloudObservability_Report class]
+  };
+  return map;
+}
+
++ (NSString *)collectionItemsKey {
+  return @"reports";
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRCloudObservability_ListTraceScopesResponse
 //
 
@@ -330,6 +361,45 @@
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRCloudObservability_RenderingOptions
+//
+
+@implementation GTLRCloudObservability_RenderingOptions
+@dynamic collapsibleGroupsExpanded, legendsIncluded;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCloudObservability_Report
+//
+
+@implementation GTLRCloudObservability_Report
+@dynamic createTime, creatorUsername, dashboard, descriptionProperty,
+         displayName, ETag, latestRunTime, name, recipientEmails,
+         renderingOptions, reportType, schedulingJob, timeWindow,
+         updaterUsername, updateTime;
+
++ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
+  NSDictionary<NSString *, NSString *> *map = @{
+    @"descriptionProperty" : @"description",
+    @"ETag" : @"etag"
+  };
+  return map;
+}
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"recipientEmails" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRCloudObservability_ReprovisionBucketRequest
 //
 
@@ -344,6 +414,15 @@
 
 @implementation GTLRCloudObservability_Scope
 @dynamic logScope, name, traceScope, updateTime;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCloudObservability_SendReportRequest
+//
+
+@implementation GTLRCloudObservability_SendReportRequest
 @end
 
 

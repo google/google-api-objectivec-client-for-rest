@@ -846,7 +846,8 @@ NS_ASSUME_NONNULL_BEGIN
 @end
 
 /**
- *  Updates an existing assignment. Only the `priority` field can be updated.
+ *  Updates an existing assignment. You can update only the `scheduling_policy`
+ *  field on scheduling policy assignments.
  *
  *  Method: bigqueryreservation.projects.locations.reservations.assignments.patch
  *
@@ -874,7 +875,8 @@ NS_ASSUME_NONNULL_BEGIN
 /**
  *  Fetches a @c GTLRBigQueryReservation_Assignment.
  *
- *  Updates an existing assignment. Only the `priority` field can be updated.
+ *  Updates an existing assignment. You can update only the `scheduling_policy`
+ *  field on scheduling policy assignments.
  *
  *  @param object The @c GTLRBigQueryReservation_Assignment to include in the
  *    query.
@@ -1190,6 +1192,12 @@ NS_ASSUME_NONNULL_BEGIN
  *    @c kGTLRAuthScopeBigQueryReservationCloudPlatform
  */
 @interface GTLRBigQueryReservationQuery_ProjectsLocationsReservationsList : GTLRBigQueryReservationQuery
+
+/**
+ *  Optional. The filter to apply to the list results. Only filtering by
+ *  reservation group is supported. Examples: "reservation_group=my-group"
+ */
+@property(nonatomic, copy, nullable) NSString *filter;
 
 /** The maximum number of items to return per page. */
 @property(nonatomic, assign) NSInteger pageSize;

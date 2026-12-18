@@ -4,8 +4,11 @@
 // API:
 //   Firebase Crashlytics API (firebasecrashlytics/v1alpha)
 // Description:
-//   This service provides an API for mobile app developers to request deletion
-//   of user's crash reports.
+//   Provides programmatic access to Firebase Crashlytics reports, issues,
+//   retained events, notes, alert policies, and user crash report deletion.
+//   Mirrors Firebase console operational views (up to 90 days of retention);
+//   for complete event-level exports and reconciliation, use the Crashlytics
+//   BigQuery export.
 // Documentation:
 //   https://firebase.google.com/docs/crashlytics
 
@@ -46,8 +49,11 @@ FOUNDATION_EXTERN NSString * const kGTLRAuthScopeFirebaseCrashlyticsFirebase;
 /**
  *  Service for executing Firebase Crashlytics API queries.
  *
- *  This service provides an API for mobile app developers to request deletion
- *  of user's crash reports.
+ *  Provides programmatic access to Firebase Crashlytics reports, issues,
+ *  retained events, notes, alert policies, and user crash report deletion.
+ *  Mirrors Firebase console operational views (up to 90 days of retention); for
+ *  complete event-level exports and reconciliation, use the Crashlytics
+ *  BigQuery export.
  */
 @interface GTLRFirebaseCrashlyticsService : GTLRService
 

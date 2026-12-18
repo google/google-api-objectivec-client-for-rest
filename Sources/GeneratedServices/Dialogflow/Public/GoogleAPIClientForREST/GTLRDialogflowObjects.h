@@ -481,6 +481,7 @@
 @class GTLRDialogflow_GoogleCloudDialogflowV2beta1KnowledgeAssistDebugInfoQueryGenerationDebugInfo;
 @class GTLRDialogflow_GoogleCloudDialogflowV2beta1Message;
 @class GTLRDialogflow_GoogleCloudDialogflowV2beta1MessageAnnotation;
+@class GTLRDialogflow_GoogleCloudDialogflowV2beta1MessageEntry;
 @class GTLRDialogflow_GoogleCloudDialogflowV2beta1OriginalDetectIntentRequest;
 @class GTLRDialogflow_GoogleCloudDialogflowV2beta1OriginalDetectIntentRequest_Payload;
 @class GTLRDialogflow_GoogleCloudDialogflowV2beta1QueryResult;
@@ -520,6 +521,7 @@
 @class GTLRDialogflow_GoogleCloudDialogflowV2beta1ToolCallResult;
 @class GTLRDialogflow_GoogleCloudDialogflowV2beta1ToolCallResultError;
 @class GTLRDialogflow_GoogleCloudDialogflowV2beta1ToolCallSuggestion;
+@class GTLRDialogflow_GoogleCloudDialogflowV2beta1TranslationSuggestion;
 @class GTLRDialogflow_GoogleCloudDialogflowV2beta1WebhookResponse_Payload;
 @class GTLRDialogflow_GoogleCloudDialogflowV2CompanionSuggestion;
 @class GTLRDialogflow_GoogleCloudDialogflowV2CompanionSuggestionGuidance;
@@ -602,6 +604,7 @@
 @class GTLRDialogflow_GoogleCloudDialogflowV2KnowledgeAssistDebugInfoQueryGenerationDebugInfo;
 @class GTLRDialogflow_GoogleCloudDialogflowV2Message;
 @class GTLRDialogflow_GoogleCloudDialogflowV2MessageAnnotation;
+@class GTLRDialogflow_GoogleCloudDialogflowV2MessageEntry;
 @class GTLRDialogflow_GoogleCloudDialogflowV2OriginalDetectIntentRequest;
 @class GTLRDialogflow_GoogleCloudDialogflowV2OriginalDetectIntentRequest_Payload;
 @class GTLRDialogflow_GoogleCloudDialogflowV2QueryResult;
@@ -640,6 +643,7 @@
 @class GTLRDialogflow_GoogleCloudDialogflowV2ToolCallResult;
 @class GTLRDialogflow_GoogleCloudDialogflowV2ToolCallResultError;
 @class GTLRDialogflow_GoogleCloudDialogflowV2ToolCallSuggestion;
+@class GTLRDialogflow_GoogleCloudDialogflowV2TranslationSuggestion;
 @class GTLRDialogflow_GoogleCloudDialogflowV2WebhookResponse_Payload;
 @class GTLRDialogflow_GoogleCloudDialogflowV3alpha1TurnSignals;
 @class GTLRDialogflow_GoogleCloudLocationLocation;
@@ -2113,6 +2117,18 @@ FOUNDATION_EXTERN NSString * const kGTLRDialogflow_GoogleCloudDialogflowV2beta1M
 FOUNDATION_EXTERN NSString * const kGTLRDialogflow_GoogleCloudDialogflowV2beta1Message_ParticipantRole_RoleUnspecified;
 
 // ----------------------------------------------------------------------------
+// GTLRDialogflow_GoogleCloudDialogflowV2beta1MessageEntry.role
+
+/** Value: "AUTOMATED_AGENT" */
+FOUNDATION_EXTERN NSString * const kGTLRDialogflow_GoogleCloudDialogflowV2beta1MessageEntry_Role_AutomatedAgent;
+/** Value: "END_USER" */
+FOUNDATION_EXTERN NSString * const kGTLRDialogflow_GoogleCloudDialogflowV2beta1MessageEntry_Role_EndUser;
+/** Value: "HUMAN_AGENT" */
+FOUNDATION_EXTERN NSString * const kGTLRDialogflow_GoogleCloudDialogflowV2beta1MessageEntry_Role_HumanAgent;
+/** Value: "ROLE_UNSPECIFIED" */
+FOUNDATION_EXTERN NSString * const kGTLRDialogflow_GoogleCloudDialogflowV2beta1MessageEntry_Role_RoleUnspecified;
+
+// ----------------------------------------------------------------------------
 // GTLRDialogflow_GoogleCloudDialogflowV2beta1SessionEntityType.entityOverrideMode
 
 /** Value: "ENTITY_OVERRIDE_MODE_OVERRIDE" */
@@ -2571,6 +2587,18 @@ FOUNDATION_EXTERN NSString * const kGTLRDialogflow_GoogleCloudDialogflowV2Messag
 FOUNDATION_EXTERN NSString * const kGTLRDialogflow_GoogleCloudDialogflowV2Message_ParticipantRole_HumanAgent;
 /** Value: "ROLE_UNSPECIFIED" */
 FOUNDATION_EXTERN NSString * const kGTLRDialogflow_GoogleCloudDialogflowV2Message_ParticipantRole_RoleUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRDialogflow_GoogleCloudDialogflowV2MessageEntry.role
+
+/** Value: "AUTOMATED_AGENT" */
+FOUNDATION_EXTERN NSString * const kGTLRDialogflow_GoogleCloudDialogflowV2MessageEntry_Role_AutomatedAgent;
+/** Value: "END_USER" */
+FOUNDATION_EXTERN NSString * const kGTLRDialogflow_GoogleCloudDialogflowV2MessageEntry_Role_EndUser;
+/** Value: "HUMAN_AGENT" */
+FOUNDATION_EXTERN NSString * const kGTLRDialogflow_GoogleCloudDialogflowV2MessageEntry_Role_HumanAgent;
+/** Value: "ROLE_UNSPECIFIED" */
+FOUNDATION_EXTERN NSString * const kGTLRDialogflow_GoogleCloudDialogflowV2MessageEntry_Role_RoleUnspecified;
 
 // ----------------------------------------------------------------------------
 // GTLRDialogflow_GoogleCloudDialogflowV2SessionEntityType.entityOverrideMode
@@ -11858,6 +11886,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDialogflow_GoogleCloudDialogflowV3alpha1
 @property(nonatomic, strong, nullable) GTLRDialogflow_GoogleCloudDialogflowV2beta1FreeFormSuggestion *freeFormSuggestion;
 @property(nonatomic, strong, nullable) GTLRDialogflow_GoogleCloudDialogflowV2beta1SummarySuggestion *summarySuggestion;
 @property(nonatomic, strong, nullable) NSArray<GTLRDialogflow_GoogleCloudDialogflowV2beta1GeneratorSuggestionToolCallInfo *> *toolCallInfo;
+@property(nonatomic, strong, nullable) GTLRDialogflow_GoogleCloudDialogflowV2beta1TranslationSuggestion *translationSuggestion;
 
 @end
 
@@ -13505,6 +13534,34 @@ FOUNDATION_EXTERN NSString * const kGTLRDialogflow_GoogleCloudDialogflowV3alpha1
 
 
 /**
+ *  GTLRDialogflow_GoogleCloudDialogflowV2beta1MessageEntry
+ */
+@interface GTLRDialogflow_GoogleCloudDialogflowV2beta1MessageEntry : GTLRObject
+
+@property(nonatomic, strong, nullable) GTLRDateTime *createTime;
+@property(nonatomic, copy, nullable) NSString *languageCode;
+
+/**
+ *  role
+ *
+ *  Likely values:
+ *    @arg @c kGTLRDialogflow_GoogleCloudDialogflowV2beta1MessageEntry_Role_AutomatedAgent
+ *        Value "AUTOMATED_AGENT"
+ *    @arg @c kGTLRDialogflow_GoogleCloudDialogflowV2beta1MessageEntry_Role_EndUser
+ *        Value "END_USER"
+ *    @arg @c kGTLRDialogflow_GoogleCloudDialogflowV2beta1MessageEntry_Role_HumanAgent
+ *        Value "HUMAN_AGENT"
+ *    @arg @c kGTLRDialogflow_GoogleCloudDialogflowV2beta1MessageEntry_Role_RoleUnspecified
+ *        Value "ROLE_UNSPECIFIED"
+ */
+@property(nonatomic, copy, nullable) NSString *role;
+
+@property(nonatomic, copy, nullable) NSString *text;
+
+@end
+
+
+/**
  *  GTLRDialogflow_GoogleCloudDialogflowV2beta1OriginalDetectIntentRequest
  */
 @interface GTLRDialogflow_GoogleCloudDialogflowV2beta1OriginalDetectIntentRequest : GTLRObject
@@ -14240,6 +14297,17 @@ FOUNDATION_EXTERN NSString * const kGTLRDialogflow_GoogleCloudDialogflowV3alpha1
 
 
 /**
+ *  GTLRDialogflow_GoogleCloudDialogflowV2beta1TranslationSuggestion
+ */
+@interface GTLRDialogflow_GoogleCloudDialogflowV2beta1TranslationSuggestion : GTLRObject
+
+@property(nonatomic, strong, nullable) GTLRDialogflow_GoogleCloudDialogflowV2beta1MessageEntry *originalMessage;
+@property(nonatomic, strong, nullable) GTLRDialogflow_GoogleCloudDialogflowV2beta1MessageEntry *translatedMessage;
+
+@end
+
+
+/**
  *  GTLRDialogflow_GoogleCloudDialogflowV2beta1WebhookRequest
  */
 @interface GTLRDialogflow_GoogleCloudDialogflowV2beta1WebhookRequest : GTLRObject
@@ -14833,6 +14901,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDialogflow_GoogleCloudDialogflowV3alpha1
 @property(nonatomic, strong, nullable) GTLRDialogflow_GoogleCloudDialogflowV2FreeFormSuggestion *freeFormSuggestion;
 @property(nonatomic, strong, nullable) GTLRDialogflow_GoogleCloudDialogflowV2SummarySuggestion *summarySuggestion;
 @property(nonatomic, strong, nullable) NSArray<GTLRDialogflow_GoogleCloudDialogflowV2GeneratorSuggestionToolCallInfo *> *toolCallInfo;
+@property(nonatomic, strong, nullable) GTLRDialogflow_GoogleCloudDialogflowV2TranslationSuggestion *translationSuggestion;
 
 @end
 
@@ -16231,6 +16300,34 @@ FOUNDATION_EXTERN NSString * const kGTLRDialogflow_GoogleCloudDialogflowV3alpha1
 
 
 /**
+ *  GTLRDialogflow_GoogleCloudDialogflowV2MessageEntry
+ */
+@interface GTLRDialogflow_GoogleCloudDialogflowV2MessageEntry : GTLRObject
+
+@property(nonatomic, strong, nullable) GTLRDateTime *createTime;
+@property(nonatomic, copy, nullable) NSString *languageCode;
+
+/**
+ *  role
+ *
+ *  Likely values:
+ *    @arg @c kGTLRDialogflow_GoogleCloudDialogflowV2MessageEntry_Role_AutomatedAgent
+ *        Value "AUTOMATED_AGENT"
+ *    @arg @c kGTLRDialogflow_GoogleCloudDialogflowV2MessageEntry_Role_EndUser
+ *        Value "END_USER"
+ *    @arg @c kGTLRDialogflow_GoogleCloudDialogflowV2MessageEntry_Role_HumanAgent
+ *        Value "HUMAN_AGENT"
+ *    @arg @c kGTLRDialogflow_GoogleCloudDialogflowV2MessageEntry_Role_RoleUnspecified
+ *        Value "ROLE_UNSPECIFIED"
+ */
+@property(nonatomic, copy, nullable) NSString *role;
+
+@property(nonatomic, copy, nullable) NSString *text;
+
+@end
+
+
+/**
  *  GTLRDialogflow_GoogleCloudDialogflowV2OriginalDetectIntentRequest
  */
 @interface GTLRDialogflow_GoogleCloudDialogflowV2OriginalDetectIntentRequest : GTLRObject
@@ -16939,6 +17036,17 @@ FOUNDATION_EXTERN NSString * const kGTLRDialogflow_GoogleCloudDialogflowV3alpha1
 
 @property(nonatomic, copy, nullable) NSString *textUpdate;
 @property(nonatomic, strong, nullable) GTLRDialogflow_GoogleCloudDialogflowV2GeneratorSuggestionToolCallInfo *toolCallInfo;
+
+@end
+
+
+/**
+ *  GTLRDialogflow_GoogleCloudDialogflowV2TranslationSuggestion
+ */
+@interface GTLRDialogflow_GoogleCloudDialogflowV2TranslationSuggestion : GTLRObject
+
+@property(nonatomic, strong, nullable) GTLRDialogflow_GoogleCloudDialogflowV2MessageEntry *originalMessage;
+@property(nonatomic, strong, nullable) GTLRDialogflow_GoogleCloudDialogflowV2MessageEntry *translatedMessage;
 
 @end
 

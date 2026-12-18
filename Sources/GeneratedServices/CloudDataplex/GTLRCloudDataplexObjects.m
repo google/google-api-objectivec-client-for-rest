@@ -85,6 +85,18 @@ NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1BusinessGlossaryEvent_E
 NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1BusinessGlossaryEvent_EventType_GlossaryTermUpdate = @"GLOSSARY_TERM_UPDATE";
 NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1BusinessGlossaryEvent_EventType_GlossaryUpdate = @"GLOSSARY_UPDATE";
 
+// GTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent.actionType
+NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent_ActionType_ActionTypeUnspecified = @"ACTION_TYPE_UNSPECIFIED";
+NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent_ActionType_Create = @"CREATE";
+NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent_ActionType_Delete = @"DELETE";
+NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent_ActionType_Update = @"UPDATE";
+
+// GTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent.resourceType
+NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent_ResourceType_Entry = @"ENTRY";
+NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent_ResourceType_EntryGroup = @"ENTRY_GROUP";
+NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent_ResourceType_EntryLink = @"ENTRY_LINK";
+NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent_ResourceType_ResourceTypeUnspecified = @"RESOURCE_TYPE_UNSPECIFIED";
+
 // GTLRCloudDataplex_GoogleCloudDataplexV1ChangeRequest.changeType
 NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeRequest_ChangeType_BatchChangeMetadata = @"BATCH_CHANGE_METADATA";
 NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeRequest_ChangeType_ChangeTypeUnspecified = @"CHANGE_TYPE_UNSPECIFIED";
@@ -113,6 +125,11 @@ NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeRequest_State_New
 NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeRequest_State_Rejected = @"REJECTED";
 NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeRequest_State_Revoked = @"REVOKED";
 NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeRequest_State_StateUnspecified = @"STATE_UNSPECIFIED";
+
+// GTLRCloudDataplex_GoogleCloudDataplexV1DataAsset.assetType
+NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataAsset_AssetType_AssetTypeUnspecified = @"ASSET_TYPE_UNSPECIFIED";
+NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataAsset_AssetType_Context = @"CONTEXT";
+NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataAsset_AssetType_Data = @"DATA";
 
 // GTLRCloudDataplex_GoogleCloudDataplexV1DataAssetAccessGroupConfig.state
 NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataAssetAccessGroupConfig_State_Applied = @"APPLIED";
@@ -211,6 +228,7 @@ NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataScan_Type_DataDisco
 NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataScan_Type_DataDocumentation = @"DATA_DOCUMENTATION";
 NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataScan_Type_DataProfile = @"DATA_PROFILE";
 NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataScan_Type_DataQuality = @"DATA_QUALITY";
+NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataScan_Type_DataQualityRollup = @"DATA_QUALITY_ROLLUP";
 NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataScan_Type_DataScanTypeUnspecified = @"DATA_SCAN_TYPE_UNSPECIFIED";
 
 // GTLRCloudDataplex_GoogleCloudDataplexV1DataScanCatalogPublishingStatus.state
@@ -242,6 +260,7 @@ NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataScanEvent_Trigger_T
 NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataScanEvent_Type_DataDiscovery = @"DATA_DISCOVERY";
 NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataScanEvent_Type_DataProfile = @"DATA_PROFILE";
 NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataScanEvent_Type_DataQuality = @"DATA_QUALITY";
+NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataScanEvent_Type_DataQualityRollup = @"DATA_QUALITY_ROLLUP";
 NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataScanEvent_Type_ScanTypeUnspecified = @"SCAN_TYPE_UNSPECIFIED";
 
 // GTLRCloudDataplex_GoogleCloudDataplexV1DataScanEventPostScanActionsResultBigQueryExportResult.state
@@ -265,6 +284,7 @@ NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataScanJob_Type_DataDi
 NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataScanJob_Type_DataDocumentation = @"DATA_DOCUMENTATION";
 NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataScanJob_Type_DataProfile = @"DATA_PROFILE";
 NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataScanJob_Type_DataQuality = @"DATA_QUALITY";
+NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataScanJob_Type_DataQualityRollup = @"DATA_QUALITY_ROLLUP";
 NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataScanJob_Type_DataScanTypeUnspecified = @"DATA_SCAN_TYPE_UNSPECIFIED";
 
 // GTLRCloudDataplex_GoogleCloudDataplexV1DiscoveryEvent.type
@@ -822,8 +842,8 @@ NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_LogType_LogTypeUns
 //
 
 @implementation GTLRCloudDataplex_GoogleCloudDataplexV1AspectTypeMetadataTemplateAnnotations
-@dynamic deprecated, descriptionProperty, displayName, displayOrder, stringType,
-         stringValues;
+@dynamic deprecated, descriptionProperty, displayName, displayOrder, search,
+         stringType, stringValues;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"descriptionProperty" : @"description" };
@@ -836,6 +856,16 @@ NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_LogType_LogTypeUns
   return map;
 }
 
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCloudDataplex_GoogleCloudDataplexV1AspectTypeMetadataTemplateAnnotationsSearch
+//
+
+@implementation GTLRCloudDataplex_GoogleCloudDataplexV1AspectTypeMetadataTemplateAnnotationsSearch
+@dynamic retrievable;
 @end
 
 
@@ -1140,6 +1170,25 @@ NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_LogType_LogTypeUns
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent
+//
+
+@implementation GTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent
+@dynamic actionType, aspectKeys, author, changeMask, eventTime, name, newState,
+         oldState, resource, resourceType;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"aspectKeys" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRCloudDataplex_GoogleCloudDataplexV1ChangeRequest
 //
 
@@ -1258,8 +1307,8 @@ NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_LogType_LogTypeUns
 //
 
 @implementation GTLRCloudDataplex_GoogleCloudDataplexV1DataAsset
-@dynamic accessGroupConfigs, createTime, ETag, labels, name, resource, uid,
-         updateTime;
+@dynamic accessGroupConfigs, assetType, createTime, ETag, labels, name,
+         resource, uid, updateTime;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"ETag" : @"etag" };
@@ -2031,6 +2080,62 @@ NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_LogType_LogTypeUns
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityRollupDimensionResult
+//
+
+@implementation GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityRollupDimensionResult
+@dynamic dimension, evaluatedAssetCount, passed, score;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityRollupDimensionThreshold
+//
+
+@implementation GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityRollupDimensionThreshold
+@dynamic name, threshold;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityRollupResult
+//
+
+@implementation GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityRollupResult
+@dynamic catalogPublishingStatus, dimensionResults, passed, score;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"dimensionResults" : [GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityRollupDimensionResult class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityRollupSpec
+//
+
+@implementation GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityRollupSpec
+@dynamic catalogPublishingEnabled, dimensionThresholds, overallScoreThreshold;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"dimensionThresholds" : [GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityRollupDimensionThreshold class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityRule
 //
 
@@ -2483,9 +2588,10 @@ NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_LogType_LogTypeUns
 @implementation GTLRCloudDataplex_GoogleCloudDataplexV1DataScan
 @dynamic createTime, data, dataDiscoveryResult, dataDiscoverySpec,
          dataDocumentationResult, dataDocumentationSpec, dataProfileResult,
-         dataProfileSpec, dataQualityResult, dataQualitySpec,
-         descriptionProperty, displayName, executionIdentity, executionSpec,
-         executionStatus, labels, name, state, type, uid, updateTime;
+         dataProfileSpec, dataQualityResult, dataQualityRollupResult,
+         dataQualityRollupSpec, dataQualitySpec, descriptionProperty,
+         displayName, executionIdentity, executionSpec, executionStatus, labels,
+         name, state, type, uid, updateTime;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"descriptionProperty" : @"description" };
@@ -2683,8 +2789,9 @@ NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_LogType_LogTypeUns
 @implementation GTLRCloudDataplex_GoogleCloudDataplexV1DataScanJob
 @dynamic createTime, dataDiscoveryResult, dataDiscoverySpec,
          dataDocumentationResult, dataDocumentationSpec, dataProfileResult,
-         dataProfileSpec, dataQualityResult, dataQualitySpec, endTime, message,
-         name, partialFailureMessage, startTime, state, type, uid;
+         dataProfileSpec, dataQualityResult, dataQualityRollupResult,
+         dataQualityRollupSpec, dataQualitySpec, endTime, message, name,
+         partialFailureMessage, startTime, state, type, uid;
 @end
 
 
@@ -3035,11 +3142,121 @@ NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_LogType_LogTypeUns
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkType
+//
+
+@implementation GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkType
+@dynamic authorization, createTime, descriptionProperty, directed, displayName,
+         ETag, labels, name, requiredAspects, uid, undirected, updateTime;
+
++ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
+  NSDictionary<NSString *, NSString *> *map = @{
+    @"descriptionProperty" : @"description",
+    @"ETag" : @"etag"
+  };
+  return map;
+}
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"requiredAspects" : [GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeAspectInfo class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkType_Labels
+//
+
+@implementation GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkType_Labels
+
++ (Class)classForAdditionalProperties {
+  return [NSString class];
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeAspectInfo
+//
+
+@implementation GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeAspectInfo
+@dynamic type;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeAuthorization
+//
+
+@implementation GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeAuthorization
+@dynamic alternateUsePermission;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeDirectedConfig
+//
+
+@implementation GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeDirectedConfig
+@dynamic source, target;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeEntryConfig
+//
+
+@implementation GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeEntryConfig
+@dynamic allowAllTypes, allowedTypes, disableAuthorizedRetrieval,
+         disablePermissionCheck;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeEntryConfigEntryTypeList
+//
+
+@implementation GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeEntryConfigEntryTypeList
+@dynamic names;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"names" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeEvent
 //
 
 @implementation GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeEvent
 @dynamic entryLinkTypeId, eventType, message;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeUndirectedConfig
+//
+
+@implementation GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeUndirectedConfig
+@dynamic entries;
 @end
 
 
@@ -3506,6 +3723,28 @@ NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_LogType_LogTypeUns
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRCloudDataplex_GoogleCloudDataplexV1ListChangeEventsResponse
+//
+
+@implementation GTLRCloudDataplex_GoogleCloudDataplexV1ListChangeEventsResponse
+@dynamic changeEvents, nextPageToken;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"changeEvents" : [GTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent class]
+  };
+  return map;
+}
+
++ (NSString *)collectionItemsKey {
+  return @"changeEvents";
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRCloudDataplex_GoogleCloudDataplexV1ListChangeRequestsResponse
 //
 
@@ -3746,6 +3985,51 @@ NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_LogType_LogTypeUns
 
 + (NSString *)collectionItemsKey {
   return @"entryGroups";
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCloudDataplex_GoogleCloudDataplexV1ListEntryLinksResponse
+//
+
+@implementation GTLRCloudDataplex_GoogleCloudDataplexV1ListEntryLinksResponse
+@dynamic entryLinks, nextPageToken;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"entryLinks" : [GTLRCloudDataplex_GoogleCloudDataplexV1EntryLink class]
+  };
+  return map;
+}
+
++ (NSString *)collectionItemsKey {
+  return @"entryLinks";
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCloudDataplex_GoogleCloudDataplexV1ListEntryLinkTypesResponse
+//
+
+@implementation GTLRCloudDataplex_GoogleCloudDataplexV1ListEntryLinkTypesResponse
+@dynamic entryLinkTypes, nextPageToken, unreachableLocations;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"entryLinkTypes" : [GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkType class],
+    @"unreachableLocations" : [NSString class]
+  };
+  return map;
+}
+
++ (NSString *)collectionItemsKey {
+  return @"entryLinkTypes";
 }
 
 @end
@@ -4373,6 +4657,16 @@ NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_LogType_LogTypeUns
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRCloudDataplex_GoogleCloudDataplexV1ResourceState
+//
+
+@implementation GTLRCloudDataplex_GoogleCloudDataplexV1ResourceState
+@dynamic entry, entryGroup, entryLink;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRCloudDataplex_GoogleCloudDataplexV1RunDataScanRequest
 //
 
@@ -4538,7 +4832,39 @@ NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_LogType_LogTypeUns
 //
 
 @implementation GTLRCloudDataplex_GoogleCloudDataplexV1SearchEntriesResult
-@dynamic dataplexEntry, linkedResource, snippets;
+@dynamic aspectFieldValues, dataplexEntry, linkedResource, snippets;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"aspectFieldValues" : [GTLRCloudDataplex_GoogleCloudDataplexV1SearchEntriesResultAspectFieldValue class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCloudDataplex_GoogleCloudDataplexV1SearchEntriesResultAspectFieldValue
+//
+
+@implementation GTLRCloudDataplex_GoogleCloudDataplexV1SearchEntriesResultAspectFieldValue
+@dynamic path, structValue;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCloudDataplex_GoogleCloudDataplexV1SearchEntriesResultAspectFieldValue_StructValue
+//
+
+@implementation GTLRCloudDataplex_GoogleCloudDataplexV1SearchEntriesResultAspectFieldValue_StructValue
+
++ (Class)classForAdditionalProperties {
+  return [NSObject class];
+}
+
 @end
 
 

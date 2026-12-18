@@ -60,6 +60,28 @@
 
 @end
 
+@implementation GTLRTravelImpactModelQuery_FlightsComputeScope3DetailedFlightEmissions
+
++ (instancetype)queryWithObject:(GTLRTravelImpactModel_ComputeScope3DetailedFlightEmissionsRequest *)object {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSString *pathURITemplate = @"v1/flights:computeScope3DetailedFlightEmissions";
+  GTLRTravelImpactModelQuery_FlightsComputeScope3DetailedFlightEmissions *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"POST"
+                       pathParameterNames:nil];
+  query.bodyObject = object;
+  query.expectedObjectClass = [GTLRTravelImpactModel_ComputeScope3DetailedFlightEmissionsResponse class];
+  query.loggingName = @"travelimpactmodel.flights.computeScope3DetailedFlightEmissions";
+  return query;
+}
+
+@end
+
 @implementation GTLRTravelImpactModelQuery_FlightsComputeScope3FlightEmissions
 
 + (instancetype)queryWithObject:(GTLRTravelImpactModel_ComputeScope3FlightEmissionsRequest *)object {

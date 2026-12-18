@@ -688,6 +688,121 @@ NSString * const kGTLRVMMigrationService_VmwareVmDetails_PowerState_Suspended = 
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRVMMigrationService_BatchCreateCloneJobsRequest
+//
+
+@implementation GTLRVMMigrationService_BatchCreateCloneJobsRequest
+@dynamic requestId, requests;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"requests" : [GTLRVMMigrationService_CreateCloneJobRequest class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRVMMigrationService_BatchCreateCutoverJobsRequest
+//
+
+@implementation GTLRVMMigrationService_BatchCreateCutoverJobsRequest
+@dynamic requestId, requests;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"requests" : [GTLRVMMigrationService_CreateCutoverJobRequest class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRVMMigrationService_BatchCreateMigratingVmsRequest
+//
+
+@implementation GTLRVMMigrationService_BatchCreateMigratingVmsRequest
+@dynamic requestId, requests;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"requests" : [GTLRVMMigrationService_CreateMigratingVmRequest class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRVMMigrationService_BatchFinalizeMigrationsRequest
+//
+
+@implementation GTLRVMMigrationService_BatchFinalizeMigrationsRequest
+@dynamic requestId, requests;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"requests" : [GTLRVMMigrationService_FinalizeMigrationRequest class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRVMMigrationService_BatchOperationMetadata
+//
+
+@implementation GTLRVMMigrationService_BatchOperationMetadata
+@dynamic apiVersion, createTime, endTime, failedRequests, requestedCancellation,
+         statusMessage, target, verb;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRVMMigrationService_BatchOperationMetadata_FailedRequests
+//
+
+@implementation GTLRVMMigrationService_BatchOperationMetadata_FailedRequests
+
++ (Class)classForAdditionalProperties {
+  return [GTLRVMMigrationService_Status class];
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRVMMigrationService_BatchStartMigrationsRequest
+//
+
+@implementation GTLRVMMigrationService_BatchStartMigrationsRequest
+@dynamic requestId, requests;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"requests" : [GTLRVMMigrationService_StartMigrationRequest class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRVMMigrationService_BootDiskDefaults
 //
 
@@ -987,6 +1102,36 @@ NSString * const kGTLRVMMigrationService_VmwareVmDetails_PowerState_Suspended = 
 //
 
 @implementation GTLRVMMigrationService_CopyingSourceDiskSnapshotStep
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRVMMigrationService_CreateCloneJobRequest
+//
+
+@implementation GTLRVMMigrationService_CreateCloneJobRequest
+@dynamic cloneJob, cloneJobId, parent, requestId;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRVMMigrationService_CreateCutoverJobRequest
+//
+
+@implementation GTLRVMMigrationService_CreateCutoverJobRequest
+@dynamic cutoverJob, cutoverJobId, parent, requestId;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRVMMigrationService_CreateMigratingVmRequest
+//
+
+@implementation GTLRVMMigrationService_CreateMigratingVmRequest
+@dynamic migratingVm, migratingVmId, parent, requestId;
 @end
 
 
@@ -1358,6 +1503,7 @@ NSString * const kGTLRVMMigrationService_VmwareVmDetails_PowerState_Suspended = 
 //
 
 @implementation GTLRVMMigrationService_FinalizeMigrationRequest
+@dynamic migratingVm;
 @end
 
 
@@ -2340,6 +2486,7 @@ NSString * const kGTLRVMMigrationService_VmwareVmDetails_PowerState_Suspended = 
 //
 
 @implementation GTLRVMMigrationService_StartMigrationRequest
+@dynamic migratingVm;
 @end
 
 

@@ -382,7 +382,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIhubViewMcpTool;
 @property(nonatomic, copy, nullable) NSString *name;
 
 /**
- *  Optional. The list of fields to update.
+ *  Required. The list of fields to update.
  *
  *  String format is a comma-separated list of fields.
  */
@@ -1251,10 +1251,11 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIhubViewMcpTool;
  *  details.mcp_tool.annotations.destructive_hint *
  *  details.mcp_tool.annotations.idempotent_hint *
  *  details.mcp_tool.annotations.open_world_hint *
- *  details.mcp_tool.annotations.additional_hints The update_mask should be used
- *  to specify the fields being updated. An operation can be updated only if the
- *  operation was created via CreateApiOperation API. If the operation was
- *  created by parsing the spec, then it can be edited by updating the spec.
+ *  details.mcp_tool.annotations.additional_hints * details.mcp_tool.icons *
+ *  details.mcp_tool.meta The update_mask should be used to specify the fields
+ *  being updated. An operation can be updated only if the operation was created
+ *  via CreateApiOperation API. If the operation was created by parsing the
+ *  spec, then it can be edited by updating the spec.
  *
  *  Method: apihub.projects.locations.apis.versions.operations.patch
  *
@@ -1292,10 +1293,11 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIhubViewMcpTool;
  *  details.mcp_tool.annotations.destructive_hint *
  *  details.mcp_tool.annotations.idempotent_hint *
  *  details.mcp_tool.annotations.open_world_hint *
- *  details.mcp_tool.annotations.additional_hints The update_mask should be used
- *  to specify the fields being updated. An operation can be updated only if the
- *  operation was created via CreateApiOperation API. If the operation was
- *  created by parsing the spec, then it can be edited by updating the spec.
+ *  details.mcp_tool.annotations.additional_hints * details.mcp_tool.icons *
+ *  details.mcp_tool.meta The update_mask should be used to specify the fields
+ *  being updated. An operation can be updated only if the operation was created
+ *  via CreateApiOperation API. If the operation was created by parsing the
+ *  spec, then it can be edited by updating the spec.
  *
  *  @param object The @c GTLRAPIhub_GoogleCloudApihubV1ApiOperation to include
  *    in the query.
@@ -2690,10 +2692,21 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIhubViewMcpTool;
  *  (RFC3339)[https://tools.ietf.org/html/rfc3339] format. Allowed comparison
  *  operators: `>` and `<`. * `resource_uri` - A URI to the deployment resource.
  *  Allowed comparison operators: `=`. * `api_versions` - The API versions
- *  linked to this deployment. Allowed comparison operators: `:`. *
- *  `source_project` - The project/organization at source for the deployment.
- *  Allowed comparison operators: `=`. * `source_environment` - The environment
- *  at source for the deployment. Allowed comparison operators: `=`. *
+ *  linked to this deployment. Allowed comparison operators: `:`. * `specs` -
+ *  The specs linked to this deployment. Supports exact spec resource names
+ *  (`projects/{project}/locations/{location}/apis/{api}/versions/{version}/specs/{spec}`)
+ *  and version-scoped prefix wildcards
+ *  (`projects/{project}/locations/{location}/apis/{api}/versions/{version}/specs/
+ *  *`). Allowed comparison operators: `:`. * `api_operations` - The API
+ *  operations linked to this deployment. Supports exact operation resource
+ *  names
+ *  (`projects/{project}/locations/{location}/apis/{api}/versions/{version}/operations/{operation}`)
+ *  and version-scoped prefix wildcards
+ *  (`projects/{project}/locations/{location}/apis/{api}/versions/{version}/operations/
+ *  *`). Allowed comparison operators: `:`. * `source_project` - The
+ *  project/organization at source for the deployment. Allowed comparison
+ *  operators: `=`. * `source_environment` - The environment at source for the
+ *  deployment. Allowed comparison operators: `=`. *
  *  `deployment_type.enum_values.values.id` - The allowed value id of the
  *  deployment_type attribute associated with the Deployment. Allowed comparison
  *  operators: `:`. * `deployment_type.enum_values.values.display_name` - The
@@ -3456,6 +3469,42 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIhubViewMcpTool;
  */
 + (instancetype)queryWithObject:(GTLRAPIhub_GoogleCloudApihubV1HostProjectRegistration *)object
                          parent:(NSString *)parent;
+
+@end
+
+/**
+ *  Deletes a host project registration. The registration can be deleted only if
+ *  no runtime projects are attached to the host project and the host project
+ *  has no API hub instance.
+ *
+ *  Method: apihub.projects.locations.hostProjectRegistrations.delete
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAPIhubCloudPlatform
+ *    @c kGTLRAuthScopeAPIhubReadwrite
+ */
+@interface GTLRAPIhubQuery_ProjectsLocationsHostProjectRegistrationsDelete : GTLRAPIhubQuery
+
+/**
+ *  Required. The name of the Host Project Registration to delete. Format:
+ *  `projects/{project}/locations/{location}/hostProjectRegistrations/{host_project_registration}`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRAPIhub_Empty.
+ *
+ *  Deletes a host project registration. The registration can be deleted only if
+ *  no runtime projects are attached to the host project and the host project
+ *  has no API hub instance.
+ *
+ *  @param name Required. The name of the Host Project Registration to delete.
+ *    Format:
+ *    `projects/{project}/locations/{location}/hostProjectRegistrations/{host_project_registration}`
+ *
+ *  @return GTLRAPIhubQuery_ProjectsLocationsHostProjectRegistrationsDelete
+ */
++ (instancetype)queryWithName:(NSString *)name;
 
 @end
 
@@ -4598,7 +4647,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIhubViewMcpTool;
 /** Optional. The filter expression. */
 @property(nonatomic, copy, nullable) NSString *filter;
 
-/** Optional. The maximum number of results to return. Default to 100. */
+/** Optional. The maximum number of results to return. Default to 50. */
 @property(nonatomic, assign) NSInteger pageSize;
 
 /**

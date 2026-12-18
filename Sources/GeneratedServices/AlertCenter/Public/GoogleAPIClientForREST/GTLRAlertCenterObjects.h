@@ -17,6 +17,7 @@
 
 @class GTLRAlertCenter_AccountSuspensionDetails;
 @class GTLRAlertCenter_ActionInfo;
+@class GTLRAlertCenter_AdminPasswordResetEvent;
 @class GTLRAlertCenter_Alert;
 @class GTLRAlertCenter_Alert_Data;
 @class GTLRAlertCenter_AlertDetail;
@@ -1532,6 +1533,17 @@ FOUNDATION_EXTERN NSString * const kGTLRAlertCenter_VoiceMisconfiguration_Entity
 
 
 /**
+ *  * Event occurred when password was reset for admin in customer's account.
+ */
+@interface GTLRAlertCenter_AdminPasswordResetEvent : GTLRObject
+
+/** email of person whose password was reset */
+@property(nonatomic, copy, nullable) NSString *userEmail;
+
+@end
+
+
+/**
  *  An alert affecting a customer.
  */
 @interface GTLRAlertCenter_Alert : GTLRObject
@@ -2937,6 +2949,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAlertCenter_VoiceMisconfiguration_Entity
 
 /** Email of person who performed the action */
 @property(nonatomic, copy, nullable) NSString *actorEmail;
+
+/** Event occurred when password was reset for admin in customer's account */
+@property(nonatomic, strong, nullable) GTLRAlertCenter_AdminPasswordResetEvent *adminPasswordResetEvent;
 
 /** The time at which event occurred */
 @property(nonatomic, strong, nullable) GTLRDateTime *eventTime;

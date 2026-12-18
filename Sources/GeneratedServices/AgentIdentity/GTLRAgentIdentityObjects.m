@@ -75,7 +75,7 @@ NSString * const kGTLRAgentIdentity_AuthProvider_State_StateUnspecified = @"STAT
 //
 
 @implementation GTLRAgentIdentity_ApiKeyParams
-@dynamic apiKey;
+@dynamic apiKey, apiKeySecretVersion;
 @end
 
 
@@ -140,8 +140,8 @@ NSString * const kGTLRAgentIdentity_AuthProvider_State_StateUnspecified = @"STAT
 
 @implementation GTLRAgentIdentity_AuthProvider
 @dynamic allowedScopes, authProviderTypeParams, blockedScopes, createTime,
-         deleted, descriptionProperty, expireTime, labels, name, state,
-         updateTime, workloadIds;
+         deleted, descriptionProperty, expireTime, labels, name, policyMember,
+         state, updateTime, workloadIds;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"descriptionProperty" : @"description" };
@@ -604,6 +604,16 @@ NSString * const kGTLRAgentIdentity_AuthProvider_State_StateUnspecified = @"STAT
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAgentIdentity_ResourcePolicyMember
+//
+
+@implementation GTLRAgentIdentity_ResourcePolicyMember
+@dynamic iamPolicyNamePrincipal, iamPolicyUidPrincipal;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAgentIdentity_RevokeAuthorizationRequest
 //
 
@@ -673,8 +683,8 @@ NSString * const kGTLRAgentIdentity_AuthProvider_State_StateUnspecified = @"STAT
 //
 
 @implementation GTLRAgentIdentity_ThreeLeggedOAuth
-@dynamic authorizationUrl, clientId, clientSecret, defaultContinueUri,
-         enablePkce, redirectUrl, tokenUrl;
+@dynamic authorizationUrl, clientId, clientSecret, clientSecretSecretVersion,
+         defaultContinueUri, enablePkce, redirectUrl, tokenUrl;
 @end
 
 
@@ -684,7 +694,7 @@ NSString * const kGTLRAgentIdentity_AuthProvider_State_StateUnspecified = @"STAT
 //
 
 @implementation GTLRAgentIdentity_TwoLeggedOAuth
-@dynamic clientId, clientSecret, tokenUrl;
+@dynamic clientId, clientSecret, clientSecretSecretVersion, tokenUrl;
 @end
 
 

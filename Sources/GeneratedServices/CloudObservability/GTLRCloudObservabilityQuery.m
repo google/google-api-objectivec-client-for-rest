@@ -821,6 +821,144 @@
 
 @end
 
+@implementation GTLRCloudObservabilityQuery_ProjectsLocationsReportsCreate
+
+@dynamic parent, reportId;
+
++ (instancetype)queryWithObject:(GTLRCloudObservability_Report *)object
+                         parent:(NSString *)parent {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[ @"parent" ];
+  NSString *pathURITemplate = @"v1/{+parent}/reports";
+  GTLRCloudObservabilityQuery_ProjectsLocationsReportsCreate *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"POST"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.parent = parent;
+  query.expectedObjectClass = [GTLRCloudObservability_Operation class];
+  query.loggingName = @"observability.projects.locations.reports.create";
+  return query;
+}
+
+@end
+
+@implementation GTLRCloudObservabilityQuery_ProjectsLocationsReportsDelete
+
+@dynamic name;
+
++ (instancetype)queryWithName:(NSString *)name {
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}";
+  GTLRCloudObservabilityQuery_ProjectsLocationsReportsDelete *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"DELETE"
+                       pathParameterNames:pathParams];
+  query.name = name;
+  query.expectedObjectClass = [GTLRCloudObservability_Operation class];
+  query.loggingName = @"observability.projects.locations.reports.delete";
+  return query;
+}
+
+@end
+
+@implementation GTLRCloudObservabilityQuery_ProjectsLocationsReportsGet
+
+@dynamic name;
+
++ (instancetype)queryWithName:(NSString *)name {
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}";
+  GTLRCloudObservabilityQuery_ProjectsLocationsReportsGet *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:nil
+                       pathParameterNames:pathParams];
+  query.name = name;
+  query.expectedObjectClass = [GTLRCloudObservability_Report class];
+  query.loggingName = @"observability.projects.locations.reports.get";
+  return query;
+}
+
+@end
+
+@implementation GTLRCloudObservabilityQuery_ProjectsLocationsReportsList
+
+@dynamic pageSize, pageToken, parent;
+
++ (instancetype)queryWithParent:(NSString *)parent {
+  NSArray *pathParams = @[ @"parent" ];
+  NSString *pathURITemplate = @"v1/{+parent}/reports";
+  GTLRCloudObservabilityQuery_ProjectsLocationsReportsList *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:nil
+                       pathParameterNames:pathParams];
+  query.parent = parent;
+  query.expectedObjectClass = [GTLRCloudObservability_ListReportsResponse class];
+  query.loggingName = @"observability.projects.locations.reports.list";
+  return query;
+}
+
+@end
+
+@implementation GTLRCloudObservabilityQuery_ProjectsLocationsReportsPatch
+
+@dynamic name, updateMask;
+
++ (instancetype)queryWithObject:(GTLRCloudObservability_Report *)object
+                           name:(NSString *)name {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}";
+  GTLRCloudObservabilityQuery_ProjectsLocationsReportsPatch *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"PATCH"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.name = name;
+  query.expectedObjectClass = [GTLRCloudObservability_Operation class];
+  query.loggingName = @"observability.projects.locations.reports.patch";
+  return query;
+}
+
+@end
+
+@implementation GTLRCloudObservabilityQuery_ProjectsLocationsReportsSend
+
+@dynamic name;
+
++ (instancetype)queryWithObject:(GTLRCloudObservability_SendReportRequest *)object
+                           name:(NSString *)name {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}:send";
+  GTLRCloudObservabilityQuery_ProjectsLocationsReportsSend *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"POST"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.name = name;
+  query.expectedObjectClass = [GTLRCloudObservability_Operation class];
+  query.loggingName = @"observability.projects.locations.reports.send";
+  return query;
+}
+
+@end
+
 @implementation GTLRCloudObservabilityQuery_ProjectsLocationsScopesGet
 
 @dynamic name;

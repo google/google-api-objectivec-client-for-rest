@@ -31,6 +31,26 @@ NSString * const kGTLRTasks_AssignmentInfo_SurfaceType_Space   = @"SPACE";
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRTasks_Date
+//
+
+@implementation GTLRTasks_Date
+@dynamic day, month, year;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRTasks_Deadline
+//
+
+@implementation GTLRTasks_Deadline
+@dynamic date;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRTasks_DriveResourceInfo
 //
 
@@ -55,9 +75,9 @@ NSString * const kGTLRTasks_AssignmentInfo_SurfaceType_Space   = @"SPACE";
 //
 
 @implementation GTLRTasks_Task
-@dynamic assignmentInfo, completed, deleted, due, ETag, hidden, identifier,
-         kind, links, notes, parent, position, selfLink, status, title, updated,
-         webViewLink;
+@dynamic assignmentInfo, completed, deadline, deleted, due, ETag, hidden,
+         identifier, kind, links, notes, parent, position, selfLink, status,
+         title, updated, webViewLink;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   NSDictionary<NSString *, NSString *> *map = @{

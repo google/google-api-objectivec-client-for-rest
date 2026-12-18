@@ -232,6 +232,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -265,8 +267,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -406,6 +413,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -428,8 +437,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -534,6 +548,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -567,8 +583,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -807,6 +828,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -829,8 +852,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -1199,6 +1227,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -1232,8 +1262,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -1484,6 +1519,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -1506,8 +1543,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -1834,6 +1876,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -1867,8 +1911,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -2190,6 +2239,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -2212,8 +2263,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -2307,6 +2363,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -2329,8 +2387,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -2716,6 +2779,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -2749,8 +2814,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -3156,6 +3226,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -3178,8 +3250,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -3276,6 +3353,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -3298,8 +3377,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -3659,7 +3743,6 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  The request ID must be
  *  a valid UUID with the exception that zero UUID is not supported
  *  (00000000-0000-0000-0000-000000000000).
- *  end_interface: MixerMutationRequestBuilder
  */
 @property(nonatomic, copy, nullable) NSString *requestId;
 
@@ -3738,7 +3821,6 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  The request ID must be
  *  a valid UUID with the exception that zero UUID is not supported
  *  (00000000-0000-0000-0000-000000000000).
- *  end_interface: MixerMutationRequestBuilder
  */
 @property(nonatomic, copy, nullable) NSString *requestId;
 
@@ -3823,6 +3905,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -3845,8 +3929,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -3909,7 +3998,6 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  The request ID must be
  *  a valid UUID with the exception that zero UUID is not supported
  *  (00000000-0000-0000-0000-000000000000).
- *  end_interface: MixerMutationRequestBuilder
  */
 @property(nonatomic, copy, nullable) NSString *requestId;
 
@@ -4070,6 +4158,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -4103,8 +4193,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -4606,6 +4701,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -4628,8 +4725,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -5315,6 +5417,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -5348,8 +5452,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -5489,6 +5598,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -5511,8 +5622,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -5744,6 +5860,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -5766,8 +5884,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -6293,6 +6416,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -6315,8 +6440,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -6868,6 +6998,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -6890,8 +7022,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -7133,6 +7270,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -7166,8 +7305,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -7417,6 +7561,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -7439,8 +7585,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -7719,6 +7870,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -7752,8 +7905,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -8071,6 +8229,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -8093,8 +8253,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -8391,6 +8556,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -8413,8 +8580,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -8772,6 +8944,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -8794,8 +8968,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -9377,6 +9556,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -9399,8 +9580,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -9494,6 +9680,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -9522,8 +9710,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -9622,6 +9815,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -9655,8 +9850,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -9830,6 +10030,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -9852,8 +10054,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -10086,6 +10293,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -10108,8 +10317,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -10330,6 +10544,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -10352,8 +10568,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -10506,6 +10727,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -10539,8 +10762,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -10779,6 +11007,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -10801,8 +11031,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -10949,6 +11184,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -10982,8 +11219,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -11208,6 +11450,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -11230,8 +11474,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -11607,6 +11856,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -11629,8 +11880,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -11867,6 +12123,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -11889,8 +12147,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -12253,6 +12516,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -12275,8 +12540,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -12822,6 +13092,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -12844,8 +13116,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -12884,8 +13161,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
 
 /**
  *  Patches the specified image with the data included in the request.
- *  Only the following fields can be modified: family, description,
- *  deprecation status.
+ *  Only the following fields can be modified: family, description, and
+ *  architecture.
  *
  *  Method: compute.images.patch
  *
@@ -12920,8 +13197,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  Fetches a @c GTLRCompute_Operation.
  *
  *  Patches the specified image with the data included in the request.
- *  Only the following fields can be modified: family, description,
- *  deprecation status.
+ *  Only the following fields can be modified: family, description, and
+ *  architecture.
  *
  *  @param object The @c GTLRCompute_Image to include in the query.
  *  @param project Project ID for this request.
@@ -13148,6 +13425,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -13170,8 +13449,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -13553,6 +13837,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -13580,8 +13866,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -13781,6 +14072,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -13814,8 +14107,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -14385,6 +14683,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -14407,8 +14707,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -14515,6 +14820,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -14545,8 +14852,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -14667,6 +14979,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -14692,8 +15006,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -14808,6 +15127,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -14833,8 +15154,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -15993,6 +16319,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -16026,8 +16354,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -16301,6 +16634,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -16323,8 +16658,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -16435,6 +16775,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -16463,8 +16805,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -16955,6 +17302,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -16988,8 +17337,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -17360,7 +17714,9 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
 @end
 
 /**
- *  Detaches a disk from an instance.
+ *  Detaches a disk from an instance. To prevent issues on subsequent reboots
+ *  of the instance, you must remove or comment out the disk's entry from
+ *  the `/etc/fstab` file, if one exists, after detaching the disk.
  *
  *  Method: compute.instances.detachDisk
  *
@@ -17407,7 +17763,9 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
 /**
  *  Fetches a @c GTLRCompute_Operation.
  *
- *  Detaches a disk from an instance.
+ *  Detaches a disk from an instance. To prevent issues on subsequent reboots
+ *  of the instance, you must remove or comment out the disk's entry from
+ *  the `/etc/fstab` file, if one exists, after detaching the disk.
  *
  *  @param project Project ID for this request.
  *  @param zoneProperty The name of the zone for this request.
@@ -18001,6 +18359,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -18023,8 +18383,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -18131,6 +18496,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -18159,8 +18526,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -20241,6 +20613,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -20274,8 +20648,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -20548,6 +20927,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -20570,8 +20951,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -20851,7 +21237,6 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  */
 @property(nonatomic, copy, nullable) NSString *requestId;
 
-/** begin_interface: MixerMutationRequestBuilder */
 @property(nonatomic, copy, nullable) NSString *sourceConsistencyGroup;
 
 /**
@@ -20942,6 +21327,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -20964,8 +21351,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -21161,6 +21553,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -21194,8 +21588,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -21503,6 +21902,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -21525,8 +21926,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -21750,7 +22156,6 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  The request ID must be
  *  a valid UUID with the exception that zero UUID is not supported
  *  (00000000-0000-0000-0000-000000000000).
- *  end_interface: MixerMutationRequestBuilder
  */
 @property(nonatomic, copy, nullable) NSString *requestId;
 
@@ -21908,7 +22313,6 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  The request ID must be
  *  a valid UUID with the exception that zero UUID is not supported
  *  (00000000-0000-0000-0000-000000000000).
- *  end_interface: MixerMutationRequestBuilder
  */
 @property(nonatomic, copy, nullable) NSString *requestId;
 
@@ -21991,6 +22395,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -22013,8 +22419,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -22077,7 +22488,6 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  The request ID must be
  *  a valid UUID with the exception that zero UUID is not supported
  *  (00000000-0000-0000-0000-000000000000).
- *  end_interface: MixerMutationRequestBuilder
  */
 @property(nonatomic, copy, nullable) NSString *requestId;
 
@@ -22247,6 +22657,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -22280,8 +22692,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -22524,6 +22941,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -22546,8 +22965,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -22770,7 +23194,6 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  The request ID must be
  *  a valid UUID with the exception that zero UUID is not supported
  *  (00000000-0000-0000-0000-000000000000).
- *  end_interface: MixerMutationRequestBuilder
  */
 @property(nonatomic, copy, nullable) NSString *requestId;
 
@@ -22922,7 +23345,6 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  The request ID must be
  *  a valid UUID with the exception that zero UUID is not supported
  *  (00000000-0000-0000-0000-000000000000).
- *  end_interface: MixerMutationRequestBuilder
  */
 @property(nonatomic, copy, nullable) NSString *requestId;
 
@@ -23004,6 +23426,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -23026,8 +23450,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -23090,7 +23519,6 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  The request ID must be
  *  a valid UUID with the exception that zero UUID is not supported
  *  (00000000-0000-0000-0000-000000000000).
- *  end_interface: MixerMutationRequestBuilder
  */
 @property(nonatomic, copy, nullable) NSString *requestId;
 
@@ -23292,6 +23720,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -23314,8 +23744,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -23446,6 +23881,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -23468,8 +23905,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -23773,6 +24215,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -23795,8 +24239,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -24401,6 +24850,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -24423,8 +24874,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -24850,6 +25306,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -24872,8 +25330,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -25081,6 +25544,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -25114,8 +25579,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -25255,6 +25725,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -25277,8 +25749,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -25414,6 +25891,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -25436,8 +25915,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -25533,6 +26017,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -25566,8 +26052,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -25635,7 +26126,6 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  The request ID must be
  *  a valid UUID with the exception that zero UUID is not supported
  *  (00000000-0000-0000-0000-000000000000).
- *  end_interface: MixerMutationRequestBuilder
  */
 @property(nonatomic, copy, nullable) NSString *requestId;
 
@@ -25767,7 +26257,6 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  The request ID must be
  *  a valid UUID with the exception that zero UUID is not supported
  *  (00000000-0000-0000-0000-000000000000).
- *  end_interface: MixerMutationRequestBuilder
  */
 @property(nonatomic, copy, nullable) NSString *requestId;
 
@@ -25851,6 +26340,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -25873,8 +26364,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -25945,7 +26441,6 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  The request ID must be
  *  a valid UUID with the exception that zero UUID is not supported
  *  (00000000-0000-0000-0000-000000000000).
- *  end_interface: MixerMutationRequestBuilder
  */
 @property(nonatomic, copy, nullable) NSString *requestId;
 
@@ -26119,6 +26614,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -26152,8 +26649,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -26465,6 +26967,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -26498,8 +27002,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -26929,6 +27438,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -26951,8 +27462,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -27058,6 +27574,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -27086,8 +27604,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -27430,6 +27953,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -27463,8 +27988,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -27888,6 +28418,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -27910,8 +28442,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -28414,6 +28951,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -28436,8 +28975,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -28794,6 +29338,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -28816,8 +29362,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -28921,6 +29472,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -28946,8 +29499,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -29370,6 +29928,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -29403,8 +29963,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -29773,6 +30338,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -29795,8 +30362,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -29899,6 +30471,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -29924,8 +30498,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -30363,6 +30942,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -30396,8 +30977,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -30679,6 +31265,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -30701,8 +31289,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -30886,6 +31479,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -30919,8 +31514,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -31060,6 +31660,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -31082,8 +31684,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -31573,6 +32180,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -31595,8 +32204,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -31730,6 +32344,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -31752,8 +32368,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -32106,6 +32727,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -32139,8 +32762,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -32379,6 +33007,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -32401,8 +33031,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -32635,6 +33270,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -32657,8 +33294,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -33053,6 +33695,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -33075,8 +33719,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -33169,6 +33818,8 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -33191,8 +33842,13 @@ FOUNDATION_EXTERN NSString * const kGTLRComputeViewsWithUtilization;
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -33839,6 +34495,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -33861,8 +34519,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -34065,6 +34728,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -34098,8 +34763,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -34398,6 +35068,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -34420,8 +35092,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -34780,6 +35457,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -34802,8 +35481,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -35025,7 +35709,6 @@ GTLR_DEPRECATED
  *  The request ID must be
  *  a valid UUID with the exception that zero UUID is not supported
  *  (00000000-0000-0000-0000-000000000000).
- *  end_interface: MixerMutationRequestBuilder
  */
 @property(nonatomic, copy, nullable) NSString *requestId;
 
@@ -35241,6 +35924,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -35263,8 +35948,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -35364,6 +36054,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -35386,8 +36078,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -35463,7 +36160,6 @@ GTLR_DEPRECATED
  *  The request ID must be
  *  a valid UUID with the exception that zero UUID is not supported
  *  (00000000-0000-0000-0000-000000000000).
- *  end_interface: MixerMutationRequestBuilder
  */
 @property(nonatomic, copy, nullable) NSString *requestId;
 
@@ -35864,6 +36560,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -35886,8 +36584,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -35989,6 +36692,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -36011,8 +36716,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -36388,6 +37098,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -36421,8 +37133,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -36609,6 +37326,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -36631,8 +37350,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -36801,6 +37525,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -36834,8 +37560,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -37118,6 +37849,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -37140,8 +37873,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -37711,6 +38449,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -37733,8 +38473,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -38409,6 +39154,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -38431,8 +39178,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -38533,6 +39285,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -38566,8 +39320,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -38809,6 +39568,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -38831,8 +39592,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -39092,6 +39858,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -39125,8 +39893,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -39374,6 +40147,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -39396,8 +40171,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -39691,6 +40471,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -39713,8 +40495,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -39973,6 +40760,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -40006,8 +40795,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -40286,6 +41080,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -40308,8 +41104,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -40782,6 +41583,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -40809,8 +41612,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -41425,6 +42233,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -41447,8 +42257,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -41549,6 +42364,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -41579,8 +42396,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -41694,6 +42516,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -41719,8 +42543,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -41826,6 +42655,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -41851,8 +42682,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -42877,6 +43713,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -42899,8 +43737,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -43002,6 +43845,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -43030,8 +43875,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -43434,6 +44284,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -43456,8 +44308,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -43663,7 +44520,6 @@ GTLR_DEPRECATED
  */
 @property(nonatomic, copy, nullable) NSString *requestId;
 
-/** begin_interface: MixerMutationRequestBuilder */
 @property(nonatomic, copy, nullable) NSString *sourceConsistencyGroup;
 
 /**
@@ -43747,6 +44603,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -43769,8 +44627,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -44147,6 +45010,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -44169,8 +45034,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -44518,7 +45388,6 @@ GTLR_DEPRECATED
  *  The request ID must be
  *  a valid UUID with the exception that zero UUID is not supported
  *  (00000000-0000-0000-0000-000000000000).
- *  end_interface: MixerMutationRequestBuilder
  */
 @property(nonatomic, copy, nullable) NSString *requestId;
 
@@ -44735,6 +45604,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -44757,8 +45628,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -44862,6 +45738,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -44890,8 +45768,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -45496,6 +46379,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -45518,8 +46403,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -45978,6 +46868,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -46011,8 +46903,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -46252,6 +47149,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -46274,8 +47173,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -46501,6 +47405,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -46523,8 +47429,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -46919,6 +47830,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -46941,8 +47854,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -47342,6 +48260,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -47364,8 +48284,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -47760,6 +48685,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -47782,8 +48709,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -48228,6 +49160,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -48250,8 +49184,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -48549,6 +49488,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -48571,8 +49512,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -48672,6 +49618,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -48694,8 +49642,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -49074,6 +50027,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -49096,8 +50051,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -49392,6 +50352,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -49414,8 +50376,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -49830,6 +50797,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -49852,8 +50821,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -49907,10 +50881,7 @@ GTLR_DEPRECATED
 /** Name of the region scoping this request. */
 @property(nonatomic, copy, nullable) NSString *region;
 
-/**
- *  begin_interface: MixerMutationRequestBuilder
- *  Request ID to support idempotency.
- */
+/** Request ID to support idempotency. */
 @property(nonatomic, copy, nullable) NSString *requestId;
 
 /** Name of the UrlMap resource to delete. */
@@ -49989,10 +50960,7 @@ GTLR_DEPRECATED
 /** Name of the region scoping this request. */
 @property(nonatomic, copy, nullable) NSString *region;
 
-/**
- *  begin_interface: MixerMutationRequestBuilder
- *  Request ID to support idempotency.
- */
+/** Request ID to support idempotency. */
 @property(nonatomic, copy, nullable) NSString *requestId;
 
 /**
@@ -50076,6 +51044,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -50098,8 +51068,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -50156,10 +51131,7 @@ GTLR_DEPRECATED
 /** Name of the region scoping this request. */
 @property(nonatomic, copy, nullable) NSString *region;
 
-/**
- *  begin_interface: MixerMutationRequestBuilder
- *  Request ID to support idempotency.
- */
+/** Request ID to support idempotency. */
 @property(nonatomic, copy, nullable) NSString *requestId;
 
 /** Name of the UrlMap resource to patch. */
@@ -50205,10 +51177,7 @@ GTLR_DEPRECATED
 /** Name of the region scoping this request. */
 @property(nonatomic, copy, nullable) NSString *region;
 
-/**
- *  begin_interface: MixerMutationRequestBuilder
- *  Request ID to support idempotency.
- */
+/** Request ID to support idempotency. */
 @property(nonatomic, copy, nullable) NSString *requestId;
 
 /** Name of the UrlMap resource to update. */
@@ -50341,6 +51310,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -50363,8 +51334,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -50496,6 +51472,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -50518,8 +51496,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -50735,6 +51718,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -50757,8 +51742,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -51048,6 +52038,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -51081,8 +52073,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -51380,6 +52377,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -51402,8 +52401,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -51699,6 +52703,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -51721,8 +52727,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -52308,6 +53319,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -52330,8 +53343,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -52761,6 +53779,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -52794,8 +53814,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -53075,6 +54100,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -53097,8 +54124,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -53465,6 +54497,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -53487,8 +54521,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -53767,6 +54806,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -53789,8 +54830,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -53993,6 +55039,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -54026,8 +55074,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -54420,6 +55473,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -54449,8 +55504,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -54693,6 +55753,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -54715,8 +55777,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -54831,6 +55898,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -54853,8 +55922,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -54991,6 +56065,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -55013,8 +56089,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -55123,6 +56204,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -55145,8 +56228,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -55760,6 +56848,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -55782,8 +56872,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -55952,6 +57047,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -55985,8 +57082,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -56250,6 +57352,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -56272,8 +57376,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -56367,6 +57476,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -56389,8 +57500,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -56671,6 +57787,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -56704,8 +57822,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -56990,6 +58113,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -57012,8 +58137,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -57521,6 +58651,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -57543,8 +58675,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -57804,6 +58941,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -57837,8 +58976,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -58063,6 +59207,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -58085,8 +59231,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -58183,6 +59334,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -58216,8 +59369,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -58492,6 +59650,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -58514,8 +59674,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -58610,6 +59775,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -58632,8 +59799,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -58852,6 +60024,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -58885,8 +60059,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -59194,6 +60373,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -59216,8 +60397,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -59320,6 +60506,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -59342,8 +60530,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -59616,6 +60809,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -59649,8 +60844,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -59790,6 +60990,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -59812,8 +61014,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -59918,6 +61125,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -59951,8 +61160,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -60315,6 +61529,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -60337,8 +61553,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -60450,6 +61671,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -60472,8 +61695,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -60914,6 +62142,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -60936,8 +62166,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -61088,6 +62323,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -61121,8 +62358,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -61347,6 +62589,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -61369,8 +62613,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -61571,6 +62820,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -61604,8 +62855,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -61830,6 +63086,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -61852,8 +63110,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -62282,6 +63545,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -62315,8 +63580,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -62567,6 +63837,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -62589,8 +63861,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -62918,6 +64195,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -62951,8 +64230,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -63234,6 +64518,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -63256,8 +64542,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -63755,6 +65046,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -63777,8 +65070,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -64187,6 +65485,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -64220,8 +65520,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -64446,6 +65751,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -64468,8 +65775,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -64707,6 +66019,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -64740,8 +66054,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -64980,6 +66299,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -65002,8 +66323,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -65164,6 +66490,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -65197,8 +66525,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -65479,6 +66812,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -65501,8 +66836,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -65779,6 +67119,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -65812,8 +67154,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -66090,6 +67437,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -66112,8 +67461,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -66314,6 +67668,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -66347,8 +67703,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -66587,6 +67948,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -66609,8 +67972,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -66732,7 +68100,6 @@ GTLR_DEPRECATED
  *  The request ID must be
  *  a valid UUID with the exception that zero UUID is not supported
  *  (00000000-0000-0000-0000-000000000000).
- *  end_interface: MixerMutationRequestBuilder
  */
 @property(nonatomic, copy, nullable) NSString *requestId;
 
@@ -66822,7 +68189,6 @@ GTLR_DEPRECATED
  *  The request ID must be
  *  a valid UUID with the exception that zero UUID is not supported
  *  (00000000-0000-0000-0000-000000000000).
- *  end_interface: MixerMutationRequestBuilder
  */
 @property(nonatomic, copy, nullable) NSString *requestId;
 
@@ -66911,6 +68277,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -66933,8 +68301,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -66998,7 +68371,6 @@ GTLR_DEPRECATED
  *  The request ID must be
  *  a valid UUID with the exception that zero UUID is not supported
  *  (00000000-0000-0000-0000-000000000000).
- *  end_interface: MixerMutationRequestBuilder
  */
 @property(nonatomic, copy, nullable) NSString *requestId;
 
@@ -67194,6 +68566,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -67216,8 +68590,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -67426,6 +68805,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -67448,8 +68829,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -67693,6 +69079,8 @@ GTLR_DEPRECATED
  *  you would use `name ne .*instance`.
  *  You cannot combine constraints on multiple fields using regular
  *  expressions.
+ *  Note: For non-aggregated `list` requests, `filter` and `orderBy` cannot be
+ *  combined in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -67715,8 +69103,13 @@ GTLR_DEPRECATED
  *  results based on the `creationTimestamp` field in
  *  reverse chronological order (newest result first). Use this to sort
  *  resources like operations so that the newest operation is returned first.
- *  Currently, only sorting by `name` or
- *  `creationTimestamp desc` is supported.
+ *  Currently, only sorting by `name` (or `name asc`) and
+ *  `creationTimestamp desc` is supported. Sorting by `name desc` or
+ *  `creationTimestamp` (which defaults to ascending order) is not supported.
+ *  For `aggregatedList` requests, `orderBy` sorts resources within each
+ *  individual location (`zones/ *`, `regions/ *`, or `global`) rather than
+ *  across all locations. For non-aggregated `list` requests, `orderBy` cannot
+ *  be combined with `filter` in the same request.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 

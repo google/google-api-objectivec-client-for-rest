@@ -28,6 +28,9 @@
 @class GTLRNetworkServices_AuthzExtension_Labels;
 @class GTLRNetworkServices_AuthzExtension_Metadata;
 @class GTLRNetworkServices_Binding;
+@class GTLRNetworkServices_CdnEdgeExtension;
+@class GTLRNetworkServices_CdnEdgeExtension_Labels;
+@class GTLRNetworkServices_CdnEdgeExtensionTarget;
 @class GTLRNetworkServices_DnsPeeringConfig;
 @class GTLRNetworkServices_EgressNetworkConfig;
 @class GTLRNetworkServices_EgressNetworkConfigTlsConfig;
@@ -116,6 +119,7 @@
 @class GTLRNetworkServices_Policy;
 @class GTLRNetworkServices_ProducerExtension;
 @class GTLRNetworkServices_ProducerExtension_Labels;
+@class GTLRNetworkServices_ProducerExtensionExtensionBehavior;
 @class GTLRNetworkServices_ProducerExtensionExtensionSettings;
 @class GTLRNetworkServices_ServiceBinding;
 @class GTLRNetworkServices_ServiceBinding_Labels;
@@ -132,12 +136,19 @@
 @class GTLRNetworkServices_TcpRouteRouteDestination;
 @class GTLRNetworkServices_TcpRouteRouteMatch;
 @class GTLRNetworkServices_TcpRouteRouteRule;
+@class GTLRNetworkServices_TelemetryPolicy;
+@class GTLRNetworkServices_TelemetryPolicy_Annotations;
+@class GTLRNetworkServices_TelemetryPolicy_Labels;
+@class GTLRNetworkServices_TelemetryTarget;
 @class GTLRNetworkServices_TlsRoute;
 @class GTLRNetworkServices_TlsRoute_Labels;
 @class GTLRNetworkServices_TlsRouteRouteAction;
 @class GTLRNetworkServices_TlsRouteRouteDestination;
 @class GTLRNetworkServices_TlsRouteRouteMatch;
 @class GTLRNetworkServices_TlsRouteRouteRule;
+@class GTLRNetworkServices_TracingConfiguration;
+@class GTLRNetworkServices_TracingConfigurationCustomSpanAttribute;
+@class GTLRNetworkServices_TracingConfigurationParentBasedSampling;
 @class GTLRNetworkServices_TrafficPortSelector;
 @class GTLRNetworkServices_WasmPlugin;
 @class GTLRNetworkServices_WasmPlugin_Labels;
@@ -353,7 +364,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_AuthzExtension_LoadBalan
 /**
  *  The extension service uses Envoy's `ext_authz` gRPC API. The backend service
  *  for the extension must use HTTP2 or H2C as the protocol. `EXT_AUTHZ_GRPC` is
- *  only supported for regional `AuthzExtension` resources.
+ *  only supported for `AuthzExtension` resources.
  *
  *  Value: "EXT_AUTHZ_GRPC"
  */
@@ -573,7 +584,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_ExtensionChainExtension_
 FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_ExtensionChainExtension_SupportedEvents_RequestHeaders;
 /**
  *  If included in `supported_events`, the extension is called when the HTTP
- *  request trailers arrives.
+ *  request trailers arrive.
  *
  *  Value: "REQUEST_TRAILERS"
  */
@@ -594,7 +605,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_ExtensionChainExtension_
 FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_ExtensionChainExtension_SupportedEvents_ResponseHeaders;
 /**
  *  If included in `supported_events`, the extension is called when the HTTP
- *  response trailers arrives.
+ *  response trailers arrive.
  *
  *  Value: "RESPONSE_TRAILERS"
  */
@@ -1055,11 +1066,79 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_ProducerExtension_Phase_
  */
 FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_ProducerExtension_Phase_PhaseUnspecified;
 /**
- *  The `ProducerExtension` will be executed during the traffic phase.
+ *  Not supported.
  *
  *  Value: "TRAFFIC"
  */
 FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_ProducerExtension_Phase_Traffic;
+
+// ----------------------------------------------------------------------------
+// GTLRNetworkServices_ProducerExtensionExtensionBehavior.requestBodyAction
+
+/**
+ *  Default value. When set, the strictest action (`BODY_ACTION_MUTATOR`) is
+ *  assumed. Extensions that modify the body execute in sequence.
+ *
+ *  Value: "ACTION_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_ProducerExtensionExtensionBehavior_RequestBodyAction_ActionUnspecified;
+/**
+ *  The extension can modify the body (for example, for PII redaction or prompt
+ *  sanitization). These extensions execute in sequence.
+ *
+ *  Value: "MUTATOR"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_ProducerExtensionExtensionBehavior_RequestBodyAction_Mutator;
+/**
+ *  The extension observes the body without modifying it and does not respond
+ *  with an allow or deny verdict via `immediate_response`. These extensions can
+ *  run in parallel with other extensions where appropriate.
+ *
+ *  Value: "OBSERVER"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_ProducerExtensionExtensionBehavior_RequestBodyAction_Observer;
+/**
+ *  The extension reads the body without modifying it, and can respond with an
+ *  allow or deny verdict via `immediate_response`. These extensions can run in
+ *  parallel with other extensions where appropriate.
+ *
+ *  Value: "READONLY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_ProducerExtensionExtensionBehavior_RequestBodyAction_Readonly;
+
+// ----------------------------------------------------------------------------
+// GTLRNetworkServices_ProducerExtensionExtensionBehavior.responseBodyAction
+
+/**
+ *  Default value. When set, the strictest action (`BODY_ACTION_MUTATOR`) is
+ *  assumed. Extensions that modify the body execute in sequence.
+ *
+ *  Value: "ACTION_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_ProducerExtensionExtensionBehavior_ResponseBodyAction_ActionUnspecified;
+/**
+ *  The extension can modify the body (for example, for PII redaction or prompt
+ *  sanitization). These extensions execute in sequence.
+ *
+ *  Value: "MUTATOR"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_ProducerExtensionExtensionBehavior_ResponseBodyAction_Mutator;
+/**
+ *  The extension observes the body without modifying it and does not respond
+ *  with an allow or deny verdict via `immediate_response`. These extensions can
+ *  run in parallel with other extensions where appropriate.
+ *
+ *  Value: "OBSERVER"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_ProducerExtensionExtensionBehavior_ResponseBodyAction_Observer;
+/**
+ *  The extension reads the body without modifying it, and can respond with an
+ *  allow or deny verdict via `immediate_response`. These extensions can run in
+ *  parallel with other extensions where appropriate.
+ *
+ *  Value: "READONLY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_ProducerExtensionExtensionBehavior_ResponseBodyAction_Readonly;
 
 // ----------------------------------------------------------------------------
 // GTLRNetworkServices_ProducerExtensionExtensionSettings.supportedEvents
@@ -1086,7 +1165,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_ProducerExtensionExtensi
 FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_ProducerExtensionExtensionSettings_SupportedEvents_RequestHeaders;
 /**
  *  If included in `supported_events`, the extension is called when the HTTP
- *  request trailers arrives.
+ *  request trailers arrive.
  *
  *  Value: "REQUEST_TRAILERS"
  */
@@ -1107,7 +1186,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_ProducerExtensionExtensi
 FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_ProducerExtensionExtensionSettings_SupportedEvents_ResponseHeaders;
 /**
  *  If included in `supported_events`, the extension is called when the HTTP
- *  response trailers arrives.
+ *  response trailers arrive.
  *
  *  Value: "RESPONSE_TRAILERS"
  */
@@ -1729,21 +1808,21 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinL
 
 /**
  *  Required. The reference to the service that runs the extension. To configure
- *  a callout extension: For global AuthzExtension, `service` must be a
- *  fully-qualified reference to a [backend
+ *  a callout extension: For a global AuthzExtension, `service` must be a fully
+ *  qualified reference to a [backend
  *  service](https://cloud.google.com/compute/docs/reference/rest/v1/backendServices)
  *  in the format:
  *  `https://www.googleapis.com/compute/v1/projects/{project}/global/backendServices/{backendService}`.
- *  For regional AuthzExtension, `service` must be a fully-qualified reference
- *  to one of the following: * a [backend
+ *  For a regional AuthzExtension, `service` must be a fully qualified reference
+ *  to one of the following: * A [backend
  *  service](https://cloud.google.com/compute/docs/reference/rest/v1/backendServices)
  *  in the format:
  *  `https://www.googleapis.com/compute/v1/projects/{project}/regions/{region}/backendServices/{backendService}`.
- *  * a fully qualified domain name that can be resolved by the Google Cloud
- *  DNS. * `iap.googleapis.com` and it can only be referenced by an AuthzPolicy
- *  with the policyProfile set to REQUEST_AUTHZ. *
- *  `modelarmor..rep.googleapis.com` and it can only be referenced by an
- *  AuthzPolicy with the policyProfile set to CONTENT_AUTHZ.
+ *  * A fully qualified domain name that can be resolved by Cloud DNS. *
+ *  `iap.googleapis.com` and can be referenced only by an `AuthzPolicy` with the
+ *  `policyProfile` set to `REQUEST_AUTHZ`. * `modelarmor..rep.googleapis.com`
+ *  and it can only be referenced by an `AuthzPolicy` with the `policyProfile`
+ *  set to `CONTENT_AUTHZ`.
  */
 @property(nonatomic, copy, nullable) NSString *service;
 
@@ -1757,17 +1836,15 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinL
 @property(nonatomic, strong, nullable) GTLRDateTime *updateTime;
 
 /**
- *  Optional. The format of communication supported by the callout extension.
- *  This field is supported only for regional `AuthzExtension` resources. If not
- *  specified, the default value `EXT_PROC_GRPC` is used. Global
- *  `AuthzExtension` resources use the `EXT_PROC_GRPC` wire format.
+ *  Optional. The format of communication supported by the callout extension. If
+ *  not specified, the default value `EXT_PROC_GRPC` is used.
  *
  *  Likely values:
  *    @arg @c kGTLRNetworkServices_AuthzExtension_WireFormat_ExtAuthzGrpc The
  *        extension service uses Envoy's `ext_authz` gRPC API. The backend
  *        service for the extension must use HTTP2 or H2C as the protocol.
- *        `EXT_AUTHZ_GRPC` is only supported for regional `AuthzExtension`
- *        resources. (Value: "EXT_AUTHZ_GRPC")
+ *        `EXT_AUTHZ_GRPC` is only supported for `AuthzExtension` resources.
+ *        (Value: "EXT_AUTHZ_GRPC")
  *    @arg @c kGTLRNetworkServices_AuthzExtension_WireFormat_ExtProcGrpc The
  *        extension service uses ext_proc gRPC API over a gRPC stream. This is
  *        the default value if the wire format is not specified. The backend
@@ -1904,6 +1981,94 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinL
  *  The request message for Operations.CancelOperation.
  */
 @interface GTLRNetworkServices_CancelOperationRequest : GTLRObject
+@end
+
+
+/**
+ *  `CdnEdgeExtension` is a resource that lets the extension service modify the
+ *  headers of both requests to the cache and responses from the cache served by
+ *  an
+ *  [`EdgeCacheService`](/media-cdn/docs/reference/rest/v1/projects.locations.edgeCacheServices).
+ */
+@interface GTLRNetworkServices_CdnEdgeExtension : GTLRObject
+
+/** Output only. The timestamp when the resource was created. */
+@property(nonatomic, strong, nullable) GTLRDateTime *createTime;
+
+/**
+ *  Optional. A human-readable description of the resource.
+ *
+ *  Remapped to 'descriptionProperty' to avoid NSObject's 'description'.
+ */
+@property(nonatomic, copy, nullable) NSString *descriptionProperty;
+
+/**
+ *  Required. A set of ordered extension chains that contain the match
+ *  conditions and extensions to execute. Match conditions for each extension
+ *  chain are evaluated in sequence for a given request. The first extension
+ *  chain that has a condition that matches the request is executed. Any
+ *  subsequent extension chains do not execute. Limited to 5 extension chains
+ *  per resource.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRNetworkServices_ExtensionChain *> *extensionChains;
+
+/**
+ *  Optional. Set of labels associated with the `CdnEdgeExtension` resource. The
+ *  format must comply with [the requirements for
+ *  labels](https://cloud.google.com/compute/docs/labeling-resources#requirements)
+ *  for Google Cloud resources.
+ */
+@property(nonatomic, strong, nullable) GTLRNetworkServices_CdnEdgeExtension_Labels *labels;
+
+/**
+ *  Required. Identifier. Name of the `CdnEdgeExtension` resource in the
+ *  following format:
+ *  `projects/{project}/locations/{location}/cdnEdgeExtensions/{cdn_edge_extension}`.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Required. Specifies the set of resources to which this extension will be
+ *  applied.
+ */
+@property(nonatomic, strong, nullable) GTLRNetworkServices_CdnEdgeExtensionTarget *target;
+
+/** Output only. The timestamp when the resource was updated. */
+@property(nonatomic, strong, nullable) GTLRDateTime *updateTime;
+
+@end
+
+
+/**
+ *  Optional. Set of labels associated with the `CdnEdgeExtension` resource. The
+ *  format must comply with [the requirements for
+ *  labels](https://cloud.google.com/compute/docs/labeling-resources#requirements)
+ *  for Google Cloud resources.
+ *
+ *  @note This class is documented as having more properties of NSString. Use @c
+ *        -additionalJSONKeys and @c -additionalPropertyForName: to get the list
+ *        of properties and then fetch them; or @c -additionalProperties to
+ *        fetch them all at once.
+ */
+@interface GTLRNetworkServices_CdnEdgeExtension_Labels : GTLRObject
+@end
+
+
+/**
+ *  Specifies the set of targets to which a `CdnEdgeExtension` will be applied.
+ */
+@interface GTLRNetworkServices_CdnEdgeExtensionTarget : GTLRObject
+
+/**
+ *  Required. A list of references to the resources that are targeted by
+ *  `CdnEdgeExtension`. Types of resources supported: `EdgeCacheService`. The
+ *  format must be the full resource name of an
+ *  [`EdgeCacheService`](/media-cdn/docs/reference/rest/v1/projects.locations.edgeCacheServices)
+ *  in the following format:
+ *  `//networkservices.googleapis.com/projects/{project}/locations/{location}/edgeCacheServices/{edgeCacheService}`.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *resources;
+
 @end
 
 
@@ -2258,8 +2423,8 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinL
 
 /**
  *  Optional. Determines the behavior of the extension binding when the call to
- *  the extension fails or times out. Default value is `FALSE`. When set to
- *  `TRUE`, failures of the extension are silently ignored.
+ *  the extension fails or times out. Default value is `false`. When set to
+ *  `true`, failures of the extension are silently ignored.
  *
  *  Uses NSNumber of boolValue.
  */
@@ -2296,7 +2461,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinL
 
 /**
  *  Required. The name of the extension that this binding should attach to
- *  target resources. Format: For Google-provided extensions, specify the
+ *  target resources. Format: * For Google-provided extensions, specify the
  *  service endpoint, for example `modelarmor.us-central1.rep.googleapis.com`.
  */
 @property(nonatomic, copy, nullable) NSString *producerExtension;
@@ -2397,7 +2562,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinL
 
 /**
  *  Optional. The input string must match exactly the string specified here.
- *  Examples: * `abc` only matches the value `abc`.
+ *  Examples: * `abc` matches only the value `abc`.
  */
 @property(nonatomic, copy, nullable) NSString *exact;
 
@@ -2441,9 +2606,9 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinL
 @property(nonatomic, strong, nullable) GTLRNetworkServices_ExtensionBindingMatchConditionToDestination *destination;
 
 /**
- *  Optional. Describes the negated properties of the request destination.
- *  Extension will not be invoked on requests that match the criteria specified
- *  in this field. At least one of destination or not_destination must be
+ *  Optional. Describes the negated properties of the request destination. The
+ *  extension will not be invoked on requests that match the criteria specified
+ *  in this field. At least one of `destination` or `not_destination` must be
  *  specified.
  */
 @property(nonatomic, strong, nullable) GTLRNetworkServices_ExtensionBindingMatchConditionToDestination *notDestination;
@@ -2463,7 +2628,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinL
 @property(nonatomic, strong, nullable) GTLRNetworkServices_ExtensionBindingMatchConditionToDestinationHeaderSet *headerSet;
 
 /**
- *  Optional. A list of HTTP Hosts to match against. Limited to 10 hosts. If not
+ *  Optional. A list of HTTP hosts to match against. Limited to 10 hosts. If not
  *  specified, any host is allowed. If specified, a match occurs if any of the
  *  hosts matches the host value in the request.
  */
@@ -2472,18 +2637,18 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinL
 /**
  *  Optional. A list of paths to match against. Limited to 10 paths. If not
  *  specified, any path is allowed. Note that this path match includes the query
- *  parameters. For gRPC services, this should be a fully-qualified name of the
- *  form /package.service/method.
+ *  parameters. For gRPC services, this should be a fully qualified name of the
+ *  form `/package.service/method`.
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRNetworkServices_ExtensionBindingMatchConditionStringMatch *> *paths;
 
 /**
  *  Optional. A list of non-empty strings whose value is matched against the
- *  resource to which a request is sent (e.g., an Agent in AiApplication). If
- *  not specified, any resource is allowed. If specified, a match occurs if any
- *  of the resources matches the resource value in the request. Limited to 5
- *  resources. When matching against resources in the AgentRegistry, use the
- *  URNs of the registry resources.
+ *  resource to which a request is sent (for example, an `Agent` in
+ *  `AiApplication`). If not specified, any resource is allowed. If specified, a
+ *  match occurs if any of the resources matches the resource value in the
+ *  request. Limited to 5 resources. When matching against resources in the
+ *  Agent Registry, use the URNs of the registry resources.
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRNetworkServices_ExtensionBindingMatchConditionStringMatch *> *resources;
 
@@ -2559,11 +2724,12 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinL
 @interface GTLRNetworkServices_ExtensionChain : GTLRObject
 
 /**
- *  Required. A set of extensions to execute for the matching request. At least
- *  one extension is required. Up to 3 extensions can be defined for each
- *  extension chain for `LbTrafficExtension` and `CdnEdgeExtension` resources.
+ *  Required. A set of extensions to run for the matching request. Up to three
+ *  extensions can be defined for each extension chain for the
+ *  `LbTrafficExtension` resource. You can define a maximum of two extensions
+ *  for each extension chain for the `CdnEdgeExtension` resource.
  *  `LbRouteExtension`, `LbEdgeExtension`, and `LbTcpExtension` chains are
- *  limited to 1 extension per extension chain.
+ *  limited to one extension per extension chain.
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRNetworkServices_ExtensionChainExtension *> *extensions;
 
@@ -2735,7 +2901,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinL
 
 /**
  *  Required. The reference to the service that runs the extension. To configure
- *  a callout extension, `service` must be a fully-qualified reference to a
+ *  a callout extension, `service` must be a fully qualified reference to a
  *  [backend
  *  service](https://cloud.google.com/compute/docs/reference/rest/v1/backendServices)
  *  in the format:
@@ -2748,9 +2914,8 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinL
  *  in the format:
  *  `projects/{project}/locations/{location}/wasmPlugins/{plugin}` or
  *  `//networkservices.googleapis.com/projects/{project}/locations/{location}/wasmPlugins/{wasmPlugin}`.
- *  Plugin extensions are currently supported for the `LbTrafficExtension`, the
- *  `LbRouteExtension`, the `LbEdgeExtension`, and the `CdnEdgeExtension`
- *  resources.
+ *  Supports plugin extensions for `LbTrafficExtension`, `LbRouteExtension`,
+ *  `LbEdgeExtension`, and `CdnEdgeExtension` resources.
  */
 @property(nonatomic, copy, nullable) NSString *service;
 
@@ -4675,6 +4840,33 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinL
 
 
 /**
+ *  Contains the response from listing `CdnEdgeExtension` resources.
+ *
+ *  @note This class supports NSFastEnumeration and indexed subscripting over
+ *        its "cdnEdgeExtensions" property. If returned as the result of a
+ *        query, it should support automatic pagination (when @c
+ *        shouldFetchNextPages is enabled).
+ */
+@interface GTLRNetworkServices_ListCdnEdgeExtensionsResponse : GTLRCollectionObject
+
+/**
+ *  The list of `CdnEdgeExtension` resources.
+ *
+ *  @note This property is used to support NSFastEnumeration and indexed
+ *        subscripting on this class.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRNetworkServices_CdnEdgeExtension *> *cdnEdgeExtensions;
+
+/** A token identifying a page of results that the server returns. */
+@property(nonatomic, copy, nullable) NSString *nextPageToken;
+
+/** Locations that could not be reached. */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *unreachable;
+
+@end
+
+
+/**
  *  Response returned by the ListEndpointPolicies method.
  *
  *  @note This class supports NSFastEnumeration and indexed subscripting over
@@ -5282,6 +5474,41 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinL
 
 
 /**
+ *  Response returned by the ListTelemetryPolicies method.
+ *
+ *  @note This class supports NSFastEnumeration and indexed subscripting over
+ *        its "telemetryPolicies" property. If returned as the result of a
+ *        query, it should support automatic pagination (when @c
+ *        shouldFetchNextPages is enabled).
+ */
+@interface GTLRNetworkServices_ListTelemetryPoliciesResponse : GTLRCollectionObject
+
+/**
+ *  If there might be more results than those appearing in this response, then
+ *  `next_page_token` is included. To get the next set of results, call this
+ *  method again using the value of `next_page_token` as `page_token`.
+ */
+@property(nonatomic, copy, nullable) NSString *nextPageToken;
+
+/**
+ *  List of TelemetryPolicy resources.
+ *
+ *  @note This property is used to support NSFastEnumeration and indexed
+ *        subscripting on this class.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRNetworkServices_TelemetryPolicy *> *telemetryPolicies;
+
+/**
+ *  Unreachable resources. Populated when the request attempts to list all
+ *  resources across all supported locations, while some locations are
+ *  temporarily unavailable.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *unreachable;
+
+@end
+
+
+/**
  *  Response returned by the ListTlsRoutes method.
  *
  *  @note This class supports NSFastEnumeration and indexed subscripting over
@@ -5737,14 +5964,6 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinL
 @property(nonatomic, copy, nullable) NSString *multicastConsumerAssociation;
 
 /**
- *  Optional. The resource name of the multicast group created by the admin in
- *  the same zone as this multicast group consumer activation. Use the following
- *  format: `projects/ * /locations/ * /multicastGroups/ *`. This field is
- *  deprecated. Use multicast_group_range_activation instead.
- */
-@property(nonatomic, copy, nullable) NSString *multicastGroup GTLR_DEPRECATED;
-
-/**
  *  Required. The resource name of the multicast group range activation created
  *  by the admin in the same zone as this multicast group consumer activation.
  *  Use the following format: `projects/ * /locations/ *
@@ -6069,8 +6288,8 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinL
 
 
 /**
- *  `ProducerExtension` is a resource representing producer defined
- *  configuration for their service extension.
+ *  `ProducerExtension` is a resource that represents a producer-defined
+ *  configuration for its service extension.
  */
 @interface GTLRNetworkServices_ProducerExtension : GTLRObject
 
@@ -6085,9 +6304,9 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinL
 @property(nonatomic, copy, nullable) NSString *descriptionProperty;
 
 /**
- *  Optional. Etag of the resource. If this is provided, it must match the
- *  server's etag. If the provided etag does not match the server's etag, the
- *  request will fail with a 409 ABORTED error.
+ *  Optional. ETag of the resource. If this is provided, it must match the
+ *  server's ETag. If the provided ETag doesn't match the server's ETag, then
+ *  the request fails with a `409 ABORTED` error.
  */
 @property(nonatomic, copy, nullable) NSString *ETag;
 
@@ -6112,7 +6331,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinL
 @property(nonatomic, copy, nullable) NSString *name;
 
 /**
- *  Required. The phase in which this `ProducerExtension` should execute.
+ *  Required. The phase in which this `ProducerExtension` runs.
  *
  *  Likely values:
  *    @arg @c kGTLRNetworkServices_ProducerExtension_Phase_Authz The
@@ -6120,9 +6339,8 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinL
  *        (Value: "AUTHZ")
  *    @arg @c kGTLRNetworkServices_ProducerExtension_Phase_PhaseUnspecified
  *        Unspecified phase. (Value: "PHASE_UNSPECIFIED")
- *    @arg @c kGTLRNetworkServices_ProducerExtension_Phase_Traffic The
- *        `ProducerExtension` will be executed during the traffic phase. (Value:
- *        "TRAFFIC")
+ *    @arg @c kGTLRNetworkServices_ProducerExtension_Phase_Traffic Not
+ *        supported. (Value: "TRAFFIC")
  */
 @property(nonatomic, copy, nullable) NSString *phase;
 
@@ -6147,6 +6365,69 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinL
 
 
 /**
+ *  Specifies how the `ProducerExtension` acts on events. This information is
+ *  required to parallelize the execution of `ProducerExtension` resources.
+ */
+@interface GTLRNetworkServices_ProducerExtensionExtensionBehavior : GTLRObject
+
+/**
+ *  Optional. Specifies how the `ProducerExtension` acts on the request body
+ *  event. This can be used to determine whether the `ProducerExtension` can run
+ *  in parallel with other extensions in the request direction.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRNetworkServices_ProducerExtensionExtensionBehavior_RequestBodyAction_ActionUnspecified
+ *        Default value. When set, the strictest action (`BODY_ACTION_MUTATOR`)
+ *        is assumed. Extensions that modify the body execute in sequence.
+ *        (Value: "ACTION_UNSPECIFIED")
+ *    @arg @c kGTLRNetworkServices_ProducerExtensionExtensionBehavior_RequestBodyAction_Mutator
+ *        The extension can modify the body (for example, for PII redaction or
+ *        prompt sanitization). These extensions execute in sequence. (Value:
+ *        "MUTATOR")
+ *    @arg @c kGTLRNetworkServices_ProducerExtensionExtensionBehavior_RequestBodyAction_Observer
+ *        The extension observes the body without modifying it and does not
+ *        respond with an allow or deny verdict via `immediate_response`. These
+ *        extensions can run in parallel with other extensions where
+ *        appropriate. (Value: "OBSERVER")
+ *    @arg @c kGTLRNetworkServices_ProducerExtensionExtensionBehavior_RequestBodyAction_Readonly
+ *        The extension reads the body without modifying it, and can respond
+ *        with an allow or deny verdict via `immediate_response`. These
+ *        extensions can run in parallel with other extensions where
+ *        appropriate. (Value: "READONLY")
+ */
+@property(nonatomic, copy, nullable) NSString *requestBodyAction;
+
+/**
+ *  Optional. Specifies how the `ProducerExtension` acts on the response body
+ *  event. This can be used to determine whether the `ProducerExtension` can run
+ *  in parallel with other extensions in the response direction.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRNetworkServices_ProducerExtensionExtensionBehavior_ResponseBodyAction_ActionUnspecified
+ *        Default value. When set, the strictest action (`BODY_ACTION_MUTATOR`)
+ *        is assumed. Extensions that modify the body execute in sequence.
+ *        (Value: "ACTION_UNSPECIFIED")
+ *    @arg @c kGTLRNetworkServices_ProducerExtensionExtensionBehavior_ResponseBodyAction_Mutator
+ *        The extension can modify the body (for example, for PII redaction or
+ *        prompt sanitization). These extensions execute in sequence. (Value:
+ *        "MUTATOR")
+ *    @arg @c kGTLRNetworkServices_ProducerExtensionExtensionBehavior_ResponseBodyAction_Observer
+ *        The extension observes the body without modifying it and does not
+ *        respond with an allow or deny verdict via `immediate_response`. These
+ *        extensions can run in parallel with other extensions where
+ *        appropriate. (Value: "OBSERVER")
+ *    @arg @c kGTLRNetworkServices_ProducerExtensionExtensionBehavior_ResponseBodyAction_Readonly
+ *        The extension reads the body without modifying it, and can respond
+ *        with an allow or deny verdict via `immediate_response`. These
+ *        extensions can run in parallel with other extensions where
+ *        appropriate. (Value: "READONLY")
+ */
+@property(nonatomic, copy, nullable) NSString *responseBodyAction;
+
+@end
+
+
+/**
  *  The configuration for the service that this `ProducerExtension` offers.
  */
 @interface GTLRNetworkServices_ProducerExtensionExtensionSettings : GTLRObject
@@ -6157,6 +6438,9 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinL
  */
 @property(nonatomic, copy, nullable) NSString *authority;
 
+/** Optional. Specifies how the extension is expected to act on events. */
+@property(nonatomic, strong, nullable) GTLRNetworkServices_ProducerExtensionExtensionBehavior *extensionBehavior;
+
 /**
  *  Optional. This field is not supported.
  *
@@ -6164,7 +6448,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinL
  */
 @property(nonatomic, strong, nullable) NSNumber *observabilityMode;
 
-/** Required. URI of the PSC attachment. */
+/** Required. The URI of the Private Service Connect (PSC) attachment. */
 @property(nonatomic, copy, nullable) NSString *service;
 
 /** Required. The event types supported by the extension. */
@@ -6664,6 +6948,123 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinL
 
 
 /**
+ *  Provides a configuration for telemetry.
+ */
+@interface GTLRNetworkServices_TelemetryPolicy : GTLRObject
+
+/** Optional. User-provided annotations. */
+@property(nonatomic, strong, nullable) GTLRNetworkServices_TelemetryPolicy_Annotations *annotations;
+
+/** Output only. Indicates the timestamp when the resource was created. */
+@property(nonatomic, strong, nullable) GTLRDateTime *createTime;
+
+/**
+ *  Output only. The time when this resource was soft-deleted. Only populated if
+ *  the resource is in the process of being deleted.
+ */
+@property(nonatomic, strong, nullable) GTLRDateTime *deleteTime;
+
+/** Optional. Provides a human-readable name for the policy. */
+@property(nonatomic, copy, nullable) NSString *displayName;
+
+/**
+ *  Provides a mechanism for optimistic concurrency control. If this is
+ *  provided, it must match the server's etag. If the provided etag does not
+ *  match the server's etag, the request will fail with a 409 ABORTED error.
+ */
+@property(nonatomic, copy, nullable) NSString *ETag;
+
+/**
+ *  Optional. Set of label tags associated with the TelemetryPolicy resource.
+ */
+@property(nonatomic, strong, nullable) GTLRNetworkServices_TelemetryPolicy_Labels *labels;
+
+/**
+ *  Identifier. Represents the resource name of the policy. Format:
+ *  `projects/{project}/locations/{location}/telemetryPolicies/{telemetry_policy}`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Output only. If true, the service is currently reconciling the resource to
+ *  the desired state.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *reconciling;
+
+/**
+ *  Required. Specifies the set of targets to which this telemetry policy
+ *  applies.
+ */
+@property(nonatomic, strong, nullable) GTLRNetworkServices_TelemetryTarget *telemetryTarget;
+
+/**
+ *  Optional. Specifies the top-level configuration block within the telemetry
+ *  policy that contains all the settings for how tracing will be applied to the
+ *  target resources.
+ */
+@property(nonatomic, strong, nullable) GTLRNetworkServices_TracingConfiguration *tracingConfiguration;
+
+/**
+ *  Output only. Specifies the server-assigned unique identifier for the policy.
+ */
+@property(nonatomic, copy, nullable) NSString *uid;
+
+/**
+ *  Output only. Indicates the timestamp when the resource was last updated.
+ */
+@property(nonatomic, strong, nullable) GTLRDateTime *updateTime;
+
+@end
+
+
+/**
+ *  Optional. User-provided annotations.
+ *
+ *  @note This class is documented as having more properties of NSString. Use @c
+ *        -additionalJSONKeys and @c -additionalPropertyForName: to get the list
+ *        of properties and then fetch them; or @c -additionalProperties to
+ *        fetch them all at once.
+ */
+@interface GTLRNetworkServices_TelemetryPolicy_Annotations : GTLRObject
+@end
+
+
+/**
+ *  Optional. Set of label tags associated with the TelemetryPolicy resource.
+ *
+ *  @note This class is documented as having more properties of NSString. Use @c
+ *        -additionalJSONKeys and @c -additionalPropertyForName: to get the list
+ *        of properties and then fetch them; or @c -additionalProperties to
+ *        fetch them all at once.
+ */
+@interface GTLRNetworkServices_TelemetryPolicy_Labels : GTLRObject
+@end
+
+
+/**
+ *  Specifies the set of targets to which the TelemetryPolicy should be applied.
+ */
+@interface GTLRNetworkServices_TelemetryTarget : GTLRObject
+
+/**
+ *  Required. Lists references to the resources that are targeted by the policy.
+ *  Types of resources supported: - `run.googleapis.com/` -
+ *  `compute.googleapis.com/` - `networkservices.googleapis.com/` The format
+ *  must be the full resource name of a supported resource. Examples:
+ *  `//run.googleapis.com/projects/{project}/locations/{location}/services/{service}`
+ *  `//compute.googleapis.com/projects/my-project/global/forwardingRules/my-fr-1`
+ *  `//compute.googleapis.com/projects/my-project/regions/us-central1/forwardingRules/my-fr-1`
+ *  `//networkservices.googleapis.com/projects/my-project/locations/us-central1/gateways/my-secure-web-proxy-gateway`
+ *  `//networkservices.googleapis.com/projects/my-project/locations/us-east1/agentGateways/my-agent-gateway`
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *resources;
+
+@end
+
+
+/**
  *  Request message for `TestIamPermissions` method.
  */
 @interface GTLRNetworkServices_TestIamPermissionsRequest : GTLRObject
@@ -6858,6 +7259,90 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinL
 
 
 /**
+ *  Configuration for tracing collection.
+ */
+@interface GTLRNetworkServices_TracingConfiguration : GTLRObject
+
+/**
+ *  Optional. Provides key-value pairs for adding context to spans. Supports
+ *  literalValue (static) and fromHeaderValue (dynamic extraction).
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRNetworkServices_TracingConfigurationCustomSpanAttribute *> *customSpanAttributes;
+
+/**
+ *  Optional. Configures honoring a sampled bit in downstream traceparentID
+ *  headers.
+ */
+@property(nonatomic, strong, nullable) GTLRNetworkServices_TracingConfigurationParentBasedSampling *parentBasedSampling;
+
+/**
+ *  Optional. Specifies the tracing sampling rate. The sampling rate is a float
+ *  number in the interval [0, 1]. The sampling rate is applied to all requests
+ *  to the targeted resources. The default value is 0.0.
+ *
+ *  Uses NSNumber of floatValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *samplingRate;
+
+@end
+
+
+/**
+ *  Key-value pairs for adding context to spans. Supports literal_value (static)
+ *  and from_header_value (dynamic extraction). Note: literal_value and
+ *  from_header_value are mutually exclusive, but at least one of them must be
+ *  set.
+ */
+@interface GTLRNetworkServices_TracingConfigurationCustomSpanAttribute : GTLRObject
+
+/**
+ *  Required. Defines the key for a custom attribute that is added to the trace
+ *  spans generated by the Google Cloud Load Balancer (GCLB).
+ */
+@property(nonatomic, copy, nullable) NSString *attributeName;
+
+/**
+ *  Optional. Specifies an incoming request header name from which the value for
+ *  the custom span attribute should be dynamically extracted. Note: the value
+ *  of the header might be changed during the request processing; in this case
+ *  the resulting value will be stored.
+ */
+@property(nonatomic, copy, nullable) NSString *fromHeaderValue;
+
+/**
+ *  Optional. Assigns a static, constant value to the custom trace span
+ *  attribute defined by the corresponding attribute_name.
+ */
+@property(nonatomic, copy, nullable) NSString *literalValue;
+
+@end
+
+
+/**
+ *  Configures honoring a sampled bit in downstream traceparentID headers.
+ */
+@interface GTLRNetworkServices_TracingConfigurationParentBasedSampling : GTLRObject
+
+/**
+ *  Optional. Provides a master switch to respect a sampled bit in incoming
+ *  traceparentID headers. Default is false.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *enabled;
+
+/**
+ *  Optional. Specifies the sampling rate to use when the sampled bit is set in
+ *  the incoming traceparentID header.
+ *
+ *  Uses NSNumber of floatValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *samplingRate;
+
+@end
+
+
+/**
  *  Specification of a port-based selector.
  */
 @interface GTLRNetworkServices_TrafficPortSelector : GTLRObject
@@ -6888,6 +7373,36 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinL
  *  Remapped to 'descriptionProperty' to avoid NSObject's 'description'.
  */
 @property(nonatomic, copy, nullable) NSString *descriptionProperty;
+
+/**
+ *  Optional. The name of the customer-managed
+ *  [CryptoKey](https://cloud.google.com/kms/docs/reference/rest/v1/projects.locations.keyRings.cryptoKeys)
+ *  to be used to encrypt the `WasmPlugin` image (provided by image_uri) and
+ *  configuration (provided by plugin_config_data or plugin_config_uri) that are
+ *  stored by the `Service Extensions` product at rest. Format:
+ *  `projects/{project}/locations/{location}/keyRings/{keyring}/cryptoKeys/{key}`
+ *  By default, Google Cloud automatically encrypts all data at rest using
+ *  Google-owned and Google-managed encryption keys. If you need ownership and
+ *  control of the keys that protect your data at rest, you can specify a
+ *  customer-managed encryption key (CMEK) to encrypt your `WasmPlugin` data.
+ *  For more information, see [Using customer-managed encryption
+ *  keys](https://cloud.google.com/service-extensions/docs/cmek).
+ */
+@property(nonatomic, copy, nullable) NSString *kmsKeyName;
+
+/**
+ *  Output only. The name of the specific
+ *  [CryptoKeyVersion](https://cloud.google.com/kms/docs/reference/rest/v1/projects.locations.keyRings.cryptoKeys.cryptoKeyVersions)
+ *  used to encrypt the `WasmPlugin` data, if the kms_key_name field is set.
+ *  Format:
+ *  `projects/{project}/locations/{location}/keyRings/{keyring}/cryptoKeys/{key}/cryptoKeyVersions/{version}`
+ *  This is a read-only field. `WasmPlugin` data is automatically encrypted
+ *  using the most recent `CryptoKeyVersion` of the `CryptoKey` provided in the
+ *  `kms_key_name` field. See [Cloud KMS
+ *  resources](https://cloud.google.com/kms/docs/resource-hierarchy) for more
+ *  information.
+ */
+@property(nonatomic, copy, nullable) NSString *kmsKeyVersion;
 
 /**
  *  Optional. Set of labels associated with the `WasmPlugin` resource. The

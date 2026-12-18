@@ -5808,7 +5808,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDatabaseMigrationService_ValueListFilter
 
 /**
  *  If ddl_kind is USER_EDIT, this holds the DDL kind of the original content -
- *  DETERMINISTIC or AI. Otherwise, this is DDL_KIND_UNSPECIFIED.
+ *  DETERMINISTIC, AI, or AI_EDIT. Otherwise, this is DDL_KIND_UNSPECIFIED.
  *
  *  Likely values:
  *    @arg @c kGTLRDatabaseMigrationService_EntityDdl_EditedDdlKind_Ai Gemini AI
@@ -6224,7 +6224,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDatabaseMigrationService_ValueListFilter
 /**
  *  The DDL Kind selected for apply. If UNSPECIFIED, the entity wasn't converted
  *  yet. For SUMMARY view, this rolls up from descendants with the logic of
- *  UNSPECIFIED < DETERMINISTIC < AI. USER_EDIT is not propagated.
+ *  UNSPECIFIED < DETERMINISTIC < AI. USER_EDIT and AI_EDIT are not propagated.
  *
  *  Likely values:
  *    @arg @c kGTLRDatabaseMigrationService_EntityStatusView_DraftDdlKind_Ai
@@ -6245,8 +6245,8 @@ FOUNDATION_EXTERN NSString * const kGTLRDatabaseMigrationService_ValueListFilter
 
 /**
  *  If ddl_kind is USER_EDIT, this holds the DDL kind of the original content -
- *  DETERMINISTIC or AI. Otherwise, this is DDL_KIND_UNSPECIFIED. Relevant only
- *  for FULL view.
+ *  DETERMINISTIC, AI, or AI_EDIT. Otherwise, this is DDL_KIND_UNSPECIFIED.
+ *  Relevant only for FULL view.
  *
  *  Likely values:
  *    @arg @c kGTLRDatabaseMigrationService_EntityStatusView_EditedDdlKind_Ai
@@ -9191,6 +9191,14 @@ FOUNDATION_EXTERN NSString * const kGTLRDatabaseMigrationService_ValueListFilter
  */
 @property(nonatomic, strong, nullable) NSNumber *maxAdditionalSubscriptions;
 
+/**
+ *  Optional. Indicates whether binary format for initial data copy and logical
+ *  replication (CDC) should be skipped (falling back to text format).
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *skipBinaryReplication;
+
 @end
 
 
@@ -10091,8 +10099,9 @@ FOUNDATION_EXTERN NSString * const kGTLRDatabaseMigrationService_ValueListFilter
 @interface GTLRDatabaseMigrationService_SetDraftEntityDdlRequest : GTLRObject
 
 /**
- *  Optional. Which DDL (Deterministic/AI) the updated DDL is based on. Defaults
- *  to DETERMINISTIC if not specified.
+ *  Optional. Which DDL (DETERMINISTIC, AI, AI_EDIT, or USER_EDIT) the updated
+ *  DDL is based on when ddl_kind is USER_EDIT. Defaults to DETERMINISTIC if not
+ *  specified.
  *
  *  Likely values:
  *    @arg @c kGTLRDatabaseMigrationService_SetDraftEntityDdlRequest_BasedOnDdlKind_Ai
@@ -10112,7 +10121,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDatabaseMigrationService_ValueListFilter
 @property(nonatomic, copy, nullable) NSString *ddl;
 
 /**
- *  Optional. The updated DDL Kind. Can be either USER_EDIT (default) or AI.
+ *  Optional. The updated DDL Kind. Can be USER_EDIT (default), AI, or AI_EDIT.
  *
  *  Likely values:
  *    @arg @c kGTLRDatabaseMigrationService_SetDraftEntityDdlRequest_DdlKind_Ai
@@ -10176,7 +10185,8 @@ FOUNDATION_EXTERN NSString * const kGTLRDatabaseMigrationService_ValueListFilter
 @property(nonatomic, copy, nullable) NSString *entityType;
 
 /**
- *  Optional. An optional explanation of the generated DDL if ddl_kind is AI.
+ *  Optional. An optional explanation of the generated DDL if ddl_kind is AI or
+ *  AI_EDIT.
  */
 @property(nonatomic, copy, nullable) NSString *explanation;
 
@@ -10749,6 +10759,14 @@ GTLR_DEPRECATED
  *  migrations.
  */
 @property(nonatomic, copy, nullable) NSString *sourceAg;
+
+/**
+ *  Optional. Whether to use manual seeding via backups in Cloud Storage before
+ *  joining the Distributed Availability Group. Only used by DAG migrations.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *useManualSeeding;
 
 @end
 

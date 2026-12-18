@@ -1854,6 +1854,20 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudBatch_TaskStatus_State_Unexecuted;
 @interface GTLRCloudBatch_InstanceSelection : GTLRObject
 
 /**
+ *  Optional. Boot disk to be created and attached to instances created from
+ *  this selection. It overrides the boot disk specified in the instance
+ *  properties. (e.g., overriding `boot` disk type to Hyperdisk for 4th-gen
+ *  machine types)
+ */
+@property(nonatomic, strong, nullable) GTLRCloudBatch_Disk *bootDisk;
+
+/**
+ *  Optional. List of disks to be attached to instances created from this
+ *  selection. They override the disks specified in the instance properties.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRCloudBatch_AttachedDisk *> *disks;
+
+/**
  *  Required. The Compute Engine machine type IDs. Only the machine type ID is
  *  supported, such as `n1-standard-16`. Full or partial URLs are not accepted.
  *  The total maximum number of machine types across all instance selections is

@@ -1300,12 +1300,13 @@ NSString * const kGTLRDataflow_WorkItemDetails_State_ExecutionStateUnknown = @"E
 //
 
 @implementation GTLRDataflow_Job
-@dynamic clientRequestId, createdFromSnapshotId, createTime, currentState,
-         currentStateTime, environment, executionInfo, identifier, jobMetadata,
-         labels, location, name, pausable, pipelineDescription, projectId,
-         replacedByJobId, replaceJobId, requestedState, runtimeUpdatableParams,
-         satisfiesPzi, satisfiesPzs, serviceResources, stageStates, startTime,
-         steps, stepsLocation, tempFiles, transformNameMapping, type;
+@dynamic autoVmSelectionEnabled, clientRequestId, createdFromSnapshotId,
+         createTime, currentState, currentStateTime, environment, executionInfo,
+         identifier, jobMetadata, labels, location, name, pausable,
+         pipelineDescription, projectId, replacedByJobId, replaceJobId,
+         requestedState, runtimeUpdatableParams, satisfiesPzi, satisfiesPzs,
+         serviceResources, stageStates, startTime, steps, stepsLocation,
+         tempFiles, transformNameMapping, type;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"identifier" : @"id" };

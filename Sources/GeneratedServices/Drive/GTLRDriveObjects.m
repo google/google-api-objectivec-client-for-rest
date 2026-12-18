@@ -760,7 +760,7 @@ NSString * const kGTLRDrive_StartApprovalRequest_FileContentChangeBehavior_Reset
 //
 
 @implementation GTLRDrive_File_ShortcutDetails
-@dynamic targetId, targetMimeType, targetResourceKey;
+@dynamic targetId, targetMimeType, targetResourceKey, targetUrl;
 @end
 
 

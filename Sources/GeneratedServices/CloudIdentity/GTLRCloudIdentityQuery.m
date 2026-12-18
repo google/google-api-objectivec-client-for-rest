@@ -1491,7 +1491,7 @@ NSString * const kGTLRCloudIdentityViewViewUnspecified     = @"VIEW_UNSPECIFIED"
 
 @implementation GTLRCloudIdentityQuery_PoliciesList
 
-@dynamic filter, pageSize, pageToken;
+@dynamic filter, pageSize, pageToken, returnAccessibleResources;
 
 + (instancetype)query {
   NSString *pathURITemplate = @"v1/policies";

@@ -67,6 +67,7 @@ NSString * const kGTLRAppHub_RegistrationType_Type_TypeUnspecified = @"TYPE_UNSP
 
 // GTLRAppHub_Scope.type
 NSString * const kGTLRAppHub_Scope_Type_Global          = @"GLOBAL";
+NSString * const kGTLRAppHub_Scope_Type_MultiRegional   = @"MULTI_REGIONAL";
 NSString * const kGTLRAppHub_Scope_Type_Regional        = @"REGIONAL";
 NSString * const kGTLRAppHub_Scope_Type_TypeUnspecified = @"TYPE_UNSPECIFIED";
 

@@ -1496,7 +1496,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAgentRegistry_SkillRevision_State_StateU
  */
 @interface GTLRAgentRegistry_Frontmatter : GTLRObject
 
-/** Optional. Environmental dependencies or local sidecars. */
+/** Optional. Environmental dependencies or companion services. */
 @property(nonatomic, copy, nullable) NSString *compatibility;
 
 /**
@@ -3172,6 +3172,39 @@ FOUNDATION_EXTERN NSString * const kGTLRAgentRegistry_SkillRevision_State_StateU
 @property(nonatomic, copy, nullable) NSString *uid;
 
 /** Output only. Update time. */
+@property(nonatomic, strong, nullable) GTLRDateTime *updateTime;
+
+@end
+
+
+/**
+ *  Once the SkillEncryptionSpec is configured, new Skill payloads are protected
+ *  using the provided customer-managed encryption key instead of a
+ *  Google-managed encryption key. SkillEncryptionSpec cannot be set if any
+ *  Skills have already been created in the project and location.
+ */
+@interface GTLRAgentRegistry_SkillEncryptionSpec : GTLRObject
+
+/** Output only. Creation timestamp. */
+@property(nonatomic, strong, nullable) GTLRDateTime *createTime;
+
+/**
+ *  Required. The Cloud KMS CryptoKey resource name used to protect Skill
+ *  payloads in this project and location. This field can be set or updated only
+ *  when no Skills exist in the target project and location. Once any Skill
+ *  exists in the location, updating this field is rejected with
+ *  `FAILED_PRECONDITION`. Format:
+ *  `projects/{project}/locations/{location}/keyRings/{keyRing}/cryptoKeys/{cryptoKey}`
+ */
+@property(nonatomic, copy, nullable) NSString *cryptoKeyName;
+
+/**
+ *  Identifier. Resource name of the SkillEncryptionSpec. Format:
+ *  `projects/{project}/locations/{location}/skillEncryptionSpec`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/** Output only. Most recent update timestamp. */
 @property(nonatomic, strong, nullable) GTLRDateTime *updateTime;
 
 @end

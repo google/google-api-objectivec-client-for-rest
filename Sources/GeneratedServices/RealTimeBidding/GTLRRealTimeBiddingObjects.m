@@ -131,6 +131,7 @@ NSString * const kGTLRRealTimeBidding_CreativeServingDecision_DetectedAttributes
 NSString * const kGTLRRealTimeBidding_CreativeServingDecision_DetectedCategoriesTaxonomy_AdCategoryTaxonomyUnspecified = @"AD_CATEGORY_TAXONOMY_UNSPECIFIED";
 NSString * const kGTLRRealTimeBidding_CreativeServingDecision_DetectedCategoriesTaxonomy_GoogleAdCategoryTaxonomy = @"GOOGLE_AD_CATEGORY_TAXONOMY";
 NSString * const kGTLRRealTimeBidding_CreativeServingDecision_DetectedCategoriesTaxonomy_IabContent10 = @"IAB_CONTENT_1_0";
+NSString * const kGTLRRealTimeBidding_CreativeServingDecision_DetectedCategoriesTaxonomy_IabContent22 = @"IAB_CONTENT_2_2";
 
 // GTLRRealTimeBidding_DestinationNotCrawlableEvidence.reason
 NSString * const kGTLRRealTimeBidding_DestinationNotCrawlableEvidence_Reason_ReasonUnspecified = @"REASON_UNSPECIFIED";

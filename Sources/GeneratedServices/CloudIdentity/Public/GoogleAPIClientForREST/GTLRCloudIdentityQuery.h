@@ -3126,10 +3126,10 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudIdentityViewViewUnspecified;
 
 /**
  *  A CEL expression to filter the results. The only supported filter is
- *  filtering by customer. For example: `customer==customers/C0123abc`. Omitting
- *  the filter or specifying a filter of `customer==customers/my_customer` will
- *  return the assignments for the customer that the caller (authenticated user)
- *  belongs to.
+ *  filtering by customer. For example: `customer=="customers/C0123abc"`.
+ *  Omitting the filter or specifying a filter of
+ *  `customer=="customers/my_customer"` will return the assignments for the
+ *  customer that the caller (authenticated user) belongs to.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -3347,6 +3347,15 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudIdentityViewViewUnspecified;
  *  match the call that provided the page token.
  */
 @property(nonatomic, copy, nullable) NSString *pageToken;
+
+/**
+ *  Optional. Whether to return only the policies that the caller has access to.
+ *  If `true`, the response contains only those policies, which can be all or a
+ *  subset of the customer's policies. If `false`, the request fails with a
+ *  `PERMISSION_DENIED` error when the caller doesn't have access to all of the
+ *  requested policies. Default: `false`.
+ */
+@property(nonatomic, assign) BOOL returnAccessibleResources;
 
 /**
  *  Fetches a @c GTLRCloudIdentity_ListPoliciesResponse.

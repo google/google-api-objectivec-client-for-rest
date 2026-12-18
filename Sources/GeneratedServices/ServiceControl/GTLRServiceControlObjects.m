@@ -21,11 +21,6 @@ NSString * const kGTLRServiceControl_AuthorizationInfo_PermissionType_DataRead =
 NSString * const kGTLRServiceControl_AuthorizationInfo_PermissionType_DataWrite = @"DATA_WRITE";
 NSString * const kGTLRServiceControl_AuthorizationInfo_PermissionType_PermissionTypeUnspecified = @"PERMISSION_TYPE_UNSPECIFIED";
 
-// GTLRServiceControl_CallerAgent.authority
-NSString * const kGTLRServiceControl_CallerAgent_Authority_AuthorityTypeUnspecified = @"AUTHORITY_TYPE_UNSPECIFIED";
-NSString * const kGTLRServiceControl_CallerAgent_Authority_OnBehalfOf = @"ON_BEHALF_OF";
-NSString * const kGTLRServiceControl_CallerAgent_Authority_Self = @"SELF";
-
 // GTLRServiceControl_V2LogEntry.severity
 NSString * const kGTLRServiceControl_V2LogEntry_Severity_Alert = @"ALERT";
 NSString * const kGTLRServiceControl_V2LogEntry_Severity_Critical = @"CRITICAL";
@@ -303,12 +298,6 @@ NSString * const kGTLRServiceControl_ViolationInfo_PolicyType_PolicyTypeUnspecif
 //
 
 @implementation GTLRServiceControl_CallerAgent
-@dynamic authority, identifier;
-
-+ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
-  return @{ @"identifier" : @"id" };
-}
-
 @end
 
 

@@ -1142,6 +1142,10 @@ FOUNDATION_EXTERN NSString * const kGTLRDriveLabelsViewLabelViewFull;
  *  revisioned, doesn't require publishing, and takes effect immediately.
  *
  *  Method: drivelabels.labels.updateLabelEnabledAppSettings
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeDriveLabelsDriveAdminLabels
+ *    @c kGTLRAuthScopeDriveLabelsDriveLabels
  */
 @interface GTLRDriveLabelsQuery_LabelsUpdateLabelEnabledAppSettings : GTLRDriveLabelsQuery
 

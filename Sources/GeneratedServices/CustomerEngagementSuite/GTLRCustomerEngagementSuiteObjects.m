@@ -70,6 +70,11 @@ NSString * const kGTLRCustomerEngagementSuite_ChannelProfile_ChannelType_Unknown
 NSString * const kGTLRCustomerEngagementSuite_ChannelProfile_ChannelType_WebUi = @"WEB_UI";
 NSString * const kGTLRCustomerEngagementSuite_ChannelProfile_ChannelType_Whatsapp = @"WHATSAPP";
 
+// GTLRCustomerEngagementSuite_ChannelProfileGoogleTelephonyConfig.phoneNumberType
+NSString * const kGTLRCustomerEngagementSuite_ChannelProfileGoogleTelephonyConfig_PhoneNumberType_PhoneNumberTypeUnspecified = @"PHONE_NUMBER_TYPE_UNSPECIFIED";
+NSString * const kGTLRCustomerEngagementSuite_ChannelProfileGoogleTelephonyConfig_PhoneNumberType_Pstn = @"PSTN";
+NSString * const kGTLRCustomerEngagementSuite_ChannelProfileGoogleTelephonyConfig_PhoneNumberType_Virtual = @"VIRTUAL";
+
 // GTLRCustomerEngagementSuite_ChannelProfilePersonaProperty.persona
 NSString * const kGTLRCustomerEngagementSuite_ChannelProfilePersonaProperty_Persona_Chatty = @"CHATTY";
 NSString * const kGTLRCustomerEngagementSuite_ChannelProfilePersonaProperty_Persona_Concise = @"CONCISE";
@@ -258,6 +263,7 @@ NSString * const kGTLRCustomerEngagementSuite_GuardrailSupervisor_DetectionMode_
 
 // GTLRCustomerEngagementSuite_GuardrailSupervisor.type
 NSString * const kGTLRCustomerEngagementSuite_GuardrailSupervisor_Type_AudioMismatch = @"AUDIO_MISMATCH";
+NSString * const kGTLRCustomerEngagementSuite_GuardrailSupervisor_Type_AutomatedBot = @"AUTOMATED_BOT";
 NSString * const kGTLRCustomerEngagementSuite_GuardrailSupervisor_Type_ChoppyAudio = @"CHOPPY_AUDIO";
 NSString * const kGTLRCustomerEngagementSuite_GuardrailSupervisor_Type_Custom = @"CUSTOM";
 NSString * const kGTLRCustomerEngagementSuite_GuardrailSupervisor_Type_InvalidText = @"INVALID_TEXT";
@@ -265,6 +271,7 @@ NSString * const kGTLRCustomerEngagementSuite_GuardrailSupervisor_Type_LanguageS
 NSString * const kGTLRCustomerEngagementSuite_GuardrailSupervisor_Type_MissingToolCall = @"MISSING_TOOL_CALL";
 NSString * const kGTLRCustomerEngagementSuite_GuardrailSupervisor_Type_Profanity = @"PROFANITY";
 NSString * const kGTLRCustomerEngagementSuite_GuardrailSupervisor_Type_SpeakerShift = @"SPEAKER_SHIFT";
+NSString * const kGTLRCustomerEngagementSuite_GuardrailSupervisor_Type_ThoughtLeakage = @"THOUGHT_LEAKAGE";
 NSString * const kGTLRCustomerEngagementSuite_GuardrailSupervisor_Type_TypeUnspecified = @"TYPE_UNSPECIFIED";
 
 // GTLRCustomerEngagementSuite_ImportAppRequestImportOptions.conflictResolutionStrategy
@@ -340,6 +347,7 @@ NSString * const kGTLRCustomerEngagementSuite_SessionInput_RecordingControl_Reco
 NSString * const kGTLRCustomerEngagementSuite_StreamChatAiAssistantRequest_ClientCapabilities_ClientCapabilityUnspecified = @"CLIENT_CAPABILITY_UNSPECIFIED";
 NSString * const kGTLRCustomerEngagementSuite_StreamChatAiAssistantRequest_ClientCapabilities_ClientManagedLro = @"CLIENT_MANAGED_LRO";
 NSString * const kGTLRCustomerEngagementSuite_StreamChatAiAssistantRequest_ClientCapabilities_ConfirmationCards = @"CONFIRMATION_CARDS";
+NSString * const kGTLRCustomerEngagementSuite_StreamChatAiAssistantRequest_ClientCapabilities_ProjectScope = @"PROJECT_SCOPE";
 
 // GTLRCustomerEngagementSuite_Tool.executionType
 NSString * const kGTLRCustomerEngagementSuite_Tool_ExecutionType_Asynchronous = @"ASYNCHRONOUS";
@@ -788,7 +796,8 @@ NSString * const kGTLRCustomerEngagementSuite_WidgetToolTextResponseConfig_Type_
 //
 
 @implementation GTLRCustomerEngagementSuite_ArtifactChunk
-@dynamic artifactId, contentDelta, displayName, gcsUri, mimeType, state;
+@dynamic artifactId, contentDelta, displayName, gcsUri, mimeType, state,
+         targetApp;
 @end
 
 
@@ -799,15 +808,26 @@ NSString * const kGTLRCustomerEngagementSuite_WidgetToolTextResponseConfig_Type_
 
 @implementation GTLRCustomerEngagementSuite_AssistantConfirmationRequest
 @dynamic agentName, confirmationId, context, expireTime, negativeLabel,
-         positiveLabel, questions, tool;
+         positiveLabel, questions, targets, tool;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
-    @"questions" : [GTLRCustomerEngagementSuite_OptionQuestionsChunkQuestion class]
+    @"questions" : [GTLRCustomerEngagementSuite_OptionQuestionsChunkQuestion class],
+    @"targets" : [GTLRCustomerEngagementSuite_AssistantConfirmationRequestTarget class]
   };
   return map;
 }
 
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCustomerEngagementSuite_AssistantConfirmationRequestTarget
+//
+
+@implementation GTLRCustomerEngagementSuite_AssistantConfirmationRequestTarget
+@dynamic action, displayName, resource, targetApp;
 @end
 
 
@@ -1059,9 +1079,29 @@ NSString * const kGTLRCustomerEngagementSuite_WidgetToolTextResponseConfig_Type_
 //
 
 @implementation GTLRCustomerEngagementSuite_ChannelProfile
-@dynamic channelType, disableBargeInControl, disableDtmf, instagramConfig,
-         noiseSuppressionLevel, personaProperty, profileId, webWidgetConfig,
-         whatsappConfig;
+@dynamic channelType, disableBargeInControl, disableDtmf, googleTelephonyConfig,
+         instagramConfig, noiseSuppressionLevel, personaProperty, profileId,
+         webWidgetConfig, whatsappConfig;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCustomerEngagementSuite_ChannelProfileGoogleTelephonyConfig
+//
+
+@implementation GTLRCustomerEngagementSuite_ChannelProfileGoogleTelephonyConfig
+@dynamic countryCode, phoneNumber, phoneNumberType, region;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCustomerEngagementSuite_ChannelProfileGoogleTelephonyConfigPhoneNumber
+//
+
+@implementation GTLRCustomerEngagementSuite_ChannelProfileGoogleTelephonyConfigPhoneNumber
+@dynamic conversationProfile, name, phoneNumber;
 @end
 
 
@@ -4428,8 +4468,8 @@ NSString * const kGTLRCustomerEngagementSuite_WidgetToolTextResponseConfig_Type_
 //
 
 @implementation GTLRCustomerEngagementSuite_ToolCall
-@dynamic agentName, args, displayName, identifier, parentToolCallId, tool,
-         toolsetTool;
+@dynamic agentName, args, displayName, identifier, parentToolCallId, targetApp,
+         tool, toolsetTool;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"identifier" : @"id" };
@@ -4486,8 +4526,8 @@ NSString * const kGTLRCustomerEngagementSuite_WidgetToolTextResponseConfig_Type_
 //
 
 @implementation GTLRCustomerEngagementSuite_ToolResponse
-@dynamic agentName, displayName, identifier, parentToolCallId, response, tool,
-         toolsetTool;
+@dynamic agentName, displayName, identifier, parentToolCallId, response,
+         targetApp, tool, toolsetTool;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"identifier" : @"id" };
@@ -4595,7 +4635,7 @@ NSString * const kGTLRCustomerEngagementSuite_WidgetToolTextResponseConfig_Type_
 //
 
 @implementation GTLRCustomerEngagementSuite_TriggerAction
-@dynamic generativeAnswer, respondImmediately, transferAgent;
+@dynamic generativeAnswer, respondImmediately, setVariables, transferAgent;
 @end
 
 
@@ -4639,6 +4679,30 @@ NSString * const kGTLRCustomerEngagementSuite_WidgetToolTextResponseConfig_Type_
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRCustomerEngagementSuite_TriggerActionSetVariables
+//
+
+@implementation GTLRCustomerEngagementSuite_TriggerActionSetVariables
+@dynamic variables;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCustomerEngagementSuite_TriggerActionSetVariables_Variables
+//
+
+@implementation GTLRCustomerEngagementSuite_TriggerActionSetVariables_Variables
+
++ (Class)classForAdditionalProperties {
+  return [NSObject class];
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRCustomerEngagementSuite_TriggerActionTransferAgent
 //
 
@@ -4653,7 +4717,15 @@ NSString * const kGTLRCustomerEngagementSuite_WidgetToolTextResponseConfig_Type_
 //
 
 @implementation GTLRCustomerEngagementSuite_TurnCompletedEvent
-@dynamic finalSequenceNumber, reason, turnId;
+@dynamic finalSequenceNumber, reason, touchedApps, turnId;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"touchedApps" : [NSString class]
+  };
+  return map;
+}
+
 @end
 
 

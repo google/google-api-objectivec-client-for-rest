@@ -1263,7 +1263,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCalendarSendUpdatesNone;
 @property(nonatomic, assign) BOOL sendNotifications;
 
 /**
- *  Guests who should receive notifications about the deletion of the event.
+ *  Guests who should receive notifications about the deletion of the event. The
+ *  default is externalOnly.
  *
  *  Likely values:
  *    @arg @c kGTLRCalendarSendUpdatesAll Notifications are sent to all guests.
@@ -1494,8 +1495,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCalendarSendUpdatesNone;
 @property(nonatomic, assign) BOOL sendNotifications;
 
 /**
- *  Whether to send notifications about the creation of the new event. Note that
- *  some emails might still be sent. The default is false.
+ *  Guests who should receive notifications about the creation of the new event.
+ *  The default is externalOnly.
  *
  *  Likely values:
  *    @arg @c kGTLRCalendarSendUpdatesAll Notifications are sent to all guests.
@@ -1898,7 +1899,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCalendarSendUpdatesNone;
 
 /**
  *  Guests who should receive notifications about the change of the event's
- *  organizer.
+ *  organizer. The default is externalOnly.
  *
  *  Likely values:
  *    @arg @c kGTLRCalendarSendUpdatesAll Notifications are sent to all guests.
@@ -2001,7 +2002,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCalendarSendUpdatesNone;
 
 /**
  *  Guests who should receive notifications about the event update (for example,
- *  title changes, etc.).
+ *  title changes, etc.). The default is externalOnly.
  *
  *  Likely values:
  *    @arg @c kGTLRCalendarSendUpdatesAll Notifications are sent to all guests.
@@ -2069,6 +2070,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCalendarSendUpdatesNone;
 
 /**
  *  Guests who should receive notifications about the creation of the new event.
+ *  The default is externalOnly.
  *
  *  Likely values:
  *    @arg @c kGTLRCalendarSendUpdatesAll Notifications are sent to all guests.
@@ -2170,7 +2172,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCalendarSendUpdatesNone;
 
 /**
  *  Guests who should receive notifications about the event update (for example,
- *  title changes, etc.).
+ *  title changes, etc.). The default is externalOnly.
  *
  *  Likely values:
  *    @arg @c kGTLRCalendarSendUpdatesAll Notifications are sent to all guests.

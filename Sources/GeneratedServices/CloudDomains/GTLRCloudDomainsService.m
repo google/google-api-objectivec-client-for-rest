@@ -32,4 +32,17 @@ NSString * const kGTLRAuthScopeCloudDomainsCloudPlatform = @"https://www.googlea
   return self;
 }
 
++ (NSDictionary<NSString *, Class> *)kindStringToClassMap {
+  return @{
+    @"dns#resourceRecordSet" : [GTLRCloudDomains_ResourceRecordSet class],
+    @"dns#rRSetRoutingPolicy" : [GTLRCloudDomains_RRSetRoutingPolicy class],
+    @"dns#rRSetRoutingPolicyGeoPolicy" : [GTLRCloudDomains_GeoPolicy class],
+    @"dns#rRSetRoutingPolicyGeoPolicyGeoPolicyItem" : [GTLRCloudDomains_GeoPolicyItem class],
+    @"dns#rRSetRoutingPolicyLoadBalancerTarget" : [GTLRCloudDomains_LoadBalancerTarget class],
+    @"dns#rRSetRoutingPolicyPrimaryBackupPolicy" : [GTLRCloudDomains_PrimaryBackupPolicy class],
+    @"dns#rRSetRoutingPolicyWrrPolicy" : [GTLRCloudDomains_WrrPolicy class],
+    @"dns#rRSetRoutingPolicyWrrPolicyWrrPolicyItem" : [GTLRCloudDomains_WrrPolicyItem class],
+  };
+}
+
 @end

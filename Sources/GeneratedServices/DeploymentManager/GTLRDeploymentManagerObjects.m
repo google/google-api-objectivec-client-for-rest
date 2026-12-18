@@ -52,12 +52,20 @@ NSString * const kGTLRDeploymentManager_GetHealthOperationMetadataHealthInfo_Unh
 NSString * const kGTLRDeploymentManager_GetHealthOperationMetadataHealthInfo_UnhealthyReason_UnhealthyReasonUnschedulable = @"UNHEALTHY_REASON_UNSCHEDULABLE";
 NSString * const kGTLRDeploymentManager_GetHealthOperationMetadataHealthInfo_UnhealthyReason_UnhealthyReasonUnspecified = @"UNHEALTHY_REASON_UNSPECIFIED";
 
+// GTLRDeploymentManager_MicroVmsImportOperationMetadata.phase
+NSString * const kGTLRDeploymentManager_MicroVmsImportOperationMetadata_Phase_Booting = @"BOOTING";
+NSString * const kGTLRDeploymentManager_MicroVmsImportOperationMetadata_Phase_Importing = @"IMPORTING";
+NSString * const kGTLRDeploymentManager_MicroVmsImportOperationMetadata_Phase_PhaseUnspecified = @"PHASE_UNSPECIFIED";
+NSString * const kGTLRDeploymentManager_MicroVmsImportOperationMetadata_Phase_ProvisioningStorage = @"PROVISIONING_STORAGE";
+NSString * const kGTLRDeploymentManager_MicroVmsImportOperationMetadata_Phase_Scheduling = @"SCHEDULING";
+
 // GTLRDeploymentManager_Operation.status
 NSString * const kGTLRDeploymentManager_Operation_Status_Done  = @"DONE";
 NSString * const kGTLRDeploymentManager_Operation_Status_Pending = @"PENDING";
 NSString * const kGTLRDeploymentManager_Operation_Status_Running = @"RUNNING";
 
 // GTLRDeploymentManager_Operation_Warnings_Item.code
+NSString * const kGTLRDeploymentManager_Operation_Warnings_Item_Code_AsyncReplicationSecondaryUpdatePending = @"ASYNC_REPLICATION_SECONDARY_UPDATE_PENDING";
 NSString * const kGTLRDeploymentManager_Operation_Warnings_Item_Code_CleanupFailed = @"CLEANUP_FAILED";
 NSString * const kGTLRDeploymentManager_Operation_Warnings_Item_Code_DeprecatedResourceUsed = @"DEPRECATED_RESOURCE_USED";
 NSString * const kGTLRDeploymentManager_Operation_Warnings_Item_Code_DeprecatedTypeUsed = @"DEPRECATED_TYPE_USED";
@@ -84,7 +92,6 @@ NSString * const kGTLRDeploymentManager_Operation_Warnings_Item_Code_PartialSucc
 NSString * const kGTLRDeploymentManager_Operation_Warnings_Item_Code_QuotaInfoUnavailable = @"QUOTA_INFO_UNAVAILABLE";
 NSString * const kGTLRDeploymentManager_Operation_Warnings_Item_Code_RateLimitExceeded = @"RATE_LIMIT_EXCEEDED";
 NSString * const kGTLRDeploymentManager_Operation_Warnings_Item_Code_RequiredTosAgreement = @"REQUIRED_TOS_AGREEMENT";
-NSString * const kGTLRDeploymentManager_Operation_Warnings_Item_Code_ReservedEntry136 = @"RESERVED_ENTRY_136";
 NSString * const kGTLRDeploymentManager_Operation_Warnings_Item_Code_ReservedEntry139 = @"RESERVED_ENTRY_139";
 NSString * const kGTLRDeploymentManager_Operation_Warnings_Item_Code_ReservedEntry141 = @"RESERVED_ENTRY_141";
 NSString * const kGTLRDeploymentManager_Operation_Warnings_Item_Code_ReservedEntry142 = @"RESERVED_ENTRY_142";
@@ -105,6 +112,7 @@ NSString * const kGTLRDeploymentManager_QuotaExceededInfo_RolloutStatus_InProgre
 NSString * const kGTLRDeploymentManager_QuotaExceededInfo_RolloutStatus_RolloutStatusUnspecified = @"ROLLOUT_STATUS_UNSPECIFIED";
 
 // GTLRDeploymentManager_Resource_Warnings_Item.code
+NSString * const kGTLRDeploymentManager_Resource_Warnings_Item_Code_AsyncReplicationSecondaryUpdatePending = @"ASYNC_REPLICATION_SECONDARY_UPDATE_PENDING";
 NSString * const kGTLRDeploymentManager_Resource_Warnings_Item_Code_CleanupFailed = @"CLEANUP_FAILED";
 NSString * const kGTLRDeploymentManager_Resource_Warnings_Item_Code_DeprecatedResourceUsed = @"DEPRECATED_RESOURCE_USED";
 NSString * const kGTLRDeploymentManager_Resource_Warnings_Item_Code_DeprecatedTypeUsed = @"DEPRECATED_TYPE_USED";
@@ -131,7 +139,6 @@ NSString * const kGTLRDeploymentManager_Resource_Warnings_Item_Code_PartialSucce
 NSString * const kGTLRDeploymentManager_Resource_Warnings_Item_Code_QuotaInfoUnavailable = @"QUOTA_INFO_UNAVAILABLE";
 NSString * const kGTLRDeploymentManager_Resource_Warnings_Item_Code_RateLimitExceeded = @"RATE_LIMIT_EXCEEDED";
 NSString * const kGTLRDeploymentManager_Resource_Warnings_Item_Code_RequiredTosAgreement = @"REQUIRED_TOS_AGREEMENT";
-NSString * const kGTLRDeploymentManager_Resource_Warnings_Item_Code_ReservedEntry136 = @"RESERVED_ENTRY_136";
 NSString * const kGTLRDeploymentManager_Resource_Warnings_Item_Code_ReservedEntry139 = @"RESERVED_ENTRY_139";
 NSString * const kGTLRDeploymentManager_Resource_Warnings_Item_Code_ReservedEntry141 = @"RESERVED_ENTRY_141";
 NSString * const kGTLRDeploymentManager_Resource_Warnings_Item_Code_ReservedEntry142 = @"RESERVED_ENTRY_142";
@@ -163,6 +170,7 @@ NSString * const kGTLRDeploymentManager_ResourceUpdate_State_InProgress = @"IN_P
 NSString * const kGTLRDeploymentManager_ResourceUpdate_State_Pending = @"PENDING";
 
 // GTLRDeploymentManager_ResourceUpdate_Warnings_Item.code
+NSString * const kGTLRDeploymentManager_ResourceUpdate_Warnings_Item_Code_AsyncReplicationSecondaryUpdatePending = @"ASYNC_REPLICATION_SECONDARY_UPDATE_PENDING";
 NSString * const kGTLRDeploymentManager_ResourceUpdate_Warnings_Item_Code_CleanupFailed = @"CLEANUP_FAILED";
 NSString * const kGTLRDeploymentManager_ResourceUpdate_Warnings_Item_Code_DeprecatedResourceUsed = @"DEPRECATED_RESOURCE_USED";
 NSString * const kGTLRDeploymentManager_ResourceUpdate_Warnings_Item_Code_DeprecatedTypeUsed = @"DEPRECATED_TYPE_USED";
@@ -189,7 +197,6 @@ NSString * const kGTLRDeploymentManager_ResourceUpdate_Warnings_Item_Code_Partia
 NSString * const kGTLRDeploymentManager_ResourceUpdate_Warnings_Item_Code_QuotaInfoUnavailable = @"QUOTA_INFO_UNAVAILABLE";
 NSString * const kGTLRDeploymentManager_ResourceUpdate_Warnings_Item_Code_RateLimitExceeded = @"RATE_LIMIT_EXCEEDED";
 NSString * const kGTLRDeploymentManager_ResourceUpdate_Warnings_Item_Code_RequiredTosAgreement = @"REQUIRED_TOS_AGREEMENT";
-NSString * const kGTLRDeploymentManager_ResourceUpdate_Warnings_Item_Code_ReservedEntry136 = @"RESERVED_ENTRY_136";
 NSString * const kGTLRDeploymentManager_ResourceUpdate_Warnings_Item_Code_ReservedEntry139 = @"RESERVED_ENTRY_139";
 NSString * const kGTLRDeploymentManager_ResourceUpdate_Warnings_Item_Code_ReservedEntry141 = @"RESERVED_ENTRY_141";
 NSString * const kGTLRDeploymentManager_ResourceUpdate_Warnings_Item_Code_ReservedEntry142 = @"RESERVED_ENTRY_142";
@@ -212,6 +219,16 @@ NSString * const kGTLRDeploymentManager_SetCommonInstanceMetadataOperationMetada
 NSString * const kGTLRDeploymentManager_SetCommonInstanceMetadataOperationMetadataPerLocationOperationInfo_State_Propagated = @"PROPAGATED";
 NSString * const kGTLRDeploymentManager_SetCommonInstanceMetadataOperationMetadataPerLocationOperationInfo_State_Propagating = @"PROPAGATING";
 NSString * const kGTLRDeploymentManager_SetCommonInstanceMetadataOperationMetadataPerLocationOperationInfo_State_Unspecified = @"UNSPECIFIED";
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRDeploymentManager_AgentConversationsSendMessageOperationMetadata
+//
+
+@implementation GTLRDeploymentManager_AgentConversationsSendMessageOperationMetadata
+@dynamic consoleUri, conversation;
+@end
+
 
 // ----------------------------------------------------------------------------
 //
@@ -273,8 +290,8 @@ NSString * const kGTLRDeploymentManager_SetCommonInstanceMetadataOperationMetada
 //
 
 @implementation GTLRDeploymentManager_BulkInsertOperationStatus
-@dynamic createdVmCount, deletedVmCount, failedToCreateVmCount, status,
-         targetVmCount;
+@dynamic createdVmCount, deletedVmCount, estimatedAvailabilityTime,
+         failedToCreateVmCount, status, targetVmCount;
 @end
 
 
@@ -493,7 +510,49 @@ NSString * const kGTLRDeploymentManager_SetCommonInstanceMetadataOperationMetada
 //
 
 @implementation GTLRDeploymentManager_GetVersionOperationMetadata
-@dynamic inlineSbomInfo;
+@dynamic inlineHbomInfo, inlineSbomInfo;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRDeploymentManager_GetVersionOperationMetadataHbomInfo
+//
+
+@implementation GTLRDeploymentManager_GetVersionOperationMetadataHbomInfo
+@dynamic hardwareComponentInfo;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRDeploymentManager_GetVersionOperationMetadataHbomInfo_HardwareComponentInfo
+//
+
+@implementation GTLRDeploymentManager_GetVersionOperationMetadataHbomInfo_HardwareComponentInfo
+
++ (Class)classForAdditionalProperties {
+  return [GTLRDeploymentManager_GetVersionOperationMetadataHbomInfoComponentValues class];
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRDeploymentManager_GetVersionOperationMetadataHbomInfoComponentValues
+//
+
+@implementation GTLRDeploymentManager_GetVersionOperationMetadataHbomInfoComponentValues
+@dynamic values;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"values" : [NSString class]
+  };
+  return map;
+}
+
 @end
 
 
@@ -691,18 +750,41 @@ NSString * const kGTLRDeploymentManager_SetCommonInstanceMetadataOperationMetada
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRDeploymentManager_MicroVmsExportOperationMetadata
+//
+
+@implementation GTLRDeploymentManager_MicroVmsExportOperationMetadata
+@dynamic archiveSha256, bucketName, bytesTransferred, filesTransferred,
+         objectName;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRDeploymentManager_MicroVmsImportOperationMetadata
+//
+
+@implementation GTLRDeploymentManager_MicroVmsImportOperationMetadata
+@dynamic archiveSha256, bucketName, bytesTransferred, filesTransferred,
+         objectName, phase, totalBytes;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRDeploymentManager_Operation
 //
 
 @implementation GTLRDeploymentManager_Operation
-@dynamic clientOperationId, creationTimestamp, descriptionProperty, details,
-         endTime, error, firewallPolicyRuleOperationMetadata,
-         getHealthOperationMetadata, getVersionOperationMetadata,
-         httpErrorMessage, httpErrorStatusCode, identifier, insertTime,
-         instancesBulkInsertOperationMetadata,
-         instancesTroubleshootOperationMetadata, kind, name, operationGroupId,
-         operationType, progress, region, selfLink, selfLinkWithId,
-         setAutoscalerLinkOperationMetadata,
+@dynamic agentConversationsSendMessageOperationMetadata, clientOperationId,
+         creationTimestamp, descriptionProperty, details, endTime, error,
+         firewallPolicyRuleOperationMetadata, getHealthOperationMetadata,
+         getVersionOperationMetadata, httpErrorMessage, httpErrorStatusCode,
+         identifier, insertTime, instancesBulkInsertOperationMetadata,
+         instancesTroubleshootOperationMetadata, kind,
+         microVmsExportOperationMetadata, microVmsImportOperationMetadata, name,
+         operationGroupId, operationType, progress, region, selfLink,
+         selfLinkWithId, setAutoscalerLinkOperationMetadata,
          setCommonInstanceMetadataOperationMetadata, startTime, status,
          statusMessage, targetId, targetLink, user, warnings, zoneProperty;
 

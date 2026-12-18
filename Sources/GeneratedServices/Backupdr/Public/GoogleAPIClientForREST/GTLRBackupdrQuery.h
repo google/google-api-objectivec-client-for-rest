@@ -594,8 +594,9 @@ FOUNDATION_EXTERN NSString * const kGTLRBackupdrViewBackupViewUnspecified;
 @interface GTLRBackupdrQuery_ProjectsLocationsAutoProtectionPoliciesDelete : GTLRBackupdrQuery
 
 /**
- *  The current etag of the autoprotectionpolicy. If an etag is provided and
- *  does not match the current etag of the connection, deletion will be blocked.
+ *  Optional. The current etag of the autoprotectionpolicy. If an etag is
+ *  provided and does not match the current etag of the connection, deletion
+ *  will be blocked.
  */
 @property(nonatomic, copy, nullable) NSString *ETag;
 
@@ -673,7 +674,25 @@ FOUNDATION_EXTERN NSString * const kGTLRBackupdrViewBackupViewUnspecified;
 
 /**
  *  Optional. A filter expression that filters resources listed in the response.
- *  The following fields are filterable:
+ *  Filtering follows AIP-160 (https://google.aip.dev/160). The following fields
+ *  are filterable: * `name` * `description` * `state` * `create_time` *
+ *  `update_time` * `backup_plan_details.resource_type` *
+ *  `backup_plan_details.backup_plan` *
+ *  `criteria.matching_conditions.label_condition.key` *
+ *  `criteria.matching_conditions.label_condition.values` *
+ *  `binding_summary.project_count` *
+ *  `policy_evaluation_summary.matching_resource_count` *
+ *  `policy_evaluation_summary.protected_resource_count` *
+ *  `policy_evaluation_summary.failed_resource_count` Note:
+ *  `backup_plan_details` and `criteria.matching_conditions` are repeated
+ *  fields, so filters on their subfields must use the `:` (has) operator rather
+ *  than `=` (for example,
+ *  `backup_plan_details.resource_type:"compute.googleapis.com/Disk"` or
+ *  `criteria.matching_conditions.label_condition.key:"env"`). Examples: *
+ *  `state:ACTIVE` *
+ *  `backup_plan_details.resource_type:"compute.googleapis.com/Disk"` *
+ *  `criteria.matching_conditions.label_condition.key:"env"` *
+ *  `policy_evaluation_summary.protected_resource_count>0`
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 

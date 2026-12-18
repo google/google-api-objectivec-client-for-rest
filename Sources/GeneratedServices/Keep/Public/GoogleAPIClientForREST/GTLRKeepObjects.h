@@ -334,7 +334,7 @@ FOUNDATION_EXTERN NSString * const kGTLRKeep_Permission_Role_Writer;
 
 /**
  *  Used if this section's content is a block of text. The length of the text
- *  content must be less than 20,000 characters.
+ *  content must be less than 20,000 characters when creating a note.
  */
 @property(nonatomic, strong, nullable) GTLRKeep_TextContent *text;
 

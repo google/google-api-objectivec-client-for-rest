@@ -93,6 +93,13 @@ NSString * const kGTLRCertificateAuthorityService_KeyVersionSpec_Algorithm_RsaPs
 NSString * const kGTLRCertificateAuthorityService_KeyVersionSpec_Algorithm_RsaPss4096Sha256 = @"RSA_PSS_4096_SHA256";
 NSString * const kGTLRCertificateAuthorityService_KeyVersionSpec_Algorithm_SignHashAlgorithmUnspecified = @"SIGN_HASH_ALGORITHM_UNSPECIFIED";
 
+// GTLRCertificateAuthorityService_KeyVersionSpec.protectionLevel
+NSString * const kGTLRCertificateAuthorityService_KeyVersionSpec_ProtectionLevel_External = @"EXTERNAL";
+NSString * const kGTLRCertificateAuthorityService_KeyVersionSpec_ProtectionLevel_ExternalVpc = @"EXTERNAL_VPC";
+NSString * const kGTLRCertificateAuthorityService_KeyVersionSpec_ProtectionLevel_Hsm = @"HSM";
+NSString * const kGTLRCertificateAuthorityService_KeyVersionSpec_ProtectionLevel_ProtectionLevelUnspecified = @"PROTECTION_LEVEL_UNSPECIFIED";
+NSString * const kGTLRCertificateAuthorityService_KeyVersionSpec_ProtectionLevel_Software = @"SOFTWARE";
+
 // GTLRCertificateAuthorityService_PublicKey.format
 NSString * const kGTLRCertificateAuthorityService_PublicKey_Format_KeyFormatUnspecified = @"KEY_FORMAT_UNSPECIFIED";
 NSString * const kGTLRCertificateAuthorityService_PublicKey_Format_Pem = @"PEM";
@@ -702,7 +709,7 @@ NSString * const kGTLRCertificateAuthorityService_RevokedCertificate_RevocationR
 //
 
 @implementation GTLRCertificateAuthorityService_KeyVersionSpec
-@dynamic algorithm, cloudKmsKeyVersion;
+@dynamic algorithm, cloudKmsKeyVersion, protectionLevel;
 @end
 
 

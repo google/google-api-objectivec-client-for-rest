@@ -169,7 +169,8 @@ NS_ASSUME_NONNULL_BEGIN
 @end
 
 /**
- *  Creates a new audit schedule in a given project and location.
+ *  Creates a new audit schedule in a given location for an organization,
+ *  folder, or project.
  *
  *  Method: auditmanager.folders.locations.auditSchedules.create
  *
@@ -186,9 +187,10 @@ NS_ASSUME_NONNULL_BEGIN
 @property(nonatomic, copy, nullable) NSString *auditScheduleId;
 
 /**
- *  Required. Project or folder that this audit schedule is for, in one of the
- *  following formats: * `projects/{project}/locations/{location}` *
- *  `folders/{folder}/locations/{location}`
+ *  Required. Project, folder, or organization that this audit schedule is for,
+ *  in one of the following formats: * `projects/{project}/locations/{location}`
+ *  * `folders/{folder}/locations/{location}` *
+ *  `organizations/{organization}/locations/{location}`
  */
 @property(nonatomic, copy, nullable) NSString *parent;
 
@@ -208,14 +210,16 @@ NS_ASSUME_NONNULL_BEGIN
 /**
  *  Fetches a @c GTLRCloudAuditManager_AuditSchedule.
  *
- *  Creates a new audit schedule in a given project and location.
+ *  Creates a new audit schedule in a given location for an organization,
+ *  folder, or project.
  *
  *  @param object The @c GTLRCloudAuditManager_AuditSchedule to include in the
  *    query.
- *  @param parent Required. Project or folder that this audit schedule is for,
- *    in one of the following formats: *
+ *  @param parent Required. Project, folder, or organization that this audit
+ *    schedule is for, in one of the following formats: *
  *    `projects/{project}/locations/{location}` *
- *    `folders/{folder}/locations/{location}`
+ *    `folders/{folder}/locations/{location}` *
+ *    `organizations/{organization}/locations/{location}`
  *
  *  @return GTLRCloudAuditManagerQuery_FoldersLocationsAuditSchedulesCreate
  */
@@ -263,7 +267,8 @@ NS_ASSUME_NONNULL_BEGIN
 @end
 
 /**
- *  Lists audit schedules in a given project and location.
+ *  Lists audit schedules in a given location for an organization, folder, or
+ *  project.
  *
  *  Method: auditmanager.folders.locations.auditSchedules.list
  *
@@ -298,7 +303,8 @@ NS_ASSUME_NONNULL_BEGIN
 /**
  *  Fetches a @c GTLRCloudAuditManager_ListAuditSchedulesResponse.
  *
- *  Lists audit schedules in a given project and location.
+ *  Lists audit schedules in a given location for an organization, folder, or
+ *  project.
  *
  *  @param parent Required. Parent for the audit schedule, in one of the
  *    following formats: * `projects/{project}/locations/{location}` *
@@ -415,6 +421,44 @@ NS_ASSUME_NONNULL_BEGIN
  */
 + (instancetype)queryWithObject:(GTLRCloudAuditManager_GenerateAuditScopeReportRequest *)object
                           scope:(NSString *)scope;
+
+@end
+
+/**
+ *  Download multiple compliance documents in a single zip file.
+ *
+ *  Method: auditmanager.folders.locations.downloadCertifications
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeCloudAuditManagerCloudAuditmanager
+ *    @c kGTLRAuthScopeCloudAuditManagerCloudPlatform
+ */
+@interface GTLRCloudAuditManagerQuery_FoldersLocationsDownloadCertifications : GTLRCloudAuditManagerQuery
+
+/**
+ *  Required. The name of the organization, folder, or project that you want to
+ *  download compliance documents for. Supported formats include:
+ *  `organizations/{organization}/locations/global`
+ *  `folders/{folder}/locations/global` `projects/{project}/locations/global`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRCloudAuditManager_DownloadCertificationsResponse.
+ *
+ *  Download multiple compliance documents in a single zip file.
+ *
+ *  @param object The @c GTLRCloudAuditManager_DownloadCertificationsRequest to
+ *    include in the query.
+ *  @param name Required. The name of the organization, folder, or project that
+ *    you want to download compliance documents for. Supported formats include:
+ *    `organizations/{organization}/locations/global`
+ *    `folders/{folder}/locations/global` `projects/{project}/locations/global`
+ *
+ *  @return GTLRCloudAuditManagerQuery_FoldersLocationsDownloadCertifications
+ */
++ (instancetype)queryWithObject:(GTLRCloudAuditManager_DownloadCertificationsRequest *)object
+                           name:(NSString *)name;
 
 @end
 
@@ -806,7 +850,8 @@ NS_ASSUME_NONNULL_BEGIN
 @end
 
 /**
- *  Creates a new audit schedule in a given project and location.
+ *  Creates a new audit schedule in a given location for an organization,
+ *  folder, or project.
  *
  *  Method: auditmanager.organizations.locations.auditSchedules.create
  *
@@ -823,9 +868,10 @@ NS_ASSUME_NONNULL_BEGIN
 @property(nonatomic, copy, nullable) NSString *auditScheduleId;
 
 /**
- *  Required. Project or folder that this audit schedule is for, in one of the
- *  following formats: * `projects/{project}/locations/{location}` *
- *  `folders/{folder}/locations/{location}`
+ *  Required. Project, folder, or organization that this audit schedule is for,
+ *  in one of the following formats: * `projects/{project}/locations/{location}`
+ *  * `folders/{folder}/locations/{location}` *
+ *  `organizations/{organization}/locations/{location}`
  */
 @property(nonatomic, copy, nullable) NSString *parent;
 
@@ -845,14 +891,16 @@ NS_ASSUME_NONNULL_BEGIN
 /**
  *  Fetches a @c GTLRCloudAuditManager_AuditSchedule.
  *
- *  Creates a new audit schedule in a given project and location.
+ *  Creates a new audit schedule in a given location for an organization,
+ *  folder, or project.
  *
  *  @param object The @c GTLRCloudAuditManager_AuditSchedule to include in the
  *    query.
- *  @param parent Required. Project or folder that this audit schedule is for,
- *    in one of the following formats: *
+ *  @param parent Required. Project, folder, or organization that this audit
+ *    schedule is for, in one of the following formats: *
  *    `projects/{project}/locations/{location}` *
- *    `folders/{folder}/locations/{location}`
+ *    `folders/{folder}/locations/{location}` *
+ *    `organizations/{organization}/locations/{location}`
  *
  *  @return GTLRCloudAuditManagerQuery_OrganizationsLocationsAuditSchedulesCreate
  */
@@ -900,7 +948,8 @@ NS_ASSUME_NONNULL_BEGIN
 @end
 
 /**
- *  Lists audit schedules in a given project and location.
+ *  Lists audit schedules in a given location for an organization, folder, or
+ *  project.
  *
  *  Method: auditmanager.organizations.locations.auditSchedules.list
  *
@@ -935,7 +984,8 @@ NS_ASSUME_NONNULL_BEGIN
 /**
  *  Fetches a @c GTLRCloudAuditManager_ListAuditSchedulesResponse.
  *
- *  Lists audit schedules in a given project and location.
+ *  Lists audit schedules in a given location for an organization, folder, or
+ *  project.
  *
  *  @param parent Required. Parent for the audit schedule, in one of the
  *    following formats: * `projects/{project}/locations/{location}` *
@@ -1052,6 +1102,44 @@ NS_ASSUME_NONNULL_BEGIN
  */
 + (instancetype)queryWithObject:(GTLRCloudAuditManager_GenerateAuditScopeReportRequest *)object
                           scope:(NSString *)scope;
+
+@end
+
+/**
+ *  Download multiple compliance documents in a single zip file.
+ *
+ *  Method: auditmanager.organizations.locations.downloadCertifications
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeCloudAuditManagerCloudAuditmanager
+ *    @c kGTLRAuthScopeCloudAuditManagerCloudPlatform
+ */
+@interface GTLRCloudAuditManagerQuery_OrganizationsLocationsDownloadCertifications : GTLRCloudAuditManagerQuery
+
+/**
+ *  Required. The name of the organization, folder, or project that you want to
+ *  download compliance documents for. Supported formats include:
+ *  `organizations/{organization}/locations/global`
+ *  `folders/{folder}/locations/global` `projects/{project}/locations/global`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRCloudAuditManager_DownloadCertificationsResponse.
+ *
+ *  Download multiple compliance documents in a single zip file.
+ *
+ *  @param object The @c GTLRCloudAuditManager_DownloadCertificationsRequest to
+ *    include in the query.
+ *  @param name Required. The name of the organization, folder, or project that
+ *    you want to download compliance documents for. Supported formats include:
+ *    `organizations/{organization}/locations/global`
+ *    `folders/{folder}/locations/global` `projects/{project}/locations/global`
+ *
+ *  @return GTLRCloudAuditManagerQuery_OrganizationsLocationsDownloadCertifications
+ */
++ (instancetype)queryWithObject:(GTLRCloudAuditManager_DownloadCertificationsRequest *)object
+                           name:(NSString *)name;
 
 @end
 
@@ -1606,7 +1694,8 @@ NS_ASSUME_NONNULL_BEGIN
 @end
 
 /**
- *  Creates a new audit schedule in a given project and location.
+ *  Creates a new audit schedule in a given location for an organization,
+ *  folder, or project.
  *
  *  Method: auditmanager.projects.locations.auditSchedules.create
  *
@@ -1623,9 +1712,10 @@ NS_ASSUME_NONNULL_BEGIN
 @property(nonatomic, copy, nullable) NSString *auditScheduleId;
 
 /**
- *  Required. Project or folder that this audit schedule is for, in one of the
- *  following formats: * `projects/{project}/locations/{location}` *
- *  `folders/{folder}/locations/{location}`
+ *  Required. Project, folder, or organization that this audit schedule is for,
+ *  in one of the following formats: * `projects/{project}/locations/{location}`
+ *  * `folders/{folder}/locations/{location}` *
+ *  `organizations/{organization}/locations/{location}`
  */
 @property(nonatomic, copy, nullable) NSString *parent;
 
@@ -1645,14 +1735,16 @@ NS_ASSUME_NONNULL_BEGIN
 /**
  *  Fetches a @c GTLRCloudAuditManager_AuditSchedule.
  *
- *  Creates a new audit schedule in a given project and location.
+ *  Creates a new audit schedule in a given location for an organization,
+ *  folder, or project.
  *
  *  @param object The @c GTLRCloudAuditManager_AuditSchedule to include in the
  *    query.
- *  @param parent Required. Project or folder that this audit schedule is for,
- *    in one of the following formats: *
+ *  @param parent Required. Project, folder, or organization that this audit
+ *    schedule is for, in one of the following formats: *
  *    `projects/{project}/locations/{location}` *
- *    `folders/{folder}/locations/{location}`
+ *    `folders/{folder}/locations/{location}` *
+ *    `organizations/{organization}/locations/{location}`
  *
  *  @return GTLRCloudAuditManagerQuery_ProjectsLocationsAuditSchedulesCreate
  */
@@ -1700,7 +1792,8 @@ NS_ASSUME_NONNULL_BEGIN
 @end
 
 /**
- *  Lists audit schedules in a given project and location.
+ *  Lists audit schedules in a given location for an organization, folder, or
+ *  project.
  *
  *  Method: auditmanager.projects.locations.auditSchedules.list
  *
@@ -1735,7 +1828,8 @@ NS_ASSUME_NONNULL_BEGIN
 /**
  *  Fetches a @c GTLRCloudAuditManager_ListAuditSchedulesResponse.
  *
- *  Lists audit schedules in a given project and location.
+ *  Lists audit schedules in a given location for an organization, folder, or
+ *  project.
  *
  *  @param parent Required. Parent for the audit schedule, in one of the
  *    following formats: * `projects/{project}/locations/{location}` *
@@ -1852,6 +1946,44 @@ NS_ASSUME_NONNULL_BEGIN
  */
 + (instancetype)queryWithObject:(GTLRCloudAuditManager_GenerateAuditScopeReportRequest *)object
                           scope:(NSString *)scope;
+
+@end
+
+/**
+ *  Download multiple compliance documents in a single zip file.
+ *
+ *  Method: auditmanager.projects.locations.downloadCertifications
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeCloudAuditManagerCloudAuditmanager
+ *    @c kGTLRAuthScopeCloudAuditManagerCloudPlatform
+ */
+@interface GTLRCloudAuditManagerQuery_ProjectsLocationsDownloadCertifications : GTLRCloudAuditManagerQuery
+
+/**
+ *  Required. The name of the organization, folder, or project that you want to
+ *  download compliance documents for. Supported formats include:
+ *  `organizations/{organization}/locations/global`
+ *  `folders/{folder}/locations/global` `projects/{project}/locations/global`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRCloudAuditManager_DownloadCertificationsResponse.
+ *
+ *  Download multiple compliance documents in a single zip file.
+ *
+ *  @param object The @c GTLRCloudAuditManager_DownloadCertificationsRequest to
+ *    include in the query.
+ *  @param name Required. The name of the organization, folder, or project that
+ *    you want to download compliance documents for. Supported formats include:
+ *    `organizations/{organization}/locations/global`
+ *    `folders/{folder}/locations/global` `projects/{project}/locations/global`
+ *
+ *  @return GTLRCloudAuditManagerQuery_ProjectsLocationsDownloadCertifications
+ */
++ (instancetype)queryWithObject:(GTLRCloudAuditManager_DownloadCertificationsRequest *)object
+                           name:(NSString *)name;
 
 @end
 

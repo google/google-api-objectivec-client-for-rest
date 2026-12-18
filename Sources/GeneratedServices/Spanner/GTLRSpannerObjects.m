@@ -74,6 +74,16 @@ NSString * const kGTLRSpanner_Database_DatabaseDialect_DatabaseDialectUnspecifie
 NSString * const kGTLRSpanner_Database_DatabaseDialect_GoogleStandardSql = @"GOOGLE_STANDARD_SQL";
 NSString * const kGTLRSpanner_Database_DatabaseDialect_Postgresql = @"POSTGRESQL";
 
+// GTLRSpanner_Database.defaultReadLockMode
+NSString * const kGTLRSpanner_Database_DefaultReadLockMode_Optimistic = @"OPTIMISTIC";
+NSString * const kGTLRSpanner_Database_DefaultReadLockMode_Pessimistic = @"PESSIMISTIC";
+NSString * const kGTLRSpanner_Database_DefaultReadLockMode_ReadLockModeUnspecified = @"READ_LOCK_MODE_UNSPECIFIED";
+
+// GTLRSpanner_Database.defaultTransactionIsolation
+NSString * const kGTLRSpanner_Database_DefaultTransactionIsolation_IsolationLevelUnspecified = @"ISOLATION_LEVEL_UNSPECIFIED";
+NSString * const kGTLRSpanner_Database_DefaultTransactionIsolation_RepeatableRead = @"REPEATABLE_READ";
+NSString * const kGTLRSpanner_Database_DefaultTransactionIsolation_Serializable = @"SERIALIZABLE";
+
 // GTLRSpanner_Database.state
 NSString * const kGTLRSpanner_Database_State_Creating         = @"CREATING";
 NSString * const kGTLRSpanner_Database_State_Ready            = @"READY";
@@ -165,6 +175,12 @@ NSString * const kGTLRSpanner_InstanceConfig_State_StateUnspecified = @"STATE_UN
 NSString * const kGTLRSpanner_InstancePartition_State_Creating = @"CREATING";
 NSString * const kGTLRSpanner_InstancePartition_State_Ready    = @"READY";
 NSString * const kGTLRSpanner_InstancePartition_State_StateUnspecified = @"STATE_UNSPECIFIED";
+
+// GTLRSpanner_InstanceReplicaSelection.replicaType
+NSString * const kGTLRSpanner_InstanceReplicaSelection_ReplicaType_ReadOnly = @"READ_ONLY";
+NSString * const kGTLRSpanner_InstanceReplicaSelection_ReplicaType_ReadWrite = @"READ_WRITE";
+NSString * const kGTLRSpanner_InstanceReplicaSelection_ReplicaType_ReplicaTypeUnspecified = @"REPLICA_TYPE_UNSPECIFIED";
+NSString * const kGTLRSpanner_InstanceReplicaSelection_ReplicaType_Witness = @"WITNESS";
 
 // GTLRSpanner_Metric.aggregation
 NSString * const kGTLRSpanner_Metric_Aggregation_AggregationUnspecified = @"AGGREGATION_UNSPECIFIED";
@@ -367,6 +383,16 @@ NSString * const kGTLRSpanner_VisualizationData_KeyUnit_KeyUnitUnspecified = @"K
 //
 
 @implementation GTLRSpanner_AddSplitPointsResponse
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSpanner_AllowedProcessingUnits
+//
+
+@implementation GTLRSpanner_AllowedProcessingUnits
+@dynamic maxProcessingUnits, minProcessingUnits, processingUnitIncrement;
 @end
 
 
@@ -912,9 +938,10 @@ NSString * const kGTLRSpanner_VisualizationData_KeyUnit_KeyUnitUnspecified = @"K
 //
 
 @implementation GTLRSpanner_Database
-@dynamic createTime, databaseDialect, defaultLeader, earliestVersionTime,
-         enableDropProtection, encryptionConfig, encryptionInfo, name,
-         quorumInfo, reconciling, restoreInfo, state, versionRetentionPeriod;
+@dynamic createTime, databaseDialect, defaultLeader, defaultReadLockMode,
+         defaultTransactionIsolation, earliestVersionTime, enableDropProtection,
+         encryptionConfig, encryptionInfo, name, quorumInfo, reconciling,
+         restoreInfo, state, versionRetentionPeriod;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
@@ -1407,9 +1434,10 @@ NSString * const kGTLRSpanner_VisualizationData_KeyUnit_KeyUnitUnspecified = @"K
 //
 
 @implementation GTLRSpanner_InstanceConfig
-@dynamic baseConfig, configType, displayName, ETag, freeInstanceAvailability,
-         labels, leaderOptions, name, optionalReplicas, quorumType, reconciling,
-         replicas, state, storageLimitPerProcessingUnit;
+@dynamic allowedProcessingUnits, baseConfig, configType, displayName, ETag,
+         freeInstanceAvailability, labels, leaderOptions, name,
+         optionalReplicas, quorumType, reconciling, replicas, state,
+         storageLimitPerProcessingUnit;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"ETag" : @"etag" };
@@ -1417,6 +1445,7 @@ NSString * const kGTLRSpanner_VisualizationData_KeyUnit_KeyUnitUnspecified = @"K
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
+    @"allowedProcessingUnits" : [GTLRSpanner_AllowedProcessingUnits class],
     @"leaderOptions" : [NSString class],
     @"optionalReplicas" : [GTLRSpanner_ReplicaInfo class],
     @"replicas" : [GTLRSpanner_ReplicaInfo class]
@@ -1500,7 +1529,7 @@ NSString * const kGTLRSpanner_VisualizationData_KeyUnit_KeyUnitUnspecified = @"K
 //
 
 @implementation GTLRSpanner_InstanceReplicaSelection
-@dynamic location;
+@dynamic location, replicaType;
 @end
 
 
@@ -1873,11 +1902,12 @@ NSString * const kGTLRSpanner_VisualizationData_KeyUnit_KeyUnitUnspecified = @"K
 //
 
 @implementation GTLRSpanner_ListScansResponse
-@dynamic nextPageToken, scans;
+@dynamic nextPageToken, scans, unreachable;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
-    @"scans" : [GTLRSpanner_Scan class]
+    @"scans" : [GTLRSpanner_Scan class],
+    @"unreachable" : [NSString class]
   };
   return map;
 }

@@ -45,6 +45,33 @@ FOUNDATION_EXTERN NSString * const kGTLRAuthScopeAiplatformCloudPlatform;
  *  Value "https://www.googleapis.com/auth/cloud-platform.read-only"
  */
 FOUNDATION_EXTERN NSString * const kGTLRAuthScopeAiplatformCloudPlatformReadOnly;
+/**
+ *  Authorization scope: View your Agentspace chat history, including uploaded
+ *  files and generated reports and visualizations, and interact with the
+ *  Agentspace assistant on your behalf. Also view the artifacts you access
+ *  through NotebookLM Enterprise.
+ *
+ *  Value "https://www.googleapis.com/auth/discoveryengine.assist.readwrite"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite;
+/**
+ *  Authorization scope: View, edit, create, and delete all your data associated
+ *  with any Discovery Engine API product, such as Agentspace, Vertex AI Search,
+ *  or NotebookLM Enterprise, including both end user data and administration or
+ *  configuration data.
+ *
+ *  Value "https://www.googleapis.com/auth/discoveryengine.readwrite"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAuthScopeAiplatformDiscoveryengineReadwrite;
+/**
+ *  Authorization scope: Interact with Discovery Engine API products, such as
+ *  Agentspace, Vertex AI Search, or NotebookLM Enterprise, on your behalf. It
+ *  will also allow the app to view all data that you have access to when you
+ *  use or interact with a Discovery Engine API product.
+ *
+ *  Value "https://www.googleapis.com/auth/discoveryengine.serving.readwrite"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite;
 
 // ----------------------------------------------------------------------------
 //   GTLRAiplatformService

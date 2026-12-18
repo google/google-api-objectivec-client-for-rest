@@ -124,6 +124,7 @@
 @class GTLRServiceManagement_TrafficPercentStrategy;
 @class GTLRServiceManagement_TrafficPercentStrategy_Percentages;
 @class GTLRServiceManagement_Type;
+@class GTLRServiceManagement_TypeReference;
 @class GTLRServiceManagement_Usage;
 @class GTLRServiceManagement_UsageRule;
 
@@ -608,6 +609,53 @@ FOUNDATION_EXTERN NSString * const kGTLRServiceManagement_Field_Kind_TypeUint64;
  *  Value: "TYPE_UNKNOWN"
  */
 FOUNDATION_EXTERN NSString * const kGTLRServiceManagement_Field_Kind_TypeUnknown;
+
+// ----------------------------------------------------------------------------
+// GTLRServiceManagement_GoogleApiFieldInfo.format
+
+/**
+ *  Default, unspecified value.
+ *
+ *  Value: "FORMAT_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRServiceManagement_GoogleApiFieldInfo_Format_FormatUnspecified;
+/**
+ *  Internet Protocol v4 value as defined by [RFC
+ *  791](https://datatracker.ietf.org/doc/html/rfc791). The value may be
+ *  condensed, with leading zeros in each octet stripped. For example,
+ *  `001.022.233.040` would be condensed to `1.22.233.40`.
+ *
+ *  Value: "IPV4"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRServiceManagement_GoogleApiFieldInfo_Format_Ipv4;
+/**
+ *  An IP address in either v4 or v6 format as described by the individual
+ *  values defined herein. See the comments on the IPV4 and IPV6 types for
+ *  allowed normalizations of each.
+ *
+ *  Value: "IPV4_OR_IPV6"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRServiceManagement_GoogleApiFieldInfo_Format_Ipv4OrIpv6;
+/**
+ *  Internet Protocol v6 value as defined by [RFC
+ *  2460](https://datatracker.ietf.org/doc/html/rfc2460). The value may be
+ *  normalized to entirely lowercase letters with zeros compressed, following
+ *  [RFC 5952](https://datatracker.ietf.org/doc/html/rfc5952). For example, the
+ *  value `2001:0DB8:0::0` would be normalized to `2001:db8::`.
+ *
+ *  Value: "IPV6"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRServiceManagement_GoogleApiFieldInfo_Format_Ipv6;
+/**
+ *  Universally Unique Identifier, version 4, value as defined by
+ *  https://datatracker.ietf.org/doc/html/rfc4122. The value may be normalized
+ *  to entirely lowercase letters. For example, the value
+ *  `F47AC10B-58CC-0372-8567-0E02B2C3D479` would be normalized to
+ *  `f47ac10b-58cc-0372-8567-0e02b2c3d479`.
+ *
+ *  Value: "UUID4"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRServiceManagement_GoogleApiFieldInfo_Format_Uuid4;
 
 // ----------------------------------------------------------------------------
 // GTLRServiceManagement_LabelDescriptor.valueType
@@ -2074,9 +2122,12 @@ FOUNDATION_EXTERN NSString * const kGTLRServiceManagement_Type_Syntax_SyntaxProt
 @interface GTLRServiceManagement_CommonLanguageSettings : GTLRObject
 
 /**
- *  The destination where API teams want this client library to be published.
+ *  Deprecated: Client libraries are published for all supported languages by
+ *  default when a `library_settings` entry is present with a `version` and
+ *  `launch_stage`. The destination where API teams want this client library to
+ *  be published.
  */
-@property(nonatomic, strong, nullable) NSArray<NSString *> *destinations;
+@property(nonatomic, strong, nullable) NSArray<NSString *> *destinations GTLR_DEPRECATED;
 
 /**
  *  Link to automatically generated reference documentation. Example:
@@ -3112,6 +3163,54 @@ FOUNDATION_EXTERN NSString * const kGTLRServiceManagement_Type_Syntax_SyntaxProt
  *  Uses NSNumber of intValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *requestedPolicyVersion;
+
+@end
+
+
+/**
+ *  Rich semantic information of an API field beyond basic typing.
+ */
+@interface GTLRServiceManagement_GoogleApiFieldInfo : GTLRObject
+
+/**
+ *  The standard format of a field value. This does not explicitly configure any
+ *  API consumer, just documents the API's format for the field it is applied
+ *  to.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRServiceManagement_GoogleApiFieldInfo_Format_FormatUnspecified
+ *        Default, unspecified value. (Value: "FORMAT_UNSPECIFIED")
+ *    @arg @c kGTLRServiceManagement_GoogleApiFieldInfo_Format_Ipv4 Internet
+ *        Protocol v4 value as defined by [RFC
+ *        791](https://datatracker.ietf.org/doc/html/rfc791). The value may be
+ *        condensed, with leading zeros in each octet stripped. For example,
+ *        `001.022.233.040` would be condensed to `1.22.233.40`. (Value: "IPV4")
+ *    @arg @c kGTLRServiceManagement_GoogleApiFieldInfo_Format_Ipv4OrIpv6 An IP
+ *        address in either v4 or v6 format as described by the individual
+ *        values defined herein. See the comments on the IPV4 and IPV6 types for
+ *        allowed normalizations of each. (Value: "IPV4_OR_IPV6")
+ *    @arg @c kGTLRServiceManagement_GoogleApiFieldInfo_Format_Ipv6 Internet
+ *        Protocol v6 value as defined by [RFC
+ *        2460](https://datatracker.ietf.org/doc/html/rfc2460). The value may be
+ *        normalized to entirely lowercase letters with zeros compressed,
+ *        following [RFC 5952](https://datatracker.ietf.org/doc/html/rfc5952).
+ *        For example, the value `2001:0DB8:0::0` would be normalized to
+ *        `2001:db8::`. (Value: "IPV6")
+ *    @arg @c kGTLRServiceManagement_GoogleApiFieldInfo_Format_Uuid4 Universally
+ *        Unique Identifier, version 4, value as defined by
+ *        https://datatracker.ietf.org/doc/html/rfc4122. The value may be
+ *        normalized to entirely lowercase letters. For example, the value
+ *        `F47AC10B-58CC-0372-8567-0E02B2C3D479` would be normalized to
+ *        `f47ac10b-58cc-0372-8567-0e02b2c3d479`. (Value: "UUID4")
+ */
+@property(nonatomic, copy, nullable) NSString *format;
+
+/**
+ *  The type(s) that the annotated, generic field may represent. Currently, this
+ *  must only be used on fields of type `google.protobuf.Any`. Supporting other
+ *  generic types may be considered in the future.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRServiceManagement_TypeReference *> *referencedTypes;
 
 @end
 
@@ -5743,6 +5842,23 @@ FOUNDATION_EXTERN NSString * const kGTLRServiceManagement_Type_Syntax_SyntaxProt
  *        (Value: "SYNTAX_PROTO3")
  */
 @property(nonatomic, copy, nullable) NSString *syntax;
+
+@end
+
+
+/**
+ *  A reference to a message type, for use in FieldInfo.
+ */
+@interface GTLRServiceManagement_TypeReference : GTLRObject
+
+/**
+ *  The name of the type that the annotated, generic field may represent. If the
+ *  type is in the same protobuf package, the value can be the simple message
+ *  name e.g., `"MyMessage"`. Otherwise, the value must be the fully-qualified
+ *  message name e.g., `"google.library.v1.Book"`. See
+ *  [AIP-202](https://google.aip.dev/202#type-references) for more details.
+ */
+@property(nonatomic, copy, nullable) NSString *typeName;
 
 @end
 

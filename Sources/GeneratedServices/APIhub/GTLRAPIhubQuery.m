@@ -1504,6 +1504,25 @@ NSString * const kGTLRAPIhubViewMcpTool                = @"MCP_TOOL";
 
 @end
 
+@implementation GTLRAPIhubQuery_ProjectsLocationsHostProjectRegistrationsDelete
+
+@dynamic name;
+
++ (instancetype)queryWithName:(NSString *)name {
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}";
+  GTLRAPIhubQuery_ProjectsLocationsHostProjectRegistrationsDelete *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"DELETE"
+                       pathParameterNames:pathParams];
+  query.name = name;
+  query.expectedObjectClass = [GTLRAPIhub_Empty class];
+  query.loggingName = @"apihub.projects.locations.hostProjectRegistrations.delete";
+  return query;
+}
+
+@end
+
 @implementation GTLRAPIhubQuery_ProjectsLocationsHostProjectRegistrationsGet
 
 @dynamic name;

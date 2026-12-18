@@ -1451,6 +1451,16 @@ FOUNDATION_EXTERN NSString * const kGTLRApigeeViewIngressConfigViewUnspecified;
 @property(nonatomic, copy, nullable) NSString *space;
 
 /**
+ *  Optional. If true, OpenAPI spec validation findings that are returned in
+ *  `resource_file_validation_errors` don't reject the request. They're saved in
+ *  that field of the created revision, each with its original severity.
+ *  Validation still runs. Not every validation error is covered: other bundle
+ *  and spec errors, including some OpenAPI spec errors, still reject the
+ *  request. If validation can't run, the request fails.
+ */
+@property(nonatomic, assign) BOOL treatResourceFileValidationErrorsAsWarnings;
+
+/**
  *  Ignored. All uploads are validated regardless of the value of this field.
  *  Maintained for compatibility with Apigee Edge API.
  */
@@ -2383,6 +2393,16 @@ FOUNDATION_EXTERN NSString * const kGTLRApigeeViewIngressConfigViewUnspecified;
  *  Overview](https://cloud.google.com/apigee/docs/api-platform/system-administration/spaces/apigee-spaces-overview).
  */
 @property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Optional. If true, OpenAPI spec validation findings that are returned in
+ *  `resource_file_validation_errors` don't reject the request. They're saved in
+ *  that field of the updated revision, each with its original severity.
+ *  Validation still runs. Not every validation error is covered: other bundle
+ *  and spec errors, including some OpenAPI spec errors, still reject the
+ *  request. If validation can't run, the request fails.
+ */
+@property(nonatomic, assign) BOOL treatResourceFileValidationErrorsAsWarnings;
 
 /**
  *  Ignored. All uploads are validated regardless of the value of this field.
@@ -3496,7 +3516,8 @@ FOUNDATION_EXTERN NSString * const kGTLRApigeeViewIngressConfigViewUnspecified;
 
 /**
  *  Optional. Flag that specifies whether to return an expanded list of apps for
- *  the organization. Defaults to `false`.
+ *  the organization. Defaults to `false`. **Note**: If set to `true`, the
+ *  `apigee.apps.get` permission is required.
  */
 @property(nonatomic, assign) BOOL expand;
 
@@ -3505,7 +3526,9 @@ FOUNDATION_EXTERN NSString * const kGTLRApigeeViewIngressConfigViewUnspecified;
  *  filtering can be done on developerEmail, apiProduct, consumerKey, status,
  *  appId, appName, appType and appGroup. Examples:
  *  "developerEmail=foo\@bar.com", "appType=AppGroup", or "appType=Developer"
- *  "filter" is supported from ver 1.10.0 and above.
+ *  "filter" is supported from ver 1.10.0 and above. **Note**: If set, the
+ *  response contains expanded apps and the `apigee.apps.get` permission is
+ *  required.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -3514,7 +3537,8 @@ FOUNDATION_EXTERN NSString * const kGTLRApigeeViewIngressConfigViewUnspecified;
 
 /**
  *  Optional. Flag that specifies whether to include credentials in the
- *  response.
+ *  response. **Note**: If set to `true`, the `apigee.apps.get` permission is
+ *  required.
  */
 @property(nonatomic, assign) BOOL includeCred;
 
@@ -3528,13 +3552,15 @@ FOUNDATION_EXTERN NSString * const kGTLRApigeeViewIngressConfigViewUnspecified;
  *  Optional. Count of apps a single page can have in the response. If
  *  unspecified, at most 1000 apps will be returned. The maximum value is 1000;
  *  values above 1000 will be coerced to 1000. "page_size" is supported from ver
- *  1.10.0 and above.
+ *  1.10.0 and above. **Note**: If set, the response contains expanded apps and
+ *  the `apigee.apps.get` permission is required.
  */
 @property(nonatomic, assign) NSInteger pageSize;
 
 /**
  *  Optional. The starting index record for listing the developers. "page_token"
- *  is supported from ver 1.10.0 and above.
+ *  is supported from ver 1.10.0 and above. **Note**: If set, the response
+ *  contains expanded apps and the `apigee.apps.get` permission is required.
  */
 @property(nonatomic, copy, nullable) NSString *pageToken;
 
@@ -14746,6 +14772,16 @@ FOUNDATION_EXTERN NSString * const kGTLRApigeeViewIngressConfigViewUnspecified;
 @property(nonatomic, copy, nullable) NSString *space;
 
 /**
+ *  Optional. If true, OpenAPI spec validation findings that are returned in
+ *  `resource_file_validation_errors` don't reject the request. They're saved in
+ *  that field of the created revision, each with its original severity.
+ *  Validation still runs. Not every validation error is covered: other bundle
+ *  and spec errors, including some OpenAPI spec errors, still reject the
+ *  request. If validation can't run, the request fails.
+ */
+@property(nonatomic, assign) BOOL treatResourceFileValidationErrorsAsWarnings;
+
+/**
  *  Fetches a @c GTLRApigee_GoogleCloudApigeeV1SharedFlowRevision.
  *
  *  Uploads a ZIP-formatted shared flow configuration bundle to an organization.
@@ -15129,6 +15165,16 @@ FOUNDATION_EXTERN NSString * const kGTLRApigeeViewIngressConfigViewUnspecified;
  *  Overview](https://cloud.google.com/apigee/docs/api-platform/system-administration/spaces/apigee-spaces-overview).
  */
 @property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Optional. If true, OpenAPI spec validation findings that are returned in
+ *  `resource_file_validation_errors` don't reject the request. They're saved in
+ *  that field of the updated revision, each with its original severity.
+ *  Validation still runs. Not every validation error is covered: other bundle
+ *  and spec errors, including some OpenAPI spec errors, still reject the
+ *  request. If validation can't run, the request fails.
+ */
+@property(nonatomic, assign) BOOL treatResourceFileValidationErrorsAsWarnings;
 
 /**
  *  Ignored. All uploads are validated regardless of the value of this field. It
@@ -15986,6 +16032,226 @@ FOUNDATION_EXTERN NSString * const kGTLRApigeeViewIngressConfigViewUnspecified;
  *  @return GTLRApigeeQuery_OrganizationsUpdateSecuritySettings
  */
 + (instancetype)queryWithObject:(GTLRApigee_GoogleCloudApigeeV1SecuritySettings *)object
+                           name:(NSString *)name;
+
+@end
+
+/**
+ *  Computes and returns a single data structure representing all AuthProviders
+ *  in a project and location. Runtime PDPs poll this method. The result can lag
+ *  recent writes by a few seconds; `read_time` in the response says how current
+ *  it is.
+ *
+ *  Method: apigee.projects.locations.authProviders.compute
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeApigeeCloudPlatform
+ */
+@interface GTLRApigeeQuery_ProjectsLocationsAuthProvidersCompute : GTLRApigeeQuery
+
+/**
+ *  Optional. The `etag` from the caller's previous response. If it still
+ *  matches, the server returns `unchanged = true` and no AuthProviders, so
+ *  polls with nothing new stay cheap.
+ */
+@property(nonatomic, copy, nullable) NSString *ETag;
+
+/** Required. Format: `projects/{project}/locations/{location}`. */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c GTLRApigee_GoogleCloudApigeeV1ComputeAuthProvidersResponse.
+ *
+ *  Computes and returns a single data structure representing all AuthProviders
+ *  in a project and location. Runtime PDPs poll this method. The result can lag
+ *  recent writes by a few seconds; `read_time` in the response says how current
+ *  it is.
+ *
+ *  @param parent Required. Format: `projects/{project}/locations/{location}`.
+ *
+ *  @return GTLRApigeeQuery_ProjectsLocationsAuthProvidersCompute
+ */
++ (instancetype)queryWithParent:(NSString *)parent;
+
+@end
+
+/**
+ *  Creates an AuthProvider.
+ *
+ *  Method: apigee.projects.locations.authProviders.create
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeApigeeCloudPlatform
+ */
+@interface GTLRApigeeQuery_ProjectsLocationsAuthProvidersCreate : GTLRApigeeQuery
+
+/**
+ *  Required. The ID to use for the AuthProvider, which becomes the final
+ *  component of its resource name. Must be 1-63 characters, start with a
+ *  lowercase letter, end with a lowercase letter or digit, and contain only
+ *  lowercase letters, digits and hyphens.
+ */
+@property(nonatomic, copy, nullable) NSString *authProviderId;
+
+/**
+ *  Required. The project and location to create the AuthProvider in. Format:
+ *  `projects/{project}/locations/{location}`.
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c GTLRApigee_GoogleCloudApigeeV1AuthProvider.
+ *
+ *  Creates an AuthProvider.
+ *
+ *  @param object The @c GTLRApigee_GoogleCloudApigeeV1AuthProvider to include
+ *    in the query.
+ *  @param parent Required. The project and location to create the AuthProvider
+ *    in. Format: `projects/{project}/locations/{location}`.
+ *
+ *  @return GTLRApigeeQuery_ProjectsLocationsAuthProvidersCreate
+ */
++ (instancetype)queryWithObject:(GTLRApigee_GoogleCloudApigeeV1AuthProvider *)object
+                         parent:(NSString *)parent;
+
+@end
+
+/**
+ *  Deletes an AuthProvider.
+ *
+ *  Method: apigee.projects.locations.authProviders.delete
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeApigeeCloudPlatform
+ */
+@interface GTLRApigeeQuery_ProjectsLocationsAuthProvidersDelete : GTLRApigeeQuery
+
+/**
+ *  Required. Format:
+ *  `projects/{project}/locations/{location}/authProviders/{auth_provider}`.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRApigee_GoogleProtobufEmpty.
+ *
+ *  Deletes an AuthProvider.
+ *
+ *  @param name Required. Format:
+ *    `projects/{project}/locations/{location}/authProviders/{auth_provider}`.
+ *
+ *  @return GTLRApigeeQuery_ProjectsLocationsAuthProvidersDelete
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Gets an AuthProvider.
+ *
+ *  Method: apigee.projects.locations.authProviders.get
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeApigeeCloudPlatform
+ */
+@interface GTLRApigeeQuery_ProjectsLocationsAuthProvidersGet : GTLRApigeeQuery
+
+/**
+ *  Required. Format:
+ *  `projects/{project}/locations/{location}/authProviders/{auth_provider}`.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRApigee_GoogleCloudApigeeV1AuthProvider.
+ *
+ *  Gets an AuthProvider.
+ *
+ *  @param name Required. Format:
+ *    `projects/{project}/locations/{location}/authProviders/{auth_provider}`.
+ *
+ *  @return GTLRApigeeQuery_ProjectsLocationsAuthProvidersGet
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Lists AuthProviders in a project and location.
+ *
+ *  Method: apigee.projects.locations.authProviders.list
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeApigeeCloudPlatform
+ */
+@interface GTLRApigeeQuery_ProjectsLocationsAuthProvidersList : GTLRApigeeQuery
+
+/**
+ *  Optional. Maximum number of AuthProviders to return. Defaults to 50; values
+ *  above 1000 are coerced to 1000.
+ */
+@property(nonatomic, assign) NSInteger pageSize;
+
+/** Optional. Page token from a previous `ListAuthProviders` call. */
+@property(nonatomic, copy, nullable) NSString *pageToken;
+
+/** Required. Format: `projects/{project}/locations/{location}`. */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c GTLRApigee_GoogleCloudApigeeV1ListAuthProvidersResponse.
+ *
+ *  Lists AuthProviders in a project and location.
+ *
+ *  @param parent Required. Format: `projects/{project}/locations/{location}`.
+ *
+ *  @return GTLRApigeeQuery_ProjectsLocationsAuthProvidersList
+ *
+ *  @note Automatic pagination will be done when @c shouldFetchNextPages is
+ *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
+ *        information.
+ */
++ (instancetype)queryWithParent:(NSString *)parent;
+
+@end
+
+/**
+ *  Updates an AuthProvider.
+ *
+ *  Method: apigee.projects.locations.authProviders.patch
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeApigeeCloudPlatform
+ */
+@interface GTLRApigeeQuery_ProjectsLocationsAuthProvidersPatch : GTLRApigeeQuery
+
+/**
+ *  Identifier. Format:
+ *  `projects/{project}/locations/{location}/authProviders/{auth_provider}`.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Optional. Fields to update. If unset, all populated mutable fields are
+ *  updated. `*` replaces all mutable fields.
+ *
+ *  String format is a comma-separated list of fields.
+ */
+@property(nonatomic, copy, nullable) NSString *updateMask;
+
+/**
+ *  Fetches a @c GTLRApigee_GoogleCloudApigeeV1AuthProvider.
+ *
+ *  Updates an AuthProvider.
+ *
+ *  @param object The @c GTLRApigee_GoogleCloudApigeeV1AuthProvider to include
+ *    in the query.
+ *  @param name Identifier. Format:
+ *    `projects/{project}/locations/{location}/authProviders/{auth_provider}`.
+ *
+ *  @return GTLRApigeeQuery_ProjectsLocationsAuthProvidersPatch
+ */
++ (instancetype)queryWithObject:(GTLRApigee_GoogleCloudApigeeV1AuthProvider *)object
                            name:(NSString *)name;
 
 @end

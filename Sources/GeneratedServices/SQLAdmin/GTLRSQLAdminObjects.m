@@ -20,6 +20,10 @@ NSString * const kGTLRSQLAdmin_ApiWarning_Code_MaxResultsExceedsLimit = @"MAX_RE
 NSString * const kGTLRSQLAdmin_ApiWarning_Code_RegionUnreachable = @"REGION_UNREACHABLE";
 NSString * const kGTLRSQLAdmin_ApiWarning_Code_SqlApiWarningCodeUnspecified = @"SQL_API_WARNING_CODE_UNSPECIFIED";
 
+// GTLRSQLAdmin_AutoReencryptConfig.resources
+NSString * const kGTLRSQLAdmin_AutoReencryptConfig_Resources_Instance = @"INSTANCE";
+NSString * const kGTLRSQLAdmin_AutoReencryptConfig_Resources_ResourceUnspecified = @"RESOURCE_UNSPECIFIED";
+
 // GTLRSQLAdmin_Backup.backupKind
 NSString * const kGTLRSQLAdmin_Backup_BackupKind_Physical      = @"PHYSICAL";
 NSString * const kGTLRSQLAdmin_Backup_BackupKind_Snapshot      = @"SNAPSHOT";
@@ -288,6 +292,17 @@ NSString * const kGTLRSQLAdmin_ConnectSettings_ServerCaMode_CustomerManagedCasCa
 NSString * const kGTLRSQLAdmin_ConnectSettings_ServerCaMode_GoogleManagedCasCa = @"GOOGLE_MANAGED_CAS_CA";
 NSString * const kGTLRSQLAdmin_ConnectSettings_ServerCaMode_GoogleManagedInternalCa = @"GOOGLE_MANAGED_INTERNAL_CA";
 
+// GTLRSQLAdmin_CustomerManagedCertificate.certificateType
+NSString * const kGTLRSQLAdmin_CustomerManagedCertificate_CertificateType_CertificateTypePeerClientCertificate = @"CERTIFICATE_TYPE_PEER_CLIENT_CERTIFICATE";
+NSString * const kGTLRSQLAdmin_CustomerManagedCertificate_CertificateType_CertificateTypePeerClientKey = @"CERTIFICATE_TYPE_PEER_CLIENT_KEY";
+NSString * const kGTLRSQLAdmin_CustomerManagedCertificate_CertificateType_CertificateTypePeerServerCa = @"CERTIFICATE_TYPE_PEER_SERVER_CA";
+NSString * const kGTLRSQLAdmin_CustomerManagedCertificate_CertificateType_CertificateTypeUnspecified = @"CERTIFICATE_TYPE_UNSPECIFIED";
+
+// GTLRSQLAdmin_CustomerManagedCertificateConfig.intent
+NSString * const kGTLRSQLAdmin_CustomerManagedCertificateConfig_Intent_IntentUnspecified = @"INTENT_UNSPECIFIED";
+NSString * const kGTLRSQLAdmin_CustomerManagedCertificateConfig_Intent_NativeReplication = @"NATIVE_REPLICATION";
+NSString * const kGTLRSQLAdmin_CustomerManagedCertificateConfig_Intent_PgLogical = @"PG_LOGICAL";
+
 // GTLRSQLAdmin_DatabaseInstance.backendType
 NSString * const kGTLRSQLAdmin_DatabaseInstance_BackendType_External = @"EXTERNAL";
 NSString * const kGTLRSQLAdmin_DatabaseInstance_BackendType_FirstGen = @"FIRST_GEN";
@@ -524,6 +539,17 @@ NSString * const kGTLRSQLAdmin_ImportContext_BakImportOptions_BakType_Diff = @"D
 NSString * const kGTLRSQLAdmin_ImportContext_BakImportOptions_BakType_Full = @"FULL";
 NSString * const kGTLRSQLAdmin_ImportContext_BakImportOptions_BakType_Tlog = @"TLOG";
 
+// GTLRSQLAdmin_InitialUser.type
+NSString * const kGTLRSQLAdmin_InitialUser_Type_ActiveDirectoryUser = @"ACTIVE_DIRECTORY_USER";
+NSString * const kGTLRSQLAdmin_InitialUser_Type_BuiltIn        = @"BUILT_IN";
+NSString * const kGTLRSQLAdmin_InitialUser_Type_CloudIamGroup  = @"CLOUD_IAM_GROUP";
+NSString * const kGTLRSQLAdmin_InitialUser_Type_CloudIamGroupServiceAccount = @"CLOUD_IAM_GROUP_SERVICE_ACCOUNT";
+NSString * const kGTLRSQLAdmin_InitialUser_Type_CloudIamGroupUser = @"CLOUD_IAM_GROUP_USER";
+NSString * const kGTLRSQLAdmin_InitialUser_Type_CloudIamServiceAccount = @"CLOUD_IAM_SERVICE_ACCOUNT";
+NSString * const kGTLRSQLAdmin_InitialUser_Type_CloudIamUser   = @"CLOUD_IAM_USER";
+NSString * const kGTLRSQLAdmin_InitialUser_Type_CloudIamWorkforceIdentity = @"CLOUD_IAM_WORKFORCE_IDENTITY";
+NSString * const kGTLRSQLAdmin_InitialUser_Type_EntraidUser    = @"ENTRAID_USER";
+
 // GTLRSQLAdmin_IpConfiguration.serverCaMode
 NSString * const kGTLRSQLAdmin_IpConfiguration_ServerCaMode_CaModeUnspecified = @"CA_MODE_UNSPECIFIED";
 NSString * const kGTLRSQLAdmin_IpConfiguration_ServerCaMode_CustomerManagedCasCa = @"CUSTOMER_MANAGED_CAS_CA";
@@ -595,6 +621,7 @@ NSString * const kGTLRSQLAdmin_Operation_OperationType_MajorVersionUpgrade = @"M
 NSString * const kGTLRSQLAdmin_Operation_OperationType_ManageBackup = @"MANAGE_BACKUP";
 NSString * const kGTLRSQLAdmin_Operation_OperationType_PreCheckMajorVersionUpgrade = @"PRE_CHECK_MAJOR_VERSION_UPGRADE";
 NSString * const kGTLRSQLAdmin_Operation_OperationType_PromoteReplica = @"PROMOTE_REPLICA";
+NSString * const kGTLRSQLAdmin_Operation_OperationType_ReconcileNetworking = @"RECONCILE_NETWORKING";
 NSString * const kGTLRSQLAdmin_Operation_OperationType_ReconfigureOldPrimary = @"RECONFIGURE_OLD_PRIMARY";
 NSString * const kGTLRSQLAdmin_Operation_OperationType_RecreateReplica = @"RECREATE_REPLICA";
 NSString * const kGTLRSQLAdmin_Operation_OperationType_Reencrypt = @"REENCRYPT";
@@ -743,6 +770,11 @@ NSString * const kGTLRSQLAdmin_Settings_ConnectorEnforcement_ConnectorEnforcemen
 NSString * const kGTLRSQLAdmin_Settings_ConnectorEnforcement_NotRequired = @"NOT_REQUIRED";
 NSString * const kGTLRSQLAdmin_Settings_ConnectorEnforcement_Required = @"REQUIRED";
 
+// GTLRSQLAdmin_Settings.connectTunnelAccess
+NSString * const kGTLRSQLAdmin_Settings_ConnectTunnelAccess_ConnectTunnelAccessUnspecified = @"CONNECT_TUNNEL_ACCESS_UNSPECIFIED";
+NSString * const kGTLRSQLAdmin_Settings_ConnectTunnelAccess_Disabled = @"DISABLED";
+NSString * const kGTLRSQLAdmin_Settings_ConnectTunnelAccess_Enabled = @"ENABLED";
+
 // GTLRSQLAdmin_Settings.dataApiAccess
 NSString * const kGTLRSQLAdmin_Settings_DataApiAccess_AllowDataApi = @"ALLOW_DATA_API";
 NSString * const kGTLRSQLAdmin_Settings_DataApiAccess_DataApiAccessUnspecified = @"DATA_API_ACCESS_UNSPECIFIED";
@@ -760,6 +792,12 @@ NSString * const kGTLRSQLAdmin_Settings_Edition_Developer      = @"DEVELOPER";
 NSString * const kGTLRSQLAdmin_Settings_Edition_EditionUnspecified = @"EDITION_UNSPECIFIED";
 NSString * const kGTLRSQLAdmin_Settings_Edition_Enterprise     = @"ENTERPRISE";
 NSString * const kGTLRSQLAdmin_Settings_Edition_EnterprisePlus = @"ENTERPRISE_PLUS";
+
+// GTLRSQLAdmin_Settings.msdtcRpcAuthMode
+NSString * const kGTLRSQLAdmin_Settings_MsdtcRpcAuthMode_AllowOnlySecureRpcCalls = @"ALLOW_ONLY_SECURE_RPC_CALLS";
+NSString * const kGTLRSQLAdmin_Settings_MsdtcRpcAuthMode_FallbackToUnsecureRpcIfNecessary = @"FALLBACK_TO_UNSECURE_RPC_IF_NECESSARY";
+NSString * const kGTLRSQLAdmin_Settings_MsdtcRpcAuthMode_MsdtcRpcAuthModeUnspecified = @"MSDTC_RPC_AUTH_MODE_UNSPECIFIED";
+NSString * const kGTLRSQLAdmin_Settings_MsdtcRpcAuthMode_TurnOffRpcSecurity = @"TURN_OFF_RPC_SECURITY";
 
 // GTLRSQLAdmin_Settings.pricingPlan
 NSString * const kGTLRSQLAdmin_Settings_PricingPlan_Package    = @"PACKAGE";
@@ -908,6 +946,7 @@ NSString * const kGTLRSQLAdmin_User_IamStatus_IamStatusUnspecified = @"IAM_STATU
 NSString * const kGTLRSQLAdmin_User_IamStatus_Inactive         = @"INACTIVE";
 
 // GTLRSQLAdmin_User.type
+NSString * const kGTLRSQLAdmin_User_Type_ActiveDirectoryUser   = @"ACTIVE_DIRECTORY_USER";
 NSString * const kGTLRSQLAdmin_User_Type_BuiltIn               = @"BUILT_IN";
 NSString * const kGTLRSQLAdmin_User_Type_CloudIamGroup         = @"CLOUD_IAM_GROUP";
 NSString * const kGTLRSQLAdmin_User_Type_CloudIamGroupServiceAccount = @"CLOUD_IAM_GROUP_SERVICE_ACCOUNT";
@@ -917,12 +956,41 @@ NSString * const kGTLRSQLAdmin_User_Type_CloudIamUser          = @"CLOUD_IAM_USE
 NSString * const kGTLRSQLAdmin_User_Type_CloudIamWorkforceIdentity = @"CLOUD_IAM_WORKFORCE_IDENTITY";
 NSString * const kGTLRSQLAdmin_User_Type_EntraidUser           = @"ENTRAID_USER";
 
+// GTLRSQLAdmin_WorkloadCapture.captureMode
+NSString * const kGTLRSQLAdmin_WorkloadCapture_CaptureMode_CaptureAndLiveReplay = @"CAPTURE_AND_LIVE_REPLAY";
+NSString * const kGTLRSQLAdmin_WorkloadCapture_CaptureMode_CaptureOnly = @"CAPTURE_ONLY";
+NSString * const kGTLRSQLAdmin_WorkloadCapture_CaptureMode_WorkloadCaptureModeUnspecified = @"WORKLOAD_CAPTURE_MODE_UNSPECIFIED";
+
 // GTLRSQLAdmin_WorkloadCapture.workloadCaptureState
 NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCaptureState_Completed = @"COMPLETED";
 NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCaptureState_Failed = @"FAILED";
 NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCaptureState_Running = @"RUNNING";
 NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCaptureState_StateUnspecified = @"STATE_UNSPECIFIED";
 NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCaptureState_Terminated = @"TERMINATED";
+
+// GTLRSQLAdmin_WorkloadCaptureConfig.captureMode
+NSString * const kGTLRSQLAdmin_WorkloadCaptureConfig_CaptureMode_CaptureAndLiveReplay = @"CAPTURE_AND_LIVE_REPLAY";
+NSString * const kGTLRSQLAdmin_WorkloadCaptureConfig_CaptureMode_CaptureModeUnspecified = @"CAPTURE_MODE_UNSPECIFIED";
+NSString * const kGTLRSQLAdmin_WorkloadCaptureConfig_CaptureMode_CaptureOnly = @"CAPTURE_ONLY";
+
+// GTLRSQLAdmin_WorkloadCaptureConfig.state
+NSString * const kGTLRSQLAdmin_WorkloadCaptureConfig_State_Completed = @"COMPLETED";
+NSString * const kGTLRSQLAdmin_WorkloadCaptureConfig_State_Failed = @"FAILED";
+NSString * const kGTLRSQLAdmin_WorkloadCaptureConfig_State_Running = @"RUNNING";
+NSString * const kGTLRSQLAdmin_WorkloadCaptureConfig_State_StateUnspecified = @"STATE_UNSPECIFIED";
+NSString * const kGTLRSQLAdmin_WorkloadCaptureConfig_State_Terminated = @"TERMINATED";
+
+// GTLRSQLAdmin_WorkloadReplayConfig.replayMode
+NSString * const kGTLRSQLAdmin_WorkloadReplayConfig_ReplayMode_Live = @"LIVE";
+NSString * const kGTLRSQLAdmin_WorkloadReplayConfig_ReplayMode_Offline = @"OFFLINE";
+NSString * const kGTLRSQLAdmin_WorkloadReplayConfig_ReplayMode_ReplayModeUnspecified = @"REPLAY_MODE_UNSPECIFIED";
+
+// GTLRSQLAdmin_WorkloadReplayConfig.state
+NSString * const kGTLRSQLAdmin_WorkloadReplayConfig_State_Completed = @"COMPLETED";
+NSString * const kGTLRSQLAdmin_WorkloadReplayConfig_State_Failed = @"FAILED";
+NSString * const kGTLRSQLAdmin_WorkloadReplayConfig_State_Running = @"RUNNING";
+NSString * const kGTLRSQLAdmin_WorkloadReplayConfig_State_StateUnspecified = @"STATE_UNSPECIFIED";
+NSString * const kGTLRSQLAdmin_WorkloadReplayConfig_State_Terminated = @"TERMINATED";
 
 // ----------------------------------------------------------------------------
 //
@@ -968,6 +1036,24 @@ NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCaptureState_Terminated =
 
 @implementation GTLRSQLAdmin_ApiWarning
 @dynamic code, message, region;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSQLAdmin_AutoReencryptConfig
+//
+
+@implementation GTLRSQLAdmin_AutoReencryptConfig
+@dynamic resources;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"resources" : [NSString class]
+  };
+  return map;
+}
+
 @end
 
 
@@ -1293,6 +1379,34 @@ NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCaptureState_Terminated =
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRSQLAdmin_CustomerManagedCertificate
+//
+
+@implementation GTLRSQLAdmin_CustomerManagedCertificate
+@dynamic certificateType, content, filePath;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSQLAdmin_CustomerManagedCertificateConfig
+//
+
+@implementation GTLRSQLAdmin_CustomerManagedCertificateConfig
+@dynamic bundle, customerManagedCertificates, intent, primaryDnsRecord;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"customerManagedCertificates" : [GTLRSQLAdmin_CustomerManagedCertificate class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRSQLAdmin_Database
 //
 
@@ -1344,7 +1458,8 @@ NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCaptureState_Terminated =
          serviceAccountEmailAddress, settings, skipPrecheck,
          sqlNetworkArchitecture, state, suspensionReason,
          switchTransactionLogsToCloudStorageEnabled, tags,
-         upgradableDatabaseVersions, writeEndpoint;
+         upgradableDatabaseVersions, workloadCaptureConfig,
+         workloadReplayConfig, writeEndpoint;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"ETag" : @"etag" };
@@ -1543,7 +1658,8 @@ NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCaptureState_Terminated =
 //
 
 @implementation GTLRSQLAdmin_DiskEncryptionConfiguration
-@dynamic cmekSourceLogEncryptionEnforced, confidentialMode, kind, kmsKeyName;
+@dynamic autoReencryptConfig, cmekSourceLogEncryptionEnforced, confidentialMode,
+         kind, kmsKeyName;
 
 + (BOOL)isKindValidForClassRegistry {
   // This class has a "kind" property that doesn't appear to be usable to
@@ -1568,6 +1684,16 @@ NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCaptureState_Terminated =
   return NO;
 }
 
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSQLAdmin_DNSEntry
+//
+
+@implementation GTLRSQLAdmin_DNSEntry
+@dynamic dns, ipv4Address;
 @end
 
 
@@ -1598,6 +1724,17 @@ NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCaptureState_Terminated =
 @implementation GTLRSQLAdmin_ExecuteSqlPayload
 @dynamic application, autoIamAuthn, database, partialResultMode,
          passwordSecretVersion, rowLimit, sqlStatement, user;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSQLAdmin_ExecuteSqlReadOnlyPayload
+//
+
+@implementation GTLRSQLAdmin_ExecuteSqlReadOnlyPayload
+@dynamic autoIamAuthn, database, passwordSecretVersion, rowLimit, sqlStatement,
+         user;
 @end
 
 
@@ -1911,6 +2048,42 @@ NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCaptureState_Terminated =
 
 @implementation GTLRSQLAdmin_ImportContext_SqlImportOptions_PostgresImportOptions
 @dynamic clean, ifExists;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSQLAdmin_InitialUser
+//
+
+@implementation GTLRSQLAdmin_InitialUser
+@dynamic name, roles, type;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"roles" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSQLAdmin_InitialUsersConfig
+//
+
+@implementation GTLRSQLAdmin_InitialUsersConfig
+@dynamic initialUsers;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"initialUsers" : [GTLRSQLAdmin_InitialUser class]
+  };
+  return map;
+}
+
 @end
 
 
@@ -2261,6 +2434,24 @@ NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCaptureState_Terminated =
 
 + (NSString *)collectionItemsKey {
   return @"blueGreenDeployments";
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSQLAdmin_ListCustomerManagedCertificatesResponse
+//
+
+@implementation GTLRSQLAdmin_ListCustomerManagedCertificatesResponse
+@dynamic customerManagedCertificates;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"customerManagedCertificates" : [GTLRSQLAdmin_CustomerManagedCertificateConfig class]
+  };
+  return map;
 }
 
 @end
@@ -2677,6 +2868,24 @@ NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCaptureState_Terminated =
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRSQLAdmin_PscDnsReconcileNetworkingRequest
+//
+
+@implementation GTLRSQLAdmin_PscDnsReconcileNetworkingRequest
+@dynamic force, networks;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"networks" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRSQLAdmin_QueryResult
 //
 
@@ -2865,17 +3074,19 @@ NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCaptureState_Terminated =
 @dynamic acceleratedReplicaMode, activationPolicy, activeDirectoryConfig,
          advancedMachineFeatures, authorizedGaeApplications, autoUpgradeEnabled,
          availabilityType, backupConfiguration, collation, connectionPoolConfig,
-         connectorEnforcement, crashSafeReplicationEnabled, dataApiAccess,
-         databaseFlags, databaseReplicationEnabled, dataCacheConfig,
-         dataDiskProvisionedIops, dataDiskProvisionedThroughput, dataDiskSizeGb,
-         dataDiskType, deletionProtectionEnabled, denyMaintenancePeriods,
-         edition, enableDataplexIntegration, enableGoogleMlIntegration,
-         entraidConfig, finalBackupConfig, insightsConfig, ipConfiguration,
-         kind, locationPreference, maintenanceWindow, passwordValidationPolicy,
-         performanceCaptureConfig, pricingPlan, readPoolAutoScaleConfig,
-         replicationLagMaxSeconds, replicationType, retainBackupsOnDelete,
-         settingsVersion, sqlServerAuditConfig, storageAutoResize,
-         storageAutoResizeLimit, tier, timeZone, userLabels;
+         connectorEnforcement, connectTunnelAccess, crashSafeReplicationEnabled,
+         dataApiAccess, databaseFlags, databaseReplicationEnabled,
+         dataCacheConfig, dataDiskProvisionedIops,
+         dataDiskProvisionedThroughput, dataDiskSizeGb, dataDiskType,
+         deletionProtectionEnabled, denyMaintenancePeriods, edition,
+         enableDataplexIntegration, enableGoogleMlIntegration, entraidConfig,
+         finalBackupConfig, initialUsersConfig, insightsConfig, ipConfiguration,
+         kind, locationPreference, maintenanceWindow, msdtcEnabled,
+         msdtcRpcAuthMode, passwordValidationPolicy, performanceCaptureConfig,
+         pricingPlan, readPoolAutoScaleConfig, replicationLagMaxSeconds,
+         replicationType, retainBackupsOnDelete, settingsVersion,
+         sqlServerAuditConfig, sqlServerPasswordValidationPolicy,
+         storageAutoResize, storageAutoResizeLimit, tier, timeZone, userLabels;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
@@ -2991,6 +3202,25 @@ NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCaptureState_Terminated =
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRSQLAdmin_SqlInstancesExecuteSqlReadOnlyResponse
+//
+
+@implementation GTLRSQLAdmin_SqlInstancesExecuteSqlReadOnlyResponse
+@dynamic messages, metadata, results, status;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"messages" : [GTLRSQLAdmin_Message class],
+    @"results" : [GTLRSQLAdmin_QueryResult class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRSQLAdmin_SqlInstancesExecuteSqlResponse
 //
 
@@ -3039,6 +3269,16 @@ NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCaptureState_Terminated =
   return NO;
 }
 
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSQLAdmin_SqlInstancesReconcileNetworkingRequest
+//
+
+@implementation GTLRSQLAdmin_SqlInstancesReconcileNetworkingRequest
+@dynamic location, pscDns;
 @end
 
 
@@ -3193,11 +3433,22 @@ NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCaptureState_Terminated =
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRSQLAdmin_SqlServerPasswordValidationPolicy
+//
+
+@implementation GTLRSQLAdmin_SqlServerPasswordValidationPolicy
+@dynamic enablePasswordPolicy, passwordHistoryLength, passwordMaximumAge,
+         passwordMinimumAge, passwordMinimumLength;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRSQLAdmin_SqlServerUserDetails
 //
 
 @implementation GTLRSQLAdmin_SqlServerUserDetails
-@dynamic disabled, serverRoles;
+@dynamic disabled, passwordPolicy, serverRoles;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
@@ -3206,6 +3457,16 @@ NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCaptureState_Terminated =
   return map;
 }
 
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSQLAdmin_SqlServerUserPasswordPolicy
+//
+
+@implementation GTLRSQLAdmin_SqlServerUserPasswordPolicy
+@dynamic checkExpiry, checkPolicy;
 @end
 
 
@@ -3333,7 +3594,7 @@ NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCaptureState_Terminated =
 //
 
 @implementation GTLRSQLAdmin_StartWorkloadReplayContext
-@dynamic replayInstance, workloadId;
+@dynamic replayInstance, sourceInstance, workloadId;
 @end
 
 
@@ -3494,6 +3755,16 @@ NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCaptureState_Terminated =
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRSQLAdmin_UpdateCustomerManagedCertificateRequest
+//
+
+@implementation GTLRSQLAdmin_UpdateCustomerManagedCertificateRequest
+@dynamic allowMissing, customerManagedCertificateConfig, updateMask;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRSQLAdmin_User
 //
 
@@ -3574,8 +3845,20 @@ NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCaptureState_Terminated =
 //
 
 @implementation GTLRSQLAdmin_WorkloadCapture
-@dynamic backupId, endTime, replayInstance, retentionDays, sourceInstance,
-         startTime, workloadCaptureState, workloadId;
+@dynamic backupId, captureMode, endTime, maxCaptureDuration, replayInstance,
+         retentionDays, sourceInstance, startTime, workloadCaptureState,
+         workloadId;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSQLAdmin_WorkloadCaptureConfig
+//
+
+@implementation GTLRSQLAdmin_WorkloadCaptureConfig
+@dynamic backupId, captureMode, endTime, maxCaptureDuration, replayInstance,
+         retentionDays, startTime, state, workloadId;
 @end
 
 
@@ -3640,4 +3923,14 @@ NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCaptureState_Terminated =
 
 @implementation GTLRSQLAdmin_WorkloadCapturesStopRequest
 @dynamic stopWorkloadCaptureContext;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSQLAdmin_WorkloadReplayConfig
+//
+
+@implementation GTLRSQLAdmin_WorkloadReplayConfig
+@dynamic endTime, replayMode, sourceInstance, startTime, state, workloadId;
 @end

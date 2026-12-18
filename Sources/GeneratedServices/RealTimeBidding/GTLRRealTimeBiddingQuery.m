@@ -16,6 +16,12 @@
 // ----------------------------------------------------------------------------
 // Constants
 
+// adCategoryTaxonomyOverride
+NSString * const kGTLRRealTimeBiddingAdCategoryTaxonomyOverrideAdCategoryTaxonomyUnspecified = @"AD_CATEGORY_TAXONOMY_UNSPECIFIED";
+NSString * const kGTLRRealTimeBiddingAdCategoryTaxonomyOverrideGoogleAdCategoryTaxonomy = @"GOOGLE_AD_CATEGORY_TAXONOMY";
+NSString * const kGTLRRealTimeBiddingAdCategoryTaxonomyOverrideIabContent10 = @"IAB_CONTENT_1_0";
+NSString * const kGTLRRealTimeBiddingAdCategoryTaxonomyOverrideIabContent22 = @"IAB_CONTENT_2_2";
+
 // view
 NSString * const kGTLRRealTimeBiddingViewCreativeViewUnspecified = @"CREATIVE_VIEW_UNSPECIFIED";
 NSString * const kGTLRRealTimeBiddingViewFull                  = @"FULL";
@@ -33,7 +39,7 @@ NSString * const kGTLRRealTimeBiddingViewServingDecisionOnly   = @"SERVING_DECIS
 
 @implementation GTLRRealTimeBiddingQuery_BiddersCreativesList
 
-@dynamic filter, pageSize, pageToken, parent, view;
+@dynamic adCategoryTaxonomyOverride, filter, pageSize, pageToken, parent, view;
 
 + (instancetype)queryWithParent:(NSString *)parent {
   NSArray *pathParams = @[ @"parent" ];
@@ -653,7 +659,7 @@ NSString * const kGTLRRealTimeBiddingViewServingDecisionOnly   = @"SERVING_DECIS
 
 @implementation GTLRRealTimeBiddingQuery_BuyersCreativesGet
 
-@dynamic name, view;
+@dynamic adCategoryTaxonomyOverride, name, view;
 
 + (instancetype)queryWithName:(NSString *)name {
   NSArray *pathParams = @[ @"name" ];
@@ -672,7 +678,7 @@ NSString * const kGTLRRealTimeBiddingViewServingDecisionOnly   = @"SERVING_DECIS
 
 @implementation GTLRRealTimeBiddingQuery_BuyersCreativesList
 
-@dynamic filter, pageSize, pageToken, parent, view;
+@dynamic adCategoryTaxonomyOverride, filter, pageSize, pageToken, parent, view;
 
 + (instancetype)queryWithParent:(NSString *)parent {
   NSArray *pathParams = @[ @"parent" ];

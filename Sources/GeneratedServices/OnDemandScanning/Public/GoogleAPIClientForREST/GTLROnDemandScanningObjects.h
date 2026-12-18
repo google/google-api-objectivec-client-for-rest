@@ -4590,6 +4590,9 @@ FOUNDATION_EXTERN NSString * const kGTLROnDemandScanning_WorkspacePolicyResult_V
 
 @property(nonatomic, copy, nullable) NSString *unused;
 
+/** The vendor of the package, used to disambiguate CPE matches. */
+@property(nonatomic, copy, nullable) NSString *vendor;
+
 /** The version of the package being analysed */
 @property(nonatomic, copy, nullable) NSString *version;
 

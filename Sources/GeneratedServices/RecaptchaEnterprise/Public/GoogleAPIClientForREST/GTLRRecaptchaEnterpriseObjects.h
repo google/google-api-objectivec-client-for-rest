@@ -24,6 +24,7 @@
 @class GTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1AppleDeveloperId;
 @class GTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1AssessmentEnvironment;
 @class GTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1Bot;
+@class GTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1BotVerificationInfo;
 @class GTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1ChallengeMetrics;
 @class GTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1ChallengeRule;
 @class GTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1ChallengeRuleChallengeOutcome;
@@ -462,6 +463,44 @@ FOUNDATION_EXTERN NSString * const kGTLRRecaptchaEnterprise_GoogleCloudRecaptcha
  *  Value: "SEARCH_INDEXER"
  */
 FOUNDATION_EXTERN NSString * const kGTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1Bot_BotType_SearchIndexer;
+
+// ----------------------------------------------------------------------------
+// GTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1BotVerificationInfo.verificationLevel
+
+/**
+ *  Bot has self-identified, but its identity has not been verified by
+ *  reCAPTCHA.
+ *
+ *  Value: "SELF_IDENTIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1BotVerificationInfo_VerificationLevel_SelfIdentified;
+/**
+ *  Bot identity is suspected based on heuristic signals, but not verified by
+ *  reCAPTCHA. Suspected detections might evolve as bot signatures change.
+ *
+ *  Value: "SUSPECTED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1BotVerificationInfo_VerificationLevel_Suspected;
+/**
+ *  Bot has not declared its identity, but reCAPTCHA identified it with high
+ *  confidence based on technical signatures. Undeclared detections might evolve
+ *  as bot signatures change.
+ *
+ *  Value: "UNDECLARED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1BotVerificationInfo_VerificationLevel_Undeclared;
+/**
+ *  Default value. The verification level is unspecified or unknown.
+ *
+ *  Value: "VERIFICATION_LEVEL_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1BotVerificationInfo_VerificationLevel_VerificationLevelUnspecified;
+/**
+ *  Bot identity has been verified by reCAPTCHA.
+ *
+ *  Value: "VERIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1BotVerificationInfo_VerificationLevel_Verified;
 
 // ----------------------------------------------------------------------------
 // GTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1ChallengeRuleChallengeOutcome.difficulty
@@ -1587,12 +1626,58 @@ FOUNDATION_EXTERN NSString * const kGTLRRecaptchaEnterprise_GoogleCloudRecaptcha
  *  stackscope - CONTENT_SCRAPER * manus - AI_AGENT * kernel-sh - AI_AGENT *
  *  zvelo - SEARCH_INDEXER * meta-muse - AI_AGENT * duck-duck-bot -
  *  SEARCH_INDEXER * my-porta - SEARCH_INDEXER * ison-search - SEARCH_INDEXER *
- *  rokt - SEARCH_INDEXER Ensure that your applications can handle identifier
- *  values not explicitly listed here. Deprecated values might take some time to
- *  stop showing up in responses. New values can be pushed so this list should
- *  be taken as non exhaustive.
+ *  rokt - SEARCH_INDEXER *
+ *  [claude-agent](https://support.claude.com/en/articles/18234133-how-do-anthropic-hosted-browsers-identify-themselves-when-they-browse-the-web-on-a-user-s-behalf)
+ *  - AI_AGENT *
+ *  [claude-user](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler)
+ *  - AI_AGENT *
+ *  [claude-bot](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler)
+ *  - CONTENT_SCRAPER *
+ *  [claude-search-bot](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler)
+ *  - SEARCH_INDEXER Ensure that your applications can handle identifier values
+ *  not explicitly listed here. Deprecated values might take some time to stop
+ *  showing up in responses. New values can be pushed so this list should be
+ *  taken as non exhaustive.
  */
 @property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Optional. Verification details and confidence tier for the bot's claimed or
+ *  detected identity.
+ */
+@property(nonatomic, strong, nullable) GTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1BotVerificationInfo *verificationInfo;
+
+@end
+
+
+/**
+ *  Verification metadata and trust assessment for a detected bot.
+ */
+@interface GTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1BotVerificationInfo : GTLRObject
+
+/**
+ *  Optional. The verification level indicating reCAPTCHA's confidence in the
+ *  bot's identity.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1BotVerificationInfo_VerificationLevel_SelfIdentified
+ *        Bot has self-identified, but its identity has not been verified by
+ *        reCAPTCHA. (Value: "SELF_IDENTIFIED")
+ *    @arg @c kGTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1BotVerificationInfo_VerificationLevel_Suspected
+ *        Bot identity is suspected based on heuristic signals, but not verified
+ *        by reCAPTCHA. Suspected detections might evolve as bot signatures
+ *        change. (Value: "SUSPECTED")
+ *    @arg @c kGTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1BotVerificationInfo_VerificationLevel_Undeclared
+ *        Bot has not declared its identity, but reCAPTCHA identified it with
+ *        high confidence based on technical signatures. Undeclared detections
+ *        might evolve as bot signatures change. (Value: "UNDECLARED")
+ *    @arg @c kGTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1BotVerificationInfo_VerificationLevel_VerificationLevelUnspecified
+ *        Default value. The verification level is unspecified or unknown.
+ *        (Value: "VERIFICATION_LEVEL_UNSPECIFIED")
+ *    @arg @c kGTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1BotVerificationInfo_VerificationLevel_Verified
+ *        Bot identity has been verified by reCAPTCHA. (Value: "VERIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *verificationLevel;
 
 @end
 
@@ -1643,7 +1728,7 @@ FOUNDATION_EXTERN NSString * const kGTLRRecaptchaEnterprise_GoogleCloudRecaptcha
  */
 @interface GTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1ChallengeRule : GTLRObject
 
-/** Present a challenge to the user. */
+/** Indicates that a challenge should be presented to the user. */
 @property(nonatomic, strong, nullable) GTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1ChallengeRuleChallengeOutcome *challenge;
 
 /**
@@ -1657,15 +1742,14 @@ FOUNDATION_EXTERN NSString * const kGTLRRecaptchaEnterprise_GoogleCloudRecaptcha
  */
 @property(nonatomic, copy, nullable) NSString *condition;
 
-/** Do not present a challenge to the user. */
+/** Indicates that no challenge should be presented to the user. */
 @property(nonatomic, strong, nullable) GTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1ChallengeRuleNoChallengeOutcome *noChallenge;
 
 @end
 
 
 /**
- *  An outcome that indicates that a challenge of a specified difficulty should
- *  be presented to the user.
+ *  Indicates that a challenge should be presented to the user.
  */
 @interface GTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1ChallengeRuleChallengeOutcome : GTLRObject
 
@@ -1722,7 +1806,7 @@ FOUNDATION_EXTERN NSString * const kGTLRRecaptchaEnterprise_GoogleCloudRecaptcha
 
 
 /**
- *  An outcome that indicates that no challenge should be presented to the user.
+ *  Indicates that no challenge should be presented to the user.
  */
 @interface GTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1ChallengeRuleNoChallengeOutcome : GTLRObject
 @end
@@ -2884,6 +2968,14 @@ FOUNDATION_EXTERN NSString * const kGTLRRecaptchaEnterprise_GoogleCloudRecaptcha
  *        A solution was submitted that was correct. (Value: "PASSED")
  */
 @property(nonatomic, copy, nullable) NSString *challenge;
+
+/**
+ *  Output only. Bots detected in the event, ordered from highest to lowest
+ *  trust and confidence in the bot's identity (`VERIFIED`, `SELF_IDENTIFIED`,
+ *  `UNDECLARED`, `SUSPECTED`). Empty when no bots are detected, and typically
+ *  contains at most one entry unless multiple bot signatures match the event.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRRecaptchaEnterprise_GoogleCloudRecaptchaenterpriseV1Bot *> *detectedBots;
 
 /**
  *  Output only. Additional reasons contributing to the risk analysis verdict.

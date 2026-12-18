@@ -32,6 +32,13 @@ NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_DistanceAdjustm
 NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_DistanceAdjustmentStrategy_OriginDestination = @"ORIGIN_DESTINATION";
 NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_DistanceAdjustmentStrategy_StrategyUnspecified = @"STRATEGY_UNSPECIFIED";
 
+// GTLRTravelImpactModel_EmissionsProvenanceEntry.fuelBurnCorrectionStrategy
+NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_FuelBurnCorrectionStrategy_CountryPairYear = @"COUNTRY_PAIR_YEAR";
+NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_FuelBurnCorrectionStrategy_GlobalYear = @"GLOBAL_YEAR";
+NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_FuelBurnCorrectionStrategy_OriginDestinationYear = @"ORIGIN_DESTINATION_YEAR";
+NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_FuelBurnCorrectionStrategy_StrategyUnspecified = @"STRATEGY_UNSPECIFIED";
+NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_FuelBurnCorrectionStrategy_UltraShortHaulDefault = @"ULTRA_SHORT_HAUL_DEFAULT";
+
 // GTLRTravelImpactModel_EmissionsProvenanceEntry.fuelBurnEeaStrategy
 NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_FuelBurnEeaStrategy_AircraftMappingExact = @"AIRCRAFT_MAPPING_EXACT";
 NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_FuelBurnEeaStrategy_AircraftMappingFallback = @"AIRCRAFT_MAPPING_FALLBACK";
@@ -41,6 +48,7 @@ NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_FuelBurnEeaStra
 // GTLRTravelImpactModel_EmissionsProvenanceEntry.loadFactorsChAviationStrategy
 NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_LoadFactorsChAviationStrategy_ActualCarrierYearMonth = @"ACTUAL_CARRIER_YEAR_MONTH";
 NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_LoadFactorsChAviationStrategy_CarrierMonth = @"CARRIER_MONTH";
+NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_LoadFactorsChAviationStrategy_CarrierQuarter = @"CARRIER_QUARTER";
 NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_LoadFactorsChAviationStrategy_StrategyUnspecified = @"STRATEGY_UNSPECIFIED";
 
 // GTLRTravelImpactModel_EmissionsProvenanceEntry.loadFactorsT100Strategy
@@ -54,26 +62,46 @@ NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntry
 NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntryType_DistanceAdjustment = @"DISTANCE_ADJUSTMENT";
 NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntryType_EmissionsProvenanceEntryTypeUnspecified = @"EMISSIONS_PROVENANCE_ENTRY_TYPE_UNSPECIFIED";
 NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntryType_FuelBurn = @"FUEL_BURN";
+NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntryType_FuelBurnCorrection = @"FUEL_BURN_CORRECTION";
 NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntryType_LoadFactors = @"LOAD_FACTORS";
 NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntryType_SeatAreaRatios = @"SEAT_AREA_RATIOS";
 NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntryType_SeatingConfig = @"SEATING_CONFIG";
+NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntryType_ShortLivedClimatePollutantH2o = @"SHORT_LIVED_CLIMATE_POLLUTANT_H2O";
+NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntryType_ShortLivedClimatePollutantNox = @"SHORT_LIVED_CLIMATE_POLLUTANT_NOX";
+NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntryType_ShortLivedClimatePollutantNvpm = @"SHORT_LIVED_CLIMATE_POLLUTANT_NVPM";
+NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntryType_ShortLivedClimatePollutantSox = @"SHORT_LIVED_CLIMATE_POLLUTANT_SOX";
+NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntryType_SustainableAviationFuel = @"SUSTAINABLE_AVIATION_FUEL";
 
 // GTLRTravelImpactModel_EmissionsProvenanceEntry.seatAreaRatioIataStrategy
 NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_SeatAreaRatioIataStrategy_NarrowAircraftBody = @"NARROW_AIRCRAFT_BODY";
 NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_SeatAreaRatioIataStrategy_StrategyUnspecified = @"STRATEGY_UNSPECIFIED";
 NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_SeatAreaRatioIataStrategy_WideAircraftBody = @"WIDE_AIRCRAFT_BODY";
 
+// GTLRTravelImpactModel_EmissionsProvenanceEntry.shortLivedClimatePollutantStrategy
+NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_ShortLivedClimatePollutantStrategy_AircraftMappingExact = @"AIRCRAFT_MAPPING_EXACT";
+NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_ShortLivedClimatePollutantStrategy_AircraftMappingFallback = @"AIRCRAFT_MAPPING_FALLBACK";
+NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_ShortLivedClimatePollutantStrategy_AircraftMappingFallbackWithCorrectionFactor = @"AIRCRAFT_MAPPING_FALLBACK_WITH_CORRECTION_FACTOR";
+NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_ShortLivedClimatePollutantStrategy_StrategyUnspecified = @"STRATEGY_UNSPECIFIED";
+
 // GTLRTravelImpactModel_EmissionsProvenanceEntry.source
 NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_Source_AircraftModelTypical = @"AIRCRAFT_MODEL_TYPICAL";
 NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_Source_ChAviation = @"CH_AVIATION";
 NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_Source_DataSourceUnspecified = @"DATA_SOURCE_UNSPECIFIED";
+NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_Source_Easa = @"EASA";
 NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_Source_Eea = @"EEA";
 NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_Source_GlobalDefault = @"GLOBAL_DEFAULT";
 NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_Source_Iata = @"IATA";
+NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_Source_Icct = @"ICCT";
 NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_Source_Icl = @"ICL";
 NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_Source_Oag = @"OAG";
 NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_Source_OperatingCarrier = @"OPERATING_CARRIER";
 NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_Source_T100 = @"T100";
+NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_Source_UkDepartmentForTransport = @"UK_DEPARTMENT_FOR_TRANSPORT";
+
+// GTLRTravelImpactModel_EmissionsProvenanceEntry.sustainableAviationFuelStrategy
+NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_SustainableAviationFuelStrategy_EuSafMandate = @"EU_SAF_MANDATE";
+NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_SustainableAviationFuelStrategy_StrategyUnspecified = @"STRATEGY_UNSPECIFIED";
+NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_SustainableAviationFuelStrategy_UkSafMandate = @"UK_SAF_MANDATE";
 
 // GTLRTravelImpactModel_FlightEmissionsDetails.contrailsImpactBucket
 NSString * const kGTLRTravelImpactModel_FlightEmissionsDetails_ContrailsImpactBucket_ContrailsImpactModerate = @"CONTRAILS_IMPACT_MODERATE";
@@ -175,6 +203,42 @@ NSString * const kGTLRTravelImpactModel_Scope3FlightSegment_CabinClass_PremiumEc
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
     @"flightEmissions" : [GTLRTravelImpactModel_FlightWithEmissions class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRTravelImpactModel_ComputeScope3DetailedFlightEmissionsRequest
+//
+
+@implementation GTLRTravelImpactModel_ComputeScope3DetailedFlightEmissionsRequest
+@dynamic flights, modelVersion;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"flights" : [GTLRTravelImpactModel_Scope3FlightSegment class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRTravelImpactModel_ComputeScope3DetailedFlightEmissionsResponse
+//
+
+@implementation GTLRTravelImpactModel_ComputeScope3DetailedFlightEmissionsResponse
+@dynamic flightsDetailedEmissions, modelVersion;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"flightsDetailedEmissions" : [GTLRTravelImpactModel_Scope3FlightWithDetailedEmissions class]
   };
   return map;
 }
@@ -286,6 +350,16 @@ NSString * const kGTLRTravelImpactModel_Scope3FlightSegment_CabinClass_PremiumEc
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRTravelImpactModel_EmissionsBreakdownDetails
+//
+
+@implementation GTLRTravelImpactModel_EmissionsBreakdownDetails
+@dynamic ttwEmissionsBreakdown, wttEmissionsBreakdown;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRTravelImpactModel_EmissionsGramsPerPax
 //
 
@@ -301,7 +375,7 @@ NSString * const kGTLRTravelImpactModel_Scope3FlightSegment_CabinClass_PremiumEc
 
 @implementation GTLRTravelImpactModel_EmissionsMetadata
 @dynamic easaLabelMetadata, emissionsProvenance,
-         timWebsiteEmissionsCalculatorUrl;
+         sustainableAviationFuelMetadata, timWebsiteEmissionsCalculatorUrl;
 @end
 
 
@@ -331,9 +405,11 @@ NSString * const kGTLRTravelImpactModel_Scope3FlightSegment_CabinClass_PremiumEc
 @implementation GTLRTravelImpactModel_EmissionsProvenanceEntry
 @dynamic cargoMassFractionData, cargoMassFractionT100Strategy, dataCategory,
          distanceAdjustmentStrategy, estimatedFlightDistanceKm,
+         fuelBurnCorrectionFactorData, fuelBurnCorrectionStrategy,
          fuelBurnEeaStrategy, loadFactorsChAviationStrategy, loadFactorsData,
          loadFactorsT100Strategy, provenanceEntryType,
-         seatAreaRatioIataStrategy, source, sourceVersion;
+         seatAreaRatioIataStrategy, shortLivedClimatePollutantStrategy, source,
+         sourceVersion, sustainableAviationFuelStrategy;
 @end
 
 
@@ -353,8 +429,8 @@ NSString * const kGTLRTravelImpactModel_Scope3FlightSegment_CabinClass_PremiumEc
 //
 
 @implementation GTLRTravelImpactModel_FlightEmissionsDetails
-@dynamic contrailsImpactBucket, emissionsBreakdown, emissionsGramsPerPax,
-         source;
+@dynamic contrailsImpactBucket, emissionsBreakdown, emissionsBreakdownDetails,
+         emissionsGramsPerPax, source;
 @end
 
 
@@ -364,7 +440,15 @@ NSString * const kGTLRTravelImpactModel_Scope3FlightSegment_CabinClass_PremiumEc
 //
 
 @implementation GTLRTravelImpactModel_FlightWithDetailedEmissions
-@dynamic emissionsMetadata, flight, flightEmissionsDetails;
+@dynamic emissionsMetadata, errors, flight, flightEmissionsDetails;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"errors" : [GTLRTravelImpactModel_Status class]
+  };
+  return map;
+}
+
 @end
 
 
@@ -374,8 +458,16 @@ NSString * const kGTLRTravelImpactModel_Scope3FlightSegment_CabinClass_PremiumEc
 //
 
 @implementation GTLRTravelImpactModel_FlightWithEmissions
-@dynamic contrailsImpactBucket, easaLabelMetadata, emissionsGramsPerPax, flight,
-         source;
+@dynamic contrailsImpactBucket, easaLabelMetadata, emissionsGramsPerPax, errors,
+         flight, source;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"errors" : [GTLRTravelImpactModel_Status class]
+  };
+  return map;
+}
+
 @end
 
 
@@ -396,6 +488,16 @@ NSString * const kGTLRTravelImpactModel_Scope3FlightSegment_CabinClass_PremiumEc
 
 @implementation GTLRTravelImpactModel_ModelVersion
 @dynamic dated, major, minor, patch;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRTravelImpactModel_Scope3EmissionsMetadata
+//
+
+@implementation GTLRTravelImpactModel_Scope3EmissionsMetadata
+@dynamic emissionsProvenance, timWebsiteEmissionsCalculatorUrl;
 @end
 
 
@@ -423,9 +525,101 @@ NSString * const kGTLRTravelImpactModel_Scope3FlightSegment_CabinClass_PremiumEc
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRTravelImpactModel_Scope3FlightWithDetailedEmissions
+//
+
+@implementation GTLRTravelImpactModel_Scope3FlightWithDetailedEmissions
+@dynamic emissionsMetadata, flightEmissions;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRTravelImpactModel_SlcpEmissionsBreakdown
+//
+
+@implementation GTLRTravelImpactModel_SlcpEmissionsBreakdown
+@dynamic h2oEmissionsCo2eGramsPerPax, noxEmissionsCo2eGramsPerPax,
+         nvpmEmissionsCo2eGramsPerPax, soxEmissionsCo2eGramsPerPax;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRTravelImpactModel_Status
+//
+
+@implementation GTLRTravelImpactModel_Status
+@dynamic code, details, message;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"details" : [GTLRTravelImpactModel_Status_Details_Item class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRTravelImpactModel_Status_Details_Item
+//
+
+@implementation GTLRTravelImpactModel_Status_Details_Item
+
++ (Class)classForAdditionalProperties {
+  return [NSObject class];
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRTravelImpactModel_SustainableAviationFuelMetadata
+//
+
+@implementation GTLRTravelImpactModel_SustainableAviationFuelMetadata
+@dynamic blendRatio;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRTravelImpactModel_TtwEmissionsBreakdown
+//
+
+@implementation GTLRTravelImpactModel_TtwEmissionsBreakdown
+@dynamic baselineEmissionsGramsPerPax, safAdjustmentEmissionsGramsPerPax,
+         slcpEmissionsBreakdown;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRTravelImpactModel_TypicalFlightEmissions
 //
 
 @implementation GTLRTravelImpactModel_TypicalFlightEmissions
-@dynamic emissionsGramsPerPax, market;
+@dynamic emissionsGramsPerPax, errors, market;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"errors" : [GTLRTravelImpactModel_Status class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRTravelImpactModel_WttEmissionsBreakdown
+//
+
+@implementation GTLRTravelImpactModel_WttEmissionsBreakdown
+@dynamic baselineEmissionsGramsPerPax, safAdjustmentEmissionsGramsPerPax;
 @end

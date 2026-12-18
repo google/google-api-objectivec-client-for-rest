@@ -888,6 +888,198 @@ NSString * const kGTLRHangoutsChatSpaceViewSpaceViewUnspecified = @"SPACE_VIEW_U
 
 @end
 
+@implementation GTLRHangoutsChatQuery_SpacesStreamMessagesAppendStreamMessageContent
+
+@dynamic name;
+
++ (instancetype)queryWithObject:(GTLRHangoutsChat_AppendStreamMessageContentRequest *)object
+                           name:(NSString *)name {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}:appendStreamMessageContent";
+  GTLRHangoutsChatQuery_SpacesStreamMessagesAppendStreamMessageContent *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"POST"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.name = name;
+  query.expectedObjectClass = [GTLRHangoutsChat_StreamMessage class];
+  query.loggingName = @"chat.spaces.streamMessages.appendStreamMessageContent";
+  return query;
+}
+
+@end
+
+@implementation GTLRHangoutsChatQuery_SpacesStreamMessagesCommit
+
+@dynamic name;
+
++ (instancetype)queryWithObject:(GTLRHangoutsChat_CommitStreamMessageRequest *)object
+                           name:(NSString *)name {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}:commit";
+  GTLRHangoutsChatQuery_SpacesStreamMessagesCommit *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"POST"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.name = name;
+  query.expectedObjectClass = [GTLRHangoutsChat_CommitStreamMessageResponse class];
+  query.loggingName = @"chat.spaces.streamMessages.commit";
+  return query;
+}
+
+@end
+
+@implementation GTLRHangoutsChatQuery_SpacesStreamMessagesCreate
+
+@dynamic parent;
+
++ (instancetype)queryWithObject:(GTLRHangoutsChat_StreamMessage *)object
+                         parent:(NSString *)parent {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[ @"parent" ];
+  NSString *pathURITemplate = @"v1/{+parent}/streamMessages";
+  GTLRHangoutsChatQuery_SpacesStreamMessagesCreate *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"POST"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.parent = parent;
+  query.expectedObjectClass = [GTLRHangoutsChat_StreamMessage class];
+  query.loggingName = @"chat.spaces.streamMessages.create";
+  return query;
+}
+
+@end
+
+@implementation GTLRHangoutsChatQuery_SpacesStreamMessagesDelete
+
+@dynamic name;
+
++ (instancetype)queryWithName:(NSString *)name {
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}";
+  GTLRHangoutsChatQuery_SpacesStreamMessagesDelete *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"DELETE"
+                       pathParameterNames:pathParams];
+  query.name = name;
+  query.expectedObjectClass = [GTLRHangoutsChat_Empty class];
+  query.loggingName = @"chat.spaces.streamMessages.delete";
+  return query;
+}
+
+@end
+
+@implementation GTLRHangoutsChatQuery_SpacesStreamMessagesPatch
+
+@dynamic name, updateMask;
+
++ (instancetype)queryWithObject:(GTLRHangoutsChat_StreamMessage *)object
+                           name:(NSString *)name {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}";
+  GTLRHangoutsChatQuery_SpacesStreamMessagesPatch *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"PATCH"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.name = name;
+  query.expectedObjectClass = [GTLRHangoutsChat_StreamMessage class];
+  query.loggingName = @"chat.spaces.streamMessages.patch";
+  return query;
+}
+
+@end
+
+@implementation GTLRHangoutsChatQuery_SpacesThreadsGet
+
+@dynamic name;
+
++ (instancetype)queryWithName:(NSString *)name {
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}";
+  GTLRHangoutsChatQuery_SpacesThreadsGet *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:nil
+                       pathParameterNames:pathParams];
+  query.name = name;
+  query.expectedObjectClass = [GTLRHangoutsChat_Thread class];
+  query.loggingName = @"chat.spaces.threads.get";
+  return query;
+}
+
+@end
+
+@implementation GTLRHangoutsChatQuery_SpacesThreadsList
+
+@dynamic pageSize, pageToken, parent;
+
++ (instancetype)queryWithParent:(NSString *)parent {
+  NSArray *pathParams = @[ @"parent" ];
+  NSString *pathURITemplate = @"v1/{+parent}/threads";
+  GTLRHangoutsChatQuery_SpacesThreadsList *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:nil
+                       pathParameterNames:pathParams];
+  query.parent = parent;
+  query.expectedObjectClass = [GTLRHangoutsChat_ListThreadsResponse class];
+  query.loggingName = @"chat.spaces.threads.list";
+  return query;
+}
+
+@end
+
+@implementation GTLRHangoutsChatQuery_SpacesThreadsPatch
+
+@dynamic name, updateMask;
+
++ (instancetype)queryWithObject:(GTLRHangoutsChat_Thread *)object
+                           name:(NSString *)name {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}";
+  GTLRHangoutsChatQuery_SpacesThreadsPatch *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"PATCH"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.name = name;
+  query.expectedObjectClass = [GTLRHangoutsChat_Thread class];
+  query.loggingName = @"chat.spaces.threads.patch";
+  return query;
+}
+
+@end
+
 @implementation GTLRHangoutsChatQuery_UsersAvailabilityGet
 
 @dynamic name;
@@ -1259,6 +1451,33 @@ NSString * const kGTLRHangoutsChatSpaceViewSpaceViewUnspecified = @"SPACE_VIEW_U
   query.name = name;
   query.expectedObjectClass = [GTLRHangoutsChat_ThreadReadState class];
   query.loggingName = @"chat.users.spaces.threads.getThreadReadState";
+  return query;
+}
+
+@end
+
+@implementation GTLRHangoutsChatQuery_UsersSpacesThreadsUpdateThreadReadState
+
+@dynamic name, updateMask;
+
++ (instancetype)queryWithObject:(GTLRHangoutsChat_ThreadReadState *)object
+                           name:(NSString *)name {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}";
+  GTLRHangoutsChatQuery_UsersSpacesThreadsUpdateThreadReadState *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"PATCH"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.name = name;
+  query.expectedObjectClass = [GTLRHangoutsChat_ThreadReadState class];
+  query.loggingName = @"chat.users.spaces.threads.updateThreadReadState";
   return query;
 }
 

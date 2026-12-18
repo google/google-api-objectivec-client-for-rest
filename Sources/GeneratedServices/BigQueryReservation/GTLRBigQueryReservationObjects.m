@@ -89,6 +89,15 @@ NSString * const kGTLRBigQueryReservation_Reservation_ScalingMode_AutoscaleOnly 
 NSString * const kGTLRBigQueryReservation_Reservation_ScalingMode_IdleSlotsOnly = @"IDLE_SLOTS_ONLY";
 NSString * const kGTLRBigQueryReservation_Reservation_ScalingMode_ScalingModeUnspecified = @"SCALING_MODE_UNSPECIFIED";
 
+// GTLRBigQueryReservation_SoftFailoverStatus.currentState
+NSString * const kGTLRBigQueryReservation_SoftFailoverStatus_CurrentState_ActivatingReservation = @"ACTIVATING_RESERVATION";
+NSString * const kGTLRBigQueryReservation_SoftFailoverStatus_CurrentState_Completed = @"COMPLETED";
+NSString * const kGTLRBigQueryReservation_SoftFailoverStatus_CurrentState_FinalizingFailover = @"FINALIZING_FAILOVER";
+NSString * const kGTLRBigQueryReservation_SoftFailoverStatus_CurrentState_InitiatingFailover = @"INITIATING_FAILOVER";
+NSString * const kGTLRBigQueryReservation_SoftFailoverStatus_CurrentState_ReplicatingDataset = @"REPLICATING_DATASET";
+NSString * const kGTLRBigQueryReservation_SoftFailoverStatus_CurrentState_StateUnspecified = @"STATE_UNSPECIFIED";
+NSString * const kGTLRBigQueryReservation_SoftFailoverStatus_CurrentState_UpdatingRouting = @"UPDATING_ROUTING";
+
 // GTLRBigQueryReservation_UpgradeEditionRequest.targetEdition
 NSString * const kGTLRBigQueryReservation_UpgradeEditionRequest_TargetEdition_EditionUnspecified = @"EDITION_UNSPECIFIED";
 NSString * const kGTLRBigQueryReservation_UpgradeEditionRequest_TargetEdition_Enterprise = @"ENTERPRISE";
@@ -221,6 +230,16 @@ NSString * const kGTLRBigQueryReservation_UpgradeEditionRequest_TargetEdition_St
   return @{ @"descriptionProperty" : @"description" };
 }
 
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRBigQueryReservation_FailoverEvent
+//
+
+@implementation GTLRBigQueryReservation_FailoverEvent
+@dynamic softFailoverStatus;
 @end
 
 
@@ -389,11 +408,11 @@ NSString * const kGTLRBigQueryReservation_UpgradeEditionRequest_TargetEdition_St
 //
 
 @implementation GTLRBigQueryReservation_Reservation
-@dynamic autoscale, concurrency, creationTime, edition, ignoreIdleSlots, labels,
-         maxSlots, multiRegionAuxiliary, name, originalPrimaryLocation,
-         primaryLocation, replicationStatus, reservationGroup,
-         reservationGroupPath, scalingMode, schedulingPolicy, secondaryLocation,
-         slotCapacity, updateTime;
+@dynamic autoscale, concurrency, creationTime, edition, failoverEvent,
+         ignoreIdleSlots, labels, maxSlots, multiRegionAuxiliary, name,
+         originalPrimaryLocation, primaryLocation, replicationStatus,
+         reservationGroup, reservationGroupPath, scalingMode, schedulingPolicy,
+         secondaryLocation, slotCapacity, updateTime;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
@@ -490,6 +509,16 @@ NSString * const kGTLRBigQueryReservation_UpgradeEditionRequest_TargetEdition_St
 
 @implementation GTLRBigQueryReservation_SetIamPolicyRequest
 @dynamic policy, updateMask;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRBigQueryReservation_SoftFailoverStatus
+//
+
+@implementation GTLRBigQueryReservation_SoftFailoverStatus
+@dynamic currentState, lastStateChangeTime;
 @end
 
 

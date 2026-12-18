@@ -4,8 +4,11 @@
 // API:
 //   Firebase Crashlytics API (firebasecrashlytics/v1alpha)
 // Description:
-//   This service provides an API for mobile app developers to request deletion
-//   of user's crash reports.
+//   Provides programmatic access to Firebase Crashlytics reports, issues,
+//   retained events, notes, alert policies, and user crash report deletion.
+//   Mirrors Firebase console operational views (up to 90 days of retention);
+//   for complete event-level exports and reconciliation, use the Crashlytics
+//   BigQuery export.
 // Documentation:
 //   https://firebase.google.com/docs/crashlytics
 
@@ -276,7 +279,13 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlyticsViewReportViewUnspeci
 @end
 
 /**
- *  Fetch a batch of up to 100 events by name.
+ *  Fetch a batch of up to 100 events by name. Every entry in `names` must match
+ *  the `parent` app and project (`project` may be `-`), or the entire request
+ *  fails with `INVALID_ARGUMENT`. Requested event IDs that do not exist for the
+ *  `parent` app (including IDs belonging to another app) or lack retained
+ *  details (for example, not sampled for detailed storage on mobile, deleted
+ *  via `DeleteUserCrashReports`, or past the 90-day retention window) are
+ *  omitted from the response.
  *
  *  Method: firebasecrashlytics.projects.apps.events.batchGet
  *
@@ -312,7 +321,13 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlyticsViewReportViewUnspeci
 /**
  *  Fetches a @c GTLRFirebaseCrashlytics_BatchGetEventsResponse.
  *
- *  Fetch a batch of up to 100 events by name.
+ *  Fetch a batch of up to 100 events by name. Every entry in `names` must match
+ *  the `parent` app and project (`project` may be `-`), or the entire request
+ *  fails with `INVALID_ARGUMENT`. Requested event IDs that do not exist for the
+ *  `parent` app (including IDs belonging to another app) or lack retained
+ *  details (for example, not sampled for detailed storage on mobile, deleted
+ *  via `DeleteUserCrashReports`, or past the 90-day retention window) are
+ *  omitted from the response.
  *
  *  @param parent Required. The firebase application. Format:
  *    "projects/{project}/apps/{app_id}".
@@ -325,7 +340,18 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlyticsViewReportViewUnspeci
 
 /**
  *  List the events for an issue matching filter criteria, sorted in descending
- *  order by timestamp.
+ *  order by timestamp. For mobile apps, this method mirrors the Firebase
+ *  console and returns only events for which full event details were retained
+ *  within the 90-day retention window. When an issue and app version generate
+ *  high event volume, Crashlytics retains full details for a representative
+ *  sample of events rather than every occurrence; events deleted via
+ *  `DeleteUserCrashReports` are also omitted. All processed events remain
+ *  counted in `GetReport` aggregate metrics and exported to BigQuery, so use
+ *  the [Crashlytics BigQuery
+ *  export](https://firebase.google.com/docs/crashlytics/bigquery-export) for
+ *  complete event-level exports or reconciliation. For web apps, this method
+ *  returns up to 10,000 matching events from Cloud Logging and is subject to
+ *  any configured web session sampling.
  *
  *  Method: firebasecrashlytics.projects.apps.events.list
  *
@@ -384,8 +410,10 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlyticsViewReportViewUnspeci
 @property(nonatomic, strong, nullable) GTLRDateTime *filterIntervalStartTime;
 
 /**
- *  Optional. A space separated list of filter terms matched against the
- *  contents of the issue. Contents include the title and the stack trace.
+ *  Optional. Only available for `topIssues` reports; ignored on other reports
+ *  and `ListEvents`. For mobile apps, matches substrings of the issue title and
+ *  subtitle. For web apps, a space-separated list of filter terms matched
+ *  against the contents of the issue (including the title and the stack trace):
  *  Matches must begin at alphanumeric tokens, i.e., 'util.Sorted' matches
  *  'java.util.SortedSet' but not 'myutil.SortedArray'. The filter matches if
  *  all filter terms match. All non-alphanumeric characters are ignored for
@@ -400,8 +428,9 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlyticsViewReportViewUnspeci
 @property(nonatomic, copy, nullable) NSString *filterIssueContent;
 
 /**
- *  Optional. Only counts events of the given error types. This field matches
- *  [Issue.error_type].
+ *  Optional. Only counts events of the given error types. Mobile apps only;
+ *  rejected with `INVALID_ARGUMENT` for web apps. This field matches
+ *  Issue.error_type.
  *
  *  Likely values:
  *    @arg @c kGTLRFirebaseCrashlyticsFilterIssueErrorTypesErrorTypeUnspecified
@@ -418,13 +447,15 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlyticsViewReportViewUnspeci
 
 /**
  *  Optional. Only counts events in the given issue ID. This field matches
- *  [Issue.id].
+ *  Issue.id.
  */
 @property(nonatomic, copy, nullable) NSString *filterIssueId;
 
 /**
- *  Optional. Only returns issues currently marked with the given signals. This
- *  field matches [Issue.signals.signal].
+ *  Optional. Only returns issues currently marked with the given signals.
+ *  Mobile `topIssues` reports only; ignored on other mobile reports and mobile
+ *  `ListEvents`, and rejected with `INVALID_ARGUMENT` for web apps. This field
+ *  matches IssueSignals.signal.
  *
  *  Likely values:
  *    @arg @c kGTLRFirebaseCrashlyticsFilterIssueSignalsSignalUnspecified
@@ -445,7 +476,8 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlyticsViewReportViewUnspeci
 
 /**
  *  Optional. Deprecated: Prefer `states` field. Only includes events for issues
- *  with the given issue state. Only available for `topIssues` reports.
+ *  with the given issue state. Only available for `topIssues` reports; ignored
+ *  on other reports and `ListEvents`.
  *
  *  Likely values:
  *    @arg @c kGTLRFirebaseCrashlyticsFilterIssueStateStateUnspecified Unknown.
@@ -461,7 +493,10 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlyticsViewReportViewUnspeci
 
 /**
  *  Optional. Only includes events for issues with the given issue states. Only
- *  available for `topIssues` reports.
+ *  available for `topIssues` reports; ignored on other reports and
+ *  `ListEvents`. If omitted on `topIssues`: mobile apps default to `OPEN`
+ *  issues only (specify `OPEN`, `CLOSED`, and `MUTED` to include all states),
+ *  while web apps include all issue states by default.
  *
  *  Likely values:
  *    @arg @c kGTLRFirebaseCrashlyticsFilterIssueStatesStateUnspecified Unknown.
@@ -476,8 +511,9 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlyticsViewReportViewUnspeci
 @property(nonatomic, strong, nullable) NSArray<NSString *> *filterIssueStates;
 
 /**
- *  Optional. Only counts events for the given issue variant ID. This field
- *  matches [IssueVariant.id].
+ *  Optional. Only counts events for the given issue variant ID. Mobile apps
+ *  only; rejected with `INVALID_ARGUMENT` for web apps. This field matches
+ *  IssueVariant.id.
  */
 @property(nonatomic, copy, nullable) NSString *filterIssueVariantId;
 
@@ -496,29 +532,44 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlyticsViewReportViewUnspeci
 @property(nonatomic, strong, nullable) NSArray<NSString *> *filterVersionDisplayNames;
 
 /**
- *  Optional. Filters events by custom keys
- *  (https://firebase.google.com/docs/crashlytics/customize-crash-reports#add-keys).
- *  Supported forms: * Equality: `custom_keys.level = "vip"` * Has:
+ *  Optional. Filters events by `crashlytics_session_id` and/or
+ *  [`custom_keys`](https://firebase.google.com/docs/crashlytics/customize-crash-reports#add-keys).
+ *  Supported fields and forms: * `crashlytics_session_id` (mobile apps only;
+ *  matches Event.crashlytics_session_id): * Equality: `crashlytics_session_id =
+ *  "abc"` * Has: `crashlytics_session_id:"abc"` (matches the same events as
+ *  equality) * OR across session IDs: `crashlytics_session_id = "abc" OR
+ *  crashlytics_session_id = "def"` * `custom_keys.` (matches
+ *  Event.custom_keys): * Equality: `custom_keys.level = "vip"` * Has:
  *  `custom_keys.level:"vip"` (matches the same events as equality) * Presence:
  *  `custom_keys.level:*` * OR across values of one key: `custom_keys.level =
- *  "vip" OR custom_keys.level = "enterprise"` * AND across different keys:
- *  `custom_keys.level = "vip" AND custom_keys.region = "us"` Keys are
- *  case-sensitive. Keys and values containing spaces must be double-quoted, for
- *  example `custom_keys."app state" = "background"`. OR across different keys,
- *  repeating a key within an AND, NOT, and comparators other than `=` and `:`
- *  are rejected with INVALID_ARGUMENT. Wildcards are not supported in values;
- *  use `custom_keys.:*` to match events that set a key to any value. This
- *  filter expression applies in addition to the `filter` field above. The
- *  syntax is a subset of AIP-160 (https://google.aip.dev/160).
+ *  "vip" OR custom_keys.level = "enterprise"` * AND across different fields or
+ *  custom keys: * `(crashlytics_session_id = "abc" OR crashlytics_session_id =
+ *  "def") AND custom_keys.level = "vip"` * `custom_keys.level = "vip" AND
+ *  custom_keys.region = "us"` Filtering by `crashlytics_session_id` is
+ *  supported only for mobile apps; requests for web apps that specify
+ *  `crashlytics_session_id` are rejected with INVALID_ARGUMENT. Custom keys and
+ *  values are case-sensitive. Keys and values containing spaces must be
+ *  double-quoted, for example `custom_keys."app state" = "background"`. Empty
+ *  `crashlytics_session_id` values, OR across different fields or keys,
+ *  repeating the same field or key within an AND, NOT, and comparators other
+ *  than `=` and `:` are rejected with INVALID_ARGUMENT. Wildcards are not
+ *  supported in values; for custom keys, use `custom_keys.:*` to match events
+ *  that set a key to any value. This filter expression applies in addition to
+ *  the `filter` field above. The syntax is a subset of
+ *  [AIP-160](https://google.aip.dev/160).
  */
 @property(nonatomic, copy, nullable) NSString *filterExpression;
 
 /**
- *  Optional. The maximum number of events per page. If omitted, defaults to 10.
+ *  Optional. The maximum number of events per page. If omitted, defaults to 25
+ *  for mobile apps and 10 for web apps.
  */
 @property(nonatomic, assign) NSInteger pageSize;
 
-/** Optional. A page token, received from a previous calls. */
+/**
+ *  Optional. A page token, received from a previous call. For mobile apps, this
+ *  token is valid for 10 minutes after it is issued.
+ */
 @property(nonatomic, copy, nullable) NSString *pageToken;
 
 /**
@@ -528,8 +579,8 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlyticsViewReportViewUnspeci
 @property(nonatomic, copy, nullable) NSString *parent;
 
 /**
- *  Optional. The list of Event fields to include in the response. If omitted,
- *  the full event is returned.
+ *  Optional. The list of Event fields to include in the response (mobile apps
+ *  only; ignored for web apps). If omitted, the full event is returned.
  *
  *  String format is a comma-separated list of fields.
  */
@@ -539,7 +590,18 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlyticsViewReportViewUnspeci
  *  Fetches a @c GTLRFirebaseCrashlytics_ListEventsResponse.
  *
  *  List the events for an issue matching filter criteria, sorted in descending
- *  order by timestamp.
+ *  order by timestamp. For mobile apps, this method mirrors the Firebase
+ *  console and returns only events for which full event details were retained
+ *  within the 90-day retention window. When an issue and app version generate
+ *  high event volume, Crashlytics retains full details for a representative
+ *  sample of events rather than every occurrence; events deleted via
+ *  `DeleteUserCrashReports` are also omitted. All processed events remain
+ *  counted in `GetReport` aggregate metrics and exported to BigQuery, so use
+ *  the [Crashlytics BigQuery
+ *  export](https://firebase.google.com/docs/crashlytics/bigquery-export) for
+ *  complete event-level exports or reconciliation. For web apps, this method
+ *  returns up to 10,000 matching events from Cloud Logging and is subject to
+ *  any configured web session sampling.
  *
  *  @param parent Required. The Firebase application. Format:
  *    "projects/{project}/apps/{app_id}".
@@ -843,7 +905,18 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlyticsViewReportViewUnspeci
 @end
 
 /**
- *  Get a report with its computed results.
+ *  Get a report with its computed results. Reports aggregate all processed
+ *  events matching the requested filters within the last 90 days (defaulting to
+ *  the previous 7 days when `filter.interval` is omitted). On mobile apps,
+ *  `events_count` reflects all processed events (including events whose
+ *  detailed payloads were not retained), while distinct user and session counts
+ *  are approximate. On web apps, use `metrics_mode` to choose between observed
+ *  and extrapolated counts. Individual reports may cap the number of returned
+ *  groups or apply default filters (for example, `topIssues` defaults to `OPEN`
+ *  issues on mobile apps); check each report's `usage` field from `ListReports`
+ *  or `GetReport` for report-specific behavior and limits. For complete
+ *  event-level exports and reconciliation, use the [Crashlytics BigQuery
+ *  export](https://firebase.google.com/docs/crashlytics/bigquery-export).
  *
  *  Method: firebasecrashlytics.projects.apps.reports.get
  *
@@ -902,8 +975,10 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlyticsViewReportViewUnspeci
 @property(nonatomic, strong, nullable) GTLRDateTime *filterIntervalStartTime;
 
 /**
- *  Optional. A space separated list of filter terms matched against the
- *  contents of the issue. Contents include the title and the stack trace.
+ *  Optional. Only available for `topIssues` reports; ignored on other reports
+ *  and `ListEvents`. For mobile apps, matches substrings of the issue title and
+ *  subtitle. For web apps, a space-separated list of filter terms matched
+ *  against the contents of the issue (including the title and the stack trace):
  *  Matches must begin at alphanumeric tokens, i.e., 'util.Sorted' matches
  *  'java.util.SortedSet' but not 'myutil.SortedArray'. The filter matches if
  *  all filter terms match. All non-alphanumeric characters are ignored for
@@ -918,8 +993,9 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlyticsViewReportViewUnspeci
 @property(nonatomic, copy, nullable) NSString *filterIssueContent;
 
 /**
- *  Optional. Only counts events of the given error types. This field matches
- *  [Issue.error_type].
+ *  Optional. Only counts events of the given error types. Mobile apps only;
+ *  rejected with `INVALID_ARGUMENT` for web apps. This field matches
+ *  Issue.error_type.
  *
  *  Likely values:
  *    @arg @c kGTLRFirebaseCrashlyticsFilterIssueErrorTypesErrorTypeUnspecified
@@ -936,13 +1012,15 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlyticsViewReportViewUnspeci
 
 /**
  *  Optional. Only counts events in the given issue ID. This field matches
- *  [Issue.id].
+ *  Issue.id.
  */
 @property(nonatomic, copy, nullable) NSString *filterIssueId;
 
 /**
- *  Optional. Only returns issues currently marked with the given signals. This
- *  field matches [Issue.signals.signal].
+ *  Optional. Only returns issues currently marked with the given signals.
+ *  Mobile `topIssues` reports only; ignored on other mobile reports and mobile
+ *  `ListEvents`, and rejected with `INVALID_ARGUMENT` for web apps. This field
+ *  matches IssueSignals.signal.
  *
  *  Likely values:
  *    @arg @c kGTLRFirebaseCrashlyticsFilterIssueSignalsSignalUnspecified
@@ -963,7 +1041,8 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlyticsViewReportViewUnspeci
 
 /**
  *  Optional. Deprecated: Prefer `states` field. Only includes events for issues
- *  with the given issue state. Only available for `topIssues` reports.
+ *  with the given issue state. Only available for `topIssues` reports; ignored
+ *  on other reports and `ListEvents`.
  *
  *  Likely values:
  *    @arg @c kGTLRFirebaseCrashlyticsFilterIssueStateStateUnspecified Unknown.
@@ -979,7 +1058,10 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlyticsViewReportViewUnspeci
 
 /**
  *  Optional. Only includes events for issues with the given issue states. Only
- *  available for `topIssues` reports.
+ *  available for `topIssues` reports; ignored on other reports and
+ *  `ListEvents`. If omitted on `topIssues`: mobile apps default to `OPEN`
+ *  issues only (specify `OPEN`, `CLOSED`, and `MUTED` to include all states),
+ *  while web apps include all issue states by default.
  *
  *  Likely values:
  *    @arg @c kGTLRFirebaseCrashlyticsFilterIssueStatesStateUnspecified Unknown.
@@ -994,8 +1076,9 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlyticsViewReportViewUnspeci
 @property(nonatomic, strong, nullable) NSArray<NSString *> *filterIssueStates;
 
 /**
- *  Optional. Only counts events for the given issue variant ID. This field
- *  matches [IssueVariant.id].
+ *  Optional. Only counts events for the given issue variant ID. Mobile apps
+ *  only; rejected with `INVALID_ARGUMENT` for web apps. This field matches
+ *  IssueVariant.id.
  */
 @property(nonatomic, copy, nullable) NSString *filterIssueVariantId;
 
@@ -1108,7 +1191,18 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlyticsViewReportViewUnspeci
 /**
  *  Fetches a @c GTLRFirebaseCrashlytics_Report.
  *
- *  Get a report with its computed results.
+ *  Get a report with its computed results. Reports aggregate all processed
+ *  events matching the requested filters within the last 90 days (defaulting to
+ *  the previous 7 days when `filter.interval` is omitted). On mobile apps,
+ *  `events_count` reflects all processed events (including events whose
+ *  detailed payloads were not retained), while distinct user and session counts
+ *  are approximate. On web apps, use `metrics_mode` to choose between observed
+ *  and extrapolated counts. Individual reports may cap the number of returned
+ *  groups or apply default filters (for example, `topIssues` defaults to `OPEN`
+ *  issues on mobile apps); check each report's `usage` field from `ListReports`
+ *  or `GetReport` for report-specific behavior and limits. For complete
+ *  event-level exports and reconciliation, use the [Crashlytics BigQuery
+ *  export](https://firebase.google.com/docs/crashlytics/bigquery-export).
  *
  *  @param name Required. The report name. Format:
  *    "projects/{project}/apps/{app_id}/reports/{report}".
@@ -1190,7 +1284,7 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlyticsViewReportViewUnspeci
 @property(nonatomic, copy, nullable) NSString *name;
 
 /**
- *  Optional. The list of ProfilingManagerConfig fields to update (`gcs_bucket`,
+ *  Optional. The list of ProfilingManagerConfig fields to update (`bucket`,
  *  `heap_dump_collection_enabled`). If omitted, all populated (non-default)
  *  fields are updated; specify an explicit `update_mask` (or `*`) when clearing
  *  a field to its default value (such as `""` or `false`).

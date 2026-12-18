@@ -17,6 +17,7 @@
 @class GTLRTravelImpactModel_Date;
 @class GTLRTravelImpactModel_EasaLabelMetadata;
 @class GTLRTravelImpactModel_EmissionsBreakdown;
+@class GTLRTravelImpactModel_EmissionsBreakdownDetails;
 @class GTLRTravelImpactModel_EmissionsGramsPerPax;
 @class GTLRTravelImpactModel_EmissionsMetadata;
 @class GTLRTravelImpactModel_EmissionsProvenance;
@@ -27,9 +28,17 @@
 @class GTLRTravelImpactModel_FlightWithEmissions;
 @class GTLRTravelImpactModel_Market;
 @class GTLRTravelImpactModel_ModelVersion;
+@class GTLRTravelImpactModel_Scope3EmissionsMetadata;
 @class GTLRTravelImpactModel_Scope3FlightEmissions;
 @class GTLRTravelImpactModel_Scope3FlightSegment;
+@class GTLRTravelImpactModel_Scope3FlightWithDetailedEmissions;
+@class GTLRTravelImpactModel_SlcpEmissionsBreakdown;
+@class GTLRTravelImpactModel_Status;
+@class GTLRTravelImpactModel_Status_Details_Item;
+@class GTLRTravelImpactModel_SustainableAviationFuelMetadata;
+@class GTLRTravelImpactModel_TtwEmissionsBreakdown;
 @class GTLRTravelImpactModel_TypicalFlightEmissions;
+@class GTLRTravelImpactModel_WttEmissionsBreakdown;
 
 // Generated comments include content from the discovery document; avoid them
 // causing warnings since clang's checks are some what arbitrary.
@@ -135,6 +144,43 @@ FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEnt
 FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_DistanceAdjustmentStrategy_StrategyUnspecified;
 
 // ----------------------------------------------------------------------------
+// GTLRTravelImpactModel_EmissionsProvenanceEntry.fuelBurnCorrectionStrategy
+
+/**
+ *  The fuel burn correction factor is based on the country pair and year.
+ *
+ *  Value: "COUNTRY_PAIR_YEAR"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_FuelBurnCorrectionStrategy_CountryPairYear;
+/**
+ *  The fuel burn correction factor is based on the year.
+ *
+ *  Value: "GLOBAL_YEAR"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_FuelBurnCorrectionStrategy_GlobalYear;
+/**
+ *  The fuel burn correction factor is based on the origin and destination
+ *  airport pair and year.
+ *
+ *  Value: "ORIGIN_DESTINATION_YEAR"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_FuelBurnCorrectionStrategy_OriginDestinationYear;
+/**
+ *  Strategy unspecified.
+ *
+ *  Value: "STRATEGY_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_FuelBurnCorrectionStrategy_StrategyUnspecified;
+/**
+ *  Applies a default correction factor of `1.0` with a `17` nautical mile
+ *  deduction to the flight distance when the flight distance is under 50
+ *  nautical miles and no airport pair and year correction factor is found.
+ *
+ *  Value: "ULTRA_SHORT_HAUL_DEFAULT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_FuelBurnCorrectionStrategy_UltraShortHaulDefault;
+
+// ----------------------------------------------------------------------------
 // GTLRTravelImpactModel_EmissionsProvenanceEntry.fuelBurnEeaStrategy
 
 /**
@@ -177,6 +223,12 @@ FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEnt
  *  Value: "CARRIER_MONTH"
  */
 FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_LoadFactorsChAviationStrategy_CarrierMonth;
+/**
+ *  Data by carrier and quarter (Q1, Q2, Q3, Q4) of travel.
+ *
+ *  Value: "CARRIER_QUARTER"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_LoadFactorsChAviationStrategy_CarrierQuarter;
 /**
  *  Strategy unspecified.
  *
@@ -240,6 +292,12 @@ FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEnt
  */
 FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntryType_FuelBurn;
 /**
+ *  Fuel burn correction entry type.
+ *
+ *  Value: "FUEL_BURN_CORRECTION"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntryType_FuelBurnCorrection;
+/**
  *  Load factors entry type.
  *
  *  Value: "LOAD_FACTORS"
@@ -257,6 +315,36 @@ FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEnt
  *  Value: "SEATING_CONFIG"
  */
 FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntryType_SeatingConfig;
+/**
+ *  Short-lived climate pollutant (SLCP) H2O entry type.
+ *
+ *  Value: "SHORT_LIVED_CLIMATE_POLLUTANT_H2O"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntryType_ShortLivedClimatePollutantH2o;
+/**
+ *  Short-lived climate pollutant (SLCP) NOx entry type.
+ *
+ *  Value: "SHORT_LIVED_CLIMATE_POLLUTANT_NOX"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntryType_ShortLivedClimatePollutantNox;
+/**
+ *  Short-lived climate pollutant (SLCP) nvPM entry type.
+ *
+ *  Value: "SHORT_LIVED_CLIMATE_POLLUTANT_NVPM"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntryType_ShortLivedClimatePollutantNvpm;
+/**
+ *  Short-lived climate pollutant (SLCP) SOx entry type.
+ *
+ *  Value: "SHORT_LIVED_CLIMATE_POLLUTANT_SOX"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntryType_ShortLivedClimatePollutantSox;
+/**
+ *  SAF mandate entry type.
+ *
+ *  Value: "SUSTAINABLE_AVIATION_FUEL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntryType_SustainableAviationFuel;
 
 // ----------------------------------------------------------------------------
 // GTLRTravelImpactModel_EmissionsProvenanceEntry.seatAreaRatioIataStrategy
@@ -281,6 +369,34 @@ FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEnt
 FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_SeatAreaRatioIataStrategy_WideAircraftBody;
 
 // ----------------------------------------------------------------------------
+// GTLRTravelImpactModel_EmissionsProvenanceEntry.shortLivedClimatePollutantStrategy
+
+/**
+ *  Exact aircraft mapping was used.
+ *
+ *  Value: "AIRCRAFT_MAPPING_EXACT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_ShortLivedClimatePollutantStrategy_AircraftMappingExact;
+/**
+ *  Fallback aircraft mapping was used.
+ *
+ *  Value: "AIRCRAFT_MAPPING_FALLBACK"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_ShortLivedClimatePollutantStrategy_AircraftMappingFallback;
+/**
+ *  A static correction factor was applied.
+ *
+ *  Value: "AIRCRAFT_MAPPING_FALLBACK_WITH_CORRECTION_FACTOR"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_ShortLivedClimatePollutantStrategy_AircraftMappingFallbackWithCorrectionFactor;
+/**
+ *  Strategy unspecified.
+ *
+ *  Value: "STRATEGY_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_ShortLivedClimatePollutantStrategy_StrategyUnspecified;
+
+// ----------------------------------------------------------------------------
 // GTLRTravelImpactModel_EmissionsProvenanceEntry.source
 
 /**
@@ -302,6 +418,12 @@ FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEnt
  */
 FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_Source_DataSourceUnspecified;
 /**
+ *  Data provided by the European Union Aviation Safety Agency (EASA).
+ *
+ *  Value: "EASA"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_Source_Easa;
+/**
  *  Data provided by the European Environment Agency (EEA).
  *
  *  Value: "EEA"
@@ -319,6 +441,12 @@ FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEnt
  *  Value: "IATA"
  */
 FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_Source_Iata;
+/**
+ *  Data provided by the International Council on Clean Transportation.
+ *
+ *  Value: "ICCT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_Source_Icct;
 /**
  *  Data provided by Imperial College London.
  *
@@ -344,6 +472,34 @@ FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEnt
  *  Value: "T100"
  */
 FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_Source_T100;
+/**
+ *  Data provided by the UK Department for Transport.
+ *
+ *  Value: "UK_DEPARTMENT_FOR_TRANSPORT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_Source_UkDepartmentForTransport;
+
+// ----------------------------------------------------------------------------
+// GTLRTravelImpactModel_EmissionsProvenanceEntry.sustainableAviationFuelStrategy
+
+/**
+ *  ReFuelEU Aviation SAF mandate.
+ *
+ *  Value: "EU_SAF_MANDATE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_SustainableAviationFuelStrategy_EuSafMandate;
+/**
+ *  Strategy unspecified.
+ *
+ *  Value: "STRATEGY_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_SustainableAviationFuelStrategy_StrategyUnspecified;
+/**
+ *  United Kingdom SAF mandate.
+ *
+ *  Value: "UK_SAF_MANDATE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_EmissionsProvenanceEntry_SustainableAviationFuelStrategy_UkSafMandate;
 
 // ----------------------------------------------------------------------------
 // GTLRTravelImpactModel_FlightEmissionsDetails.contrailsImpactBucket
@@ -449,7 +605,7 @@ FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_FlightWithEmissions_So
 // GTLRTravelImpactModel_Scope3FlightEmissions.source
 
 /**
- *  Distance-based emissions based on the distance traveled and year.
+ *  Distance-based emissions based on the distance traveled and year (Tier 3).
  *
  *  Value: "DISTANCE_BASED_EMISSIONS"
  */
@@ -462,13 +618,13 @@ FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_Scope3FlightEmissions_
 FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_Scope3FlightEmissions_Source_Scope3DataTypeUnspecified;
 /**
  *  TIM-based emissions given origin, destination, carrier, flight number,
- *  departure date, and year.
+ *  departure date, and year (Tier 1).
  *
  *  Value: "TIM_EMISSIONS"
  */
 FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_Scope3FlightEmissions_Source_TimEmissions;
 /**
- *  Typical flight emissions given origin, destination, and year.
+ *  Typical flight emissions given origin, destination, and year (Tier 2).
  *
  *  Value: "TYPICAL_FLIGHT_EMISSIONS"
  */
@@ -565,6 +721,45 @@ FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_Scope3FlightSegment_Ca
 
 
 /**
+ *  Input definition for the ComputeScope3DetailedFlightEmissions request.
+ */
+@interface GTLRTravelImpactModel_ComputeScope3DetailedFlightEmissionsRequest : GTLRObject
+
+/** Required. Flights to return detailed emission estimates for. */
+@property(nonatomic, strong, nullable) NSArray<GTLRTravelImpactModel_Scope3FlightSegment *> *flights;
+
+/**
+ *  Optional. The model version under which emission estimates for all flights
+ *  in this request were computed. If not specified, the latest supported Scope
+ *  3 model version is used. Only the major version is used to match the Scope 3
+ *  model version (e.g. `{"major": 2}`); minor, patch, and dated fields are
+ *  ignored. See [TIM
+ *  versioning](https://github.com/google/travel-impact-model/blob/main/projects/scope3_cat6_flight_emissions.md#tim-versioning)
+ *  for available Scope 3 model versions.
+ */
+@property(nonatomic, strong, nullable) GTLRTravelImpactModel_ModelVersion *modelVersion;
+
+@end
+
+
+/**
+ *  Output definition for the ComputeScope3DetailedFlightEmissions response.
+ */
+@interface GTLRTravelImpactModel_ComputeScope3DetailedFlightEmissionsResponse : GTLRObject
+
+/** List of flight segments with detailed emission estimates. */
+@property(nonatomic, strong, nullable) NSArray<GTLRTravelImpactModel_Scope3FlightWithDetailedEmissions *> *flightsDetailedEmissions;
+
+/**
+ *  The model version under which emission estimates for all flights in this
+ *  response were computed.
+ */
+@property(nonatomic, strong, nullable) GTLRTravelImpactModel_ModelVersion *modelVersion;
+
+@end
+
+
+/**
  *  A list of flight segments to request the Scope 3 emissions for.
  */
 @interface GTLRTravelImpactModel_ComputeScope3FlightEmissionsRequest : GTLRObject
@@ -574,7 +769,12 @@ FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_Scope3FlightSegment_Ca
 
 /**
  *  Optional. The model version under which emission estimates for all flights
- *  in this request were computed.
+ *  in this request were computed. If not specified, the latest supported Scope
+ *  3 model version is used. Only the major version is used to match the Scope 3
+ *  model version (e.g. `{"major": 2}`); minor, patch, and dated fields are
+ *  ignored. See [TIM
+ *  versioning](https://github.com/google/travel-impact-model/blob/main/projects/scope3_cat6_flight_emissions.md#tim-versioning)
+ *  for available Scope 3 model versions.
  */
 @property(nonatomic, strong, nullable) GTLRTravelImpactModel_ModelVersion *modelVersion;
 
@@ -710,16 +910,39 @@ FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_Scope3FlightSegment_Ca
 /**
  *  Per-passenger tank-to-wake emission estimate numbers. Will not be present if
  *  emissions could not be computed. For the list of reasons why emissions could
- *  not be computed, see ComputeFlightEmissions.
+ *  not be computed, see ComputeFlightEmissions. This value includes SLCP
+ *  emissions and the SAF adjustment when a SAF mandate applies to the flight.
  */
 @property(nonatomic, strong, nullable) GTLRTravelImpactModel_EmissionsGramsPerPax *ttwEmissionsGramsPerPax;
 
 /**
  *  Per-passenger well-to-tank emission estimate numbers. Will not be present if
  *  emissions could not be computed. For the list of reasons why emissions could
- *  not be computed, see ComputeFlightEmissions.
+ *  not be computed, see ComputeFlightEmissions. This value includes the SAF
+ *  adjustment when a SAF mandate applies to the flight.
  */
 @property(nonatomic, strong, nullable) GTLRTravelImpactModel_EmissionsGramsPerPax *wttEmissionsGramsPerPax;
+
+@end
+
+
+/**
+ *  Represents the detailed breakdown of the well-to-tank and tank-to-wake
+ *  emissions into their individual components.
+ */
+@interface GTLRTravelImpactModel_EmissionsBreakdownDetails : GTLRObject
+
+/**
+ *  Output only. Breakdown of the per-passenger tank-to-wake emission estimate
+ *  numbers.
+ */
+@property(nonatomic, strong, nullable) GTLRTravelImpactModel_TtwEmissionsBreakdown *ttwEmissionsBreakdown;
+
+/**
+ *  Output only. Breakdown of the per-passenger well-to-tank emission estimate
+ *  numbers.
+ */
+@property(nonatomic, strong, nullable) GTLRTravelImpactModel_WttEmissionsBreakdown *wttEmissionsBreakdown;
 
 @end
 
@@ -784,6 +1007,13 @@ FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_Scope3FlightSegment_Ca
  *  emissions data, including the contributing factors with their data sources.
  */
 @property(nonatomic, strong, nullable) GTLRTravelImpactModel_EmissionsProvenance *emissionsProvenance;
+
+/**
+ *  Output only. Metadata about the SAF mandate applied to the flight. Only set
+ *  when a SAF mandate applies to the flight and the emissions data source is
+ *  not EASA.
+ */
+@property(nonatomic, strong, nullable) GTLRTravelImpactModel_SustainableAviationFuelMetadata *sustainableAviationFuelMetadata;
 
 /**
  *  Output only. Link to the `travelimpactmodel.org` Emissions Calculator
@@ -897,6 +1127,37 @@ FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_Scope3FlightSegment_Ca
 @property(nonatomic, strong, nullable) NSNumber *estimatedFlightDistanceKm;
 
 /**
+ *  Output only. The fuel burn correction factor data. If not set, the fuel burn
+ *  correction factor value is not available.
+ *
+ *  Uses NSNumber of doubleValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *fuelBurnCorrectionFactorData;
+
+/**
+ *  Output only. Strategy for fuel burn correction.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_FuelBurnCorrectionStrategy_CountryPairYear
+ *        The fuel burn correction factor is based on the country pair and year.
+ *        (Value: "COUNTRY_PAIR_YEAR")
+ *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_FuelBurnCorrectionStrategy_GlobalYear
+ *        The fuel burn correction factor is based on the year. (Value:
+ *        "GLOBAL_YEAR")
+ *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_FuelBurnCorrectionStrategy_OriginDestinationYear
+ *        The fuel burn correction factor is based on the origin and destination
+ *        airport pair and year. (Value: "ORIGIN_DESTINATION_YEAR")
+ *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_FuelBurnCorrectionStrategy_StrategyUnspecified
+ *        Strategy unspecified. (Value: "STRATEGY_UNSPECIFIED")
+ *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_FuelBurnCorrectionStrategy_UltraShortHaulDefault
+ *        Applies a default correction factor of `1.0` with a `17` nautical mile
+ *        deduction to the flight distance when the flight distance is under 50
+ *        nautical miles and no airport pair and year correction factor is
+ *        found. (Value: "ULTRA_SHORT_HAUL_DEFAULT")
+ */
+@property(nonatomic, copy, nullable) NSString *fuelBurnCorrectionStrategy;
+
+/**
  *  Output only. Strategy for EEA fuel burn.
  *
  *  Likely values:
@@ -922,6 +1183,9 @@ FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_Scope3FlightSegment_Ca
  *        "ACTUAL_CARRIER_YEAR_MONTH")
  *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_LoadFactorsChAviationStrategy_CarrierMonth
  *        Data by carrier and month of travel. (Value: "CARRIER_MONTH")
+ *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_LoadFactorsChAviationStrategy_CarrierQuarter
+ *        Data by carrier and quarter (Q1, Q2, Q3, Q4) of travel. (Value:
+ *        "CARRIER_QUARTER")
  *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_LoadFactorsChAviationStrategy_StrategyUnspecified
  *        Strategy unspecified. (Value: "STRATEGY_UNSPECIFIED")
  */
@@ -967,12 +1231,28 @@ FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_Scope3FlightSegment_Ca
  *        "EMISSIONS_PROVENANCE_ENTRY_TYPE_UNSPECIFIED")
  *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntryType_FuelBurn
  *        Fuel burn entry type. (Value: "FUEL_BURN")
+ *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntryType_FuelBurnCorrection
+ *        Fuel burn correction entry type. (Value: "FUEL_BURN_CORRECTION")
  *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntryType_LoadFactors
  *        Load factors entry type. (Value: "LOAD_FACTORS")
  *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntryType_SeatAreaRatios
  *        Seat area ratios entry type. (Value: "SEAT_AREA_RATIOS")
  *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntryType_SeatingConfig
  *        Seating configuration entry type. (Value: "SEATING_CONFIG")
+ *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntryType_ShortLivedClimatePollutantH2o
+ *        Short-lived climate pollutant (SLCP) H2O entry type. (Value:
+ *        "SHORT_LIVED_CLIMATE_POLLUTANT_H2O")
+ *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntryType_ShortLivedClimatePollutantNox
+ *        Short-lived climate pollutant (SLCP) NOx entry type. (Value:
+ *        "SHORT_LIVED_CLIMATE_POLLUTANT_NOX")
+ *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntryType_ShortLivedClimatePollutantNvpm
+ *        Short-lived climate pollutant (SLCP) nvPM entry type. (Value:
+ *        "SHORT_LIVED_CLIMATE_POLLUTANT_NVPM")
+ *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntryType_ShortLivedClimatePollutantSox
+ *        Short-lived climate pollutant (SLCP) SOx entry type. (Value:
+ *        "SHORT_LIVED_CLIMATE_POLLUTANT_SOX")
+ *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_ProvenanceEntryType_SustainableAviationFuel
+ *        SAF mandate entry type. (Value: "SUSTAINABLE_AVIATION_FUEL")
  */
 @property(nonatomic, copy, nullable) NSString *provenanceEntryType;
 
@@ -992,6 +1272,23 @@ FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_Scope3FlightSegment_Ca
 @property(nonatomic, copy, nullable) NSString *seatAreaRatioIataStrategy;
 
 /**
+ *  Output only. Strategy for short-lived climate pollutants.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_ShortLivedClimatePollutantStrategy_AircraftMappingExact
+ *        Exact aircraft mapping was used. (Value: "AIRCRAFT_MAPPING_EXACT")
+ *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_ShortLivedClimatePollutantStrategy_AircraftMappingFallback
+ *        Fallback aircraft mapping was used. (Value:
+ *        "AIRCRAFT_MAPPING_FALLBACK")
+ *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_ShortLivedClimatePollutantStrategy_AircraftMappingFallbackWithCorrectionFactor
+ *        A static correction factor was applied. (Value:
+ *        "AIRCRAFT_MAPPING_FALLBACK_WITH_CORRECTION_FACTOR")
+ *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_ShortLivedClimatePollutantStrategy_StrategyUnspecified
+ *        Strategy unspecified. (Value: "STRATEGY_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *shortLivedClimatePollutantStrategy;
+
+/**
  *  Output only. The source of the data.
  *
  *  Likely values:
@@ -1002,6 +1299,9 @@ FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_Scope3FlightSegment_Ca
  *        Data provided by ch-aviation. (Value: "CH_AVIATION")
  *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_Source_DataSourceUnspecified
  *        Data source unspecified. (Value: "DATA_SOURCE_UNSPECIFIED")
+ *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_Source_Easa Data
+ *        provided by the European Union Aviation Safety Agency (EASA). (Value:
+ *        "EASA")
  *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_Source_Eea Data
  *        provided by the European Environment Agency (EEA). (Value: "EEA")
  *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_Source_GlobalDefault
@@ -1010,6 +1310,9 @@ FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_Scope3FlightSegment_Ca
  *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_Source_Iata Data
  *        provided by the International Air Transport Association (IATA).
  *        (Value: "IATA")
+ *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_Source_Icct Data
+ *        provided by the International Council on Clean Transportation. (Value:
+ *        "ICCT")
  *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_Source_Icl Data
  *        provided by Imperial College London. (Value: "ICL")
  *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_Source_Oag Data
@@ -1019,11 +1322,27 @@ FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_Scope3FlightSegment_Ca
  *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_Source_T100 Data
  *        from the T-100 dataset, provided by the US Bureau of Transportation
  *        Statistics. (Value: "T100")
+ *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_Source_UkDepartmentForTransport
+ *        Data provided by the UK Department for Transport. (Value:
+ *        "UK_DEPARTMENT_FOR_TRANSPORT")
  */
 @property(nonatomic, copy, nullable) NSString *source;
 
 /** Output only. The version of the source data. For example, "2025/04". */
 @property(nonatomic, copy, nullable) NSString *sourceVersion;
+
+/**
+ *  Output only. Strategy for SAF mandates.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_SustainableAviationFuelStrategy_EuSafMandate
+ *        ReFuelEU Aviation SAF mandate. (Value: "EU_SAF_MANDATE")
+ *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_SustainableAviationFuelStrategy_StrategyUnspecified
+ *        Strategy unspecified. (Value: "STRATEGY_UNSPECIFIED")
+ *    @arg @c kGTLRTravelImpactModel_EmissionsProvenanceEntry_SustainableAviationFuelStrategy_UkSafMandate
+ *        United Kingdom SAF mandate. (Value: "UK_SAF_MANDATE")
+ */
+@property(nonatomic, copy, nullable) NSString *sustainableAviationFuelStrategy;
 
 @end
 
@@ -1092,9 +1411,19 @@ FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_Scope3FlightSegment_Ca
 @property(nonatomic, strong, nullable) GTLRTravelImpactModel_EmissionsBreakdown *emissionsBreakdown;
 
 /**
+ *  Output only. Detailed breakdown of the well-to-tank and tank-to-wake
+ *  emissions into their individual components. Not set when the emissions data
+ *  source is EASA.
+ */
+@property(nonatomic, strong, nullable) GTLRTravelImpactModel_EmissionsBreakdownDetails *emissionsBreakdownDetails;
+
+/**
  *  Output only. Per-passenger emission estimate numbers. Will not be present if
  *  emissions could not be computed. For the list of reasons why emissions could
- *  not be computed, see ComputeDetailedFlightEmissions
+ *  not be computed, see ComputeDetailedFlightEmissions This value represents
+ *  the sum of well-to-tank and tank-to-wake emissions. Both include the SAF
+ *  adjustment when a SAF mandate applies to the flight, and tank-to-wake also
+ *  includes SLCP emissions.
  */
 @property(nonatomic, strong, nullable) GTLRTravelImpactModel_EmissionsGramsPerPax *emissionsGramsPerPax;
 
@@ -1124,6 +1453,12 @@ FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_Scope3FlightSegment_Ca
  *  Output only. Additional metadata about the flight emissions calculation.
  */
 @property(nonatomic, strong, nullable) GTLRTravelImpactModel_EmissionsMetadata *emissionsMetadata;
+
+/**
+ *  Output only. Errors detailing why detailed emission estimates could not be
+ *  returned for the flight. Empty when emission estimates are present.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRTravelImpactModel_Status *> *errors;
 
 /**
  *  Output only. Matches the flight identifiers in the request. Note: all IATA
@@ -1171,9 +1506,18 @@ FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_Scope3FlightSegment_Ca
 /**
  *  Optional. Per-passenger emission estimate numbers. Will not be present if
  *  emissions could not be computed. For the list of reasons why emissions could
- *  not be computed, see ComputeFlightEmissions.
+ *  not be computed, see ComputeFlightEmissions. This value represents the sum
+ *  of well-to-tank and tank-to-wake emissions. It includes SLCP emissions and
+ *  the SAF adjustment when a SAF mandate applies to the flight. For a detailed
+ *  breakdown, use the computeDetailedFlightEmissions API.
  */
 @property(nonatomic, strong, nullable) GTLRTravelImpactModel_EmissionsGramsPerPax *emissionsGramsPerPax;
+
+/**
+ *  Output only. Errors detailing why emission estimates could not be returned
+ *  for the flight. Empty when emission estimates are present.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRTravelImpactModel_Status *> *errors;
 
 /**
  *  Identifier. Matches the flight identifiers in the request. Note: all IATA
@@ -1255,6 +1599,27 @@ FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_Scope3FlightSegment_Ca
 
 
 /**
+ *  Additional metadata about the Scope 3 flight emissions calculation.
+ */
+@interface GTLRTravelImpactModel_Scope3EmissionsMetadata : GTLRObject
+
+/**
+ *  Details about the provenance of data used to calculate the emissions data,
+ *  including the contributing factors with their data sources.
+ */
+@property(nonatomic, strong, nullable) GTLRTravelImpactModel_EmissionsProvenance *emissionsProvenance;
+
+/**
+ *  Output only. Link to the `travelimpactmodel.org` Emissions Calculator
+ *  website. Example:
+ *  https://travelimpactmodel.org/lookup/scope3-flight?itinerary=ZRH-BOS-LX-52-20241225-1.
+ */
+@property(nonatomic, copy, nullable) NSString *timWebsiteEmissionsCalculatorUrl;
+
+@end
+
+
+/**
  *  Scope 3 flight with emission estimates.
  */
 @interface GTLRTravelImpactModel_Scope3FlightEmissions : GTLRObject
@@ -1270,16 +1635,16 @@ FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_Scope3FlightSegment_Ca
  *
  *  Likely values:
  *    @arg @c kGTLRTravelImpactModel_Scope3FlightEmissions_Source_DistanceBasedEmissions
- *        Distance-based emissions based on the distance traveled and year.
- *        (Value: "DISTANCE_BASED_EMISSIONS")
+ *        Distance-based emissions based on the distance traveled and year (Tier
+ *        3). (Value: "DISTANCE_BASED_EMISSIONS")
  *    @arg @c kGTLRTravelImpactModel_Scope3FlightEmissions_Source_Scope3DataTypeUnspecified
  *        Unspecified data type. (Value: "SCOPE3_DATA_TYPE_UNSPECIFIED")
  *    @arg @c kGTLRTravelImpactModel_Scope3FlightEmissions_Source_TimEmissions
  *        TIM-based emissions given origin, destination, carrier, flight number,
- *        departure date, and year. (Value: "TIM_EMISSIONS")
+ *        departure date, and year (Tier 1). (Value: "TIM_EMISSIONS")
  *    @arg @c kGTLRTravelImpactModel_Scope3FlightEmissions_Source_TypicalFlightEmissions
- *        Typical flight emissions given origin, destination, and year. (Value:
- *        "TYPICAL_FLIGHT_EMISSIONS")
+ *        Typical flight emissions given origin, destination, and year (Tier 2).
+ *        (Value: "TYPICAL_FLIGHT_EMISSIONS")
  */
 @property(nonatomic, copy, nullable) NSString *source;
 
@@ -1366,9 +1731,12 @@ FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_Scope3FlightSegment_Ca
 @property(nonatomic, copy, nullable) NSString *destination;
 
 /**
- *  Optional. Distance in kilometers, e.g. `2423`, from [`1`, `1e12`) km. This
- *  is used to match a flight to distance-based emissions when origin and
- *  destination are not provided or there are no matching typical flights.
+ *  Optional. Distance in kilometers, e.g. `2423`, from `1`, `1e12`) km. This is
+ *  used to match a flight to distance-based emissions when origin and
+ *  destination are not provided or there are no matching TIM-based or typical
+ *  flight emissions. Note that distance is not computed from [origin and
+ *  destination, so this field must be explicitly provided if you want to
+ *  request or fall back to distance-based emissions.
  *
  *  Uses NSNumber of longLongValue.
  */
@@ -1403,6 +1771,150 @@ FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_Scope3FlightSegment_Ca
 
 
 /**
+ *  Scope 3 flight segment with detailed emission estimates.
+ */
+@interface GTLRTravelImpactModel_Scope3FlightWithDetailedEmissions : GTLRObject
+
+/**
+ *  Additional metadata about the flight emissions calculation, including data
+ *  provenance and external references.
+ */
+@property(nonatomic, strong, nullable) GTLRTravelImpactModel_Scope3EmissionsMetadata *emissionsMetadata;
+
+/** All the flight emissions data. */
+@property(nonatomic, strong, nullable) GTLRTravelImpactModel_Scope3FlightEmissions *flightEmissions;
+
+@end
+
+
+/**
+ *  Details about the various emissions from short-lived climate pollutants
+ *  (SLCPs).
+ */
+@interface GTLRTravelImpactModel_SlcpEmissionsBreakdown : GTLRObject
+
+/**
+ *  Per-passenger H2O emissions converted to CO2e grams per passenger, using
+ *  GWP100.
+ */
+@property(nonatomic, strong, nullable) GTLRTravelImpactModel_EmissionsGramsPerPax *h2oEmissionsCo2eGramsPerPax;
+
+/**
+ *  Per-passenger NOx emissions converted to CO2e grams per passenger, using
+ *  GWP100.
+ */
+@property(nonatomic, strong, nullable) GTLRTravelImpactModel_EmissionsGramsPerPax *noxEmissionsCo2eGramsPerPax;
+
+/**
+ *  Per-passenger non-volatile particulate matter (nvPM) emissions converted to
+ *  CO2e grams per passenger, using GWP100.
+ */
+@property(nonatomic, strong, nullable) GTLRTravelImpactModel_EmissionsGramsPerPax *nvpmEmissionsCo2eGramsPerPax;
+
+/**
+ *  Per-passenger SOx emissions converted to CO2e grams per passenger, using
+ *  GWP100.
+ */
+@property(nonatomic, strong, nullable) GTLRTravelImpactModel_EmissionsGramsPerPax *soxEmissionsCo2eGramsPerPax;
+
+@end
+
+
+/**
+ *  Represents an error encountered while processing an individual flight or
+ *  market in a request. When emission estimates cannot be computed for a
+ *  requested item, the `errors` field contains one or more `Status` objects
+ *  describing why: * `INVALID_ARGUMENT` (`code` `3`): Reports input errors on
+ *  the requested item, such as missing or invalid airport codes, operating
+ *  carrier codes, flight numbers, or departure dates. Multiple `Status` entries
+ *  may be returned if multiple input fields are invalid. * `NOT_FOUND` (`code`
+ *  `5`): Indicates that no emission estimates matched the requested flight or
+ *  market inputs.
+ */
+@interface GTLRTravelImpactModel_Status : GTLRObject
+
+/**
+ *  The numeric status code corresponding to a `google.rpc.Code` enum value: *
+ *  `3` (`INVALID_ARGUMENT`): Input error (for example, a missing or invalid
+ *  airport or carrier code). * `5` (`NOT_FOUND`): No emission estimates matched
+ *  the requested inputs.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *code;
+
+/** Additional structured error details, when available. */
+@property(nonatomic, strong, nullable) NSArray<GTLRTravelImpactModel_Status_Details_Item *> *details;
+
+/**
+ *  A human-readable error message in English describing why emission estimates
+ *  could not be returned for the requested item.
+ */
+@property(nonatomic, copy, nullable) NSString *message;
+
+@end
+
+
+/**
+ *  GTLRTravelImpactModel_Status_Details_Item
+ *
+ *  @note This class is documented as having more properties of any valid JSON
+ *        type. Use @c -additionalJSONKeys and @c -additionalPropertyForName: to
+ *        get the list of properties and then fetch them; or @c
+ *        -additionalProperties to fetch them all at once.
+ */
+@interface GTLRTravelImpactModel_Status_Details_Item : GTLRObject
+@end
+
+
+/**
+ *  Contains metadata about the SAF mandate applied to a flight.
+ */
+@interface GTLRTravelImpactModel_SustainableAviationFuelMetadata : GTLRObject
+
+/**
+ *  Output only. The fraction of the fuel that is SAF, calculated from the
+ *  previous year's data. The values are in the interval [0, 1]. For example,
+ *  0.006 means 0.6%.
+ *
+ *  Uses NSNumber of doubleValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *blendRatio;
+
+@end
+
+
+/**
+ *  Describes the components of the per-passenger tank-to-wake emission estimate
+ *  numbers. The sum of the values in this message equals the total tank-to-wake
+ *  emissions.
+ */
+@interface GTLRTravelImpactModel_TtwEmissionsBreakdown : GTLRObject
+
+/**
+ *  Output only. Per-passenger tank-to-wake emission estimate numbers, assuming
+ *  exclusively conventional fuel. Only covers Kyoto gases.
+ */
+@property(nonatomic, strong, nullable) GTLRTravelImpactModel_EmissionsGramsPerPax *baselineEmissionsGramsPerPax;
+
+/**
+ *  Output only. Change in per-passenger tank-to-wake emission estimate numbers
+ *  due to the SAF mandate that applies to the flight, relative to
+ *  `baseline_emissions_grams_per_pax`. This value is typically negative. Only
+ *  set when a SAF mandate applies to the flight.
+ */
+@property(nonatomic, strong, nullable) GTLRTravelImpactModel_EmissionsGramsPerPax *safAdjustmentEmissionsGramsPerPax;
+
+/**
+ *  Output only. Breakdown of per-passenger emission estimate numbers from
+ *  short-lived climate pollutants (SLCPs).
+ */
+@property(nonatomic, strong, nullable) GTLRTravelImpactModel_SlcpEmissionsBreakdown *slcpEmissionsBreakdown;
+
+@end
+
+
+/**
  *  Typical flight emission estimates for a certain market
  */
 @interface GTLRTravelImpactModel_TypicalFlightEmissions : GTLRObject
@@ -1412,14 +1924,48 @@ FOUNDATION_EXTERN NSString * const kGTLRTravelImpactModel_Scope3FlightSegment_Ca
  *  not be present if a typical emissions could not be computed. For the list of
  *  reasons why typical flight emissions could not be computed, see
  *  [GitHub](https://github.com/google/travel-impact-model/blob/main/projects/typical_flight_emissions.md#step-7-validate-dataset).
+ *  This value represents the sum of well-to-tank and tank-to-wake emissions.
+ *  Both include the SAF adjustment when a SAF mandate applies to the flight,
+ *  and tank-to-wake also includes SLCP emissions. The breakdown is not
+ *  available for typical flight emissions.
  */
 @property(nonatomic, strong, nullable) GTLRTravelImpactModel_EmissionsGramsPerPax *emissionsGramsPerPax;
+
+/**
+ *  Output only. Errors detailing why typical flight emission estimates could
+ *  not be returned for the market. Empty when emission estimates are present.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRTravelImpactModel_Status *> *errors;
 
 /**
  *  Identifier. Matches the flight identifiers in the request. Note: all IATA
  *  codes are capitalized.
  */
 @property(nonatomic, strong, nullable) GTLRTravelImpactModel_Market *market;
+
+@end
+
+
+/**
+ *  Describes the components of the per-passenger well-to-tank emission estimate
+ *  numbers. The sum of the values in this message equals the total well-to-tank
+ *  emissions.
+ */
+@interface GTLRTravelImpactModel_WttEmissionsBreakdown : GTLRObject
+
+/**
+ *  Output only. Per-passenger well-to-tank emission estimate numbers, assuming
+ *  exclusively conventional fuel. Only covers Kyoto gases.
+ */
+@property(nonatomic, strong, nullable) GTLRTravelImpactModel_EmissionsGramsPerPax *baselineEmissionsGramsPerPax;
+
+/**
+ *  Output only. Change in per-passenger well-to-tank emission estimate numbers
+ *  due to the SAF mandate that applies to the flight, relative to
+ *  `baseline_emissions_grams_per_pax`. This value may be positive. Only set
+ *  when a SAF mandate applies to the flight.
+ */
+@property(nonatomic, strong, nullable) GTLRTravelImpactModel_EmissionsGramsPerPax *safAdjustmentEmissionsGramsPerPax;
 
 @end
 

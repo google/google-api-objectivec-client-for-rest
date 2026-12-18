@@ -392,11 +392,14 @@ NS_ASSUME_NONNULL_BEGIN
 
 /**
  *  A comma-separated list of YouTube Analytics dimensions, such as `views` or
- *  `ageGroup,gender`. See the [Available
- *  Reports](/youtube/analytics/v2/available_reports) document for a list of the
- *  reports that you can retrieve and the dimensions used for those reports.
- *  Also see the [Dimensions](/youtube/analytics/v2/dimsmets/dims) document for
- *  definitions of those dimensions." pattern: [0-9a-zA-Z,]+
+ *  `ageGroup,gender`. See the [channel
+ *  reports](https://developers.google.com/youtube/analytics/channel_reports)
+ *  and [content owner
+ *  reports](https://developers.google.com/youtube/analytics/content_owner_reports)
+ *  documentation for a list of the reports that you can retrieve and the
+ *  dimensions used for those reports. Also see the
+ *  [Dimensions](https://developers.google.com/youtube/analytics/dimensions)
+ *  document for definitions of those dimensions. pattern: [0-9a-zA-Z,]+
  */
 @property(nonatomic, copy, nullable) NSString *dimensions;
 
@@ -408,12 +411,16 @@ NS_ASSUME_NONNULL_BEGIN
 
 /**
  *  A list of filters that should be applied when retrieving YouTube Analytics
- *  data. The [Available Reports](/youtube/analytics/v2/available_reports)
- *  document identifies the dimensions that can be used to filter each report,
- *  and the [Dimensions](/youtube/analytics/v2/dimsmets/dims) document defines
- *  those dimensions. If a request uses multiple filters, join them together
- *  with a semicolon (`;`), and the returned result table will satisfy both
- *  filters. For example, a filters parameter value of
+ *  data. The [channel
+ *  reports](https://developers.google.com/youtube/analytics/channel_reports)
+ *  and [content owner
+ *  reports](https://developers.google.com/youtube/analytics/content_owner_reports)
+ *  documentation identifies the dimensions that can be used to filter each
+ *  report, and the
+ *  [Dimensions](https://developers.google.com/youtube/analytics/dimensions)
+ *  document defines those dimensions. If a request uses multiple filters, join
+ *  them together with a semicolon (`;`), and the returned result table will
+ *  satisfy both filters. For example, a filters parameter value of
  *  `video==dMH0bHeiRNg;country==IT` restricts the result set to include data
  *  for the given video in Italy.",
  */
@@ -441,11 +448,14 @@ NS_ASSUME_NONNULL_BEGIN
 
 /**
  *  A comma-separated list of YouTube Analytics metrics, such as `views` or
- *  `likes,dislikes`. See the [Available
- *  Reports](/youtube/analytics/v2/available_reports) document for a list of the
- *  reports that you can retrieve and the metrics available in each report, and
- *  see the [Metrics](/youtube/analytics/v2/dimsmets/mets) document for
- *  definitions of those metrics. required: true, pattern: [0-9a-zA-Z,]+
+ *  `likes,dislikes`. See the [channel
+ *  reports](https://developers.google.com/youtube/analytics/channel_reports)
+ *  and [content owner
+ *  reports](https://developers.google.com/youtube/analytics/content_owner_reports)
+ *  documentation for a list of the reports that you can retrieve and the
+ *  metrics available in each report, and see the
+ *  [Metrics](https://developers.google.com/youtube/analytics/metrics) document
+ *  for definitions of those metrics. required: true, pattern: [0-9a-zA-Z,]+
  */
 @property(nonatomic, copy, nullable) NSString *metrics;
 

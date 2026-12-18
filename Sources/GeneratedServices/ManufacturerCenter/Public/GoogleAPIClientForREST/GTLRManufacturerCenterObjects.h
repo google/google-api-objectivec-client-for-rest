@@ -30,6 +30,9 @@
 @class GTLRManufacturerCenter_Product;
 @class GTLRManufacturerCenter_ProductCertification;
 @class GTLRManufacturerCenter_ProductDetail;
+@class GTLRManufacturerCenter_QuestionAndAnswer;
+@class GTLRManufacturerCenter_RelatedProduct;
+@class GTLRManufacturerCenter_VariantOption;
 @class GTLRManufacturerCenter_VoluntaryNutritionFact;
 
 // Generated comments include content from the discovery document; avoid them
@@ -291,6 +294,12 @@ FOUNDATION_EXTERN NSString * const kGTLRManufacturerCenter_Issue_Severity_Warnin
 @property(nonatomic, copy, nullable) NSString *disclosureDate;
 
 /**
+ *  Optional. URLs of PDF documents for the product, such as user manuals or
+ *  specifications.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *documentLink;
+
+/**
  *  A list of excluded destinations such as "ClientExport",
  *  "ClientShoppingCatalog" or "PartnerShoppingCatalog". For more information,
  *  see https://support.google.com/manufacturers/answer/7443550
@@ -362,6 +371,12 @@ FOUNDATION_EXTERN NSString * const kGTLRManufacturerCenter_Issue_Severity_Warnin
 @property(nonatomic, copy, nullable) NSString *itemGroupId;
 
 /**
+ *  Optional. The shared title of the product group that this variant belongs
+ *  to.
+ */
+@property(nonatomic, copy, nullable) NSString *itemGroupTitle;
+
+/**
  *  The material of the product. For more information, see
  *  https://support.google.com/manufacturers/answer/6124116#material.
  */
@@ -384,6 +399,14 @@ FOUNDATION_EXTERN NSString * const kGTLRManufacturerCenter_Issue_Severity_Warnin
  *  https://support.google.com/manufacturers/answer/6124116#pattern.
  */
 @property(nonatomic, copy, nullable) NSString *pattern;
+
+/**
+ *  Optional. The popularity rank of the product from 0.0 (lowest) to 100.0
+ *  (highest).
+ *
+ *  Uses NSNumber of doubleValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *popularityRank;
 
 /**
  *  The details of the product. For more information, see
@@ -421,6 +444,15 @@ FOUNDATION_EXTERN NSString * const kGTLRManufacturerCenter_Issue_Severity_Warnin
  *  https://support.google.com/manufacturers/answer/6124116#producttype.
  */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *productType;
+
+/** Optional. Frequently asked questions and answers about the product. */
+@property(nonatomic, strong, nullable) NSArray<GTLRManufacturerCenter_QuestionAndAnswer *> *questionAndAnswer;
+
+/**
+ *  Optional. Products related to this product, such as accessories or
+ *  substitutes.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRManufacturerCenter_RelatedProduct *> *relatedProduct;
 
 /**
  *  The release date of the product. For more information, see
@@ -483,6 +515,9 @@ FOUNDATION_EXTERN NSString * const kGTLRManufacturerCenter_Issue_Severity_Warnin
  */
 @property(nonatomic, copy, nullable) NSString *title;
 
+/** Optional. The list of all variant-identifying options for the product. */
+@property(nonatomic, strong, nullable) NSArray<GTLRManufacturerCenter_VariantOption *> *variantOption;
+
 /**
  *  The videos of the product. For more information, see
  *  https://support.google.com/manufacturers/answer/6124116#video.
@@ -524,6 +559,19 @@ FOUNDATION_EXTERN NSString * const kGTLRManufacturerCenter_Issue_Severity_Warnin
 
 /** Optional. A unique code to identify the certification. */
 @property(nonatomic, copy, nullable) NSString *code;
+
+/**
+ *  Optional. A URL to the certification fiche. For example:
+ *  https://eprel.ec.europa.eu/fiches/smartphonestablets20231669/Fiche_2556297_EN.pdf
+ *  In case of multiple languages, the English version is preferred.
+ */
+@property(nonatomic, copy, nullable) NSString *documentLink;
+
+/**
+ *  Optional. A URL to the certification label. For example:
+ *  https://eprel.ec.europa.eu/labels/smartphonestablets20231669/Label_2556297.pdf
+ */
+@property(nonatomic, copy, nullable) NSString *labelLink;
 
 /** Optional. A URL link to the certification. */
 @property(nonatomic, copy, nullable) NSString *link;
@@ -663,6 +711,19 @@ FOUNDATION_EXTERN NSString * const kGTLRManufacturerCenter_Issue_Severity_Warnin
 
 /** Optional. A unique code to identify the certification. */
 @property(nonatomic, copy, nullable) NSString *code;
+
+/**
+ *  Optional. A URL to the (English if >1 language) certification fiche. For
+ *  example:
+ *  https://eprel.ec.europa.eu/fiches/smartphonestablets20231669/Fiche_2556297_EN.pdf
+ */
+@property(nonatomic, copy, nullable) NSString *documentLink;
+
+/**
+ *  Optional. A URL to the certification label. For example:
+ *  https://eprel.ec.europa.eu/labels/smartphonestablets20231669/Label_2556297.pdf
+ */
+@property(nonatomic, copy, nullable) NSString *labelLink;
 
 /** Optional. A URL link to the certification. */
 @property(nonatomic, copy, nullable) NSString *link;
@@ -1257,6 +1318,68 @@ FOUNDATION_EXTERN NSString * const kGTLRManufacturerCenter_Issue_Severity_Warnin
  *  A short section name that can be reused between multiple product details.
  */
 @property(nonatomic, copy, nullable) NSString *sectionName;
+
+@end
+
+
+/**
+ *  A question and answer about the product.
+ */
+@interface GTLRManufacturerCenter_QuestionAndAnswer : GTLRObject
+
+/** Required. The answer text. */
+@property(nonatomic, copy, nullable) NSString *answer;
+
+/** Required. The question text. */
+@property(nonatomic, copy, nullable) NSString *question;
+
+@end
+
+
+/**
+ *  A product related to this product.
+ */
+@interface GTLRManufacturerCenter_RelatedProduct : GTLRObject
+
+/**
+ *  Required. The identifier of the related product.
+ *
+ *  identifierProperty property maps to 'identifier' in the JSON ('identifier'
+ *  is reserved for remapping 'id').
+ */
+@property(nonatomic, copy, nullable) NSString *identifierProperty;
+
+/**
+ *  Required. The identifier type of the related product, such as "GTIN" or
+ *  "ID".
+ */
+@property(nonatomic, copy, nullable) NSString *identifierType;
+
+/**
+ *  Required. The relationship to the related product, such as "ACCESSORY",
+ *  "PART_OF_SET", "REQUIRED_PART", "OFTEN_BOUGHT_WITH", "SUBSTITUTE", or
+ *  "DIFFERENT_BRAND".
+ */
+@property(nonatomic, copy, nullable) NSString *relationshipType;
+
+@end
+
+
+/**
+ *  A variant-identifying option for the product.
+ */
+@interface GTLRManufacturerCenter_VariantOption : GTLRObject
+
+/**
+ *  Required. The name of the variant option, such as "Color" or "Watch band
+ *  style".
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Required. The value of the variant option, such as "Red" or "Milanese loop".
+ */
+@property(nonatomic, copy, nullable) NSString *value;
 
 @end
 

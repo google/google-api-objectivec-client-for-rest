@@ -9,9 +9,11 @@
 #import <GoogleAPIClientForREST/GTLRAssuredworkloads.h>
 
 // ----------------------------------------------------------------------------
-// Authorization scope
+// Authorization scopes
 
+NSString * const kGTLRAuthScopeAssuredworkloads              = @"https://www.googleapis.com/auth/assuredworkloads";
 NSString * const kGTLRAuthScopeAssuredworkloadsCloudPlatform = @"https://www.googleapis.com/auth/cloud-platform";
+NSString * const kGTLRAuthScopeAssuredworkloadsReadonly      = @"https://www.googleapis.com/auth/assuredworkloads.readonly";
 
 // ----------------------------------------------------------------------------
 //   GTLRAssuredworkloadsService

@@ -795,8 +795,8 @@ NS_ASSUME_NONNULL_BEGIN
 @interface GTLRBinaryAuthorizationQuery_ProjectsUpdatePolicy : GTLRBinaryAuthorizationQuery
 
 /**
- *  Output only. The resource name, in the format `projects/ * /policy`. There
- *  is at most one policy per project.
+ *  Identifier. The resource name, in the format `projects/ * /policy`. There is
+ *  at most one policy per project.
  */
 @property(nonatomic, copy, nullable) NSString *name;
 
@@ -810,7 +810,7 @@ NS_ASSUME_NONNULL_BEGIN
  *  malformed.
  *
  *  @param object The @c GTLRBinaryAuthorization_Policy to include in the query.
- *  @param name Output only. The resource name, in the format `projects/ *
+ *  @param name Identifier. The resource name, in the format `projects/ *
  *    /policy`. There is at most one policy per project.
  *
  *  @return GTLRBinaryAuthorizationQuery_ProjectsUpdatePolicy

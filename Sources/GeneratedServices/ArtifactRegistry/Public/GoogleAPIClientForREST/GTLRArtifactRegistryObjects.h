@@ -3333,6 +3333,16 @@ FOUNDATION_EXTERN NSString * const kGTLRArtifactRegistry_YumArtifact_PackageType
 @property(nonatomic, strong, nullable) GTLRArtifactRegistry_MavenRepositoryConfig *mavenConfig;
 
 /**
+ *  Optional. The maximum allowed size of the repository in bytes. If set to a
+ *  positive value, pushes and uploads to the repository will be rejected once
+ *  the repository size reaches or exceeds this limit. If `0`, no size limit is
+ *  enforced. Only supported for `STANDARD_REPOSITORY`.
+ *
+ *  Uses NSNumber of longLongValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *maxSizeBytes;
+
+/**
  *  Optional. The mode of the repository.
  *
  *  Likely values:

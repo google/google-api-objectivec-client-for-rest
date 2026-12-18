@@ -6525,6 +6525,12 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_Commitment_Type_GeneralPurposeC4
 FOUNDATION_EXTERN NSString * const kGTLRCompute_Commitment_Type_GeneralPurposeC4d;
 /** Value: "GENERAL_PURPOSE_E2" */
 FOUNDATION_EXTERN NSString * const kGTLRCompute_Commitment_Type_GeneralPurposeE2;
+/**
+ *  CUD bucket for General Purpose E4A machines.
+ *
+ *  Value: "GENERAL_PURPOSE_E4A"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCompute_Commitment_Type_GeneralPurposeE4a;
 /** Value: "GENERAL_PURPOSE_N2" */
 FOUNDATION_EXTERN NSString * const kGTLRCompute_Commitment_Type_GeneralPurposeN2;
 /** Value: "GENERAL_PURPOSE_N2D" */
@@ -56026,11 +56032,23 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_WireProperties_FlowManagement_Fi
 // ----------------------------------------------------------------------------
 // GTLRCompute_WorkloadIdentityConfig.identityType
 
-/** Value: "AGENT_IDENTITY" */
+/**
+ *  The instance uses an agent identity as its default identity.
+ *
+ *  Value: "AGENT_IDENTITY"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRCompute_WorkloadIdentityConfig_IdentityType_AgentIdentity;
-/** Value: "IDENTITY_TYPE_UNSPECIFIED" */
+/**
+ *  Default value. Equivalent to `SERVICE_ACCOUNT`.
+ *
+ *  Value: "IDENTITY_TYPE_UNSPECIFIED"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRCompute_WorkloadIdentityConfig_IdentityType_IdentityTypeUnspecified;
-/** Value: "SERVICE_ACCOUNT" */
+/**
+ *  The instance uses a service account as its default identity.
+ *
+ *  Value: "SERVICE_ACCOUNT"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRCompute_WorkloadIdentityConfig_IdentityType_ServiceAccount;
 
 // ----------------------------------------------------------------------------
@@ -57204,13 +57222,11 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_ZoneList_Warning_Code_Unreachabl
  *  The PDP must support enhanced IPv4 allocations.
  *  Use one of the following formats to specify a PDP when allocating an
  *  external IPv4 address using BYOIP.
- *  -
- *  Full resource URL, as
- *  inhttps://www.googleapis.com/compute/v1/projects/projectId/regions/region/publicDelegatedPrefixes/pdp-name
- *  -
- *  Partial URL, as in
- *  - projects/projectId/regions/region/publicDelegatedPrefixes/pdp-name
- *  - regions/region/publicDelegatedPrefixes/pdp-name
+ *  - Full resource URL, as in
+ *  `https://www.googleapis.com/compute/v1/projects/{projectId}/regions/{region}/publicDelegatedPrefixes/{pdp-name}`
+ *  - Partial URL, as in
+ *  - `projects/{projectId}/regions/{region}/publicDelegatedPrefixes/{pdp-name}`
+ *  - `regions/{region}/publicDelegatedPrefixes/{pdp-name}`
  */
 @property(nonatomic, copy, nullable) NSString *ipCollection;
 
@@ -57459,7 +57475,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_ZoneList_Warning_Code_Unreachabl
  *  Optional. The URL of the network attachment that this address comes from in
  *  the
  *  following format:
- *  projects/{project}/regions/{region_name}/networkAttachments/{network_attachment_name}.
+ *  `projects/{project}/regions/{region_name}/networkAttachments/{network_attachment_name}`.
  */
 @property(nonatomic, copy, nullable) NSString *networkAttachment;
 
@@ -57579,8 +57595,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_ZoneList_Warning_Code_Unreachabl
 /**
  *  Optional. Producer Service's Service class ID for the region of this
  *  address. Can
- *  only be used with network_attachment. It is not possible to use on its own;
- *  however, network_attachment can be used without service_class_id.
+ *  only be used with `network_attachment`. It is not possible to use on its
+ *  own; however, `network_attachment` can be used without `service_class_id`.
  */
 @property(nonatomic, copy, nullable) NSString *serviceClassId;
 
@@ -59372,10 +59388,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_ZoneList_Warning_Code_Unreachabl
 /** Output only. [Output Only] Server-defined URL for this resource. */
 @property(nonatomic, copy, nullable) NSString *selfLink;
 
-/**
- *  Output only. [Output Only] Unreachable resources.
- *  end_interface: MixerListResponseWithEtagBuilder
- */
+/** Output only. [Output Only] Unreachable resources. */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *unreachables;
 
 /** [Output Only] Informational warning message. */
@@ -66601,10 +66614,10 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_ZoneList_Warning_Code_Unreachabl
  *  ACCELERATOR_OPTIMIZED_A3,ACCELERATOR_OPTIMIZED_A3_MEGA,COMPUTE_OPTIMIZED,
  *  COMPUTE_OPTIMIZED_C2D,
  *  COMPUTE_OPTIMIZED_C3, COMPUTE_OPTIMIZED_C3D,COMPUTE_OPTIMIZED_H3,
- *  GENERAL_PURPOSE,GENERAL_PURPOSE_C4, GENERAL_PURPOSE_E2,GENERAL_PURPOSE_N2,
- *  GENERAL_PURPOSE_N2D,GENERAL_PURPOSE_N4,
- *  GENERAL_PURPOSE_T2D,GRAPHICS_OPTIMIZED,
- *  GRAPHICS_OPTIMIZED_G4,GRAPHICS_OPTIMIZED_G4_VGPU,MEMORY_OPTIMIZED,
+ *  GENERAL_PURPOSE,GENERAL_PURPOSE_C4, GENERAL_PURPOSE_E2,GENERAL_PURPOSE_E4A,
+ *  GENERAL_PURPOSE_N2,GENERAL_PURPOSE_N2D,
+ *  GENERAL_PURPOSE_N4,GENERAL_PURPOSE_T2D,
+ *  GRAPHICS_OPTIMIZED,GRAPHICS_OPTIMIZED_G4,GRAPHICS_OPTIMIZED_G4_VGPU,MEMORY_OPTIMIZED,
  *  MEMORY_OPTIMIZED_M3,MEMORY_OPTIMIZED_X4,
  *  STORAGE_OPTIMIZED_Z3,STORAGE_OPTIMIZED_Z4DS,
  *  STORAGE_OPTIMIZED_Z4DH,STORAGE_OPTIMIZED_Z4D4T,STORAGE_OPTIMIZED_Z4M. For
@@ -66649,6 +66662,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_ZoneList_Warning_Code_Unreachabl
  *        "GENERAL_PURPOSE_C4D"
  *    @arg @c kGTLRCompute_Commitment_Type_GeneralPurposeE2 Value
  *        "GENERAL_PURPOSE_E2"
+ *    @arg @c kGTLRCompute_Commitment_Type_GeneralPurposeE4a CUD bucket for
+ *        General Purpose E4A machines. (Value: "GENERAL_PURPOSE_E4A")
  *    @arg @c kGTLRCompute_Commitment_Type_GeneralPurposeN2 Value
  *        "GENERAL_PURPOSE_N2"
  *    @arg @c kGTLRCompute_Commitment_Type_GeneralPurposeN2d Value
@@ -68413,10 +68428,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_ZoneList_Warning_Code_Unreachabl
 /** [Output Only] Server-defined URL for this resource. */
 @property(nonatomic, copy, nullable) NSString *selfLink;
 
-/**
- *  Output only. [Output Only] Unreachable resources.
- *  end_interface: MixerListResponseWithEtagBuilder
- */
+/** Output only. [Output Only] Unreachable resources. */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *unreachables;
 
 /** [Output Only] Informational warning message. */
@@ -69350,9 +69362,9 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_ZoneList_Warning_Code_Unreachabl
  *  partial or full URL to the resource. For example, the following are valid
  *  values:
  *  -
- *  https://www.googleapis.com/compute/v1/projects/project/global/machineImages/machineImage
- *  - projects/project/global/machineImages/machineImage
- *  - global/machineImages/machineImage
+ *  `https://www.googleapis.com/compute/v1/projects/{project}/global/machineImages/{machineImage}`
+ *  - `projects/{project}/global/machineImages/{machineImage}`
+ *  - `global/machineImages/{machineImage}`
  */
 @property(nonatomic, copy, nullable) NSString *sourceMachineImage;
 
@@ -81195,10 +81207,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_ZoneList_Warning_Code_Unreachabl
 /** The server-defined URL for this resource. */
 @property(nonatomic, copy, nullable) NSString *selfLink;
 
-/**
- *  Unreachable resources.
- *  end_interface: MixerListResponseWithEtagBuilder
- */
+/** Unreachable resources. */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *unreachables;
 
 /** An informational warning message. */
@@ -82356,7 +82365,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_ZoneList_Warning_Code_Unreachabl
  *  Image optimization policy for this URL Map's route. Available only for
  *  Global EXTERNAL_MANAGED load balancer schemes.
  *  Either Cloud CDN must be enabled on the backend service or backend bucket
- *  serving the route, or cache policy must be configured on the same route
+ *  serving the route, or cache policy must be configured on the same route.
  */
 @property(nonatomic, strong, nullable) GTLRCompute_ImageOptimizationPolicy *imageOptimizationPolicy;
 
@@ -93523,11 +93532,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_ZoneList_Warning_Code_Unreachabl
 /** [Output Only] Server-defined URL for this resource. */
 @property(nonatomic, copy, nullable) NSString *selfLink;
 
-/**
- *  Output only. [Output Only] Unreachable resources.
- *  end_interface:
- *  MixerListResponseWithEtagBuilder
- */
+/** Output only. [Output Only] Unreachable resources. */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *unreachables;
 
 /** [Output Only] Informational warning message. */
@@ -95178,10 +95183,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_ZoneList_Warning_Code_Unreachabl
 /** [Output Only] Server-defined URL for this resource. */
 @property(nonatomic, copy, nullable) NSString *selfLink;
 
-/**
- *  Output only. [Output Only] Unreachable resources.
- *  end_interface: MixerListResponseWithEtagBuilder
- */
+/** Output only. [Output Only] Unreachable resources. */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *unreachables;
 
 /** [Output Only] Informational warning message. */
@@ -96866,9 +96868,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_ZoneList_Warning_Code_Unreachabl
  */
 @interface GTLRCompute_InterconnectsGetMacsecConfigResponse : GTLRObject
 
-/** end_interface: MixerGetResponseWithEtagBuilder */
 @property(nonatomic, copy, nullable) NSString *ETag;
-
 @property(nonatomic, strong, nullable) GTLRCompute_InterconnectMacsecConfig *result;
 
 @end
@@ -97578,10 +97578,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_ZoneList_Warning_Code_Unreachabl
 /** Output only. [Output Only] Server-defined URL for this resource. */
 @property(nonatomic, copy, nullable) NSString *selfLink;
 
-/**
- *  Output only. [Output Only] Unreachable resources.
- *  end_interface: MixerListResponseWithEtagBuilder
- */
+/** Output only. [Output Only] Unreachable resources. */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *unreachables;
 
 /** [Output Only] Informational warning message. */
@@ -104318,10 +104315,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_ZoneList_Warning_Code_Unreachabl
 /** Output only. [Output Only] Server-defined URL for this resource. */
 @property(nonatomic, copy, nullable) NSString *selfLink;
 
-/**
- *  Output only. [Output Only] Unreachable resources.
- *  end_interface: MixerListResponseWithEtagBuilder
- */
+/** Output only. [Output Only] Unreachable resources. */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *unreachables;
 
 /** [Output Only] Informational warning message. */
@@ -105948,7 +105942,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_ZoneList_Warning_Code_Unreachabl
  *  - *[Default]* RESTART_NODE_ON_ANY_SERVER:
  *  Restarts VMs on any available
  *  physical server
- *  - RESTART_NODE_ON_MINIMAL_SERVER: Restarts VMs on the same
+ *  - RESTART_NODE_ON_MINIMAL_SERVERS: Restarts VMs on the same
  *  physical server whenever possible
  *  See Sole-tenant
  *  node options for more information.
@@ -110707,10 +110701,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_ZoneList_Warning_Code_Unreachabl
 /** Output only. [Output Only] Server-defined URL for this resource. */
 @property(nonatomic, copy, nullable) NSString *selfLink;
 
-/**
- *  Output only. [Output Only] Unreachable resources.
- *  end_interface: MixerListResponseWithEtagBuilder
- */
+/** Output only. [Output Only] Unreachable resources. */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *unreachables;
 
 /** [Output Only] Informational warning message. */
@@ -114275,10 +114266,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_ZoneList_Warning_Code_Unreachabl
 /** Output only. Server-defined URL for this resource. */
 @property(nonatomic, copy, nullable) NSString *selfLink;
 
-/**
- *  Output only. Unreachable resources.
- *  end_interface: MixerListResponseWithEtagBuilder
- */
+/** Output only. Unreachable resources. */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *unreachables;
 
 /** Output only. Informational warning message. */
@@ -115701,10 +115689,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_ZoneList_Warning_Code_Unreachabl
 /** Output only. [Output Only] Server-defined URL for this resource. */
 @property(nonatomic, copy, nullable) NSString *selfLink;
 
-/**
- *  Output only. [Output Only] Unreachable resources.
- *  end_interface: MixerListResponseWithEtagBuilder
- */
+/** Output only. [Output Only] Unreachable resources. */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *unreachables;
 
 /** [Output Only] Informational warning message. */
@@ -120040,10 +120025,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_ZoneList_Warning_Code_Unreachabl
 /** Output only. [Output Only] Server-defined URL for this resource. */
 @property(nonatomic, copy, nullable) NSString *selfLink;
 
-/**
- *  Output only. [Output Only] Unreachable resources.
- *  end_interface: MixerListResponseWithEtagBuilder
- */
+/** Output only. [Output Only] Unreachable resources. */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *unreachables;
 
 /** [Output Only] Informational warning message. */
@@ -120502,10 +120484,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_ZoneList_Warning_Code_Unreachabl
 /** Output only. [Output Only] Server-defined URL for this resource. */
 @property(nonatomic, copy, nullable) NSString *selfLink;
 
-/**
- *  Output only. [Output Only] Unreachable resources.
- *  end_interface: MixerListResponseWithEtagBuilder
- */
+/** Output only. [Output Only] Unreachable resources. */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *unreachables;
 
 /** [Output Only] Informational warning message. */
@@ -123011,9 +122990,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_ZoneList_Warning_Code_Unreachabl
  */
 @interface GTLRCompute_RoutersGetNamedSetResponse : GTLRObject
 
-/** end_interface: MixerGetResponseWithEtagBuilder */
 @property(nonatomic, copy, nullable) NSString *ETag;
-
 @property(nonatomic, strong, nullable) GTLRCompute_NamedSet *resource;
 
 @end
@@ -126805,16 +126782,13 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_ZoneList_Warning_Code_Unreachabl
 @property(nonatomic, copy, nullable) NSString *producerForwardingRule GTLR_DEPRECATED;
 
 /**
- *  The number of consumer spokes that connected Private Service Connect
- *  endpoints can be propagated to through Network Connectivity Center. This
- *  limit lets the service producer limit how many propagated Private Service
- *  Connect connections can be established to this service attachment from a
- *  single consumer.
- *  If the connection preference of the service attachment is ACCEPT_MANUAL,
- *  the limit applies to each project or network that is listed in the consumer
- *  accept list. If the connection preference of the service attachment is
- *  ACCEPT_AUTOMATIC, the limit applies to each project that contains a
- *  connected endpoint.
+ *  The maximum number of propagated Private Service Connect connections that
+ *  can be established to this service attachment from the following resources:
+ *  - If the connection preference is ACCEPT_MANUAL, the limit
+ *  applies to each project, network, or endpoint that is listed in the
+ *  consumer accept list.
+ *  - If the connection preference is ACCEPT_AUTOMATIC, the
+ *  limit applies to each project that contains a connected endpoint.
  *  If unspecified, the default propagated connection limit is 250.
  *
  *  Uses NSNumber of unsignedIntValue.
@@ -131286,10 +131260,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_ZoneList_Warning_Code_Unreachabl
 /** Output only. [Output Only] Server-defined URL for this resource. */
 @property(nonatomic, copy, nullable) NSString *selfLink;
 
-/**
- *  Output only. [Output Only] Unreachable resources.
- *  end_interface: MixerListResponseWithEtagBuilder
- */
+/** Output only. [Output Only] Unreachable resources. */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *unreachables;
 
 /** [Output Only] Informational warning message. */
@@ -131493,10 +131464,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_ZoneList_Warning_Code_Unreachabl
 /** Output only. [Output Only] Server-defined URL for this resource. */
 @property(nonatomic, copy, nullable) NSString *selfLink;
 
-/**
- *  Output only. [Output Only] Unreachable resources.
- *  end_interface: MixerListResponseWithEtagBuilder
- */
+/** Output only. [Output Only] Unreachable resources. */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *unreachables;
 
 /** Output only. [Output Only] Informational warning message. */
@@ -133688,7 +133656,11 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_ZoneList_Warning_Code_Unreachabl
  */
 @interface GTLRCompute_SubnetworksScopedList : GTLRObject
 
-/** A list of subnetworks contained in this scope. */
+/**
+ *  A list of subnetworks contained in this scope. If there are no subnetworks
+ *  created within the specified scope, then this field is not included in
+ *  the results.
+ */
 @property(nonatomic, strong, nullable) NSArray<GTLRCompute_Subnetwork *> *subnetworks;
 
 /**
@@ -135400,9 +135372,9 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_ZoneList_Warning_Code_Unreachabl
  *  Certificate Manager Certificates.
  *  Certificate Manager Certificates accepted formats are:
  *  -
- *  //certificatemanager.googleapis.com/projects/{project}/locations/{location}/certificates/{resourceName}.
+ *  `//certificatemanager.googleapis.com/projects/{project}/locations/{location}/certificates/{resourceName}`.
  *  -
- *  https://certificatemanager.{universeDomain}/v1alpha1/projects/{project}/locations/{location}/certificates/{resourceName}.
+ *  `https://certificatemanager.{universeDomain}/v1alpha1/projects/{project}/locations/{location}/certificates/{resourceName}`.
  */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *sslCertificates;
 
@@ -144242,10 +144214,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_ZoneList_Warning_Code_Unreachabl
 /** [Output Only] Server-defined URL for this resource. */
 @property(nonatomic, copy, nullable) NSString *selfLink;
 
-/**
- *  Output only. [Output Only] Unreachable resources.
- *  end_interface: MixerListResponseWithEtagBuilder
- */
+/** Output only. [Output Only] Unreachable resources. */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *unreachables;
 
 /** [Output Only] Informational warning message. */
@@ -144513,15 +144482,24 @@ FOUNDATION_EXTERN NSString * const kGTLRCompute_ZoneList_Warning_Code_Unreachabl
 @property(nonatomic, strong, nullable) NSNumber *identityCertificateEnabled;
 
 /**
- *  identityType
+ *  The type of identity used by the instance. Supported values:
+ *  * `IDENTITY_TYPE_UNSPECIFIED`: Default value. Equivalent to
+ *  `SERVICE_ACCOUNT`.
+ *  * `SERVICE_ACCOUNT`: The instance uses a service account as its default
+ *  identity.
+ *  * `AGENT_IDENTITY`: The instance uses an agent identity as its default
+ *  identity.
  *
  *  Likely values:
- *    @arg @c kGTLRCompute_WorkloadIdentityConfig_IdentityType_AgentIdentity
- *        Value "AGENT_IDENTITY"
+ *    @arg @c kGTLRCompute_WorkloadIdentityConfig_IdentityType_AgentIdentity The
+ *        instance uses an agent identity as its default identity. (Value:
+ *        "AGENT_IDENTITY")
  *    @arg @c kGTLRCompute_WorkloadIdentityConfig_IdentityType_IdentityTypeUnspecified
- *        Value "IDENTITY_TYPE_UNSPECIFIED"
+ *        Default value. Equivalent to `SERVICE_ACCOUNT`. (Value:
+ *        "IDENTITY_TYPE_UNSPECIFIED")
  *    @arg @c kGTLRCompute_WorkloadIdentityConfig_IdentityType_ServiceAccount
- *        Value "SERVICE_ACCOUNT"
+ *        The instance uses a service account as its default identity. (Value:
+ *        "SERVICE_ACCOUNT")
  */
 @property(nonatomic, copy, nullable) NSString *identityType;
 

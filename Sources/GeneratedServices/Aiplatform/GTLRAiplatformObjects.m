@@ -66,6 +66,10 @@ NSString * const kGTLRAiplatform_GenaiVertexV1AllowedTools_Mode_None = @"NONE";
 NSString * const kGTLRAiplatform_GenaiVertexV1AllowedTools_Mode_ToolChoiceTypeUnspecified = @"TOOL_CHOICE_TYPE_UNSPECIFIED";
 NSString * const kGTLRAiplatform_GenaiVertexV1AllowedTools_Mode_Validated = @"VALIDATED";
 
+// GTLRAiplatform_GenaiVertexV1AudioContent.processingType
+NSString * const kGTLRAiplatform_GenaiVertexV1AudioContent_ProcessingType_ProcessingUnspecified = @"PROCESSING_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GenaiVertexV1AudioContent_ProcessingType_Static = @"STATIC";
+
 // GTLRAiplatform_GenaiVertexV1AudioDelta.mimeType
 NSString * const kGTLRAiplatform_GenaiVertexV1AudioDelta_MimeType_TypeAac = @"TYPE_AAC";
 NSString * const kGTLRAiplatform_GenaiVertexV1AudioDelta_MimeType_TypeAiff = @"TYPE_AIFF";
@@ -127,6 +131,14 @@ NSString * const kGTLRAiplatform_GenaiVertexV1ComputerUse_Environment_Desktop = 
 NSString * const kGTLRAiplatform_GenaiVertexV1ComputerUse_Environment_EnvironmentUnspecified = @"ENVIRONMENT_UNSPECIFIED";
 NSString * const kGTLRAiplatform_GenaiVertexV1ComputerUse_Environment_Mobile = @"MOBILE";
 
+// GTLRAiplatform_GenaiVertexV1CreateDecisionResponsePromptFeedback.blockReason
+NSString * const kGTLRAiplatform_GenaiVertexV1CreateDecisionResponsePromptFeedback_BlockReason_Blocklist = @"BLOCKLIST";
+NSString * const kGTLRAiplatform_GenaiVertexV1CreateDecisionResponsePromptFeedback_BlockReason_BlockReasonUnspecified = @"BLOCK_REASON_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GenaiVertexV1CreateDecisionResponsePromptFeedback_BlockReason_ImageSafety = @"IMAGE_SAFETY";
+NSString * const kGTLRAiplatform_GenaiVertexV1CreateDecisionResponsePromptFeedback_BlockReason_Other = @"OTHER";
+NSString * const kGTLRAiplatform_GenaiVertexV1CreateDecisionResponsePromptFeedback_BlockReason_ProhibitedContent = @"PROHIBITED_CONTENT";
+NSString * const kGTLRAiplatform_GenaiVertexV1CreateDecisionResponsePromptFeedback_BlockReason_Safety = @"SAFETY";
+
 // GTLRAiplatform_GenaiVertexV1DeepResearchAgentConfig.thinkingSummaries
 NSString * const kGTLRAiplatform_GenaiVertexV1DeepResearchAgentConfig_ThinkingSummaries_ThinkingSummariesAuto = @"THINKING_SUMMARIES_AUTO";
 NSString * const kGTLRAiplatform_GenaiVertexV1DeepResearchAgentConfig_ThinkingSummaries_ThinkingSummariesNone = @"THINKING_SUMMARIES_NONE";
@@ -137,10 +149,42 @@ NSString * const kGTLRAiplatform_GenaiVertexV1DeepResearchAgentConfig_Visualizat
 NSString * const kGTLRAiplatform_GenaiVertexV1DeepResearchAgentConfig_Visualization_Off = @"OFF";
 NSString * const kGTLRAiplatform_GenaiVertexV1DeepResearchAgentConfig_Visualization_Unspecified = @"UNSPECIFIED";
 
+// GTLRAiplatform_GenaiVertexV1DocumentContent.processingType
+NSString * const kGTLRAiplatform_GenaiVertexV1DocumentContent_ProcessingType_ProcessingUnspecified = @"PROCESSING_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GenaiVertexV1DocumentContent_ProcessingType_Static = @"STATIC";
+
+// GTLRAiplatform_GenaiVertexV1DocumentContent.resolution
+NSString * const kGTLRAiplatform_GenaiVertexV1DocumentContent_Resolution_High = @"HIGH";
+NSString * const kGTLRAiplatform_GenaiVertexV1DocumentContent_Resolution_Low = @"LOW";
+NSString * const kGTLRAiplatform_GenaiVertexV1DocumentContent_Resolution_MediaResolutionUnspecified = @"MEDIA_RESOLUTION_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GenaiVertexV1DocumentContent_Resolution_Medium = @"MEDIUM";
+NSString * const kGTLRAiplatform_GenaiVertexV1DocumentContent_Resolution_UltraHigh = @"ULTRA_HIGH";
+
+// GTLRAiplatform_GenaiVertexV1DocumentContentPageProcessingOptions.contentLayers
+NSString * const kGTLRAiplatform_GenaiVertexV1DocumentContentPageProcessingOptions_ContentLayers_ContentLayerUnspecified = @"CONTENT_LAYER_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GenaiVertexV1DocumentContentPageProcessingOptions_ContentLayers_PageImage = @"PAGE_IMAGE";
+NSString * const kGTLRAiplatform_GenaiVertexV1DocumentContentPageProcessingOptions_ContentLayers_PageText = @"PAGE_TEXT";
+
+// GTLRAiplatform_GenaiVertexV1DocumentContentSpreadsheetProcessingOptions.contentLayers
+NSString * const kGTLRAiplatform_GenaiVertexV1DocumentContentSpreadsheetProcessingOptions_ContentLayers_ContentLayerUnspecified = @"CONTENT_LAYER_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GenaiVertexV1DocumentContentSpreadsheetProcessingOptions_ContentLayers_Data = @"DATA";
+NSString * const kGTLRAiplatform_GenaiVertexV1DocumentContentSpreadsheetProcessingOptions_ContentLayers_Formulas = @"FORMULAS";
+NSString * const kGTLRAiplatform_GenaiVertexV1DocumentContentSpreadsheetProcessingOptions_ContentLayers_Visual = @"VISUAL";
+
 // GTLRAiplatform_GenaiVertexV1DocumentDelta.mimeType
 NSString * const kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypeCsv = @"TYPE_CSV";
+NSString * const kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypeDoc = @"TYPE_DOC";
+NSString * const kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypeDocx = @"TYPE_DOCX";
+NSString * const kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypeDotx = @"TYPE_DOTX";
+NSString * const kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypeOdp = @"TYPE_ODP";
+NSString * const kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypeOds = @"TYPE_ODS";
+NSString * const kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypeOdt = @"TYPE_ODT";
 NSString * const kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypePdf = @"TYPE_PDF";
+NSString * const kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypePpt = @"TYPE_PPT";
+NSString * const kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypePptx = @"TYPE_PPTX";
 NSString * const kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypeUnspecified = @"TYPE_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypeXls = @"TYPE_XLS";
+NSString * const kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypeXlsx = @"TYPE_XLSX";
 
 // GTLRAiplatform_GenaiVertexV1GenerationConfig.thinkingLevel
 NSString * const kGTLRAiplatform_GenaiVertexV1GenerationConfig_ThinkingLevel_ThinkingLevelHigh = @"THINKING_LEVEL_HIGH";
@@ -148,6 +192,7 @@ NSString * const kGTLRAiplatform_GenaiVertexV1GenerationConfig_ThinkingLevel_Thi
 NSString * const kGTLRAiplatform_GenaiVertexV1GenerationConfig_ThinkingLevel_ThinkingLevelMedium = @"THINKING_LEVEL_MEDIUM";
 NSString * const kGTLRAiplatform_GenaiVertexV1GenerationConfig_ThinkingLevel_ThinkingLevelMinimal = @"THINKING_LEVEL_MINIMAL";
 NSString * const kGTLRAiplatform_GenaiVertexV1GenerationConfig_ThinkingLevel_ThinkingLevelUnspecified = @"THINKING_LEVEL_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GenaiVertexV1GenerationConfig_ThinkingLevel_ThinkingLevelXhigh = @"THINKING_LEVEL_XHIGH";
 
 // GTLRAiplatform_GenaiVertexV1GenerationConfig.thinkingSummaries
 NSString * const kGTLRAiplatform_GenaiVertexV1GenerationConfig_ThinkingSummaries_ThinkingSummariesAuto = @"THINKING_SUMMARIES_AUTO";
@@ -326,6 +371,11 @@ NSString * const kGTLRAiplatform_GenaiVertexV1TextResponseFormat_MimeType_TypeAp
 NSString * const kGTLRAiplatform_GenaiVertexV1TextResponseFormat_MimeType_TypeTextPlain = @"TYPE_TEXT_PLAIN";
 NSString * const kGTLRAiplatform_GenaiVertexV1TextResponseFormat_MimeType_TypeUnspecified = @"TYPE_UNSPECIFIED";
 
+// GTLRAiplatform_GenaiVertexV1TranscriptionConfig.modeEnum
+NSString * const kGTLRAiplatform_GenaiVertexV1TranscriptionConfig_ModeEnum_ModeUnspecified = @"MODE_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GenaiVertexV1TranscriptionConfig_ModeEnum_Smart = @"SMART";
+NSString * const kGTLRAiplatform_GenaiVertexV1TranscriptionConfig_ModeEnum_Verbatim = @"VERBATIM";
+
 // GTLRAiplatform_GenaiVertexV1UrlContextResultContentUrlContextResult.status
 NSString * const kGTLRAiplatform_GenaiVertexV1UrlContextResultContentUrlContextResult_Status_Error = @"ERROR";
 NSString * const kGTLRAiplatform_GenaiVertexV1UrlContextResultContentUrlContextResult_Status_Paywall = @"PAYWALL";
@@ -364,6 +414,12 @@ NSString * const kGTLRAiplatform_GenaiVertexV1VideoContent_Resolution_MediaResol
 NSString * const kGTLRAiplatform_GenaiVertexV1VideoContent_Resolution_Medium = @"MEDIUM";
 NSString * const kGTLRAiplatform_GenaiVertexV1VideoContent_Resolution_UltraHigh = @"ULTRA_HIGH";
 
+// GTLRAiplatform_GenaiVertexV1VideoContentStaticMediaProcessing.contentLayers
+NSString * const kGTLRAiplatform_GenaiVertexV1VideoContentStaticMediaProcessing_ContentLayers_Audio = @"AUDIO";
+NSString * const kGTLRAiplatform_GenaiVertexV1VideoContentStaticMediaProcessing_ContentLayers_ContentLayerUnspecified = @"CONTENT_LAYER_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GenaiVertexV1VideoContentStaticMediaProcessing_ContentLayers_Frames = @"FRAMES";
+NSString * const kGTLRAiplatform_GenaiVertexV1VideoContentStaticMediaProcessing_ContentLayers_Transcript = @"TRANSCRIPT";
+
 // GTLRAiplatform_GenaiVertexV1VideoDelta.mimeType
 NSString * const kGTLRAiplatform_GenaiVertexV1VideoDelta_MimeType_Type3gpp = @"TYPE_3GPP";
 NSString * const kGTLRAiplatform_GenaiVertexV1VideoDelta_MimeType_TypeAvi = @"TYPE_AVI";
@@ -401,10 +457,45 @@ NSString * const kGTLRAiplatform_GenaiVertexV1VideoResponseFormat_Resolution_Res
 NSString * const kGTLRAiplatform_GenaiVertexV1VideoResponseFormat_Resolution_ResolutionThreeSixtyP = @"RESOLUTION_THREE_SIXTY_P";
 NSString * const kGTLRAiplatform_GenaiVertexV1VideoResponseFormat_Resolution_ResolutionUnspecified = @"RESOLUTION_UNSPECIFIED";
 
+// GTLRAiplatform_GenaiVertexV1Voice.pitch
+NSString * const kGTLRAiplatform_GenaiVertexV1Voice_Pitch_PitchHigh = @"PITCH_HIGH";
+NSString * const kGTLRAiplatform_GenaiVertexV1Voice_Pitch_PitchLow = @"PITCH_LOW";
+NSString * const kGTLRAiplatform_GenaiVertexV1Voice_Pitch_PitchMedium = @"PITCH_MEDIUM";
+NSString * const kGTLRAiplatform_GenaiVertexV1Voice_Pitch_PitchUnspecified = @"PITCH_UNSPECIFIED";
+
+// GTLRAiplatform_GenaiVertexV1Voice.type
+NSString * const kGTLRAiplatform_GenaiVertexV1Voice_Type_VoiceTypePrebuilt = @"VOICE_TYPE_PREBUILT";
+NSString * const kGTLRAiplatform_GenaiVertexV1Voice_Type_VoiceTypePrompted = @"VOICE_TYPE_PROMPTED";
+NSString * const kGTLRAiplatform_GenaiVertexV1Voice_Type_VoiceTypeReplicated = @"VOICE_TYPE_REPLICATED";
+NSString * const kGTLRAiplatform_GenaiVertexV1Voice_Type_VoiceTypeUnspecified = @"VOICE_TYPE_UNSPECIFIED";
+
+// GTLRAiplatform_GoogleCloudAiplatformV1AgentAnomalyDetectionScope.state
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentAnomalyDetectionScope_State_Active = @"ACTIVE";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentAnomalyDetectionScope_State_Creating = @"CREATING";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentAnomalyDetectionScope_State_Deleting = @"DELETING";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentAnomalyDetectionScope_State_Failed = @"FAILED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentAnomalyDetectionScope_State_StateUnspecified = @"STATE_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentAnomalyDetectionScope_State_Updating = @"UPDATING";
+
+// GTLRAiplatform_GoogleCloudAiplatformV1AgentResource.agentFramework
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentResource_AgentFramework_Adk = @"ADK";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentResource_AgentFramework_AgentFrameworkUnspecified = @"AGENT_FRAMEWORK_UNSPECIFIED";
+
+// GTLRAiplatform_GoogleCloudAiplatformV1AgentResource.agentType
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentResource_AgentType_AgentTypeOther = @"AGENT_TYPE_OTHER";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentResource_AgentType_AgentTypeUnspecified = @"AGENT_TYPE_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentResource_AgentType_Aws = @"AWS";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentResource_AgentType_Azure = @"AZURE";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentResource_AgentType_CloudRunService = @"CLOUD_RUN_SERVICE";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentResource_AgentType_GceInstance = @"GCE_INSTANCE";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentResource_AgentType_GkeWorkload = @"GKE_WORKLOAD";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentResource_AgentType_ReasoningEngine = @"REASONING_ENGINE";
+
 // GTLRAiplatform_GoogleCloudAiplatformV1AgentStatus.state
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentStatus_State_Active = @"ACTIVE";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentStatus_State_Archived = @"ARCHIVED";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentStatus_State_Deleted = @"DELETED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentStatus_State_Provisioning = @"PROVISIONING";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentStatus_State_StateUnspecified = @"STATE_UNSPECIFIED";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentStatus_State_Suspended = @"SUSPENDED";
 
@@ -413,6 +504,22 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentStatusSuspensionRea
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentStatusSuspensionReason_Reason_Admin = @"ADMIN";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentStatusSuspensionReason_Reason_ReasonUnspecified = @"REASON_UNSPECIFIED";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentStatusSuspensionReason_Reason_UserInitiated = @"USER_INITIATED";
+
+// GTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate.agentStatus
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentStatus_Active = @"ACTIVE";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentStatus_Disabled = @"DISABLED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentStatus_EnablementStateUnspecified = @"ENABLEMENT_STATE_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentStatus_Enabling = @"ENABLING";
+
+// GTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate.agentType
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentType_AgentTypeOther = @"AGENT_TYPE_OTHER";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentType_AgentTypeUnspecified = @"AGENT_TYPE_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentType_Aws = @"AWS";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentType_Azure = @"AZURE";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentType_CloudRunService = @"CLOUD_RUN_SERVICE";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentType_GceInstance = @"GCE_INSTANCE";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentType_GkeWorkload = @"GKE_WORKLOAD";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentType_ReasoningEngine = @"REASONING_ENGINE";
 
 // GTLRAiplatform_GoogleCloudAiplatformV1AggregationResult.aggregationMetric
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AggregationResult_AggregationMetric_AggregationMetricUnspecified = @"AGGREGATION_METRIC_UNSPECIFIED";
@@ -427,10 +534,52 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AggregationResult_Aggreg
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AggregationResult_AggregationMetric_StandardDeviation = @"STANDARD_DEVIATION";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AggregationResult_AggregationMetric_Variance = @"VARIANCE";
 
+// GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedInvocation.invocationState
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedInvocation_InvocationState_InvocationStateAnomalous = @"INVOCATION_STATE_ANOMALOUS";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedInvocation_InvocationState_InvocationStateNotAnomalous = @"INVOCATION_STATE_NOT_ANOMALOUS";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedInvocation_InvocationState_InvocationStateUnspecified = @"INVOCATION_STATE_UNSPECIFIED";
+
+// GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession.agentState
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentState_Active = @"ACTIVE";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentState_Disabled = @"DISABLED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentState_EnablementStateUnspecified = @"ENABLEMENT_STATE_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentState_Enabling = @"ENABLING";
+
+// GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession.agentType
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentType_AgentTypeOther = @"AGENT_TYPE_OTHER";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentType_AgentTypeUnspecified = @"AGENT_TYPE_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentType_Aws = @"AWS";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentType_Azure = @"AZURE";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentType_CloudRunService = @"CLOUD_RUN_SERVICE";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentType_GceInstance = @"GCE_INSTANCE";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentType_GkeWorkload = @"GKE_WORKLOAD";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentType_ReasoningEngine = @"REASONING_ENGINE";
+
+// GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession.sessionState
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_SessionState_SessionStateFlagged = @"SESSION_STATE_FLAGGED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_SessionState_SessionStateLlmUnflagged = @"SESSION_STATE_LLM_UNFLAGGED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_SessionState_SessionStateNotFlagged = @"SESSION_STATE_NOT_FLAGGED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_SessionState_SessionStateUnanalyzed = @"SESSION_STATE_UNANALYZED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_SessionState_SessionStateUnspecified = @"SESSION_STATE_UNSPECIFIED";
+
+// GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary.severityLevel
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary_SeverityLevel_SeverityCritical = @"SEVERITY_CRITICAL";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary_SeverityLevel_SeverityHigh = @"SEVERITY_HIGH";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary_SeverityLevel_SeverityLow = @"SEVERITY_LOW";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary_SeverityLevel_SeverityMedium = @"SEVERITY_MEDIUM";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary_SeverityLevel_SeverityUnspecified = @"SEVERITY_UNSPECIFIED";
+
 // GTLRAiplatform_GoogleCloudAiplatformV1Artifact.state
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1Artifact_State_Live = @"LIVE";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1Artifact_State_Pending = @"PENDING";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1Artifact_State_StateUnspecified = @"STATE_UNSPECIFIED";
+
+// GTLRAiplatform_GoogleCloudAiplatformV1AssessmentDetectorFinding.severity
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AssessmentDetectorFinding_Severity_SeverityCritical = @"SEVERITY_CRITICAL";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AssessmentDetectorFinding_Severity_SeverityHigh = @"SEVERITY_HIGH";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AssessmentDetectorFinding_Severity_SeverityLow = @"SEVERITY_LOW";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AssessmentDetectorFinding_Severity_SeverityMedium = @"SEVERITY_MEDIUM";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AssessmentDetectorFinding_Severity_SeverityUnspecified = @"SEVERITY_UNSPECIFIED";
 
 // GTLRAiplatform_GoogleCloudAiplatformV1AudioResponseFormat.delivery
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AudioResponseFormat_Delivery_DeliveryUnspecified = @"DELIVERY_UNSPECIFIED";
@@ -556,6 +705,38 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CreateEndpointOperationM
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CreateEndpointOperationMetadata_DeploymentStage_StartingModelServer = @"STARTING_MODEL_SERVER";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CreateEndpointOperationMetadata_DeploymentStage_SuccessfullyDeployed = @"SUCCESSFULLY_DEPLOYED";
 
+// GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilter.dataType
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilter_DataType_Bool = @"BOOL";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilter_DataType_DataTypeUnspecified = @"DATA_TYPE_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilter_DataType_Number = @"NUMBER";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilter_DataType_String = @"STRING";
+
+// GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField.type
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_AgentId = @"AGENT_ID";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_ErrorCount = @"ERROR_COUNT";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_LlmResponseLengthChars = @"LLM_RESPONSE_LENGTH_CHARS";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_LlmResponseText = @"LLM_RESPONSE_TEXT";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_LlmResponseTurnCount = @"LLM_RESPONSE_TURN_COUNT";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_ToolCallArgs = @"TOOL_CALL_ARGS";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_ToolCallCount = @"TOOL_CALL_COUNT";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_ToolCallResponse = @"TOOL_CALL_RESPONSE";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_TypeUnspecified = @"TYPE_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_UserPromptLengthChars = @"USER_PROMPT_LENGTH_CHARS";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_UserPromptText = @"USER_PROMPT_TEXT";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_UserPromptTurnCount = @"USER_PROMPT_TURN_COUNT";
+
+// GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation.type
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation_Type_Contains = @"CONTAINS";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation_Type_Equals = @"EQUALS";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation_Type_GreaterThan = @"GREATER_THAN";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation_Type_GreaterThanOrEquals = @"GREATER_THAN_OR_EQUALS";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation_Type_LessThan = @"LESS_THAN";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation_Type_LessThanOrEquals = @"LESS_THAN_OR_EQUALS";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation_Type_MatchRegex = @"MATCH_REGEX";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation_Type_NotContains = @"NOT_CONTAINS";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation_Type_NotEquals = @"NOT_EQUALS";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation_Type_TypeUnspecified = @"TYPE_UNSPECIFIED";
+
 // GTLRAiplatform_GoogleCloudAiplatformV1CustomJob.state
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomJob_State_JobStateCancelled = @"JOB_STATE_CANCELLED";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomJob_State_JobStateCancelling = @"JOB_STATE_CANCELLING";
@@ -600,6 +781,67 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DeployModelOperationMeta
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DeployModelOperationMetadata_DeploymentStage_StartingDeployment = @"STARTING_DEPLOYMENT";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DeployModelOperationMetadata_DeploymentStage_StartingModelServer = @"STARTING_MODEL_SERVER";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DeployModelOperationMetadata_DeploymentStage_SuccessfullyDeployed = @"SUCCESSFULLY_DEPLOYED";
+
+// GTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponse.aiGeneratedLikelihood
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponse_AiGeneratedLikelihood_AiGeneratedLikelihoodUnspecified = @"AI_GENERATED_LIKELIHOOD_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponse_AiGeneratedLikelihood_High = @"HIGH";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponse_AiGeneratedLikelihood_Low = @"LOW";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponse_AiGeneratedLikelihood_Medium = @"MEDIUM";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponse_AiGeneratedLikelihood_VeryHigh = @"VERY_HIGH";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponse_AiGeneratedLikelihood_VeryLow = @"VERY_LOW";
+
+// GTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResult.outcome
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResult_Outcome_InvalidManifest = @"INVALID_MANIFEST";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResult_Outcome_NotDetected = @"NOT_DETECTED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResult_Outcome_OutcomeUnspecified = @"OUTCOME_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResult_Outcome_UnsupportedFormat = @"UNSUPPORTED_FORMAT";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResult_Outcome_ValidManifest = @"VALID_MANIFEST";
+
+// GTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest.actions
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_ActionUnspecified = @"ACTION_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_AdjustedColorUsingGenaiTools = @"ADJUSTED_COLOR_USING_GENAI_TOOLS";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_AdjustedColorUsingNonGenaiTools = @"ADJUSTED_COLOR_USING_NON_GENAI_TOOLS";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_AdjustedColorUsingToolsPossiblyPoweredByGenai = @"ADJUSTED_COLOR_USING_TOOLS_POSSIBLY_POWERED_BY_GENAI";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_ChangedOrientation = @"CHANGED_ORIENTATION";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_CroppedUsingGenaiTools = @"CROPPED_USING_GENAI_TOOLS";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_CroppedUsingNonGenaiTools = @"CROPPED_USING_NON_GENAI_TOOLS";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_CroppedUsingToolsPossiblyPoweredByGenai = @"CROPPED_USING_TOOLS_POSSIBLY_POWERED_BY_GENAI";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_DeletedContentUsingGenaiTools = @"DELETED_CONTENT_USING_GENAI_TOOLS";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_DeletedContentUsingNonGenaiTools = @"DELETED_CONTENT_USING_NON_GENAI_TOOLS";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_DeletedContentUsingToolsPossiblyPoweredByGenai = @"DELETED_CONTENT_USING_TOOLS_POSSIBLY_POWERED_BY_GENAI";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_EditedMetadata = @"EDITED_METADATA";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_EditedUsingGenaiTools = @"EDITED_USING_GENAI_TOOLS";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_EditedUsingNonGenaiTools = @"EDITED_USING_NON_GENAI_TOOLS";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_EditedUsingToolsPossiblyPoweredByGenai = @"EDITED_USING_TOOLS_POSSIBLY_POWERED_BY_GENAI";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_EnhancedWithoutChangingContent = @"ENHANCED_WITHOUT_CHANGING_CONTENT";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_RemovedSensitiveMetadata = @"REMOVED_SENSITIVE_METADATA";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_StylizedUsingFiltersPossiblyPoweredByGenai = @"STYLIZED_USING_FILTERS_POSSIBLY_POWERED_BY_GENAI";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_StylizedUsingGenaiFilters = @"STYLIZED_USING_GENAI_FILTERS";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_StylizedUsingNonGenaiFilters = @"STYLIZED_USING_NON_GENAI_FILTERS";
+
+// GTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest.creationTypes
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_CreationTypes_BlankFile = @"BLANK_FILE";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_CreationTypes_CompositionWhichMayContainGenaiContent = @"COMPOSITION_WHICH_MAY_CONTAIN_GENAI_CONTENT";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_CreationTypes_CreationTypeUnspecified = @"CREATION_TYPE_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_CreationTypes_DigitalArtWhichMayContainGenaiContent = @"DIGITAL_ART_WHICH_MAY_CONTAIN_GENAI_CONTENT";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_CreationTypes_FullyGenaiCreation = @"FULLY_GENAI_CREATION";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_CreationTypes_MediaOfUnknownProvenance = @"MEDIA_OF_UNKNOWN_PROVENANCE";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_CreationTypes_NonGenaiDigitalCreation = @"NON_GENAI_DIGITAL_CREATION";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_CreationTypes_PartlyGenaiCreation = @"PARTLY_GENAI_CREATION";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_CreationTypes_RealLifeCapture = @"REAL_LIFE_CAPTURE";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_CreationTypes_RealLifeCaptureWithInLineNonGenaiEnhancements = @"REAL_LIFE_CAPTURE_WITH_IN_LINE_NON_GENAI_ENHANCEMENTS";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_CreationTypes_RealLifeStitchedCapture = @"REAL_LIFE_STITCHED_CAPTURE";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_CreationTypes_ScreenCaptureWhichMayContainGenaiContent = @"SCREEN_CAPTURE_WHICH_MAY_CONTAIN_GENAI_CONTENT";
+
+// GTLRAiplatform_GoogleCloudAiplatformV1Detector.state
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1Detector_State_Active = @"ACTIVE";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1Detector_State_Disabled = @"DISABLED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1Detector_State_StateUnspecified = @"STATE_UNSPECIFIED";
+
+// GTLRAiplatform_GoogleCloudAiplatformV1DocumentMediaMetadata.contentLayers
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DocumentMediaMetadata_ContentLayers_ContentLayerUnspecified = @"CONTENT_LAYER_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DocumentMediaMetadata_ContentLayers_PageImage = @"PAGE_IMAGE";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DocumentMediaMetadata_ContentLayers_PageText = @"PAGE_TEXT";
 
 // GTLRAiplatform_GoogleCloudAiplatformV1DynamicRetrievalConfig.mode
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DynamicRetrievalConfig_Mode_ModeDynamic = @"MODE_DYNAMIC";
@@ -826,11 +1068,35 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionDeclaration_Beha
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionDeclaration_Behavior_NonBlocking = @"NON_BLOCKING";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionDeclaration_Behavior_Unspecified = @"UNSPECIFIED";
 
+// GTLRAiplatform_GoogleCloudAiplatformV1FunctionDeclaration.interimResponse
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionDeclaration_InterimResponse_Auto = @"AUTO";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionDeclaration_InterimResponse_Disabled = @"DISABLED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionDeclaration_InterimResponse_Enabled = @"ENABLED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionDeclaration_InterimResponse_InterimResponseUnspecified = @"INTERIM_RESPONSE_UNSPECIFIED";
+
 // GTLRAiplatform_GoogleCloudAiplatformV1FunctionResponse.scheduling
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponse_Scheduling_Interrupt = @"INTERRUPT";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponse_Scheduling_SchedulingUnspecified = @"SCHEDULING_UNSPECIFIED";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponse_Scheduling_Silent = @"SILENT";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponse_Scheduling_WhenIdle = @"WHEN_IDLE";
+
+// GTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseMediaResolution.level
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseMediaResolution_Level_MediaResolutionHigh = @"MEDIA_RESOLUTION_HIGH";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseMediaResolution_Level_MediaResolutionLow = @"MEDIA_RESOLUTION_LOW";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseMediaResolution_Level_MediaResolutionMedium = @"MEDIA_RESOLUTION_MEDIUM";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseMediaResolution_Level_MediaResolutionUltraHigh = @"MEDIA_RESOLUTION_ULTRA_HIGH";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseMediaResolution_Level_MediaResolutionUnspecified = @"MEDIA_RESOLUTION_UNSPECIFIED";
+
+// GTLRAiplatform_GoogleCloudAiplatformV1FunctionResponsePart.mediaProcessing
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponsePart_MediaProcessing_Agentic = @"AGENTIC";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponsePart_MediaProcessing_MediaProcessingUnspecified = @"MEDIA_PROCESSING_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponsePart_MediaProcessing_Static = @"STATIC";
+
+// GTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseVideoMetadata.contentLayers
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseVideoMetadata_ContentLayers_Audio = @"AUDIO";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseVideoMetadata_ContentLayers_ContentLayerUnspecified = @"CONTENT_LAYER_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseVideoMetadata_ContentLayers_Frames = @"FRAMES";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseVideoMetadata_ContentLayers_Transcript = @"TRANSCRIPT";
 
 // GTLRAiplatform_GoogleCloudAiplatformV1GatewayConfig.state
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1GatewayConfig_State_Active = @"ACTIVE";
@@ -889,6 +1155,7 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1GenerationConfigThinking
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1GenerationConfigThinkingConfig_ThinkingLevel_Medium = @"MEDIUM";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1GenerationConfigThinkingConfig_ThinkingLevel_Minimal = @"MINIMAL";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1GenerationConfigThinkingConfig_ThinkingLevel_ThinkingLevelUnspecified = @"THINKING_LEVEL_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1GenerationConfigThinkingConfig_ThinkingLevel_Xhigh = @"XHIGH";
 
 // GTLRAiplatform_GoogleCloudAiplatformV1GoogleDriveSourceResourceId.resourceType
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1GoogleDriveSourceResourceId_ResourceType_ResourceTypeFile = @"RESOURCE_TYPE_FILE";
@@ -909,6 +1176,12 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1HyperparameterTuningJob_
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1HyperparameterTuningJob_State_JobStateUnspecified = @"JOB_STATE_UNSPECIFIED";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1HyperparameterTuningJob_State_JobStateUpdating = @"JOB_STATE_UPDATING";
 
+// GTLRAiplatform_GoogleCloudAiplatformV1ImageConfig.background
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageConfig_Background_Auto = @"AUTO";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageConfig_Background_BackgroundUnspecified = @"BACKGROUND_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageConfig_Background_Opaque = @"OPAQUE";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageConfig_Background_Transparent = @"TRANSPARENT";
+
 // GTLRAiplatform_GoogleCloudAiplatformV1ImageConfig.personGeneration
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageConfig_PersonGeneration_AllowAdult = @"ALLOW_ADULT";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageConfig_PersonGeneration_AllowAll = @"ALLOW_ALL";
@@ -919,6 +1192,16 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageConfig_PersonGenera
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageConfig_ProminentPeople_AllowProminentPeople = @"ALLOW_PROMINENT_PEOPLE";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageConfig_ProminentPeople_BlockProminentPeople = @"BLOCK_PROMINENT_PEOPLE";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageConfig_ProminentPeople_ProminentPeopleUnspecified = @"PROMINENT_PEOPLE_UNSPECIFIED";
+
+// GTLRAiplatform_GoogleCloudAiplatformV1ImageConfig.task
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageConfig_Task_SvgLayering = @"SVG_LAYERING";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageConfig_Task_TaskUnspecified = @"TASK_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageConfig_Task_Upscale = @"UPSCALE";
+
+// GTLRAiplatform_GoogleCloudAiplatformV1ImageMetadata.referenceType
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageMetadata_ReferenceType_BaseImage = @"BASE_IMAGE";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageMetadata_ReferenceType_Mask = @"MASK";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageMetadata_ReferenceType_ReferenceTypeUnspecified = @"REFERENCE_TYPE_UNSPECIFIED";
 
 // GTLRAiplatform_GoogleCloudAiplatformV1ImageResponseFormat.aspectRatio
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageResponseFormat_AspectRatio_AspectRatioEightByOne = @"ASPECT_RATIO_EIGHT_BY_ONE";
@@ -951,6 +1234,7 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageResponseFormat_Imag
 
 // GTLRAiplatform_GoogleCloudAiplatformV1ImageResponseFormat.mimeType
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageResponseFormat_MimeType_ImageJpeg = @"IMAGE_JPEG";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageResponseFormat_MimeType_ImagePng = @"IMAGE_PNG";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageResponseFormat_MimeType_MimeTypeUnspecified = @"MIME_TYPE_UNSPECIFIED";
 
 // GTLRAiplatform_GoogleCloudAiplatformV1ImportEvaluationSetRequestImportSchemaConfig.dataFormat
@@ -1116,6 +1400,12 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ModelSourceInfo_SourceTy
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ModelSourceInfo_SourceType_ModelGarden = @"MODEL_GARDEN";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ModelSourceInfo_SourceType_ModelSourceTypeUnspecified = @"MODEL_SOURCE_TYPE_UNSPECIFIED";
 
+// GTLRAiplatform_GoogleCloudAiplatformV1MonitoredAgent.state
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1MonitoredAgent_State_Active = @"ACTIVE";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1MonitoredAgent_State_Disabled = @"DISABLED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1MonitoredAgent_State_EnablementStateUnspecified = @"ENABLEMENT_STATE_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1MonitoredAgent_State_Enabling = @"ENABLING";
+
 // GTLRAiplatform_GoogleCloudAiplatformV1NasJob.state
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1NasJob_State_JobStateCancelled = @"JOB_STATE_CANCELLED";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1NasJob_State_JobStateCancelling = @"JOB_STATE_CANCELLING";
@@ -1266,6 +1556,11 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PairwiseSummarizationQua
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PairwiseSummarizationQualityResult_PairwiseChoice_PairwiseChoiceUnspecified = @"PAIRWISE_CHOICE_UNSPECIFIED";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PairwiseSummarizationQualityResult_PairwiseChoice_Tie = @"TIE";
 
+// GTLRAiplatform_GoogleCloudAiplatformV1Part.mediaProcessing
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1Part_MediaProcessing_Agentic = @"AGENTIC";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1Part_MediaProcessing_MediaProcessingUnspecified = @"MEDIA_PROCESSING_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1Part_MediaProcessing_Static = @"STATIC";
+
 // GTLRAiplatform_GoogleCloudAiplatformV1PartialArg.nullValue
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartialArg_NullValue_NullValue = @"NULL_VALUE";
 
@@ -1275,6 +1570,22 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartMediaResolution_Leve
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartMediaResolution_Level_MediaResolutionMedium = @"MEDIA_RESOLUTION_MEDIUM";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartMediaResolution_Level_MediaResolutionUltraHigh = @"MEDIA_RESOLUTION_ULTRA_HIGH";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartMediaResolution_Level_MediaResolutionUnspecified = @"MEDIA_RESOLUTION_UNSPECIFIED";
+
+// GTLRAiplatform_GoogleCloudAiplatformV1PartToolCall.toolType
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartToolCall_ToolType_GoogleMaps = @"GOOGLE_MAPS";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartToolCall_ToolType_GoogleSearchImage = @"GOOGLE_SEARCH_IMAGE";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartToolCall_ToolType_GoogleSearchWeb = @"GOOGLE_SEARCH_WEB";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartToolCall_ToolType_MediaProcessing = @"MEDIA_PROCESSING";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartToolCall_ToolType_ToolTypeUnspecified = @"TOOL_TYPE_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartToolCall_ToolType_UrlContext = @"URL_CONTEXT";
+
+// GTLRAiplatform_GoogleCloudAiplatformV1PartToolResponse.toolType
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartToolResponse_ToolType_GoogleMaps = @"GOOGLE_MAPS";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartToolResponse_ToolType_GoogleSearchImage = @"GOOGLE_SEARCH_IMAGE";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartToolResponse_ToolType_GoogleSearchWeb = @"GOOGLE_SEARCH_WEB";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartToolResponse_ToolType_MediaProcessing = @"MEDIA_PROCESSING";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartToolResponse_ToolType_ToolTypeUnspecified = @"TOOL_TYPE_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartToolResponse_ToolType_UrlContext = @"URL_CONTEXT";
 
 // GTLRAiplatform_GoogleCloudAiplatformV1PersistentResource.state
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PersistentResource_State_Error = @"ERROR";
@@ -1663,6 +1974,19 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ServingProfile_Scope_Gem
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ServingProfile_Scope_InteractionsApi = @"INTERACTIONS_API";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ServingProfile_Scope_ResponseApi = @"RESPONSE_API";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ServingProfile_Scope_ServingProfileScopeUnspecified = @"SERVING_PROFILE_SCOPE_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ServingProfile_Scope_VoicesApi = @"VOICES_API";
+
+// GTLRAiplatform_GoogleCloudAiplatformV1SpeechConfig.textNormalization
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1SpeechConfig_TextNormalization_Auto = @"AUTO";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1SpeechConfig_TextNormalization_Disabled = @"DISABLED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1SpeechConfig_TextNormalization_Enabled = @"ENABLED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1SpeechConfig_TextNormalization_TextNormalizationUnspecified = @"TEXT_NORMALIZATION_UNSPECIFIED";
+
+// GTLRAiplatform_GoogleCloudAiplatformV1SpreadsheetMetadata.contentLayers
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1SpreadsheetMetadata_ContentLayers_ContentLayerUnspecified = @"CONTENT_LAYER_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1SpreadsheetMetadata_ContentLayers_Data = @"DATA";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1SpreadsheetMetadata_ContentLayers_Formulas = @"FORMULAS";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1SpreadsheetMetadata_ContentLayers_Visual = @"VISUAL";
 
 // GTLRAiplatform_GoogleCloudAiplatformV1Study.state
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1Study_State_Active = @"ACTIVE";
@@ -1753,6 +2077,26 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1TimeSeriesData_ValueType
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1TimeSeriesData_ValueType_Tensor = @"TENSOR";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1TimeSeriesData_ValueType_ValueTypeUnspecified = @"VALUE_TYPE_UNSPECIFIED";
 
+// GTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration.elementType
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_ElementType_Bool = @"BOOL";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_ElementType_Double = @"DOUBLE";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_ElementType_Int = @"INT";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_ElementType_List = @"LIST";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_ElementType_Message = @"MESSAGE";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_ElementType_String = @"STRING";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_ElementType_Timestamp = @"TIMESTAMP";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_ElementType_TypeUnspecified = @"TYPE_UNSPECIFIED";
+
+// GTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration.type
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_Type_Bool = @"BOOL";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_Type_Double = @"DOUBLE";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_Type_Int = @"INT";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_Type_List = @"LIST";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_Type_Message = @"MESSAGE";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_Type_String = @"STRING";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_Type_Timestamp = @"TIMESTAMP";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_Type_TypeUnspecified = @"TYPE_UNSPECIFIED";
+
 // GTLRAiplatform_GoogleCloudAiplatformV1ToolComputerUse.disabledSafetyPolicies
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolComputerUse_DisabledSafetyPolicies_AccountCreation = @"ACCOUNT_CREATION";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolComputerUse_DisabledSafetyPolicies_CommunicationTool = @"COMMUNICATION_TOOL";
@@ -1823,6 +2167,12 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1UsageMetadata_TrafficTyp
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1UsageMetadata_TrafficType_OnDemandPriority = @"ON_DEMAND_PRIORITY";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1UsageMetadata_TrafficType_ProvisionedThroughput = @"PROVISIONED_THROUGHPUT";
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1UsageMetadata_TrafficType_TrafficTypeUnspecified = @"TRAFFIC_TYPE_UNSPECIFIED";
+
+// GTLRAiplatform_GoogleCloudAiplatformV1VideoMetadata.contentLayers
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoMetadata_ContentLayers_Audio = @"AUDIO";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoMetadata_ContentLayers_ContentLayerUnspecified = @"CONTENT_LAYER_UNSPECIFIED";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoMetadata_ContentLayers_Frames = @"FRAMES";
+NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoMetadata_ContentLayers_Transcript = @"TRANSCRIPT";
 
 // GTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat.aspectRatio
 NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_AspectRatio_AspectRatioNineBySixteen = @"ASPECT_RATIO_NINE_BY_SIXTEEN";
@@ -1961,7 +2311,7 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 //
 
 @implementation GTLRAiplatform_CloudAiLargeModelsVisionGenerateVideoExperimentsLoraConfigAdapter
-@dynamic identifier, resolvedPath, weight;
+@dynamic checkpointId, identifier, resolvedPath, weight;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"identifier" : @"id" };
@@ -2406,7 +2756,43 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 //
 
 @implementation GTLRAiplatform_GenaiVertexV1AudioContent
-@dynamic channels, data, mimeTypeString, sampleRate, uri;
+@dynamic channels, data, mimeTypeString, processingConfig, processingType,
+         sampleRate, uri;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GenaiVertexV1AudioContentAudioMediaProcessing
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1AudioContentAudioMediaProcessing
+@dynamic staticProperty;
+
++ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
+  return @{ @"staticProperty" : @"static" };
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GenaiVertexV1AudioContentAudioStaticMediaProcessing
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1AudioContentAudioStaticMediaProcessing
+@dynamic endOffset, startOffset;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GenaiVertexV1AudioData
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1AudioData
+@dynamic data, mimeType;
 @end
 
 
@@ -2495,7 +2881,7 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 //
 
 @implementation GTLRAiplatform_GenaiVertexV1CodeExecutionResultStep
-@dynamic isError, result;
+@dynamic content, isError, result;
 @end
 
 
@@ -2547,7 +2933,7 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 //
 
 @implementation GTLRAiplatform_GenaiVertexV1CodeMenderAgentConfigFixRequest
-@dynamic descriptionProperty, findingId, sourceFiles;
+@dynamic descriptionProperty, findingId, preFixTriage, sourceFiles;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"descriptionProperty" : @"description" };
@@ -2623,6 +3009,234 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAiplatform_GenaiVertexV1CreateDecisionRequest
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1CreateDecisionRequest
+@dynamic input, model, questions;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"input" : [GTLRAiplatform_GenaiVertexV1Content class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GenaiVertexV1CreateDecisionRequest_Questions
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1CreateDecisionRequest_Questions
+
++ (Class)classForAdditionalProperties {
+  return [GTLRAiplatform_GenaiVertexV1CreateDecisionRequestQuestion class];
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GenaiVertexV1CreateDecisionRequestChoiceQuestion
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1CreateDecisionRequestChoiceQuestion
+@dynamic criteria;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GenaiVertexV1CreateDecisionRequestChoiceQuestion_Criteria
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1CreateDecisionRequestChoiceQuestion_Criteria
+
++ (Class)classForAdditionalProperties {
+  return [NSString class];
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GenaiVertexV1CreateDecisionRequestNoulQuestion
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1CreateDecisionRequestNoulQuestion
+@dynamic criteria;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GenaiVertexV1CreateDecisionRequestNoulQuestionCriteria
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1CreateDecisionRequestNoulQuestionCriteria
+@dynamic falseDescription, trueDescription;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GenaiVertexV1CreateDecisionRequestQuestion
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1CreateDecisionRequestQuestion
+@dynamic choice, instructions, noul, score;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"instructions" : [GTLRAiplatform_GenaiVertexV1Content class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GenaiVertexV1CreateDecisionRequestScoreQuestion
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1CreateDecisionRequestScoreQuestion
+@dynamic criteria;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"criteria" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GenaiVertexV1CreateDecisionResponse
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1CreateDecisionResponse
+@dynamic answers, promptFeedback, usage;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GenaiVertexV1CreateDecisionResponse_Answers
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1CreateDecisionResponse_Answers
+
++ (Class)classForAdditionalProperties {
+  return [GTLRAiplatform_GenaiVertexV1CreateDecisionResponseAnswer class];
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GenaiVertexV1CreateDecisionResponseAnswer
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1CreateDecisionResponseAnswer
+@dynamic choice, confidence, noul, score;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GenaiVertexV1CreateDecisionResponseChoiceAnswer
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1CreateDecisionResponseChoiceAnswer
+@dynamic choice, probabilities;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GenaiVertexV1CreateDecisionResponseChoiceAnswer_Probabilities
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1CreateDecisionResponseChoiceAnswer_Probabilities
+
++ (Class)classForAdditionalProperties {
+  return [NSNumber class];
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GenaiVertexV1CreateDecisionResponseNoulAnswer
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1CreateDecisionResponseNoulAnswer
+@dynamic noul;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GenaiVertexV1CreateDecisionResponsePromptFeedback
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1CreateDecisionResponsePromptFeedback
+@dynamic blockReason, blockReasonMessage;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GenaiVertexV1CreateDecisionResponseScoreAnswer
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1CreateDecisionResponseScoreAnswer
+@dynamic legend, probabilities, score;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GenaiVertexV1CreateDecisionResponseScoreAnswer_Legend
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1CreateDecisionResponseScoreAnswer_Legend
+
++ (Class)classForAdditionalProperties {
+  return [NSString class];
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GenaiVertexV1CreateDecisionResponseScoreAnswer_Probabilities
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1CreateDecisionResponseScoreAnswer_Probabilities
+
++ (Class)classForAdditionalProperties {
+  return [NSNumber class];
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAiplatform_GenaiVertexV1CreateInteractionHttpRequest
 //
 
@@ -2667,7 +3281,69 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 //
 
 @implementation GTLRAiplatform_GenaiVertexV1DocumentContent
-@dynamic data, mimeTypeString, uri;
+@dynamic data, mimeTypeString, processingConfig, processingType, resolution,
+         uri;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GenaiVertexV1DocumentContentDocumentMediaProcessing
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1DocumentContentDocumentMediaProcessing
+@dynamic staticProperty;
+
++ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
+  return @{ @"staticProperty" : @"static" };
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GenaiVertexV1DocumentContentDocumentStaticMediaProcessing
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1DocumentContentDocumentStaticMediaProcessing
+@dynamic pageOptions, spreadsheetOptions;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GenaiVertexV1DocumentContentPageProcessingOptions
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1DocumentContentPageProcessingOptions
+@dynamic contentLayers, endPage, startPage;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"contentLayers" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GenaiVertexV1DocumentContentSpreadsheetProcessingOptions
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1DocumentContentSpreadsheetProcessingOptions
+@dynamic contentLayers, sheetIndex, visibleCells;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"contentLayers" : [NSString class]
+  };
+  return map;
+}
+
 @end
 
 
@@ -3246,11 +3922,11 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 //
 
 @implementation GTLRAiplatform_GenaiVertexV1Interaction
-@dynamic agentInteraction, content, created, envId, environmentId, errors,
-         identifier, labels, modelInteraction, previousInteractionId,
-         responseFormatList, responseFormatSingleton, safetySettings,
-         serviceTier, status, stepList, steps, stringContent, systemInstruction,
-         tools, updated, usage;
+@dynamic agentInteraction, content, continuationToken, created, envId,
+         environmentId, errors, identifier, labels, modelInteraction,
+         previousInteractionId, responseFormatList, responseFormatSingleton,
+         safetySettings, serviceTier, status, stepList, steps, stringContent,
+         systemInstruction, tools, updated, usage;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"identifier" : @"id" };
@@ -3309,7 +3985,7 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 //
 
 @implementation GTLRAiplatform_GenaiVertexV1InteractionStatusUpdate
-@dynamic interactionId, status, usage;
+@dynamic continuationToken, interactionId, status, usage;
 @end
 
 
@@ -3762,6 +4438,16 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAiplatform_GenaiVertexV1SmartTranscriptionMode
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1SmartTranscriptionMode
+@dynamic sourceText;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAiplatform_GenaiVertexV1SpeakerConfig
 //
 
@@ -4048,7 +4734,7 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 
 @implementation GTLRAiplatform_GenaiVertexV1TranscriptionConfig
 @dynamic adaptationPhrases, customVocabulary, diarizationMode, languageCodes,
-         timestampGranularities;
+         modeConfig, modeEnum, timestampGranularities;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
@@ -4060,6 +4746,16 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
   return map;
 }
 
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GenaiVertexV1TranscriptionMode
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1TranscriptionMode
+@dynamic smart, verbatim;
 @end
 
 
@@ -4217,6 +4913,24 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAiplatform_GenaiVertexV1VerbatimTranscriptionMode
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1VerbatimTranscriptionMode
+@dynamic diarizationMode, timestampGranularities;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"timestampGranularities" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAiplatform_GenaiVertexV1VertexAISearchConfig
 //
 
@@ -4275,7 +4989,15 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 //
 
 @implementation GTLRAiplatform_GenaiVertexV1VideoContentStaticMediaProcessing
-@dynamic endOffset, fps, startOffset;
+@dynamic contentLayers, endOffset, fps, startOffset;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"contentLayers" : [NSString class]
+  };
+  return map;
+}
+
 @end
 
 
@@ -4301,11 +5023,52 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAiplatform_GenaiVertexV1Voice
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1Voice
+@dynamic accent, context, descriptionProperty, displayName, expireTime, gender,
+         identifier, key, languageCode, model, persona, pitch, prompted,
+         regionCode, replicated, sampleAudio, type, usage;
+
++ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
+  NSDictionary<NSString *, NSString *> *map = @{
+    @"descriptionProperty" : @"description",
+    @"identifier" : @"id"
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GenaiVertexV1VoicePromptedVoice
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1VoicePromptedVoice
+@dynamic baseVoice, input;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GenaiVertexV1VoiceReplicatedVoice
+//
+
+@implementation GTLRAiplatform_GenaiVertexV1VoiceReplicatedVoice
+@dynamic consentAudio, sourceAudio;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAiplatform_GenaiVertexV1WordInfo
 //
 
 @implementation GTLRAiplatform_GenaiVertexV1WordInfo
-@dynamic endOffset, speaker, startOffset, text;
+@dynamic endOffset, languageCode, speaker, startOffset, text;
 @end
 
 
@@ -4511,6 +5274,26 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAiplatform_GoogleCloudAiplatformV1AgentAnomalyDetectionScope
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1AgentAnomalyDetectionScope
+@dynamic autoEnroll, displayName, encryptionSpec, logBuckets, name,
+         observabilityBuckets, state;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"logBuckets" : [NSString class],
+    @"observabilityBuckets" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAiplatform_GoogleCloudAiplatformV1AgentConfig
 //
 
@@ -4622,7 +5405,17 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 //
 
 @implementation GTLRAiplatform_GoogleCloudAiplatformV1AgentModelConfig
-@dynamic model, temperature;
+@dynamic model;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1AgentResource
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1AgentResource
+@dynamic agent, agentFramework, agentType, location;
 @end
 
 
@@ -4682,6 +5475,54 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponse
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponse
+@dynamic agentAggregates, nextPageToken, summary;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"agentAggregates" : [GTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate class]
+  };
+  return map;
+}
+
++ (NSString *)collectionItemsKey {
+  return @"agentAggregates";
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate
+@dynamic agentDisplayName, agentResourceName, agentStatus, agentType,
+         anomalousSessionsCount, latestSessionTime, location, monitoredAgent,
+         severities, totalSessionsCount;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_Severities
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_Severities
+
++ (Class)classForAdditionalProperties {
+  return [GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary class];
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAiplatform_GoogleCloudAiplatformV1AggregationOutput
 //
 
@@ -4723,6 +5564,74 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
     @"teammates" : [GTLRAiplatform_GoogleCloudAiplatformV1Teammate class]
   };
   return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedInvocation
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedInvocation
+@dynamic assessment, invocationId, invocationState, name;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession
+@dynamic agentDisplayName, agentResourceName, agentState, agentType, assessment,
+         createTime, latestAnalyzedTime, location, name, sessionId,
+         sessionState, severities, userId;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_Severities
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_Severities
+
++ (Class)classForAdditionalProperties {
+  return [GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary class];
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary
+@dynamic detectorDisplayNames, detectorIds, sessionsCount, severityLevel;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"detectorIds" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary_DetectorDisplayNames
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary_DetectorDisplayNames
+
++ (Class)classForAdditionalProperties {
+  return [NSString class];
 }
 
 @end
@@ -4880,6 +5789,43 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAiplatform_GoogleCloudAiplatformV1Assessment
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1Assessment
+@dynamic detectorFindings;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"detectorFindings" : [GTLRAiplatform_GoogleCloudAiplatformV1AssessmentDetectorFinding class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1AssessmentDetectorFinding
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1AssessmentDetectorFinding
+@dynamic detectorId, displayName, explanation, probability, recommendations,
+         severity;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"recommendations" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAiplatform_GoogleCloudAiplatformV1AssignNotebookRuntimeOperationMetadata
 //
 
@@ -4947,6 +5893,16 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAiplatform_GoogleCloudAiplatformV1AudioMetadata
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1AudioMetadata
+@dynamic endOffset, startOffset;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAiplatform_GoogleCloudAiplatformV1AudioResponseFormat
 //
 
@@ -4961,7 +5917,7 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 //
 
 @implementation GTLRAiplatform_GoogleCloudAiplatformV1AudioTranscription
-@dynamic speakerLabel, text, words;
+@dynamic languageCode, speakerLabel, text, words;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
@@ -6198,6 +7154,15 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAiplatform_GoogleCloudAiplatformV1ClearTrainingDataRequest
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1ClearTrainingDataRequest
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAiplatform_GoogleCloudAiplatformV1ClientConnectionConfig
 //
 
@@ -7081,6 +8046,84 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfig
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfig
+@dynamic anomalyAnalysis, filterCombination, filters;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"filters" : [GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilter class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigAnomalyAnalysis
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigAnomalyAnalysis
+@dynamic prompt;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilter
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilter
+@dynamic dataType, field, operation, value;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField
+@dynamic qualifiers, type;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterFieldQualifiers
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterFieldQualifiers
+@dynamic toolName, toolParameterName;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation
+@dynamic type;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterValue
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterValue
+@dynamic literal;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAiplatform_GoogleCloudAiplatformV1CustomJob
 //
 
@@ -7821,6 +8864,80 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAiplatform_GoogleCloudAiplatformV1DetectContentRequest
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1DetectContentRequest
+@dynamic content;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponse
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponse
+@dynamic aiGeneratedLikelihood, c2pa, modelVersion, responseId;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"c2pa" : [GTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResult class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResult
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResult
+@dynamic manifest, outcome;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest
+@dynamic actions, claimGenerator, creationTypes, signerCommonName,
+         signerOrganization, signTime;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"actions" : [NSString class],
+    @"creationTypes" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1Detector
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1Detector
+@dynamic customDetectorConfig, descriptionProperty, displayName, name,
+         revisionCreateTime, revisionId, selectedRevisionId, state;
+
++ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
+  return @{ @"descriptionProperty" : @"description" };
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAiplatform_GoogleCloudAiplatformV1DirectPredictRequest
 //
 
@@ -7886,6 +9003,24 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAiplatform_GoogleCloudAiplatformV1DisableDetectorRequest
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1DisableDetectorRequest
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1DisableMonitoredAgentRequest
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1DisableMonitoredAgentRequest
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAiplatform_GoogleCloudAiplatformV1DiskSpec
 //
 
@@ -7901,6 +9036,24 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 
 @implementation GTLRAiplatform_GoogleCloudAiplatformV1DnsPeeringConfig
 @dynamic domain, targetNetwork, targetProject;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1DocumentMediaMetadata
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1DocumentMediaMetadata
+@dynamic contentLayers, endPage, startPage;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"contentLayers" : [NSString class]
+  };
+  return map;
+}
+
 @end
 
 
@@ -7947,8 +9100,22 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 //
 
 @implementation GTLRAiplatform_GoogleCloudAiplatformV1EmbedContentRequest
-@dynamic autoTruncate, content, embedContentConfig, model, outputDimensionality,
-         taskType, title;
+@dynamic autoTruncate, content, embedContentConfig, labels, model,
+         outputDimensionality, taskType, title;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1EmbedContentRequest_Labels
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1EmbedContentRequest_Labels
+
++ (Class)classForAdditionalProperties {
+  return [NSString class];
+}
+
 @end
 
 
@@ -7988,6 +9155,25 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
   return map;
 }
 
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1EnableDetectorRequest
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1EnableDetectorRequest
+@dynamic revisionId;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1EnableMonitoredAgentRequest
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1EnableMonitoredAgentRequest
 @end
 
 
@@ -9091,7 +10277,7 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 
 @implementation GTLRAiplatform_GoogleCloudAiplatformV1EvaluationSet
 @dynamic agentConfigs, createTime, displayName, encryptionSpec, evaluationItems,
-         metadata, name, updateTime;
+         labels, metadata, name, updateTime;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
@@ -9112,6 +10298,20 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 
 + (Class)classForAdditionalProperties {
   return [GTLRAiplatform_GoogleCloudAiplatformV1AgentConfig class];
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1EvaluationSet_Labels
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1EvaluationSet_Labels
+
++ (Class)classForAdditionalProperties {
+  return [NSString class];
 }
 
 @end
@@ -10989,8 +12189,8 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 //
 
 @implementation GTLRAiplatform_GoogleCloudAiplatformV1FunctionDeclaration
-@dynamic behavior, descriptionProperty, name, parameters, parametersJsonSchema,
-         response, responseJsonSchema;
+@dynamic behavior, descriptionProperty, interimResponse, name, parameters,
+         parametersJsonSchema, response, responseJsonSchema;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"descriptionProperty" : @"description" };
@@ -11057,11 +12257,40 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseMediaResolution
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseMediaResolution
+@dynamic level;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAiplatform_GoogleCloudAiplatformV1FunctionResponsePart
 //
 
 @implementation GTLRAiplatform_GoogleCloudAiplatformV1FunctionResponsePart
-@dynamic fileData, inlineData;
+@dynamic audioMetadata, documentMetadata, fileData, inlineData, mediaProcessing,
+         mediaResolution, spreadsheetMetadata, videoMetadata;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseVideoMetadata
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseVideoMetadata
+@dynamic contentLayers, endOffset, fps, startOffset;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"contentLayers" : [NSString class]
+  };
+  return map;
+}
+
 @end
 
 
@@ -11318,8 +12547,9 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 //
 
 @implementation GTLRAiplatform_GoogleCloudAiplatformV1GenerateInstanceRubricsRequest
-@dynamic agentConfig, contents, location, metricResourceName,
-         predefinedRubricGenerationSpec, rubricGenerationSpec;
+@dynamic agentConfig, allowCrossRegionModel, contents, location,
+         metricResourceName, predefinedRubricGenerationSpec,
+         rubricGenerationSpec;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
@@ -12045,8 +13275,8 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 //
 
 @implementation GTLRAiplatform_GoogleCloudAiplatformV1ImageConfig
-@dynamic aspectRatio, imageOutputOptions, imageSize, personGeneration,
-         prominentPeople;
+@dynamic aspectRatio, background, imageOutputOptions, imageSize,
+         personGeneration, prominentPeople, task;
 @end
 
 
@@ -12057,6 +13287,16 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 
 @implementation GTLRAiplatform_GoogleCloudAiplatformV1ImageConfigImageOutputOptions
 @dynamic compressionQuality, mimeType;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1ImageMetadata
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1ImageMetadata
+@dynamic referenceType;
 @end
 
 
@@ -12802,6 +14042,28 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAiplatform_GoogleCloudAiplatformV1ListAgentAnomalyDetectionScopesResponse
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1ListAgentAnomalyDetectionScopesResponse
+@dynamic agentAnomalyDetectionScopes, nextPageToken;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"agentAnomalyDetectionScopes" : [GTLRAiplatform_GoogleCloudAiplatformV1AgentAnomalyDetectionScope class]
+  };
+  return map;
+}
+
++ (NSString *)collectionItemsKey {
+  return @"agentAnomalyDetectionScopes";
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAiplatform_GoogleCloudAiplatformV1ListAgentsResponse
 //
 
@@ -12817,6 +14079,75 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 
 + (NSString *)collectionItemsKey {
   return @"agents";
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1ListAnalyzedInvocationsResponse
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1ListAnalyzedInvocationsResponse
+@dynamic analyzedInvocations, nextPageToken;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"analyzedInvocations" : [GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedInvocation class]
+  };
+  return map;
+}
+
++ (NSString *)collectionItemsKey {
+  return @"analyzedInvocations";
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1ListAnalyzedSessionsResponse
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1ListAnalyzedSessionsResponse
+@dynamic analyzedSessions, nextPageToken, summary;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"analyzedSessions" : [GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession class]
+  };
+  return map;
+}
+
++ (NSString *)collectionItemsKey {
+  return @"analyzedSessions";
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1ListAnalyzedSessionsResponseViewSummary
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1ListAnalyzedSessionsResponseViewSummary
+@dynamic anomalousAgentsCount, anomalousSessionsCount, llmScannedSessionsCount,
+         severities, totalSessionsCount;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1ListAnalyzedSessionsResponseViewSummary_Severities
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1ListAnalyzedSessionsResponseViewSummary_Severities
+
++ (Class)classForAdditionalProperties {
+  return [GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary class];
 }
 
 @end
@@ -13059,6 +14390,50 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 
 + (NSString *)collectionItemsKey {
   return @"deploymentResourcePools";
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1ListDetectorRevisionsResponse
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1ListDetectorRevisionsResponse
+@dynamic detectors, nextPageToken;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"detectors" : [GTLRAiplatform_GoogleCloudAiplatformV1Detector class]
+  };
+  return map;
+}
+
++ (NSString *)collectionItemsKey {
+  return @"detectors";
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1ListDetectorsResponse
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1ListDetectorsResponse
+@dynamic detectors, nextPageToken;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"detectors" : [GTLRAiplatform_GoogleCloudAiplatformV1Detector class]
+  };
+  return map;
+}
+
++ (NSString *)collectionItemsKey {
+  return @"detectors";
 }
 
 @end
@@ -13682,6 +15057,28 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAiplatform_GoogleCloudAiplatformV1ListMonitoredAgentsResponse
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1ListMonitoredAgentsResponse
+@dynamic monitoredAgents, nextPageToken, totalSize;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"monitoredAgents" : [GTLRAiplatform_GoogleCloudAiplatformV1MonitoredAgent class]
+  };
+  return map;
+}
+
++ (NSString *)collectionItemsKey {
+  return @"monitoredAgents";
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAiplatform_GoogleCloudAiplatformV1ListNasJobsResponse
 //
 
@@ -13796,11 +15193,12 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 //
 
 @implementation GTLRAiplatform_GoogleCloudAiplatformV1ListOnlineEvaluatorsResponse
-@dynamic nextPageToken, onlineEvaluators;
+@dynamic nextPageToken, onlineEvaluators, unreachable;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
-    @"onlineEvaluators" : [GTLRAiplatform_GoogleCloudAiplatformV1OnlineEvaluator class]
+    @"onlineEvaluators" : [GTLRAiplatform_GoogleCloudAiplatformV1OnlineEvaluator class],
+    @"unreachable" : [NSString class]
   };
   return map;
 }
@@ -15743,6 +17141,17 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAiplatform_GoogleCloudAiplatformV1MonitoredAgent
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1MonitoredAgent
+@dynamic agentResource, createTime, displayName, name, state, statusMessage,
+         updateTime;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAiplatform_GoogleCloudAiplatformV1MultiSpeakerVoiceConfig
 //
 
@@ -16389,7 +17798,7 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 //
 
 @implementation GTLRAiplatform_GoogleCloudAiplatformV1ObservabilityConfig
-@dynamic observabilityEnabled, sensitiveLoggingEnabled;
+@dynamic artifactGcsBucket, observabilityEnabled, sensitiveLoggingEnabled;
 @end
 
 
@@ -16400,7 +17809,7 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 
 @implementation GTLRAiplatform_GoogleCloudAiplatformV1OnlineEvaluator
 @dynamic agentResource, cloudObservability, config, createTime, displayName,
-         metricSources, name, state, stateDetails, updateTime;
+         encryptionSpec, metricSources, name, state, stateDetails, updateTime;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
@@ -16715,9 +18124,11 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 //
 
 @implementation GTLRAiplatform_GoogleCloudAiplatformV1Part
-@dynamic audioTranscription, codeExecutionResult, executableCode, fileData,
-         functionCall, functionResponse, inlineData, mediaResolution,
-         speechMetadata, text, thought, thoughtSignature, videoMetadata;
+@dynamic audioMetadata, audioTranscription, codeExecutionResult,
+         documentMetadata, executableCode, fileData, functionCall,
+         functionResponse, imageMetadata, inlineData, mediaProcessing,
+         mediaResolution, speechMetadata, spreadsheetMetadata, text, thought,
+         thoughtSignature, toolCall, toolResponse, videoMetadata;
 @end
 
 
@@ -16738,6 +18149,64 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 
 @implementation GTLRAiplatform_GoogleCloudAiplatformV1PartMediaResolution
 @dynamic level;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1PartToolCall
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1PartToolCall
+@dynamic args, identifier, toolType;
+
++ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
+  return @{ @"identifier" : @"id" };
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1PartToolCall_Args
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1PartToolCall_Args
+
++ (Class)classForAdditionalProperties {
+  return [NSObject class];
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1PartToolResponse
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1PartToolResponse
+@dynamic identifier, response, toolType;
+
++ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
+  return @{ @"identifier" : @"id" };
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1PartToolResponse_Response
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1PartToolResponse_Response
+
++ (Class)classForAdditionalProperties {
+  return [NSObject class];
+}
+
 @end
 
 
@@ -16820,7 +18289,7 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 //
 
 @implementation GTLRAiplatform_GoogleCloudAiplatformV1Persona
-@dynamic avatarUrl, displayName, personality, role;
+@dynamic avatarUrl, displayName, personality, role, voiceName;
 @end
 
 
@@ -22463,6 +23932,28 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAiplatform_GoogleCloudAiplatformV1SearchAgentsResponse
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1SearchAgentsResponse
+@dynamic agents, nextPageToken;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"agents" : [GTLRAiplatform_GoogleCloudAiplatformV1Agent class]
+  };
+  return map;
+}
+
++ (NSString *)collectionItemsKey {
+  return @"agents";
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAiplatform_GoogleCloudAiplatformV1SearchDataItemsResponse
 //
 
@@ -22656,7 +24147,7 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 @implementation GTLRAiplatform_GoogleCloudAiplatformV1SemanticGovernancePolicy
 @dynamic agent, agentIdentity, agentResponseCustomization, createTime,
          descriptionProperty, displayName, dryRun, ETag, mcpTools, name,
-         naturalLanguageConstraint, updateTime;
+         naturalLanguageConstraint, toolCallRule, updateTime;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   NSDictionary<NSString *, NSString *> *map = @{
@@ -23001,7 +24492,7 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 //
 
 @implementation GTLRAiplatform_GoogleCloudAiplatformV1SpeechConfig
-@dynamic languageCode, multiSpeakerVoiceConfig, voiceConfig;
+@dynamic languageCode, multiSpeakerVoiceConfig, textNormalization, voiceConfig;
 @end
 
 
@@ -23012,6 +24503,24 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 
 @implementation GTLRAiplatform_GoogleCloudAiplatformV1SpeechMetadata
 @dynamic speaker, style;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1SpreadsheetMetadata
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1SpreadsheetMetadata
+@dynamic contentLayers, sheetIndex, visibleCells;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"contentLayers" : [NSString class]
+  };
+  return map;
+}
+
 @end
 
 
@@ -24143,6 +25652,56 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAiplatform_GoogleCloudAiplatformV1ToolCallRule
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1ToolCallRule
+@dynamic expression, normalizedExpression, parameters, toolDefinition;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"parameters" : [GTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1ToolCallRule_ToolDefinition
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1ToolCallRule_ToolDefinition
+
++ (Class)classForAdditionalProperties {
+  return [NSObject class];
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration
+//
+
+@implementation GTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration
+@dynamic elementType, fields, name, required, type;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"fields" : [GTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAiplatform_GoogleCloudAiplatformV1ToolCallValidInput
 //
 
@@ -24241,7 +25800,8 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 //
 
 @implementation GTLRAiplatform_GoogleCloudAiplatformV1ToolConfig
-@dynamic functionCallingConfig, retrievalConfig;
+@dynamic functionCallingConfig, includeServerSideToolInvocations,
+         retrievalConfig;
 @end
 
 
@@ -25709,7 +27269,15 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
 //
 
 @implementation GTLRAiplatform_GoogleCloudAiplatformV1VideoMetadata
-@dynamic endOffset, fps, startOffset;
+@dynamic contentLayers, endOffset, fps, startOffset;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"contentLayers" : [NSString class]
+  };
+  return map;
+}
+
 @end
 
 
@@ -25991,6 +27559,57 @@ NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat_Deli
     @"permissions" : [NSString class]
   };
   return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleLearningVertexApiInteractionsV1CreateVoiceHttpTranscoderRequest
+//
+
+@implementation GTLRAiplatform_GoogleLearningVertexApiInteractionsV1CreateVoiceHttpTranscoderRequest
+@dynamic httpBody;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleLearningVertexApiInteractionsV1CreateVoiceRequest
+//
+
+@implementation GTLRAiplatform_GoogleLearningVertexApiInteractionsV1CreateVoiceRequest
+@dynamic store, voice;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleLearningVertexApiInteractionsV1DeleteVoiceResponse
+//
+
+@implementation GTLRAiplatform_GoogleLearningVertexApiInteractionsV1DeleteVoiceResponse
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAiplatform_GoogleLearningVertexApiInteractionsV1ListVoicesResponse
+//
+
+@implementation GTLRAiplatform_GoogleLearningVertexApiInteractionsV1ListVoicesResponse
+@dynamic nextPageToken, voices;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"voices" : [GTLRAiplatform_GenaiVertexV1Voice class]
+  };
+  return map;
+}
+
++ (NSString *)collectionItemsKey {
+  return @"voices";
 }
 
 @end

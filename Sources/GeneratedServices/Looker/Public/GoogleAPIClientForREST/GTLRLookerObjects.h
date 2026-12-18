@@ -55,38 +55,38 @@ NS_ASSUME_NONNULL_BEGIN
 // Constants - For some of the classes' properties below.
 
 // ----------------------------------------------------------------------------
-// GTLRLooker_ComponentMetrics.componentType
+// GTLRLooker_ComponentMetrics.type
 
 /**
  *  Overall Export Job.
  *
  *  Value: "ALL"
  */
-FOUNDATION_EXTERN NSString * const kGTLRLooker_ComponentMetrics_ComponentType_All;
+FOUNDATION_EXTERN NSString * const kGTLRLooker_ComponentMetrics_Type_All;
 /**
  *  BigQuery Elite System Activity component.
  *
  *  Value: "BQ_ESA"
  */
-FOUNDATION_EXTERN NSString * const kGTLRLooker_ComponentMetrics_ComponentType_BqEsa;
+FOUNDATION_EXTERN NSString * const kGTLRLooker_ComponentMetrics_Type_BqEsa;
 /**
  *  Database component.
  *
  *  Value: "DB"
  */
-FOUNDATION_EXTERN NSString * const kGTLRLooker_ComponentMetrics_ComponentType_Db;
+FOUNDATION_EXTERN NSString * const kGTLRLooker_ComponentMetrics_Type_Db;
 /**
  *  File system component.
  *
  *  Value: "FS"
  */
-FOUNDATION_EXTERN NSString * const kGTLRLooker_ComponentMetrics_ComponentType_Fs;
+FOUNDATION_EXTERN NSString * const kGTLRLooker_ComponentMetrics_Type_Fs;
 /**
  *  Unspecified component type.
  *
  *  Value: "TYPE_UNSPECIFIED"
  */
-FOUNDATION_EXTERN NSString * const kGTLRLooker_ComponentMetrics_ComponentType_TypeUnspecified;
+FOUNDATION_EXTERN NSString * const kGTLRLooker_ComponentMetrics_Type_TypeUnspecified;
 
 // ----------------------------------------------------------------------------
 // GTLRLooker_CustomDomain.state
@@ -570,23 +570,6 @@ FOUNDATION_EXTERN NSString * const kGTLRLooker_ServiceAttachment_ConnectionStatu
  */
 @interface GTLRLooker_ComponentMetrics : GTLRObject
 
-/**
- *  Type of the exported component.
- *
- *  Likely values:
- *    @arg @c kGTLRLooker_ComponentMetrics_ComponentType_All Overall Export Job.
- *        (Value: "ALL")
- *    @arg @c kGTLRLooker_ComponentMetrics_ComponentType_BqEsa BigQuery Elite
- *        System Activity component. (Value: "BQ_ESA")
- *    @arg @c kGTLRLooker_ComponentMetrics_ComponentType_Db Database component.
- *        (Value: "DB")
- *    @arg @c kGTLRLooker_ComponentMetrics_ComponentType_Fs File system
- *        component. (Value: "FS")
- *    @arg @c kGTLRLooker_ComponentMetrics_ComponentType_TypeUnspecified
- *        Unspecified component type. (Value: "TYPE_UNSPECIFIED")
- */
-@property(nonatomic, copy, nullable) NSString *componentType;
-
 /** Duration of the component export. */
 @property(nonatomic, strong, nullable) GTLRDuration *duration;
 
@@ -609,6 +592,23 @@ FOUNDATION_EXTERN NSString * const kGTLRLooker_ServiceAttachment_ConnectionStatu
 
 /** Start timestamp of the component export. */
 @property(nonatomic, strong, nullable) GTLRDateTime *startTime;
+
+/**
+ *  Type of the exported component.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRLooker_ComponentMetrics_Type_All Overall Export Job. (Value:
+ *        "ALL")
+ *    @arg @c kGTLRLooker_ComponentMetrics_Type_BqEsa BigQuery Elite System
+ *        Activity component. (Value: "BQ_ESA")
+ *    @arg @c kGTLRLooker_ComponentMetrics_Type_Db Database component. (Value:
+ *        "DB")
+ *    @arg @c kGTLRLooker_ComponentMetrics_Type_Fs File system component.
+ *        (Value: "FS")
+ *    @arg @c kGTLRLooker_ComponentMetrics_Type_TypeUnspecified Unspecified
+ *        component type. (Value: "TYPE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *type;
 
 @end
 
@@ -810,10 +810,19 @@ FOUNDATION_EXTERN NSString * const kGTLRLooker_ServiceAttachment_ConnectionStatu
 @interface GTLRLooker_ExportMetadata : GTLRObject
 
 /**
+ *  Cloud SQL backup resource name (`projects/{project}/backups/{backup}`)
+ *  produced by GCP-native Cloud SQL export. When populated, logical MySQL dump
+ *  files are omitted and Looker Core restores directly from this backup.
+ */
+@property(nonatomic, copy, nullable) NSString *cloudSqlBackup;
+
+/**
  *  Opaque capability token for O2C Elite System Activity (ESA) direct dataset
- *  migration. It is minted by the exporter together with the cloned source
- *  dataset and presented back to Looker Original when the import requests
- *  access to that dataset.
+ *  migration, encrypted by the exporter with the export encryption key
+ *  (base64-encoded Cloud KMS ciphertext). It is minted by the exporter together
+ *  with the cloned source dataset; Looker Core CLH decrypts it with the
+ *  import's service account and presents the plaintext to Looker Original when
+ *  the import requests access to that dataset.
  */
 @property(nonatomic, copy, nullable) NSString *esaMigrationToken;
 

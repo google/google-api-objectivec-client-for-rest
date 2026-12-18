@@ -1394,10 +1394,11 @@ NSString * const kGTLRServiceUsage_Type_Syntax_SyntaxProto3   = @"SYNTAX_PROTO3"
 //
 
 @implementation GTLRServiceUsage_GoogleApiServiceusageV2alphaEnableRule
-@dynamic services;
+@dynamic catalogs, services;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
+    @"catalogs" : [NSString class],
     @"services" : [NSString class]
   };
   return map;

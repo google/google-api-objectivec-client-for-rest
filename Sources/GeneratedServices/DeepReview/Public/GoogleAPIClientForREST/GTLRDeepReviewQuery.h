@@ -41,7 +41,6 @@ NS_ASSUME_NONNULL_BEGIN
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeepReviewCloudPlatform
- *    @c kGTLRAuthScopeDeepReviewDriveFile
  */
 @interface GTLRDeepReviewQuery_DocumentsDelete : GTLRDeepReviewQuery
 
@@ -76,17 +75,21 @@ NS_ASSUME_NONNULL_BEGIN
 @end
 
 /**
- *  Estimates what a review of a document would cost on the caller's Gemini API
- *  key. The estimate comes from what past reviews with the same model, depth,
- *  and thinking level cost, adjusted to this document's size and repriced at
- *  the Gemini API's current list prices. It covers one review attempt that runs
- *  to completion, and doesn't include retries after errors.
+ *  Estimates what a review of a document would cost and how long it will take
+ *  on the caller's Gemini API key. The USD cost range comes from what
+ *  comparable past reviews with the same model, depth, and thinking level cost,
+ *  adjusted to this document's size, repriced at the Gemini API's current list
+ *  prices, and including explicit context cache creation and storage fees when
+ *  supported. It covers one review run to completion and doesn't include
+ *  retries after errors. Structural guidance (document token count, estimated
+ *  model calls, explicit context caching support, and tier-split turnaround
+ *  durations) is populated whenever the document can be measured, even when too
+ *  few comparable past reviews exist to compute USD cost percentiles.
  *
  *  Method: deepreview.documents.estimateReviewCost
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeepReviewCloudPlatform
- *    @c kGTLRAuthScopeDeepReviewDriveFile
  */
 @interface GTLRDeepReviewQuery_DocumentsEstimateReviewCost : GTLRDeepReviewQuery
 
@@ -96,11 +99,16 @@ NS_ASSUME_NONNULL_BEGIN
 /**
  *  Fetches a @c GTLRDeepReview_EstimateReviewCostResponse.
  *
- *  Estimates what a review of a document would cost on the caller's Gemini API
- *  key. The estimate comes from what past reviews with the same model, depth,
- *  and thinking level cost, adjusted to this document's size and repriced at
- *  the Gemini API's current list prices. It covers one review attempt that runs
- *  to completion, and doesn't include retries after errors.
+ *  Estimates what a review of a document would cost and how long it will take
+ *  on the caller's Gemini API key. The USD cost range comes from what
+ *  comparable past reviews with the same model, depth, and thinking level cost,
+ *  adjusted to this document's size, repriced at the Gemini API's current list
+ *  prices, and including explicit context cache creation and storage fees when
+ *  supported. It covers one review run to completion and doesn't include
+ *  retries after errors. Structural guidance (document token count, estimated
+ *  model calls, explicit context caching support, and tier-split turnaround
+ *  durations) is populated whenever the document can be measured, even when too
+ *  few comparable past reviews exist to compute USD cost percentiles.
  *
  *  @param object The @c GTLRDeepReview_EstimateReviewCostRequest to include in
  *    the query.
@@ -121,7 +129,6 @@ NS_ASSUME_NONNULL_BEGIN
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeepReviewCloudPlatform
- *    @c kGTLRAuthScopeDeepReviewDriveFile
  */
 @interface GTLRDeepReviewQuery_DocumentsGet : GTLRDeepReviewQuery
 
@@ -150,7 +157,6 @@ NS_ASSUME_NONNULL_BEGIN
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeepReviewCloudPlatform
- *    @c kGTLRAuthScopeDeepReviewDriveFile
  */
 @interface GTLRDeepReviewQuery_DocumentsList : GTLRDeepReviewQuery
 
@@ -203,7 +209,6 @@ NS_ASSUME_NONNULL_BEGIN
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeepReviewCloudPlatform
- *    @c kGTLRAuthScopeDeepReviewDriveFile
  */
 @interface GTLRDeepReviewQuery_DocumentsReviewsCreate : GTLRDeepReviewQuery
 
@@ -252,7 +257,6 @@ NS_ASSUME_NONNULL_BEGIN
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeepReviewCloudPlatform
- *    @c kGTLRAuthScopeDeepReviewDriveFile
  */
 @interface GTLRDeepReviewQuery_DocumentsReviewsGet : GTLRDeepReviewQuery
 
@@ -279,7 +283,6 @@ NS_ASSUME_NONNULL_BEGIN
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeepReviewCloudPlatform
- *    @c kGTLRAuthScopeDeepReviewDriveFile
  */
 @interface GTLRDeepReviewQuery_DocumentsReviewsList : GTLRDeepReviewQuery
 
@@ -335,7 +338,6 @@ NS_ASSUME_NONNULL_BEGIN
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeepReviewCloudPlatform
- *    @c kGTLRAuthScopeDeepReviewDriveFile
  */
 @interface GTLRDeepReviewQuery_MediaDownload : GTLRDeepReviewQuery
 
@@ -378,7 +380,6 @@ NS_ASSUME_NONNULL_BEGIN
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeepReviewCloudPlatform
- *    @c kGTLRAuthScopeDeepReviewDriveFile
  */
 @interface GTLRDeepReviewQuery_MediaUpload : GTLRDeepReviewQuery
 
@@ -421,7 +422,6 @@ NS_ASSUME_NONNULL_BEGIN
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeepReviewCloudPlatform
- *    @c kGTLRAuthScopeDeepReviewDriveFile
  */
 @interface GTLRDeepReviewQuery_OperationsDocumentsReviewsGet : GTLRDeepReviewQuery
 
@@ -451,7 +451,6 @@ NS_ASSUME_NONNULL_BEGIN
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeepReviewCloudPlatform
- *    @c kGTLRAuthScopeDeepReviewDriveFile
  */
 @interface GTLRDeepReviewQuery_V1GetUserQuota : GTLRDeepReviewQuery
 

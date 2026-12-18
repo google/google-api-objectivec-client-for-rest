@@ -833,15 +833,18 @@ FOUNDATION_EXTERN NSString * const kGTLRChromeManagementMetricUrlVisitsMetricUns
  *  functions is supported with AND operator. String type, Integer type fields
  *  and enum type fields support `=` and `:` operators. The timestamp type
  *  fields support `=`, `<=` and `>=` operators. Timestamps expect an RFC-3339
- *  formatted string enclosed in double quotes (e.g.,
- *  `"2012-04-21T11:30:00-04:00"`). Wildcard `*` is only supported for
- *  `machine_name`, `annotated_asset_id`, and `browser_version`. In addition,
- *  global string literal filtering without a field name is supported: a single
- *  term (e.g., `ABC`) matches if any indexed string field contains `ABC`, and
- *  multiple terms joined by `AND` or whitespace (e.g., `machine AND 73` or
- *  `machine 73`) match browsers where every term appears in at least one
- *  indexed string field (whereas a single quoted phrase like `"machine 73"`
- *  matches the contiguous phrase within a single field).
+ *  formatted string (e.g., `"2012-04-21T11:30:00-04:00"`). Values can be
+ *  enclosed in double quotes or single quotes, or be left unquoted; quote
+ *  values that contain whitespace or special characters. Empty or blank values
+ *  (such as `""` or `''`) and values containing double quote characters are not
+ *  supported. Wildcard `*` is only supported for `machine_name`,
+ *  `annotated_asset_id`, and `browser_version`. In addition, global string
+ *  literal filtering without a field name is supported: a single term (e.g.,
+ *  `ABC`) matches if any indexed string field contains `ABC`, and multiple
+ *  terms joined by `AND` or whitespace (e.g., `machine AND 73` or `machine 73`)
+ *  match browsers where every term appears in at least one indexed string field
+ *  (whereas a single quoted phrase like `"machine 73"` matches the contiguous
+ *  phrase within a single field).
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -860,7 +863,7 @@ FOUNDATION_EXTERN NSString * const kGTLRChromeManagementMetricUrlVisitsMetricUns
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
 /**
- *  Optional. Maximum number of results to return. Maximum and default are 100.
+ *  Optional. Maximum number of results to return. Maximum and default are 50.
  */
 @property(nonatomic, assign) NSInteger pageSize;
 
@@ -1752,6 +1755,38 @@ FOUNDATION_EXTERN NSString * const kGTLRChromeManagementMetricUrlVisitsMetricUns
  *        information.
  */
 + (instancetype)queryWithCustomer:(NSString *)customer;
+
+@end
+
+/**
+ *  Gets the aggregated subscription and license information for a given
+ *  customer as a singleton resource. Note: Because the data is snapshotted for
+ *  ChromeOS devices, the exact numbers can be delayed by up to 10 seconds.
+ *
+ *  Method: chromemanagement.customers.getSubscriptionInfo
+ */
+@interface GTLRChromeManagementQuery_CustomersGetSubscriptionInfo : GTLRChromeManagementQuery
+
+/**
+ *  Required. The resource name of the customer subscription info to retrieve.
+ *  Format: customers/{customer}/subscriptionInfo
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c
+ *  GTLRChromeManagement_GoogleChromeManagementVersionsV1SubscriptionInfo.
+ *
+ *  Gets the aggregated subscription and license information for a given
+ *  customer as a singleton resource. Note: Because the data is snapshotted for
+ *  ChromeOS devices, the exact numbers can be delayed by up to 10 seconds.
+ *
+ *  @param name Required. The resource name of the customer subscription info to
+ *    retrieve. Format: customers/{customer}/subscriptionInfo
+ *
+ *  @return GTLRChromeManagementQuery_CustomersGetSubscriptionInfo
+ */
++ (instancetype)queryWithName:(NSString *)name;
 
 @end
 
@@ -3194,12 +3229,15 @@ FOUNDATION_EXTERN NSString * const kGTLRChromeManagementMetricUrlVisitsMetricUns
  *  Optional. Only include resources that match the filter. Requests that don't
  *  specify a "reports_timestamp" value will default to returning only recent
  *  reports. Specify "reports_timestamp>=0" to get all report data. Supported
- *  filter fields: - org_unit_id - serial_number - device_id - reports_timestamp
- *  The "reports_timestamp" filter accepts either the Unix Epoch milliseconds
- *  format or the RFC3339 UTC "Zulu" format with nanosecond resolution and up to
- *  nine fractional digits. Both formats should be surrounded by simple double
+ *  filter fields: * `org_unit_id` * `serial_number` * `device_id` *
+ *  `reports_timestamp`: Accepts either the Unix Epoch milliseconds format or
+ *  the RFC3339 UTC "Zulu" format with nanosecond resolution and up to nine
+ *  fractional digits. Both formats should be surrounded by simple double
  *  quotes. Examples: "2014-10-02T15:01:23Z", "2014-10-02T15:01:23.045123456Z",
- *  "1679283943823".
+ *  "1679283943823". * `status`: Equality (`=`) only; accepts the
+ *  case-insensitive values `ACTIVE` (default unless filtering by `device_id`),
+ *  `DISABLED`, `DEPROVISIONED`, or `ALL` (any of those three states). May be
+ *  specified at most once and cannot be combined with `device_id`.
  */
 @property(nonatomic, copy, nullable) NSString *filter;
 
@@ -3209,7 +3247,11 @@ FOUNDATION_EXTERN NSString * const kGTLRChromeManagementMetricUrlVisitsMetricUns
  */
 @property(nonatomic, assign) NSInteger pageSize;
 
-/** Token to specify next page in the list. */
+/**
+ *  Token to specify next page in the list. When paginating, all other
+ *  parameters provided to `ListTelemetryDevices` must match the call that
+ *  provided the page token.
+ */
 @property(nonatomic, copy, nullable) NSString *pageToken;
 
 /**

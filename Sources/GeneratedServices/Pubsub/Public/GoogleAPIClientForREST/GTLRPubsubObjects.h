@@ -481,6 +481,12 @@ FOUNDATION_EXTERN NSString * const kGTLRPubsub_Compression_CompressionAlgorithm_
  *  Value: "ZLIB"
  */
 FOUNDATION_EXTERN NSString * const kGTLRPubsub_Compression_CompressionAlgorithm_Zlib;
+/**
+ *  Zstd compression.
+ *
+ *  Value: "ZSTD"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRPubsub_Compression_CompressionAlgorithm_Zstd;
 
 // ----------------------------------------------------------------------------
 // GTLRPubsub_Compression.compressionMode
@@ -1578,6 +1584,8 @@ FOUNDATION_EXTERN NSString * const kGTLRPubsub_ValidateMessageRequest_Encoding_J
  *        Unspecified algorithm. (Value: "COMPRESSION_ALGORITHM_UNSPECIFIED")
  *    @arg @c kGTLRPubsub_Compression_CompressionAlgorithm_Zlib ZLIB
  *        compression. (Value: "ZLIB")
+ *    @arg @c kGTLRPubsub_Compression_CompressionAlgorithm_Zstd Zstd
+ *        compression. (Value: "ZSTD")
  */
 @property(nonatomic, copy, nullable) NSString *compressionAlgorithm;
 

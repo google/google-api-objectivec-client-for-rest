@@ -4357,6 +4357,17 @@ FOUNDATION_EXTERN NSString * const kGTLRDataflow_WorkItemDetails_State_Execution
 @interface GTLRDataflow_Job : GTLRObject
 
 /**
+ *  Output only. Indicates whether [Auto VM
+ *  Selection](https://cloud.google.com/dataflow/docs/guides/auto-vm-selection)
+ *  is enabled for the job. Set to `true` on a best-effort basis once any worker
+ *  pool of the job was created with Auto VM Selection. Populated for `ListJobs`
+ *  and all `GetJob` views `SUMMARY` and higher.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *autoVmSelectionEnabled;
+
+/**
  *  The client's unique identifier of the job, re-used across retried attempts.
  *  If this field is set, the service will ensure its uniqueness. The request to
  *  create a job will fail if the service has knowledge of a previously
@@ -4485,8 +4496,8 @@ FOUNDATION_EXTERN NSString * const kGTLRDataflow_WorkItemDetails_State_Execution
 
 /**
  *  This field is populated by the Dataflow service to support filtering jobs by
- *  the metadata values provided here. Populated for ListJobs and all GetJob
- *  views SUMMARY and higher.
+ *  the metadata values provided here. Populated for `ListJobs` and all `GetJob`
+ *  views `SUMMARY` and higher.
  */
 @property(nonatomic, strong, nullable) GTLRDataflow_JobMetadata *jobMetadata;
 
@@ -4526,8 +4537,8 @@ FOUNDATION_EXTERN NSString * const kGTLRDataflow_WorkItemDetails_State_Execution
 /**
  *  Preliminary field: The format of this data may change at any time. A
  *  description of the user pipeline and stages through which it is executed.
- *  Created by Cloud Dataflow service. Only retrieved with JOB_VIEW_DESCRIPTION
- *  or JOB_VIEW_ALL.
+ *  Created by Cloud Dataflow service. Only retrieved with
+ *  `JOB_VIEW_DESCRIPTION` or `JOB_VIEW_ALL`.
  */
 @property(nonatomic, strong, nullable) GTLRDataflow_PipelineDescription *pipelineDescription;
 
@@ -4682,7 +4693,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDataflow_WorkItemDetails_State_Execution
 
 /**
  *  Exactly one of step or steps_location should be specified. The top-level
- *  steps that constitute the entire job. Only retrieved with JOB_VIEW_ALL.
+ *  steps that constitute the entire job. Only retrieved with `JOB_VIEW_ALL`.
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRDataflow_Step *> *steps;
 
@@ -4878,7 +4889,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDataflow_WorkItemDetails_State_Execution
 
 /**
  *  Metadata available primarily for filtering jobs. Will be included in the
- *  ListJob response and Job SUMMARY view.
+ *  `ListJobs` response and Job `SUMMARY` view.
  */
 @interface GTLRDataflow_JobMetadata : GTLRObject
 
@@ -7918,7 +7929,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDataflow_WorkItemDetails_State_Execution
 /**
  *  Named properties associated with the step. Each kind of predefined step has
  *  its own required set of properties. Must be provided on Create. Only
- *  retrieved with JOB_VIEW_ALL.
+ *  retrieved with `JOB_VIEW_ALL`.
  */
 @property(nonatomic, strong, nullable) GTLRDataflow_Step_Properties *properties;
 
@@ -7928,7 +7939,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDataflow_WorkItemDetails_State_Execution
 /**
  *  Named properties associated with the step. Each kind of predefined step has
  *  its own required set of properties. Must be provided on Create. Only
- *  retrieved with JOB_VIEW_ALL.
+ *  retrieved with `JOB_VIEW_ALL`.
  *
  *  @note This class is documented as having more properties of any valid JSON
  *        type. Use @c -additionalJSONKeys and @c -additionalPropertyForName: to

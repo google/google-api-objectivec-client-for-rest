@@ -30,6 +30,27 @@ NS_ASSUME_NONNULL_BEGIN
 // view
 
 /**
+ *  Includes every `AnalyzedSession` field except `assessment`.
+ *
+ *  Value: "ANALYZED_SESSION_VIEW_BASIC"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewAnalyzedSessionViewBasic;
+/**
+ *  Includes all fields, including the detailed `assessment`.
+ *  AgentAnomalyDetectionService.ListAnalyzedSessions omits `assessment` in
+ *  every view. To get it, call AgentAnomalyDetectionService.GetAnalyzedSession
+ *  with this view.
+ *
+ *  Value: "ANALYZED_SESSION_VIEW_FULL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewAnalyzedSessionViewFull;
+/**
+ *  The default view: BASIC.
+ *
+ *  Value: "ANALYZED_SESSION_VIEW_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewAnalyzedSessionViewUnspecified;
+/**
  *  Includes all fields except for direct notebook inputs.
  *
  *  Value: "NOTEBOOK_EXECUTION_JOB_VIEW_BASIC"
@@ -298,6 +319,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_CustomJobsOperationsGet : GTLRAiplatformQuery
 
@@ -507,6 +531,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_DataLabelingJobsOperationsGet : GTLRAiplatformQuery
 
@@ -716,6 +743,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_DatasetsAnnotationSpecsOperationsGet : GTLRAiplatformQuery
 
@@ -956,6 +986,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_DatasetsDataItemsAnnotationsOperationsGet : GTLRAiplatformQuery
 
@@ -1165,6 +1198,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_DatasetsDataItemsOperationsGet : GTLRAiplatformQuery
 
@@ -1741,6 +1777,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_DatasetsOperationsGet : GTLRAiplatformQuery
 
@@ -1993,6 +2032,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_DatasetsSavedQueriesOperationsGet : GTLRAiplatformQuery
 
@@ -2202,6 +2244,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_DeploymentResourcePoolsOperationsGet : GTLRAiplatformQuery
 
@@ -2597,6 +2642,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_EndpointsOperationsGet : GTLRAiplatformQuery
 
@@ -2876,6 +2924,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_FeatureGroupsFeaturesOperationsGet : GTLRAiplatformQuery
 
@@ -3042,6 +3093,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_FeatureGroupsOperationsGet : GTLRAiplatformQuery
 
@@ -3208,6 +3262,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_FeatureOnlineStoresFeatureViewsOperationsGet : GTLRAiplatformQuery
 
@@ -3374,6 +3431,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_FeatureOnlineStoresOperationsGet : GTLRAiplatformQuery
 
@@ -3583,6 +3643,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_FeaturestoresEntityTypesFeaturesOperationsGet : GTLRAiplatformQuery
 
@@ -3792,6 +3855,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_FeaturestoresEntityTypesOperationsGet : GTLRAiplatformQuery
 
@@ -4001,6 +4067,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_FeaturestoresOperationsGet : GTLRAiplatformQuery
 
@@ -4210,6 +4279,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_HyperparameterTuningJobsOperationsGet : GTLRAiplatformQuery
 
@@ -4419,6 +4491,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_IndexEndpointsOperationsGet : GTLRAiplatformQuery
 
@@ -4628,6 +4703,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_IndexesOperationsGet : GTLRAiplatformQuery
 
@@ -4988,6 +5066,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_MemoryBanksMemoriesOperationsGet : GTLRAiplatformQuery
 
@@ -5197,6 +5278,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_MemoryBanksOperationsGet : GTLRAiplatformQuery
 
@@ -5406,6 +5490,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_MetadataStoresArtifactsOperationsGet : GTLRAiplatformQuery
 
@@ -5615,6 +5702,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_MetadataStoresContextsOperationsGet : GTLRAiplatformQuery
 
@@ -5824,6 +5914,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_MetadataStoresExecutionsOperationsGet : GTLRAiplatformQuery
 
@@ -6033,6 +6126,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_MetadataStoresOperationsGet : GTLRAiplatformQuery
 
@@ -6242,6 +6338,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_MigratableResourcesOperationsGet : GTLRAiplatformQuery
 
@@ -6451,6 +6550,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ModelDeploymentMonitoringJobsOperationsGet : GTLRAiplatformQuery
 
@@ -6660,6 +6762,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ModelsEvaluationsOperationsGet : GTLRAiplatformQuery
 
@@ -6869,6 +6974,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ModelsOperationsGet : GTLRAiplatformQuery
 
@@ -7078,6 +7186,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_NotebookExecutionJobsOperationsGet : GTLRAiplatformQuery
 
@@ -7287,6 +7398,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_NotebookRuntimesOperationsGet : GTLRAiplatformQuery
 
@@ -7496,6 +7610,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_NotebookRuntimeTemplatesOperationsGet : GTLRAiplatformQuery
 
@@ -7705,6 +7822,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_OnlineEvaluatorsOperationsGet : GTLRAiplatformQuery
 
@@ -7914,6 +8034,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_OperationsGet : GTLRAiplatformQuery
 
@@ -8121,6 +8244,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_PersistentResourcesOperationsGet : GTLRAiplatformQuery
 
@@ -8330,6 +8456,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_PipelineJobsOperationsGet : GTLRAiplatformQuery
 
@@ -8481,6 +8610,161 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  @return GTLRAiplatformQuery_ProjectsGetCacheConfig
  */
 + (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Creates a new AgentAnomalyDetectionScope.
+ *
+ *  Method: aiplatform.projects.locations.agentAnomalyDetectionScopes.create
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsAgentAnomalyDetectionScopesCreate : GTLRAiplatformQuery
+
+/**
+ *  Required. The ID to use for the AgentAnomalyDetectionScope, which will
+ *  become the final component of the AgentAnomalyDetectionScope's resource
+ *  name. This value should be 1-63 characters, and valid characters are
+ *  /[a-z]([a-z0-9-]{0,61}[a-z0-9])?/.
+ */
+@property(nonatomic, copy, nullable) NSString *agentAnomalyDetectionScopeId;
+
+/**
+ *  Required. The resource name of the Location to create the
+ *  AgentAnomalyDetectionScope in. Format:
+ *  `projects/{project}/locations/{location}`
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c GTLRAiplatform_GoogleLongrunningOperation.
+ *
+ *  Creates a new AgentAnomalyDetectionScope.
+ *
+ *  @param object The @c
+ *    GTLRAiplatform_GoogleCloudAiplatformV1AgentAnomalyDetectionScope to
+ *    include in the query.
+ *  @param parent Required. The resource name of the Location to create the
+ *    AgentAnomalyDetectionScope in. Format:
+ *    `projects/{project}/locations/{location}`
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsAgentAnomalyDetectionScopesCreate
+ */
++ (instancetype)queryWithObject:(GTLRAiplatform_GoogleCloudAiplatformV1AgentAnomalyDetectionScope *)object
+                         parent:(NSString *)parent;
+
+@end
+
+/**
+ *  Deletes a specific AgentAnomalyDetectionScope.
+ *
+ *  Method: aiplatform.projects.locations.agentAnomalyDetectionScopes.delete
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsAgentAnomalyDetectionScopesDelete : GTLRAiplatformQuery
+
+/**
+ *  Required. The name of the AgentAnomalyDetectionScope resource to be deleted.
+ *  Format:
+ *  `projects/{project}/locations/{location}/agentAnomalyDetectionScopes/{agent_anomaly_detection_scope}`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRAiplatform_GoogleLongrunningOperation.
+ *
+ *  Deletes a specific AgentAnomalyDetectionScope.
+ *
+ *  @param name Required. The name of the AgentAnomalyDetectionScope resource to
+ *    be deleted. Format:
+ *    `projects/{project}/locations/{location}/agentAnomalyDetectionScopes/{agent_anomaly_detection_scope}`
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsAgentAnomalyDetectionScopesDelete
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Gets the details of a specific AgentAnomalyDetectionScope.
+ *
+ *  Method: aiplatform.projects.locations.agentAnomalyDetectionScopes.get
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsAgentAnomalyDetectionScopesGet : GTLRAiplatformQuery
+
+/**
+ *  Required. The name of the AgentAnomalyDetectionScope resource. Format:
+ *  `projects/{project}/locations/{location}/agentAnomalyDetectionScopes/{agent_anomaly_detection_scope}`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c
+ *  GTLRAiplatform_GoogleCloudAiplatformV1AgentAnomalyDetectionScope.
+ *
+ *  Gets the details of a specific AgentAnomalyDetectionScope.
+ *
+ *  @param name Required. The name of the AgentAnomalyDetectionScope resource.
+ *    Format:
+ *    `projects/{project}/locations/{location}/agentAnomalyDetectionScopes/{agent_anomaly_detection_scope}`
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsAgentAnomalyDetectionScopesGet
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Lists AgentAnomalyDetectionScopes in a Location.
+ *
+ *  Method: aiplatform.projects.locations.agentAnomalyDetectionScopes.list
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsAgentAnomalyDetectionScopesList : GTLRAiplatformQuery
+
+/**
+ *  Optional. The standard list page size. The maximum value is 100; values
+ *  above 100 will be coerced to 100. If unspecified, at most 10
+ *  AgentAnomalyDetectionScopes will be returned.
+ */
+@property(nonatomic, assign) NSInteger pageSize;
+
+/** Optional. The standard list page token. */
+@property(nonatomic, copy, nullable) NSString *pageToken;
+
+/**
+ *  Required. The resource name of the Location to list the
+ *  AgentAnomalyDetectionScopes from. Format:
+ *  `projects/{project}/locations/{location}`
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c
+ *  GTLRAiplatform_GoogleCloudAiplatformV1ListAgentAnomalyDetectionScopesResponse.
+ *
+ *  Lists AgentAnomalyDetectionScopes in a Location.
+ *
+ *  @param parent Required. The resource name of the Location to list the
+ *    AgentAnomalyDetectionScopes from. Format:
+ *    `projects/{project}/locations/{location}`
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsAgentAnomalyDetectionScopesList
+ *
+ *  @note Automatic pagination will be done when @c shouldFetchNextPages is
+ *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
+ *        information.
+ */
++ (instancetype)queryWithParent:(NSString *)parent;
 
 @end
 
@@ -8641,6 +8925,37 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
 @end
 
 /**
+ *  Deletes an interaction.
+ *
+ *  Method: aiplatform.projects.locations.agents.interactions.delete
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ */
+GTLR_DEPRECATED
+@interface GTLRAiplatformQuery_ProjectsLocationsAgentsInteractionsDelete : GTLRAiplatformQuery
+
+/**
+ *  Required. The name of the interaction to delete. Format:
+ *  interactions/{interaction}
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRAiplatform_GenaiVertexV1DeleteInteractionResponse.
+ *
+ *  Deletes an interaction.
+ *
+ *  @param name Required. The name of the interaction to delete. Format:
+ *    interactions/{interaction}
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsAgentsInteractionsDelete
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
  *  Lists the agents in a location that belong to the caller. An agent belongs
  *  to the end user recorded as its owner when it was created, so the response
  *  holds that caller's agents and no others. It is empty for a caller that is
@@ -8776,6 +9091,65 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  */
 + (instancetype)queryWithObject:(GTLRAiplatform_GoogleCloudAiplatformV1Agent *)object
                            name:(NSString *)name;
+
+@end
+
+/**
+ *  Searches the agents in a location that the caller has access to.
+ *
+ *  Method: aiplatform.projects.locations.agents.search
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatform
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsAgentsSearch : GTLRAiplatformQuery
+
+/**
+ *  Optional. An [AIP-160](https://google.aip.dev/160) filter over the returned
+ *  agents.
+ */
+@property(nonatomic, copy, nullable) NSString *filter;
+
+/**
+ *  Optional. A comma-separated list of fields to order by, such as `created
+ *  desc`.
+ */
+@property(nonatomic, copy, nullable) NSString *orderBy;
+
+/**
+ *  Optional. The maximum number of agents to return. The maximum page size is
+ *  100.
+ */
+@property(nonatomic, assign) NSInteger pageSize;
+
+/**
+ *  Optional. A page token, received from a previous AgentService.SearchAgents
+ *  call.
+ */
+@property(nonatomic, copy, nullable) NSString *pageToken;
+
+/**
+ *  Required. The resource name of the location to search agents in. Format:
+ *  `projects/{project}/locations/{location}`.
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c GTLRAiplatform_GoogleCloudAiplatformV1SearchAgentsResponse.
+ *
+ *  Searches the agents in a location that the caller has access to.
+ *
+ *  @param parent Required. The resource name of the location to search agents
+ *    in. Format: `projects/{project}/locations/{location}`.
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsAgentsSearch
+ *
+ *  @note Automatic pagination will be done when @c shouldFetchNextPages is
+ *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
+ *        information.
+ */
++ (instancetype)queryWithParent:(NSString *)parent;
 
 @end
 
@@ -9703,6 +10077,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsCustomJobsOperationsGet : GTLRAiplatformQuery
 
@@ -10110,6 +10487,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsDataLabelingJobsOperationsGet : GTLRAiplatformQuery
 
@@ -10357,6 +10737,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsDatasetsAnnotationSpecsOperationsGet : GTLRAiplatformQuery
 
@@ -10659,6 +11042,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsDatasetsDataItemsAnnotationsOperationsGet : GTLRAiplatformQuery
 
@@ -10925,6 +11311,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsDatasetsDataItemsOperationsGet : GTLRAiplatformQuery
 
@@ -11621,6 +12010,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsDatasetsOperationsGet : GTLRAiplatformQuery
 
@@ -11962,6 +12354,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsDatasetsSavedQueriesOperationsGet : GTLRAiplatformQuery
 
@@ -12302,6 +12697,43 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
 @end
 
 /**
+ *  Evaluates a batch of structured decision questions against a shared context
+ *  state.
+ *
+ *  Method: aiplatform.projects.locations.decisions.create
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformCloudPlatformReadOnly
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsDecisionsCreate : GTLRAiplatformQuery
+
+/**
+ *  Required. The location to evaluate the decisions in. Format:
+ *  `projects/{project}/locations/{location}` Supported only by the Vertex API.
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c GTLRAiplatform_GenaiVertexV1CreateDecisionResponse.
+ *
+ *  Evaluates a batch of structured decision questions against a shared context
+ *  state.
+ *
+ *  @param object The @c GTLRAiplatform_GenaiVertexV1CreateDecisionRequest to
+ *    include in the query.
+ *  @param parent Required. The location to evaluate the decisions in. Format:
+ *    `projects/{project}/locations/{location}` Supported only by the Vertex
+ *    API.
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsDecisionsCreate
+ */
++ (instancetype)queryWithObject:(GTLRAiplatform_GenaiVertexV1CreateDecisionRequest *)object
+                         parent:(NSString *)parent;
+
+@end
+
+/**
  *  Deploys a model to a new endpoint.
  *
  *  Method: aiplatform.projects.locations.deploy
@@ -12566,6 +12998,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsDeploymentResourcePoolsOperationsGet : GTLRAiplatformQuery
 
@@ -12775,6 +13210,342 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  @return GTLRAiplatformQuery_ProjectsLocationsDeploymentResourcePoolsQueryDeployedModels
  */
 + (instancetype)queryWithDeploymentResourcePool:(NSString *)deploymentResourcePool;
+
+@end
+
+/**
+ *  Creates a new customer-defined Detector. The detector is always created
+ *  DISABLED; EnableDetector starts it scanning.
+ *
+ *  Method: aiplatform.projects.locations.detectors.create
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsDetectorsCreate : GTLRAiplatformQuery
+
+/**
+ *  Optional. The ID to use for the Detector, which becomes the final component
+ *  of its resource name. Must match `^[a-z]([a-z0-9-]{0,61}[a-z0-9])?$`. If
+ *  omitted, the server generates one.
+ */
+@property(nonatomic, copy, nullable) NSString *detectorId;
+
+/**
+ *  Required. The resource name of the Location to create the Detector in.
+ *  Format: `projects/{project}/locations/{location}`
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c GTLRAiplatform_GoogleCloudAiplatformV1Detector.
+ *
+ *  Creates a new customer-defined Detector. The detector is always created
+ *  DISABLED; EnableDetector starts it scanning.
+ *
+ *  @param object The @c GTLRAiplatform_GoogleCloudAiplatformV1Detector to
+ *    include in the query.
+ *  @param parent Required. The resource name of the Location to create the
+ *    Detector in. Format: `projects/{project}/locations/{location}`
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsDetectorsCreate
+ */
++ (instancetype)queryWithObject:(GTLRAiplatform_GoogleCloudAiplatformV1Detector *)object
+                         parent:(NSString *)parent;
+
+@end
+
+/**
+ *  Deletes a specific detector. Hard and irreversible: the detector is gone
+ *  from every read path at once.
+ *
+ *  Method: aiplatform.projects.locations.detectors.delete
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsDetectorsDelete : GTLRAiplatformQuery
+
+/**
+ *  Required. The name of the detector to delete. Format:
+ *  `projects/{project}/locations/{location}/detectors/{detector}`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRAiplatform_GoogleProtobufEmpty.
+ *
+ *  Deletes a specific detector. Hard and irreversible: the detector is gone
+ *  from every read path at once.
+ *
+ *  @param name Required. The name of the detector to delete. Format:
+ *    `projects/{project}/locations/{location}/detectors/{detector}`
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsDetectorsDelete
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Disables a specific detector, so that it stops scanning. Disabling an
+ *  already-DISABLED detector succeeds and changes nothing. The detector's
+ *  config and history survive; only DeleteDetector removes a detector.
+ *
+ *  Method: aiplatform.projects.locations.detectors.disable
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsDetectorsDisable : GTLRAiplatformQuery
+
+/**
+ *  Required. The name of the detector to disable. Format:
+ *  `projects/{project}/locations/{location}/detectors/{detector}`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRAiplatform_GoogleCloudAiplatformV1Detector.
+ *
+ *  Disables a specific detector, so that it stops scanning. Disabling an
+ *  already-DISABLED detector succeeds and changes nothing. The detector's
+ *  config and history survive; only DeleteDetector removes a detector.
+ *
+ *  @param object The @c
+ *    GTLRAiplatform_GoogleCloudAiplatformV1DisableDetectorRequest to include in
+ *    the query.
+ *  @param name Required. The name of the detector to disable. Format:
+ *    `projects/{project}/locations/{location}/detectors/{detector}`
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsDetectorsDisable
+ */
++ (instancetype)queryWithObject:(GTLRAiplatform_GoogleCloudAiplatformV1DisableDetectorRequest *)object
+                           name:(NSString *)name;
+
+@end
+
+/**
+ *  Enables a specific detector, so that it starts scanning. Enabling an
+ *  already-ACTIVE detector succeeds and changes nothing.
+ *
+ *  Method: aiplatform.projects.locations.detectors.enable
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsDetectorsEnable : GTLRAiplatformQuery
+
+/**
+ *  Required. The name of the detector to enable. Format:
+ *  `projects/{project}/locations/{location}/detectors/{detector}`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRAiplatform_GoogleCloudAiplatformV1Detector.
+ *
+ *  Enables a specific detector, so that it starts scanning. Enabling an
+ *  already-ACTIVE detector succeeds and changes nothing.
+ *
+ *  @param object The @c
+ *    GTLRAiplatform_GoogleCloudAiplatformV1EnableDetectorRequest to include in
+ *    the query.
+ *  @param name Required. The name of the detector to enable. Format:
+ *    `projects/{project}/locations/{location}/detectors/{detector}`
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsDetectorsEnable
+ */
++ (instancetype)queryWithObject:(GTLRAiplatform_GoogleCloudAiplatformV1EnableDetectorRequest *)object
+                           name:(NSString *)name;
+
+@end
+
+/**
+ *  Gets the details of a specific detector, including its current
+ *  configuration.
+ *
+ *  Method: aiplatform.projects.locations.detectors.get
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsDetectorsGet : GTLRAiplatformQuery
+
+/**
+ *  Required. The resource name of the detector. Format:
+ *  `projects/{project}/locations/{location}/detectors/{detector}`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Optional. Return the detector as configured at this revision. Unset returns
+ *  the latest revision.
+ */
+@property(nonatomic, copy, nullable) NSString *revisionId;
+
+/**
+ *  Fetches a @c GTLRAiplatform_GoogleCloudAiplatformV1Detector.
+ *
+ *  Gets the details of a specific detector, including its current
+ *  configuration.
+ *
+ *  @param name Required. The resource name of the detector. Format:
+ *    `projects/{project}/locations/{location}/detectors/{detector}`
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsDetectorsGet
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Lists the detectors in a Location.
+ *
+ *  Method: aiplatform.projects.locations.detectors.list
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsDetectorsList : GTLRAiplatformQuery
+
+/**
+ *  Optional. The maximum number of detectors to return. The maximum value is
+ *  100; values above 100 will be coerced to 100. If unspecified, at most 10
+ *  detectors will be returned.
+ */
+@property(nonatomic, assign) NSInteger pageSize;
+
+/**
+ *  Optional. A page token, received from a previous `ListDetectors` call.
+ *  Provide this to retrieve the subsequent page. When paginating, all other
+ *  parameters provided to `ListDetectors` must match the call that provided the
+ *  page token.
+ */
+@property(nonatomic, copy, nullable) NSString *pageToken;
+
+/**
+ *  Required. The resource name of the Location to list the detectors from.
+ *  Format: `projects/{project}/locations/{location}`
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c GTLRAiplatform_GoogleCloudAiplatformV1ListDetectorsResponse.
+ *
+ *  Lists the detectors in a Location.
+ *
+ *  @param parent Required. The resource name of the Location to list the
+ *    detectors from. Format: `projects/{project}/locations/{location}`
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsDetectorsList
+ *
+ *  @note Automatic pagination will be done when @c shouldFetchNextPages is
+ *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
+ *        information.
+ */
++ (instancetype)queryWithParent:(NSString *)parent;
+
+@end
+
+/**
+ *  Lists the revisions of a detector, newest first. Each entry is the detector
+ *  as configured at one revision, with `revision_id` and `revision_create_time`
+ *  set. `state` and `selected_revision_id` are unset: neither is a property of
+ *  a revision, and GetDetector returns both.
+ *
+ *  Method: aiplatform.projects.locations.detectors.listRevisions
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsDetectorsListRevisions : GTLRAiplatformQuery
+
+/**
+ *  Required. The detector whose revisions to list. Format:
+ *  `projects/{project}/locations/{location}/detectors/{detector}`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Optional. The maximum number of revisions to return. The maximum value is
+ *  100; values above 100 will be coerced to 100. If unspecified, at most 10
+ *  revisions will be returned.
+ */
+@property(nonatomic, assign) NSInteger pageSize;
+
+/**
+ *  Optional. A page token, received from a previous `ListDetectorRevisions`
+ *  call. Provide this to retrieve the subsequent page. When paginating, `name`
+ *  must match the call that provided the page token.
+ */
+@property(nonatomic, copy, nullable) NSString *pageToken;
+
+/**
+ *  Fetches a @c
+ *  GTLRAiplatform_GoogleCloudAiplatformV1ListDetectorRevisionsResponse.
+ *
+ *  Lists the revisions of a detector, newest first. Each entry is the detector
+ *  as configured at one revision, with `revision_id` and `revision_create_time`
+ *  set. `state` and `selected_revision_id` are unset: neither is a property of
+ *  a revision, and GetDetector returns both.
+ *
+ *  @param name Required. The detector whose revisions to list. Format:
+ *    `projects/{project}/locations/{location}/detectors/{detector}`
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsDetectorsListRevisions
+ *
+ *  @note Automatic pagination will be done when @c shouldFetchNextPages is
+ *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
+ *        information.
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Updates an existing detector. A mask covering `custom_detector_config`
+ *  replaces the whole config; `state` cannot be changed here, use
+ *  EnableDetector or DisableDetector.
+ *
+ *  Method: aiplatform.projects.locations.detectors.patch
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsDetectorsPatch : GTLRAiplatformQuery
+
+/**
+ *  Identifier. The resource name of the detector. Format:
+ *  `projects/{project}/locations/{location}/detectors/{detector}`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Optional. The list of fields to update. Supported paths are `display_name`,
+ *  `description` and `custom_detector_config`. `name` and `state` are ignored
+ *  if named; any other path is rejected with INVALID_ARGUMENT.
+ *
+ *  String format is a comma-separated list of fields.
+ */
+@property(nonatomic, copy, nullable) NSString *updateMask;
+
+/**
+ *  Fetches a @c GTLRAiplatform_GoogleCloudAiplatformV1Detector.
+ *
+ *  Updates an existing detector. A mask covering `custom_detector_config`
+ *  replaces the whole config; `state` cannot be changed here, use
+ *  EnableDetector or DisableDetector.
+ *
+ *  @param object The @c GTLRAiplatform_GoogleCloudAiplatformV1Detector to
+ *    include in the query.
+ *  @param name Identifier. The resource name of the detector. Format:
+ *    `projects/{project}/locations/{location}/detectors/{detector}`
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsDetectorsPatch
+ */
++ (instancetype)queryWithObject:(GTLRAiplatform_GoogleCloudAiplatformV1Detector *)object
+                           name:(NSString *)name;
 
 @end
 
@@ -13702,6 +14473,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsEndpointsOperationsGet : GTLRAiplatformQuery
 
@@ -15391,6 +16165,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsFeatureGroupsFeaturesOperationsGet : GTLRAiplatformQuery
 
@@ -15759,6 +16536,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsFeatureGroupsOperationsGet : GTLRAiplatformQuery
 
@@ -16586,6 +17366,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsFeatureOnlineStoresFeatureViewsOperationsGet : GTLRAiplatformQuery
 
@@ -16736,7 +17519,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  * `service_agent_type` * `big_query_source` * `big_query_source.uri` *
  *  `big_query_source.entity_id_columns` * `feature_registry_source` *
  *  `feature_registry_source.feature_groups` * `sync_config` *
- *  `sync_config.cron` * `optimized_config.automatic_resources`
+ *  `sync_config.cron` * `optimized_config.automatic_resources` (deprecated)
  *
  *  String format is a comma-separated list of fields.
  */
@@ -16760,15 +17543,17 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
 @end
 
 /**
- *  Search the nearest entities under a FeatureView. Search only works for
- *  indexable feature view; if a feature view isn't indexable, returns Invalid
- *  argument response.
+ *  Deprecated: Vector search via FeatureOnlineStoreService is deprecated along
+ *  with Optimized Feature Online Store. Search the nearest entities under a
+ *  FeatureView. Search only works for indexable feature view; if a feature view
+ *  isn't indexable, returns Invalid argument response.
  *
  *  Method: aiplatform.projects.locations.featureOnlineStores.featureViews.searchNearestEntities
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
  */
+GTLR_DEPRECATED
 @interface GTLRAiplatformQuery_ProjectsLocationsFeatureOnlineStoresFeatureViewsSearchNearestEntities : GTLRAiplatformQuery
 
 /**
@@ -16781,9 +17566,10 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Fetches a @c
  *  GTLRAiplatform_GoogleCloudAiplatformV1SearchNearestEntitiesResponse.
  *
- *  Search the nearest entities under a FeatureView. Search only works for
- *  indexable feature view; if a feature view isn't indexable, returns Invalid
- *  argument response.
+ *  Deprecated: Vector search via FeatureOnlineStoreService is deprecated along
+ *  with Optimized Feature Online Store. Search the nearest entities under a
+ *  FeatureView. Search only works for indexable feature view; if a feature view
+ *  isn't indexable, returns Invalid argument response.
  *
  *  @param object The @c
  *    GTLRAiplatform_GoogleCloudAiplatformV1SearchNearestEntitiesRequest to
@@ -17108,6 +17894,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsFeatureOnlineStoresOperationsGet : GTLRAiplatformQuery
 
@@ -17990,6 +18779,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsFeaturestoresEntityTypesFeaturesOperationsGet : GTLRAiplatformQuery
 
@@ -18477,6 +19269,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsFeaturestoresEntityTypesOperationsGet : GTLRAiplatformQuery
 
@@ -19122,6 +19917,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsFeaturestoresOperationsGet : GTLRAiplatformQuery
 
@@ -20020,6 +20818,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsHyperparameterTuningJobsOperationsGet : GTLRAiplatformQuery
 
@@ -20507,6 +21308,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsIndexEndpointsOperationsGet : GTLRAiplatformQuery
 
@@ -20977,6 +21781,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatformViewPublisherModelViewUnspecif
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsIndexesOperationsGet : GTLRAiplatformQuery
 
@@ -21806,6 +22613,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsMemoryBanksMemoriesOperationsGet : GTLRAiplatformQuery
 
@@ -22242,6 +23052,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsMemoryBanksOperationsGet : GTLRAiplatformQuery
 
@@ -22645,6 +23458,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsMetadataStoresArtifactsOperationsGet : GTLRAiplatformQuery
 
@@ -23277,6 +24093,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsMetadataStoresContextsOperationsGet : GTLRAiplatformQuery
 
@@ -23953,6 +24772,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsMetadataStoresExecutionsOperationsGet : GTLRAiplatformQuery
 
@@ -24483,6 +25305,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsMetadataStoresOperationsGet : GTLRAiplatformQuery
 
@@ -24728,6 +25553,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsMigratableResourcesOperationsGet : GTLRAiplatformQuery
 
@@ -25142,6 +25970,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsModelDeploymentMonitoringJobsOperationsGet : GTLRAiplatformQuery
 
@@ -25758,6 +26589,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsModelsEvaluationsOperationsGet : GTLRAiplatformQuery
 
@@ -26454,6 +27288,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsModelsOperationsGet : GTLRAiplatformQuery
 
@@ -26771,6 +27608,516 @@ GTLR_DEPRECATED
  */
 + (instancetype)queryWithObject:(GTLRAiplatform_GoogleCloudAiplatformV1UploadModelRequest *)object
                          parent:(NSString *)parent;
+
+@end
+
+/**
+ *  Aggregates AnalyzedSessions across MonitoredAgents. To aggregate across all
+ *  MonitoredAgents in a location, use the following format for the parent
+ *  field: `projects/{project}/locations/{location}/monitoredAgents/-`
+ *
+ *  Method: aiplatform.projects.locations.monitoredAgents.analyzedSessions.aggregate
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsMonitoredAgentsAnalyzedSessionsAggregate : GTLRAiplatformQuery
+
+/**
+ *  Optional. Filter expression restricting which AnalyzedSessions are included
+ *  in the aggregation. Supports a subset of the
+ *  `ListAnalyzedSessionsRequest.filter` grammar: a closed `detection_time`
+ *  window with both bounds required. The `severity` clause is not supported
+ *  here. If empty, the aggregation covers the last 3 days. Example: ```
+ *  detection_time >= "2024-01-01T00:00:00Z" AND detection_time <=
+ *  "2024-01-08T00:00:00Z" ```
+ */
+@property(nonatomic, copy, nullable) NSString *filter;
+
+/**
+ *  Optional. The standard list page size. The maximum value is 100; values
+ *  above 100 will be coerced to 100. If unspecified, at most 10 MonitoredAgents
+ *  will be returned.
+ */
+@property(nonatomic, assign) NSInteger pageSize;
+
+/** Optional. The standard list page token. */
+@property(nonatomic, copy, nullable) NSString *pageToken;
+
+/**
+ *  Required. The parent MonitoredAgent resource. Use the `-` wildcard for the
+ *  monitored_agent segment to aggregate across multiple agents in the location.
+ *  Format:
+ *  `projects/{project}/locations/{location}/monitoredAgents/{monitored_agent}`
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c
+ *  GTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponse.
+ *
+ *  Aggregates AnalyzedSessions across MonitoredAgents. To aggregate across all
+ *  MonitoredAgents in a location, use the following format for the parent
+ *  field: `projects/{project}/locations/{location}/monitoredAgents/-`
+ *
+ *  @param parent Required. The parent MonitoredAgent resource. Use the `-`
+ *    wildcard for the monitored_agent segment to aggregate across multiple
+ *    agents in the location. Format:
+ *    `projects/{project}/locations/{location}/monitoredAgents/{monitored_agent}`
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsMonitoredAgentsAnalyzedSessionsAggregate
+ *
+ *  @note Automatic pagination will be done when @c shouldFetchNextPages is
+ *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
+ *        information.
+ */
++ (instancetype)queryWithParent:(NSString *)parent;
+
+@end
+
+/**
+ *  Gets the details of a specific AnalyzedInvocation.
+ *
+ *  Method: aiplatform.projects.locations.monitoredAgents.analyzedSessions.analyzedInvocations.get
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsMonitoredAgentsAnalyzedSessionsAnalyzedInvocationsGet : GTLRAiplatformQuery
+
+/**
+ *  Required. The name of the AnalyzedInvocation resource. Format:
+ *  `projects/{project}/locations/{location}/monitoredAgents/{monitored_agent}/analyzedSessions/{analyzed_session}/analyzedInvocations/{analyzed_invocation}`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedInvocation.
+ *
+ *  Gets the details of a specific AnalyzedInvocation.
+ *
+ *  @param name Required. The name of the AnalyzedInvocation resource. Format:
+ *    `projects/{project}/locations/{location}/monitoredAgents/{monitored_agent}/analyzedSessions/{analyzed_session}/analyzedInvocations/{analyzed_invocation}`
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsMonitoredAgentsAnalyzedSessionsAnalyzedInvocationsGet
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Lists AnalyzedInvocations in a MonitoredAgent's AnalyzedSession.
+ *
+ *  Method: aiplatform.projects.locations.monitoredAgents.analyzedSessions.analyzedInvocations.list
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsMonitoredAgentsAnalyzedSessionsAnalyzedInvocationsList : GTLRAiplatformQuery
+
+/** Optional. The maximum number of analyzed invocations to return. */
+@property(nonatomic, assign) NSInteger pageSize;
+
+/**
+ *  Optional. A page token, received from a previous `ListAnalyzedInvocations`
+ *  call.
+ */
+@property(nonatomic, copy, nullable) NSString *pageToken;
+
+/**
+ *  Required. The parent AnalyzedSession resource. Format:
+ *  `projects/{project}/locations/{location}/monitoredAgents/{monitored_agent}/analyzedSessions/{analyzed_session}`
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c
+ *  GTLRAiplatform_GoogleCloudAiplatformV1ListAnalyzedInvocationsResponse.
+ *
+ *  Lists AnalyzedInvocations in a MonitoredAgent's AnalyzedSession.
+ *
+ *  @param parent Required. The parent AnalyzedSession resource. Format:
+ *    `projects/{project}/locations/{location}/monitoredAgents/{monitored_agent}/analyzedSessions/{analyzed_session}`
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsMonitoredAgentsAnalyzedSessionsAnalyzedInvocationsList
+ *
+ *  @note Automatic pagination will be done when @c shouldFetchNextPages is
+ *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
+ *        information.
+ */
++ (instancetype)queryWithParent:(NSString *)parent;
+
+@end
+
+/**
+ *  Gets the details of a specific AnalyzedSession.
+ *
+ *  Method: aiplatform.projects.locations.monitoredAgents.analyzedSessions.get
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsMonitoredAgentsAnalyzedSessionsGet : GTLRAiplatformQuery
+
+/**
+ *  Required. The name of the AnalyzedSession resource. Format:
+ *  `projects/{project}/locations/{location}/monitoredAgents/{monitored_agent}/analyzedSessions/{analyzed_session}`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Optional. Resource view to control which fields are returned.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatformViewAnalyzedSessionViewUnspecified The default
+ *        view: BASIC. (Value: "ANALYZED_SESSION_VIEW_UNSPECIFIED")
+ *    @arg @c kGTLRAiplatformViewAnalyzedSessionViewBasic Includes every
+ *        `AnalyzedSession` field except `assessment`. (Value:
+ *        "ANALYZED_SESSION_VIEW_BASIC")
+ *    @arg @c kGTLRAiplatformViewAnalyzedSessionViewFull Includes all fields,
+ *        including the detailed `assessment`.
+ *        AgentAnomalyDetectionService.ListAnalyzedSessions omits `assessment`
+ *        in every view. To get it, call
+ *        AgentAnomalyDetectionService.GetAnalyzedSession with this view.
+ *        (Value: "ANALYZED_SESSION_VIEW_FULL")
+ */
+@property(nonatomic, copy, nullable) NSString *view;
+
+/**
+ *  Fetches a @c GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession.
+ *
+ *  Gets the details of a specific AnalyzedSession.
+ *
+ *  @param name Required. The name of the AnalyzedSession resource. Format:
+ *    `projects/{project}/locations/{location}/monitoredAgents/{monitored_agent}/analyzedSessions/{analyzed_session}`
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsMonitoredAgentsAnalyzedSessionsGet
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Lists AnalyzedSessions in a MonitoredAgent.
+ *
+ *  Method: aiplatform.projects.locations.monitoredAgents.analyzedSessions.list
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsMonitoredAgentsAnalyzedSessionsList : GTLRAiplatformQuery
+
+/**
+ *  Optional. Filter expression restricting which AnalyzedSessions are returned.
+ *  Supports a subset of AIP-160: a closed `detection_time` window (both bounds
+ *  required), an equality on `severity`, an equality on `agent_type`, and an
+ *  equality on `session_id`, joined by `AND`. Each clause is optional, may
+ *  appear at most once, and may appear in any order. The `severity` value is
+ *  the **canonical** `Severity` enum name -- `SEVERITY_CRITICAL`,
+ *  `SEVERITY_HIGH`, `SEVERITY_MEDIUM` or `SEVERITY_LOW`. Short forms such as
+ *  `"CRITICAL"` are rejected, as is `SEVERITY_UNSPECIFIED`. It matches sessions
+ *  whose *maximum* severity equals that bucket: a session that fires at both
+ *  LOW and CRITICAL matches `severity = "SEVERITY_CRITICAL"`, not `severity =
+ *  "SEVERITY_LOW"`. The `agent_type` value is the canonical
+ *  `AgentResource.AgentType` enum name -- `REASONING_ENGINE`,
+ *  `CLOUD_RUN_SERVICE`, `GKE_WORKLOAD`, `GCE_INSTANCE`, `AWS`, `AZURE`,
+ *  `AGENT_TYPE_OTHER` or `AGENT_TYPE_UNSPECIFIED` -- and matches sessions run
+ *  by an agent on that runtime. Unlike `severity`, `agent_type` accepts its
+ *  `UNSPECIFIED` value. The two are not analogous: a session always has a
+ *  computed severity bucket, so `SEVERITY_UNSPECIFIED` is never returned and
+ *  filtering on it could only match nothing. `AGENT_TYPE_UNSPECIFIED` *is*
+ *  returned -- it is what `AnalyzedSession.agent_type` reports for an agent
+ *  whose runtime was never recorded -- so it must remain filterable. The
+ *  `session_id` value is a case-sensitive exact match (no substring or prefix
+ *  matching) on `AnalyzedSession.session_id`. Unlike `severity` and
+ *  `agent_type` it is not a closed enum, so any non-empty value is accepted; an
+ *  empty value (`session_id = ""`) is rejected rather than treated as "no
+ *  filter". Example (time window, severity and runtime): ``` detection_time >=
+ *  "2024-01-01T00:00:00Z" AND detection_time <= "2024-01-08T00:00:00Z" AND
+ *  severity = "SEVERITY_CRITICAL" AND agent_type = "CLOUD_RUN_SERVICE" ``` If
+ *  empty, results are restricted to the last 7 days with no severity, runtime,
+ *  or session restriction. Other fields, additional operators, set membership
+ *  (`IN`), and boolean combinations (`OR`, `NOT`, parentheses) are not yet
+ *  supported.
+ */
+@property(nonatomic, copy, nullable) NSString *filter;
+
+/**
+ *  Optional. Comma-separated list of fields to sort by, following AIP-132
+ *  syntax. The default sort direction is ascending; append " desc" to a field
+ *  to sort descending. Supported fields (any other field yields
+ *  INVALID_ARGUMENT): * `latest_detection_time` - the session's most-recent
+ *  flagged detection time. `latest_detection_time desc` puts the newest
+ *  sessions first. * `max_severity_rank` - the session's bucketed maximum
+ *  severity, ranked LOW=1 < MEDIUM=2 < HIGH=3 < CRITICAL=4. `max_severity_rank
+ *  desc` puts the most-severe sessions first. * `agent_display_name` - the
+ *  MonitoredAgent's display name. Sorted as a STRING (case-sensitive,
+ *  code-point order). If empty, defaults to `latest_detection_time desc`.
+ *  Multi-field sort (for example, `max_severity_rank desc,
+ *  latest_detection_time desc`) is supported. The `order_by` value MUST match
+ *  the value used on the call that minted any supplied `page_token` (AIP-158).
+ *  Mismatches yield INVALID_ARGUMENT.
+ */
+@property(nonatomic, copy, nullable) NSString *orderBy;
+
+/** Optional. The maximum number of analyzed sessions to return. */
+@property(nonatomic, assign) NSInteger pageSize;
+
+/**
+ *  Optional. A page token, received from a previous `ListAnalyzedSessions`
+ *  call.
+ */
+@property(nonatomic, copy, nullable) NSString *pageToken;
+
+/**
+ *  Required. The parent MonitoredAgent resource. Format:
+ *  `projects/{project}/locations/{location}/monitoredAgents/{monitored_agent}`
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Optional. Resource view to control which fields are returned.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatformViewAnalyzedSessionViewUnspecified The default
+ *        view: BASIC. (Value: "ANALYZED_SESSION_VIEW_UNSPECIFIED")
+ *    @arg @c kGTLRAiplatformViewAnalyzedSessionViewBasic Includes every
+ *        `AnalyzedSession` field except `assessment`. (Value:
+ *        "ANALYZED_SESSION_VIEW_BASIC")
+ *    @arg @c kGTLRAiplatformViewAnalyzedSessionViewFull Includes all fields,
+ *        including the detailed `assessment`.
+ *        AgentAnomalyDetectionService.ListAnalyzedSessions omits `assessment`
+ *        in every view. To get it, call
+ *        AgentAnomalyDetectionService.GetAnalyzedSession with this view.
+ *        (Value: "ANALYZED_SESSION_VIEW_FULL")
+ */
+@property(nonatomic, copy, nullable) NSString *view;
+
+/**
+ *  Fetches a @c
+ *  GTLRAiplatform_GoogleCloudAiplatformV1ListAnalyzedSessionsResponse.
+ *
+ *  Lists AnalyzedSessions in a MonitoredAgent.
+ *
+ *  @param parent Required. The parent MonitoredAgent resource. Format:
+ *    `projects/{project}/locations/{location}/monitoredAgents/{monitored_agent}`
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsMonitoredAgentsAnalyzedSessionsList
+ *
+ *  @note Automatic pagination will be done when @c shouldFetchNextPages is
+ *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
+ *        information.
+ */
++ (instancetype)queryWithParent:(NSString *)parent;
+
+@end
+
+/**
+ *  Clears (purges) the trained model artifacts derived from a MonitoredAgent's
+ *  data. The purged model is rebuilt by the next scheduled training run. To
+ *  clear every MonitoredAgent in a location's scope, use the `-` wildcard agent
+ *  segment for the name field:
+ *  `projects/{project}/locations/{location}/monitoredAgents/-` This is the
+ *  on-demand data-deletion path for customers who have deleted the underlying
+ *  logs / observability data a model was trained on. It deletes only the
+ *  derived model artifacts (it does NOT delete the scope or stop monitoring).
+ *  To stop monitoring an agent entirely, disable it via DisableMonitoredAgent.
+ *
+ *  Method: aiplatform.projects.locations.monitoredAgents.clearTrainingData
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsMonitoredAgentsClearTrainingData : GTLRAiplatformQuery
+
+/**
+ *  Required. The MonitoredAgent whose trained model artifacts to purge. Use the
+ *  `-` wildcard agent segment to purge every MonitoredAgent in the scope.
+ *  Format:
+ *  `projects/{project}/locations/{location}/monitoredAgents/{monitored_agent}`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRAiplatform_GoogleLongrunningOperation.
+ *
+ *  Clears (purges) the trained model artifacts derived from a MonitoredAgent's
+ *  data. The purged model is rebuilt by the next scheduled training run. To
+ *  clear every MonitoredAgent in a location's scope, use the `-` wildcard agent
+ *  segment for the name field:
+ *  `projects/{project}/locations/{location}/monitoredAgents/-` This is the
+ *  on-demand data-deletion path for customers who have deleted the underlying
+ *  logs / observability data a model was trained on. It deletes only the
+ *  derived model artifacts (it does NOT delete the scope or stop monitoring).
+ *  To stop monitoring an agent entirely, disable it via DisableMonitoredAgent.
+ *
+ *  @param object The @c
+ *    GTLRAiplatform_GoogleCloudAiplatformV1ClearTrainingDataRequest to include
+ *    in the query.
+ *  @param name Required. The MonitoredAgent whose trained model artifacts to
+ *    purge. Use the `-` wildcard agent segment to purge every MonitoredAgent in
+ *    the scope. Format:
+ *    `projects/{project}/locations/{location}/monitoredAgents/{monitored_agent}`
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsMonitoredAgentsClearTrainingData
+ */
++ (instancetype)queryWithObject:(GTLRAiplatform_GoogleCloudAiplatformV1ClearTrainingDataRequest *)object
+                           name:(NSString *)name;
+
+@end
+
+/**
+ *  Disables a specific MonitoredAgent.
+ *
+ *  Method: aiplatform.projects.locations.monitoredAgents.disable
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsMonitoredAgentsDisable : GTLRAiplatformQuery
+
+/**
+ *  Required. The name of the MonitoredAgent resource to be disabled. Format:
+ *  `projects/{project}/locations/{location}/monitoredAgents/{monitored_agent}`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRAiplatform_GoogleLongrunningOperation.
+ *
+ *  Disables a specific MonitoredAgent.
+ *
+ *  @param object The @c
+ *    GTLRAiplatform_GoogleCloudAiplatformV1DisableMonitoredAgentRequest to
+ *    include in the query.
+ *  @param name Required. The name of the MonitoredAgent resource to be
+ *    disabled. Format:
+ *    `projects/{project}/locations/{location}/monitoredAgents/{monitored_agent}`
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsMonitoredAgentsDisable
+ */
++ (instancetype)queryWithObject:(GTLRAiplatform_GoogleCloudAiplatformV1DisableMonitoredAgentRequest *)object
+                           name:(NSString *)name;
+
+@end
+
+/**
+ *  Enables a specific MonitoredAgent.
+ *
+ *  Method: aiplatform.projects.locations.monitoredAgents.enable
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsMonitoredAgentsEnable : GTLRAiplatformQuery
+
+/**
+ *  Required. The name of the MonitoredAgent resource to be enabled. Format:
+ *  `projects/{project}/locations/{location}/monitoredAgents/{monitored_agent}`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRAiplatform_GoogleLongrunningOperation.
+ *
+ *  Enables a specific MonitoredAgent.
+ *
+ *  @param object The @c
+ *    GTLRAiplatform_GoogleCloudAiplatformV1EnableMonitoredAgentRequest to
+ *    include in the query.
+ *  @param name Required. The name of the MonitoredAgent resource to be enabled.
+ *    Format:
+ *    `projects/{project}/locations/{location}/monitoredAgents/{monitored_agent}`
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsMonitoredAgentsEnable
+ */
++ (instancetype)queryWithObject:(GTLRAiplatform_GoogleCloudAiplatformV1EnableMonitoredAgentRequest *)object
+                           name:(NSString *)name;
+
+@end
+
+/**
+ *  Gets the details of a specific MonitoredAgent.
+ *
+ *  Method: aiplatform.projects.locations.monitoredAgents.get
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsMonitoredAgentsGet : GTLRAiplatformQuery
+
+/**
+ *  Required. The name of the MonitoredAgent resource. Format:
+ *  `projects/{project}/locations/{location}/monitoredAgents/{monitored_agent}`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRAiplatform_GoogleCloudAiplatformV1MonitoredAgent.
+ *
+ *  Gets the details of a specific MonitoredAgent.
+ *
+ *  @param name Required. The name of the MonitoredAgent resource. Format:
+ *    `projects/{project}/locations/{location}/monitoredAgents/{monitored_agent}`
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsMonitoredAgentsGet
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Lists MonitoredAgents in a specific Location.
+ *
+ *  Method: aiplatform.projects.locations.monitoredAgents.list
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsMonitoredAgentsList : GTLRAiplatformQuery
+
+/**
+ *  Optional. An AIP-160 filter, currently restricted to a single equality
+ *  predicate on `state`. The value must be the exact, case-sensitive name of a
+ *  `MonitoredAgent.EnablementState` value: `ACTIVE`, `DISABLED`, `ENABLING`, or
+ *  `ENABLEMENT_STATE_UNSPECIFIED`. A blank or absent filter returns every
+ *  MonitoredAgent in the parent regardless of state; any other value returns
+ *  `INVALID_ARGUMENT`. Example: ``` state = ACTIVE ```
+ */
+@property(nonatomic, copy, nullable) NSString *filter;
+
+/**
+ *  Optional. The standard list page size. The maximum value is 100; values
+ *  above 100 will be coerced to 100. If unspecified, at most 10 MonitoredAgents
+ *  will be returned.
+ */
+@property(nonatomic, assign) NSInteger pageSize;
+
+/** Optional. The standard list page token. */
+@property(nonatomic, copy, nullable) NSString *pageToken;
+
+/**
+ *  Required. The resource name of the Location to list the MonitoredAgents
+ *  from. Format: `projects/{project}/locations/{location}`
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c
+ *  GTLRAiplatform_GoogleCloudAiplatformV1ListMonitoredAgentsResponse.
+ *
+ *  Lists MonitoredAgents in a specific Location.
+ *
+ *  @param parent Required. The resource name of the Location to list the
+ *    MonitoredAgents from. Format: `projects/{project}/locations/{location}`
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsMonitoredAgentsList
+ *
+ *  @note Automatic pagination will be done when @c shouldFetchNextPages is
+ *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
+ *        information.
+ */
++ (instancetype)queryWithParent:(NSString *)parent;
 
 @end
 
@@ -27324,6 +28671,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsNotebookExecutionJobsOperationsGet : GTLRAiplatformQuery
 
@@ -27725,6 +29075,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsNotebookRuntimesOperationsGet : GTLRAiplatformQuery
 
@@ -28276,6 +29629,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsNotebookRuntimeTemplatesOperationsGet : GTLRAiplatformQuery
 
@@ -28845,6 +30201,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsOnlineEvaluatorsOperationsGet : GTLRAiplatformQuery
 
@@ -29131,6 +30490,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsOperationsGet : GTLRAiplatformQuery
 
@@ -29489,6 +30851,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsPersistentResourcesOperationsGet : GTLRAiplatformQuery
 
@@ -30088,6 +31453,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsPipelineJobsOperationsGet : GTLRAiplatformQuery
 
@@ -30209,6 +31577,45 @@ GTLR_DEPRECATED
  *  @return GTLRAiplatformQuery_ProjectsLocationsPipelineJobsOperationsWait
  */
 + (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Uploads a file that can be referenced by ID from subsequent Claude model
+ *  requests.
+ *
+ *  Method: aiplatform.projects.locations.publishers.files.create
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsPublishersFilesCreate : GTLRAiplatformQuery
+
+/**
+ *  Required. The location to create the file under. Format:
+ *  `projects/{project}/locations/{location}`
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+@property(nonatomic, copy, nullable) NSString *publishersId;
+
+/**
+ *  Fetches a @c GTLRAiplatform_GoogleCloudAiplatformV1ClaudeFile.
+ *
+ *  Uploads a file that can be referenced by ID from subsequent Claude model
+ *  requests.
+ *
+ *  @param object The @c GTLRAiplatform_GoogleCloudAiplatformV1CreateFileRequest
+ *    to include in the query.
+ *  @param parent Required. The location to create the file under. Format:
+ *    `projects/{project}/locations/{location}`
+ *  @param publishersId NSString
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsPublishersFilesCreate
+ */
++ (instancetype)queryWithObject:(GTLRAiplatform_GoogleCloudAiplatformV1CreateFileRequest *)object
+                         parent:(NSString *)parent
+                   publishersId:(NSString *)publishersId;
 
 @end
 
@@ -30370,48 +31777,6 @@ GTLR_DEPRECATED
 @end
 
 /**
- *  Uploads a file that can be referenced by ID from subsequent Claude model
- *  requests.
- *
- *  Method: aiplatform.projects.locations.publishers.files.upload
- *
- *  Authorization scope(s):
- *    @c kGTLRAuthScopeAiplatformCloudPlatform
- */
-@interface GTLRAiplatformQuery_ProjectsLocationsPublishersFilesUpload : GTLRAiplatformQuery
-
-/**
- *  Required. The location to create the file under. Format:
- *  `projects/{project}/locations/{location}`
- */
-@property(nonatomic, copy, nullable) NSString *parent;
-
-@property(nonatomic, copy, nullable) NSString *publishersId;
-
-/**
- *  Fetches a @c GTLRAiplatform_GoogleCloudAiplatformV1ClaudeFile.
- *
- *  Uploads a file that can be referenced by ID from subsequent Claude model
- *  requests.
- *
- *  @param object The @c GTLRAiplatform_GoogleCloudAiplatformV1CreateFileRequest
- *    to include in the query.
- *  @param parent Required. The location to create the file under. Format:
- *    `projects/{project}/locations/{location}`
- *  @param publishersId NSString
- *  @param uploadParameters The media to include in this query. Maximum size
- *    524288000. Accepted MIME type: * / *
- *
- *  @return GTLRAiplatformQuery_ProjectsLocationsPublishersFilesUpload
- */
-+ (instancetype)queryWithObject:(GTLRAiplatform_GoogleCloudAiplatformV1CreateFileRequest *)object
-                         parent:(NSString *)parent
-                   publishersId:(NSString *)publishersId
-               uploadParameters:(nullable GTLRUploadParameters *)uploadParameters;
-
-@end
-
-/**
  *  Generates embeddings directly from multiple contents.
  *
  *  Method: aiplatform.projects.locations.publishers.models.batchEmbedContents
@@ -30516,6 +31881,47 @@ GTLR_DEPRECATED
  */
 + (instancetype)queryWithObject:(GTLRAiplatform_GoogleCloudAiplatformV1CountTokensRequest *)object
                        endpoint:(NSString *)endpoint;
+
+@end
+
+/**
+ *  Detects AI-generated content and C2PA Content Credentials in media inputs.
+ *
+ *  Method: aiplatform.projects.locations.publishers.models.detectContent
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatform
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformCloudPlatformReadOnly
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsPublishersModelsDetectContent : GTLRAiplatformQuery
+
+/**
+ *  Required. The name of the publisher model requested to serve the prediction.
+ *  Format: `projects/{project}/locations/{location}/publishers/ * /models/ *`
+ *  or `projects/{project}/locations/{location}/publishers/ * /models/
+ *  *\@{version}`
+ */
+@property(nonatomic, copy, nullable) NSString *model;
+
+/**
+ *  Fetches a @c GTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponse.
+ *
+ *  Detects AI-generated content and C2PA Content Credentials in media inputs.
+ *
+ *  @param object The @c
+ *    GTLRAiplatform_GoogleCloudAiplatformV1DetectContentRequest to include in
+ *    the query.
+ *  @param model Required. The name of the publisher model requested to serve
+ *    the prediction. Format:
+ *    `projects/{project}/locations/{location}/publishers/ * /models/ *` or
+ *    `projects/{project}/locations/{location}/publishers/ * /models/
+ *    *\@{version}`
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsPublishersModelsDetectContent
+ */
++ (instancetype)queryWithObject:(GTLRAiplatform_GoogleCloudAiplatformV1DetectContentRequest *)object
+                          model:(NSString *)model;
 
 @end
 
@@ -30919,6 +32325,49 @@ GTLR_DEPRECATED
  *  To use this method, invoke_route_prefix must be set to allow the paths that
  *  will be specified in the request.
  *
+ *  Method: aiplatform.projects.locations.publishers.v1.decisions
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatform
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformCloudPlatformReadOnly
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsPublishersV1Decisions : GTLRAiplatformQuery
+
+/** ID of the DeployedModel that serves the invoke request. */
+@property(nonatomic, copy, nullable) NSString *deployedModelId;
+
+/**
+ *  Required. The name of the Endpoint requested to serve the prediction.
+ *  Format: `projects/{project}/locations/{location}/endpoints/{endpoint}`
+ */
+@property(nonatomic, copy, nullable) NSString *endpoint;
+
+/**
+ *  Fetches a @c GTLRAiplatform_GoogleApiHttpBody.
+ *
+ *  Forwards arbitrary HTTP requests for both streaming and non-streaming cases.
+ *  To use this method, invoke_route_prefix must be set to allow the paths that
+ *  will be specified in the request.
+ *
+ *  @param object The @c GTLRAiplatform_GoogleApiHttpBody to include in the
+ *    query.
+ *  @param endpoint Required. The name of the Endpoint requested to serve the
+ *    prediction. Format:
+ *    `projects/{project}/locations/{location}/endpoints/{endpoint}`
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsPublishersV1Decisions
+ */
++ (instancetype)queryWithObject:(GTLRAiplatform_GoogleApiHttpBody *)object
+                       endpoint:(NSString *)endpoint;
+
+@end
+
+/**
+ *  Forwards arbitrary HTTP requests for both streaming and non-streaming cases.
+ *  To use this method, invoke_route_prefix must be set to allow the paths that
+ *  will be specified in the request.
+ *
  *  Method: aiplatform.projects.locations.publishers.v1.responses
  *
  *  Authorization scope(s):
@@ -31301,6 +32750,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsRagCorporaOperationsGet : GTLRAiplatformQuery
 
@@ -31695,6 +33147,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsRagCorporaRagFilesOperationsGet : GTLRAiplatformQuery
 
@@ -31904,6 +33359,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsRagEngineConfigOperationsGet : GTLRAiplatformQuery
 
@@ -32656,6 +34114,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsReasoningEnginesMemoriesOperationsGet : GTLRAiplatformQuery
 
@@ -33092,6 +34553,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsReasoningEnginesOperationsGet : GTLRAiplatformQuery
 
@@ -33808,6 +35272,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsReasoningEnginesSandboxEnvironmentSnapshotsOperationsGet : GTLRAiplatformQuery
 
@@ -33964,6 +35431,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsReasoningEnginesSandboxEnvironmentsOperationsGet : GTLRAiplatformQuery
 
@@ -34384,6 +35854,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsReasoningEnginesSandboxEnvironmentTemplatesOperationsGet : GTLRAiplatformQuery
 
@@ -34553,7 +36026,11 @@ GTLR_DEPRECATED
  *  final component of the session resource name. If not provided, Vertex AI
  *  will generate a value for this ID. This value may be up to 63 characters,
  *  and valid characters are `[a-z0-9-]`. The first and last characters must be
- *  a letter or number.
+ *  a letter or number. Prefer an ID that contains at least one letter. An ID
+ *  made up only of digits cannot be reused by a new session until the original
+ *  session has been permanently deleted, which happens some time after you
+ *  delete it. An ID containing a letter becomes available again as soon as the
+ *  session is deleted.
  */
 @property(nonatomic, copy, nullable) NSString *sessionId;
 
@@ -34844,6 +36321,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsReasoningEnginesSessionsOperationsGet : GTLRAiplatformQuery
 
@@ -35424,6 +36904,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsSchedulesOperationsGet : GTLRAiplatformQuery
 
@@ -35686,6 +37169,17 @@ GTLR_DEPRECATED
 @interface GTLRAiplatformQuery_ProjectsLocationsSemanticGovernancePoliciesCreate : GTLRAiplatformQuery
 
 /**
+ *  Optional. Optional. If true, the policy is saved without running the
+ *  conflict check, even if it conflicts with other policies on its agent.
+ *  `policy_analysis.state` is then SKIPPED, because the check didn't run. If
+ *  false, the check runs when it's enabled for the project, and a conflict
+ *  fails the operation. The check compares only policies that set
+ *  `natural_language_constraint`. Set it after an operation failed with
+ *  SEMANTIC_GOVERNANCE_POLICY_CONFLICTS_FOUND.
+ */
+@property(nonatomic, assign) BOOL ignoreConflicts;
+
+/**
  *  Required. The resource name of the Location into which to create the
  *  SemanticGovernancePolicy. Format: `projects/{project}/locations/{location}`
  */
@@ -35699,6 +37193,18 @@ GTLR_DEPRECATED
  *  letter or a number.
  */
 @property(nonatomic, copy, nullable) NSString *semanticGovernancePolicyId;
+
+/**
+ *  Optional. If true, validate the request as creating the policy would, and
+ *  fail as creating it would fail, but don't create it. The project's policy
+ *  quota isn't checked, so a create that passes validation can still fail with
+ *  `RESOURCE_EXHAUSTED`. The conflict check doesn't run, so a request that
+ *  passes validation can still fail with
+ *  SEMANTIC_GOVERNANCE_POLICY_CONFLICTS_FOUND. On success, returns a done
+ *  operation whose response is the policy that would have been created. The
+ *  operation is not stored, so getting it by name returns `NOT_FOUND`.
+ */
+@property(nonatomic, assign) BOOL validateOnly;
 
 /**
  *  Fetches a @c GTLRAiplatform_GoogleLongrunningOperation.
@@ -35919,6 +37425,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsSemanticGovernancePoliciesOperationsGet : GTLRAiplatformQuery
 
@@ -36053,6 +37562,18 @@ GTLR_DEPRECATED
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsSemanticGovernancePoliciesPatch : GTLRAiplatformQuery
 
+/**
+ *  Optional. Optional. If true, the policy is updated without running the
+ *  conflict check, even if the result conflicts with other policies on its
+ *  agent. `policy_analysis.state` is then SKIPPED, because the check didn't
+ *  run. If false, the check runs when it's enabled for the project and the
+ *  update changes `natural_language_constraint`, `mcp_tools` or `agent`, and a
+ *  conflict fails the operation. The check compares only policies that set
+ *  `natural_language_constraint`. Set it after an operation failed with
+ *  SEMANTIC_GOVERNANCE_POLICY_CONFLICTS_FOUND.
+ */
+@property(nonatomic, assign) BOOL ignoreConflicts;
+
 /** Identifier. Resource name of the SemanticGovernancePolicy. */
 @property(nonatomic, copy, nullable) NSString *name;
 
@@ -36067,6 +37588,17 @@ GTLR_DEPRECATED
  *  String format is a comma-separated list of fields.
  */
 @property(nonatomic, copy, nullable) NSString *updateMask;
+
+/**
+ *  Optional. If true, validate the request as the update would, and fail as the
+ *  update would fail, but don't update the policy. The conflict check doesn't
+ *  run, so a request that passes validation can still fail with
+ *  SEMANTIC_GOVERNANCE_POLICY_CONFLICTS_FOUND. On success, returns a done
+ *  operation whose response is the policy as it would be after the update, with
+ *  the policy's current etag. The operation is not stored, so getting it by
+ *  name returns `NOT_FOUND`.
+ */
+@property(nonatomic, assign) BOOL validateOnly;
 
 /**
  *  Fetches a @c GTLRAiplatform_GoogleLongrunningOperation.
@@ -36360,6 +37892,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsServingProfilesOperationsGet : GTLRAiplatformQuery
 
@@ -36609,6 +38144,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsSkillsOperationsGet : GTLRAiplatformQuery
 
@@ -36971,6 +38509,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsSpecialistPoolsOperationsGet : GTLRAiplatformQuery
 
@@ -37393,6 +38934,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsStudiesOperationsGet : GTLRAiplatformQuery
 
@@ -37885,6 +39429,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsStudiesTrialsOperationsGet : GTLRAiplatformQuery
 
@@ -38167,6 +39714,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsTaskStoresOperationsGet : GTLRAiplatformQuery
 
@@ -38708,6 +40258,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsTensorboardsExperimentsOperationsGet : GTLRAiplatformQuery
 
@@ -39173,6 +40726,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsTensorboardsExperimentsRunsOperationsGet : GTLRAiplatformQuery
 
@@ -39639,6 +41195,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsTensorboardsExperimentsRunsTimeSeriesOperationsGet : GTLRAiplatformQuery
 
@@ -40151,6 +41710,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsTensorboardsOperationsGet : GTLRAiplatformQuery
 
@@ -40679,6 +42241,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsTrainingPipelinesOperationsGet : GTLRAiplatformQuery
 
@@ -41050,6 +42615,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ProjectsLocationsTuningJobsOperationsGet : GTLRAiplatformQuery
 
@@ -41293,6 +42861,229 @@ GTLR_DEPRECATED
  */
 + (instancetype)queryWithObject:(GTLRAiplatform_GoogleCloudAiplatformV1SemanticGovernancePolicyEngine *)object
                            name:(NSString *)name;
+
+@end
+
+/**
+ *  Creates a custom voice from a natural-language prompt
+ *  (`VOICE_TYPE_PROMPTED`) or from reference and consent audio recordings
+ *  (`VOICE_TYPE_REPLICATED`).
+ *
+ *  Method: aiplatform.projects.locations.voices.create
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsVoicesCreate : GTLRAiplatformQuery
+
+/**
+ *  Required. The parent resource where this voice will be created. Format:
+ *  `projects/{project}/locations/{location}` Supported only by the Vertex API.
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c GTLRAiplatform_GenaiVertexV1Voice.
+ *
+ *  Creates a custom voice from a natural-language prompt
+ *  (`VOICE_TYPE_PROMPTED`) or from reference and consent audio recordings
+ *  (`VOICE_TYPE_REPLICATED`).
+ *
+ *  @param object The @c
+ *    GTLRAiplatform_GoogleLearningVertexApiInteractionsV1CreateVoiceRequest to
+ *    include in the query.
+ *  @param parent Required. The parent resource where this voice will be
+ *    created. Format: `projects/{project}/locations/{location}` Supported only
+ *    by the Vertex API.
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsVoicesCreate
+ */
++ (instancetype)queryWithObject:(GTLRAiplatform_GoogleLearningVertexApiInteractionsV1CreateVoiceRequest *)object
+                         parent:(NSString *)parent;
+
+@end
+
+/**
+ *  Deletes a custom stored voice (`store = true`) by resource name. Prebuilt
+ *  catalog voices (`"prebuilt"`) cannot be deleted.
+ *
+ *  Method: aiplatform.projects.locations.voices.delete
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsVoicesDelete : GTLRAiplatformQuery
+
+/**
+ *  Required. The resource name of the custom stored voice to delete (for
+ *  example, `voices/voice_abc123def456`).
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c
+ *  GTLRAiplatform_GoogleLearningVertexApiInteractionsV1DeleteVoiceResponse.
+ *
+ *  Deletes a custom stored voice (`store = true`) by resource name. Prebuilt
+ *  catalog voices (`"prebuilt"`) cannot be deleted.
+ *
+ *  @param name Required. The resource name of the custom stored voice to delete
+ *    (for example, `voices/voice_abc123def456`).
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsVoicesDelete
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Gets a custom stored voice (`store = true`) by resource name. Prebuilt
+ *  catalog voices (`VOICE_TYPE_PREBUILT`) can't be retrieved this way; list
+ *  voices instead.
+ *
+ *  Method: aiplatform.projects.locations.voices.get
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsVoicesGet : GTLRAiplatformQuery
+
+/**
+ *  Required. The resource name of the custom stored voice to retrieve (for
+ *  example, `voices/voice_abc123def456`).
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRAiplatform_GenaiVertexV1Voice.
+ *
+ *  Gets a custom stored voice (`store = true`) by resource name. Prebuilt
+ *  catalog voices (`VOICE_TYPE_PREBUILT`) can't be retrieved this way; list
+ *  voices instead.
+ *
+ *  @param name Required. The resource name of the custom stored voice to
+ *    retrieve (for example, `voices/voice_abc123def456`).
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsVoicesGet
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Lists custom stored voices owned by the caller as well as prebuilt system
+ *  voices from Google's voice catalog.
+ *
+ *  Method: aiplatform.projects.locations.voices.list
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ */
+@interface GTLRAiplatformQuery_ProjectsLocationsVoicesList : GTLRAiplatformQuery
+
+/**
+ *  Optional. Filter by accent description (e.g. "American", "British").
+ *  Case-insensitive exact match. If multiple values are specified, matches
+ *  voices with any of the specified accents (OR).
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *accent;
+
+/**
+ *  Optional. Filter by intended context or domain (e.g. "News, Commercial").
+ *  Case-insensitive exact match. If multiple values are specified, matches
+ *  voices with any of the specified contexts (OR).
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *context;
+
+/**
+ *  Optional. Filter by gender presentation (e.g. "female", "male", "neutral").
+ *  Case-insensitive exact match. If multiple values are specified, matches
+ *  voices with any of the specified genders (OR).
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *gender;
+
+/**
+ *  Optional. Filter by BCP-47 language code (e.g. "en-US"). Case-insensitive
+ *  exact match. If multiple values are specified, matches voices with any of
+ *  the specified language codes (OR).
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *languageCode;
+
+/**
+ *  Optional. The maximum number of voices to return per page. The service may
+ *  return fewer than this value. If unspecified, at most 50 voices are
+ *  returned. The maximum value is 1000; values above 1000 are coerced to 1000.
+ */
+@property(nonatomic, assign) NSInteger pageSize;
+
+/**
+ *  A page token, received from a previous call to list voices. Provide this to
+ *  retrieve the subsequent page. When paginating, all filter query parameters
+ *  (`language_code`, `region_code`, `accent`, `persona`, `context`, `gender`,
+ *  `pitch`, `type`, and `search`) must match the call that returned this token;
+ *  otherwise the request fails with `INVALID_ARGUMENT`. `page_size` may change
+ *  between pages.
+ */
+@property(nonatomic, copy, nullable) NSString *pageToken;
+
+/**
+ *  Required. The parent that owns this collection of voices. Format:
+ *  `projects/{project}/locations/{location}` Supported only by the Vertex API.
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Optional. Filter by vocal persona (e.g. "Warm, Friendly"). Case-insensitive
+ *  exact match. If multiple values are specified, matches voices with any of
+ *  the specified personas (OR).
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *persona;
+
+/**
+ *  Optional. Filter by vocal pitch. Accepts `"low"`, `"medium"`, `"high"`
+ *  (case-insensitive). If multiple values are specified, matches voices with
+ *  any of the specified pitches (OR).
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *pitch;
+
+/**
+ *  Optional. Filter by ISO 3166-1 alpha-2 or UN M.49 region code (e.g. "US",
+ *  "001"). Case-insensitive exact match. If multiple values are specified,
+ *  matches voices with any of the specified region codes (OR).
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *regionCode;
+
+/**
+ *  Optional. Free-text substring search query matched case-insensitively
+ *  against both `display_name` and `description`. Maximum 2048 bytes.
+ */
+@property(nonatomic, copy, nullable) NSString *search;
+
+/**
+ *  Optional. Filter by voice type. Accepts `"prebuilt"`, `"replicated"`,
+ *  `"prompted"` (case-insensitive). If multiple values are specified, matches
+ *  voices with any of the specified types (OR).
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *type;
+
+/**
+ *  Fetches a @c
+ *  GTLRAiplatform_GoogleLearningVertexApiInteractionsV1ListVoicesResponse.
+ *
+ *  Lists custom stored voices owned by the caller as well as prebuilt system
+ *  voices from Google's voice catalog.
+ *
+ *  @param parent Required. The parent that owns this collection of voices.
+ *    Format: `projects/{project}/locations/{location}` Supported only by the
+ *    Vertex API.
+ *
+ *  @return GTLRAiplatformQuery_ProjectsLocationsVoicesList
+ *
+ *  @note Automatic pagination will be done when @c shouldFetchNextPages is
+ *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
+ *        information.
+ */
++ (instancetype)queryWithParent:(NSString *)parent;
 
 @end
 
@@ -41761,6 +43552,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_RagCorporaOperationsGet : GTLRAiplatformQuery
 
@@ -41970,6 +43764,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_RagCorporaRagFilesOperationsGet : GTLRAiplatformQuery
 
@@ -42179,6 +43976,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_RagEngineConfigOperationsGet : GTLRAiplatformQuery
 
@@ -42640,6 +44440,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ReasoningEnginesMemoriesOperationsGet : GTLRAiplatformQuery
 
@@ -42849,6 +44652,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ReasoningEnginesOperationsGet : GTLRAiplatformQuery
 
@@ -43565,6 +45371,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ReasoningEnginesSandboxEnvironmentSnapshotsOperationsGet : GTLRAiplatformQuery
 
@@ -43721,6 +45530,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ReasoningEnginesSandboxEnvironmentsOperationsGet : GTLRAiplatformQuery
 
@@ -44141,6 +45953,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ReasoningEnginesSandboxEnvironmentTemplatesOperationsGet : GTLRAiplatformQuery
 
@@ -44297,6 +46112,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ReasoningEnginesSessionsOperationsGet : GTLRAiplatformQuery
 
@@ -44541,6 +46359,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_SchedulesOperationsGet : GTLRAiplatformQuery
 
@@ -44750,6 +46571,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_SemanticGovernancePoliciesOperationsGet : GTLRAiplatformQuery
 
@@ -44959,6 +46783,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_ServingProfilesOperationsGet : GTLRAiplatformQuery
 
@@ -45168,6 +46995,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_SkillsOperationsGet : GTLRAiplatformQuery
 
@@ -45377,6 +47207,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_SpecialistPoolsOperationsGet : GTLRAiplatformQuery
 
@@ -45586,6 +47419,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_StudiesOperationsGet : GTLRAiplatformQuery
 
@@ -45795,6 +47631,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_StudiesTrialsOperationsGet : GTLRAiplatformQuery
 
@@ -46004,6 +47843,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_TaskStoresOperationsGet : GTLRAiplatformQuery
 
@@ -46213,6 +48055,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_TensorboardsExperimentsOperationsGet : GTLRAiplatformQuery
 
@@ -46422,6 +48267,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_TensorboardsExperimentsRunsOperationsGet : GTLRAiplatformQuery
 
@@ -46631,6 +48479,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_TensorboardsExperimentsRunsTimeSeriesOperationsGet : GTLRAiplatformQuery
 
@@ -46840,6 +48691,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_TensorboardsOperationsGet : GTLRAiplatformQuery
 
@@ -47049,6 +48903,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_TrainingPipelinesOperationsGet : GTLRAiplatformQuery
 
@@ -47258,6 +49115,9 @@ GTLR_DEPRECATED
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAiplatform
  *    @c kGTLRAuthScopeAiplatformCloudPlatform
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineReadwrite
+ *    @c kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite
  */
 @interface GTLRAiplatformQuery_TuningJobsOperationsGet : GTLRAiplatformQuery
 

@@ -1585,7 +1585,6 @@ NS_ASSUME_NONNULL_BEGIN
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeCloudRedisCloudPlatform
- *    @c kGTLRAuthScopeCloudRedisReadOnly
  *    @c kGTLRAuthScopeCloudRedisReadWrite
  */
 @interface GTLRCloudRedisQuery_ProjectsLocationsInstancesGetAuthString : GTLRCloudRedisQuery

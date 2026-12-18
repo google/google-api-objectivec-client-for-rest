@@ -16,34 +16,48 @@
 
 @class GTLRAIPlatformNotebooks_AcceleratorConfig;
 @class GTLRAIPlatformNotebooks_AccessConfig;
+@class GTLRAIPlatformNotebooks_AgentSessionStart;
+@class GTLRAIPlatformNotebooks_BigQueryFeatureUse;
+@class GTLRAIPlatformNotebooks_BigQueryJob;
 @class GTLRAIPlatformNotebooks_Binding;
 @class GTLRAIPlatformNotebooks_BootDisk;
+@class GTLRAIPlatformNotebooks_CellExecution;
 @class GTLRAIPlatformNotebooks_CheckAuthorizationRequest_AuthorizationDetails;
 @class GTLRAIPlatformNotebooks_ConfidentialInstanceConfig;
 @class GTLRAIPlatformNotebooks_ContainerImage;
 @class GTLRAIPlatformNotebooks_DataDisk;
 @class GTLRAIPlatformNotebooks_DefaultValues;
 @class GTLRAIPlatformNotebooks_DiagnosticConfig;
+@class GTLRAIPlatformNotebooks_EditingSession;
 @class GTLRAIPlatformNotebooks_Event;
 @class GTLRAIPlatformNotebooks_Event_Details;
 @class GTLRAIPlatformNotebooks_Expr;
+@class GTLRAIPlatformNotebooks_ExtensionUsage;
 @class GTLRAIPlatformNotebooks_GceSetup;
 @class GTLRAIPlatformNotebooks_GceSetup_Metadata;
 @class GTLRAIPlatformNotebooks_GceSetup_SystemMetadata;
 @class GTLRAIPlatformNotebooks_GPUDriverConfig;
 @class GTLRAIPlatformNotebooks_ImageRelease;
+@class GTLRAIPlatformNotebooks_InstalledPackage;
+@class GTLRAIPlatformNotebooks_InstalledPackages;
 @class GTLRAIPlatformNotebooks_Instance;
 @class GTLRAIPlatformNotebooks_Instance_HealthInfo;
 @class GTLRAIPlatformNotebooks_Instance_Labels;
+@class GTLRAIPlatformNotebooks_Kernel;
 @class GTLRAIPlatformNotebooks_Location;
 @class GTLRAIPlatformNotebooks_Location_Labels;
 @class GTLRAIPlatformNotebooks_Location_Metadata;
 @class GTLRAIPlatformNotebooks_NetworkInterface;
+@class GTLRAIPlatformNotebooks_NotebookFileAction;
+@class GTLRAIPlatformNotebooks_NotebookInventory;
 @class GTLRAIPlatformNotebooks_Operation;
 @class GTLRAIPlatformNotebooks_Operation_Metadata;
 @class GTLRAIPlatformNotebooks_Operation_Response;
 @class GTLRAIPlatformNotebooks_Policy;
 @class GTLRAIPlatformNotebooks_ReservationAffinity;
+@class GTLRAIPlatformNotebooks_ResourceUsage;
+@class GTLRAIPlatformNotebooks_RuntimeSession;
+@class GTLRAIPlatformNotebooks_SaveAttempt;
 @class GTLRAIPlatformNotebooks_ServiceAccount;
 @class GTLRAIPlatformNotebooks_ShieldedInstanceConfig;
 @class GTLRAIPlatformNotebooks_Snapshot;
@@ -51,6 +65,7 @@
 @class GTLRAIPlatformNotebooks_Status_Details_Item;
 @class GTLRAIPlatformNotebooks_SupportedValues;
 @class GTLRAIPlatformNotebooks_UpgradeHistoryEntry;
+@class GTLRAIPlatformNotebooks_UsageEvent;
 @class GTLRAIPlatformNotebooks_VmImage;
 
 // Generated comments include content from the discovery document; avoid them
@@ -166,6 +181,286 @@ FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_AcceleratorConfig_Ty
  *  Value: "NVIDIA_TESLA_V100"
  */
 FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_AcceleratorConfig_Type_NvidiaTeslaV100;
+
+// ----------------------------------------------------------------------------
+// GTLRAIPlatformNotebooks_AgentSessionStart.agent
+
+/**
+ *  Not used.
+ *
+ *  Value: "AGENT_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_AgentSessionStart_Agent_AgentUnspecified;
+/**
+ *  The Antigravity CLI.
+ *
+ *  Value: "ANTIGRAVITY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_AgentSessionStart_Agent_Antigravity;
+
+// ----------------------------------------------------------------------------
+// GTLRAIPlatformNotebooks_AgentSessionStart.surface
+
+/**
+ *  A single request without the interactive interface.
+ *
+ *  Value: "NON_INTERACTIVE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_AgentSessionStart_Surface_NonInteractive;
+/**
+ *  A notebook cell that runs the %%agy magic.
+ *
+ *  Value: "NOTEBOOK_MAGIC"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_AgentSessionStart_Surface_NotebookMagic;
+/**
+ *  Not used.
+ *
+ *  Value: "SURFACE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_AgentSessionStart_Surface_SurfaceUnspecified;
+/**
+ *  An interactive session in a terminal.
+ *
+ *  Value: "TERMINAL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_AgentSessionStart_Surface_Terminal;
+
+// ----------------------------------------------------------------------------
+// GTLRAIPlatformNotebooks_BigQueryFeatureUse.feature
+
+/**
+ *  Copy code that runs the editor's query into a DataFrame.
+ *
+ *  Value: "COPY_DATAFRAME_CODE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_CopyDataframeCode;
+/**
+ *  Copy a SELECT statement for a table.
+ *
+ *  Value: "COPY_SELECT_STATEMENT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_CopySelectStatement;
+/**
+ *  Copy a table's ID.
+ *
+ *  Value: "COPY_TABLE_ID"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_CopyTableId;
+/**
+ *  Not used.
+ *
+ *  Value: "FEATURE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_FeatureUnspecified;
+/**
+ *  Format SQL in the query editor.
+ *
+ *  Value: "FORMAT_SQL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_FormatSql;
+/**
+ *  Generate statistics for a table's columns.
+ *
+ *  Value: "GENERATE_STATS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_GenerateStats;
+/**
+ *  Open a dataset's or table's details.
+ *
+ *  Value: "OPEN_DETAILS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_OpenDetails;
+/**
+ *  Open the query history panel.
+ *
+ *  Value: "OPEN_HISTORY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_OpenHistory;
+/**
+ *  Any other feature.
+ *
+ *  Value: "OTHER_FEATURE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_OtherFeature;
+/**
+ *  Search tables and datasets.
+ *
+ *  Value: "SEARCH"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_Search;
+/**
+ *  Load a table's preview rows.
+ *
+ *  Value: "TABLE_PREVIEW"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_TablePreview;
+
+// ----------------------------------------------------------------------------
+// GTLRAIPlatformNotebooks_BigQueryJob.failureReason
+
+/**
+ *  Access was denied.
+ *
+ *  Value: "ACCESS_DENIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_AccessDenied;
+/**
+ *  An error inside BigQuery.
+ *
+ *  Value: "BACKEND_ERROR"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_BackendError;
+/**
+ *  Billing isn't enabled for the project that runs the query.
+ *
+ *  Value: "BILLING_NOT_ENABLED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_BillingNotEnabled;
+/**
+ *  Not used.
+ *
+ *  Value: "FAILURE_REASON_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_FailureReasonUnspecified;
+/**
+ *  BigQuery rejected the request.
+ *
+ *  Value: "INVALID_REQUEST"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_InvalidRequest;
+/**
+ *  A resource was not found.
+ *
+ *  Value: "NOT_FOUND"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_NotFound;
+/**
+ *  Any other failure.
+ *
+ *  Value: "OTHER_FAILURE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_OtherFailure;
+/**
+ *  A policy blocked the query.
+ *
+ *  Value: "POLICY_VIOLATION"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_PolicyViolation;
+/**
+ *  A quota or rate limit was exceeded.
+ *
+ *  Value: "QUOTA_EXCEEDED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_QuotaExceeded;
+/**
+ *  The query needed more resources than it was allowed.
+ *
+ *  Value: "RESOURCES_EXCEEDED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_ResourcesExceeded;
+/**
+ *  The query's results were too large to return.
+ *
+ *  Value: "RESPONSE_TOO_LARGE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_ResponseTooLarge;
+
+// ----------------------------------------------------------------------------
+// GTLRAIPlatformNotebooks_BigQueryJob.outcome
+
+/**
+ *  The user cancelled the query.
+ *
+ *  Value: "CANCELLED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_Outcome_Cancelled;
+/**
+ *  The query failed.
+ *
+ *  Value: "FAILED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_Outcome_Failed;
+/**
+ *  Not used.
+ *
+ *  Value: "OUTCOME_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_Outcome_OutcomeUnspecified;
+/**
+ *  The query succeeded.
+ *
+ *  Value: "SUCCEEDED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_Outcome_Succeeded;
+/**
+ *  The plugin stopped waiting for the query to finish.
+ *
+ *  Value: "TIMED_OUT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_Outcome_TimedOut;
+
+// ----------------------------------------------------------------------------
+// GTLRAIPlatformNotebooks_BigQueryJob.statementKind
+
+/**
+ *  A data definition statement.
+ *
+ *  Value: "DDL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_StatementKind_Ddl;
+/**
+ *  A data manipulation statement.
+ *
+ *  Value: "DML"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_StatementKind_Dml;
+/**
+ *  Any other statement.
+ *
+ *  Value: "OTHER_STATEMENT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_StatementKind_OtherStatement;
+/**
+ *  A multi-statement script.
+ *
+ *  Value: "SCRIPT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_StatementKind_Script;
+/**
+ *  A SELECT statement.
+ *
+ *  Value: "SELECT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_StatementKind_Select;
+/**
+ *  Not used.
+ *
+ *  Value: "STATEMENT_KIND_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_StatementKind_StatementKindUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRAIPlatformNotebooks_BigQueryJob.surface
+
+/**
+ *  The query editor.
+ *
+ *  Value: "QUERY_EDITOR"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_Surface_QueryEditor;
+/**
+ *  Not used.
+ *
+ *  Value: "SURFACE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_Surface_SurfaceUnspecified;
+/**
+ *  Generate statistics in a table's details.
+ *
+ *  Value: "TABLE_STATS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_Surface_TableStats;
 
 // ----------------------------------------------------------------------------
 // GTLRAIPlatformNotebooks_BootDisk.diskEncryption
@@ -411,6 +706,40 @@ FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_Event_Type_Maintenan
 FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_Event_Type_MetadataChange;
 
 // ----------------------------------------------------------------------------
+// GTLRAIPlatformNotebooks_InstalledPackage.manager
+
+/**
+ *  conda, mamba or micromamba.
+ *
+ *  Value: "CONDA"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_InstalledPackage_Manager_Conda;
+/**
+ *  Not used.
+ *
+ *  Value: "MANAGER_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_InstalledPackage_Manager_ManagerUnspecified;
+/**
+ *  Any other package manager.
+ *
+ *  Value: "OTHER_MANAGER"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_InstalledPackage_Manager_OtherManager;
+/**
+ *  pip.
+ *
+ *  Value: "PIP"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_InstalledPackage_Manager_Pip;
+/**
+ *  R's own installer.
+ *
+ *  Value: "R"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_InstalledPackage_Manager_R;
+
+// ----------------------------------------------------------------------------
 // GTLRAIPlatformNotebooks_Instance.healthState
 
 /**
@@ -529,6 +858,86 @@ FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_Instance_State_Suspe
 FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_Instance_State_Upgrading;
 
 // ----------------------------------------------------------------------------
+// GTLRAIPlatformNotebooks_Kernel.language
+
+/**
+ *  Julia.
+ *
+ *  Value: "JULIA"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_Kernel_Language_Julia;
+/**
+ *  Not used.
+ *
+ *  Value: "LANGUAGE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_Kernel_Language_LanguageUnspecified;
+/**
+ *  Any other language.
+ *
+ *  Value: "OTHER_LANGUAGE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_Kernel_Language_OtherLanguage;
+/**
+ *  Python.
+ *
+ *  Value: "PYTHON"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_Kernel_Language_Python;
+/**
+ *  R.
+ *
+ *  Value: "R"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_Kernel_Language_R;
+/**
+ *  Scala.
+ *
+ *  Value: "SCALA"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_Kernel_Language_Scala;
+
+// ----------------------------------------------------------------------------
+// GTLRAIPlatformNotebooks_Kernel.origin
+
+/**
+ *  A Dataproc cluster runs the kernel.
+ *
+ *  Value: "DATAPROC_CLUSTER"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_Kernel_Origin_DataprocCluster;
+/**
+ *  Dataproc Serverless runs the kernel.
+ *
+ *  Value: "DATAPROC_SERVERLESS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_Kernel_Origin_DataprocServerless;
+/**
+ *  The kernel spec ships with the Workbench image.
+ *
+ *  Value: "IMAGE_PROVIDED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_Kernel_Origin_ImageProvided;
+/**
+ *  Not used.
+ *
+ *  Value: "ORIGIN_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_Kernel_Origin_OriginUnspecified;
+/**
+ *  The kernel runs remotely somewhere else.
+ *
+ *  Value: "OTHER_REMOTE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_Kernel_Origin_OtherRemote;
+/**
+ *  The kernel spec was added on the instance.
+ *
+ *  Value: "USER_CREATED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_Kernel_Origin_UserCreated;
+
+// ----------------------------------------------------------------------------
 // GTLRAIPlatformNotebooks_NetworkInterface.nicType
 
 /**
@@ -549,6 +958,58 @@ FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_NetworkInterface_Nic
  *  Value: "VIRTIO_NET"
  */
 FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_NetworkInterface_NicType_VirtioNet;
+
+// ----------------------------------------------------------------------------
+// GTLRAIPlatformNotebooks_NotebookFileAction.action
+
+/**
+ *  Not used.
+ *
+ *  Value: "ACTION_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_NotebookFileAction_Action_ActionUnspecified;
+/**
+ *  The user copied or duplicated a notebook.
+ *
+ *  Value: "COPY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_NotebookFileAction_Action_Copy;
+/**
+ *  The user created a new notebook.
+ *
+ *  Value: "CREATE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_NotebookFileAction_Action_Create;
+/**
+ *  The user deleted a notebook.
+ *
+ *  Value: "DELETE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_NotebookFileAction_Action_Delete;
+/**
+ *  The user opened the notebook.
+ *
+ *  Value: "OPEN"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_NotebookFileAction_Action_Open;
+/**
+ *  The user renamed or moved a notebook.
+ *
+ *  Value: "RENAME"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_NotebookFileAction_Action_Rename;
+/**
+ *  JupyterLab saved the notebook, because the user asked or through autosave.
+ *
+ *  Value: "SAVE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_NotebookFileAction_Action_Save;
+/**
+ *  The user uploaded a notebook from their computer.
+ *
+ *  Value: "UPLOAD"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_NotebookFileAction_Action_Upload;
 
 // ----------------------------------------------------------------------------
 // GTLRAIPlatformNotebooks_ReservationAffinity.consumeReservationType
@@ -578,6 +1039,136 @@ FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_ReservationAffinity_
  *  Value: "RESERVATION_UNSPECIFIED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_ReservationAffinity_ConsumeReservationType_ReservationUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRAIPlatformNotebooks_RuntimeSession.endReason
+
+/**
+ *  Not used.
+ *
+ *  Value: "END_REASON_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_RuntimeSession_EndReason_EndReasonUnspecified;
+/**
+ *  Jupyter Server stopped.
+ *
+ *  Value: "SERVER_STOPPED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_RuntimeSession_EndReason_ServerStopped;
+/**
+ *  The session closed while Jupyter Server kept running.
+ *
+ *  Value: "SHUT_DOWN"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_RuntimeSession_EndReason_ShutDown;
+
+// ----------------------------------------------------------------------------
+// GTLRAIPlatformNotebooks_RuntimeSession.type
+
+/**
+ *  A console.
+ *
+ *  Value: "CONSOLE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_RuntimeSession_Type_Console;
+/**
+ *  A notebook.
+ *
+ *  Value: "NOTEBOOK"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_RuntimeSession_Type_Notebook;
+/**
+ *  Anything else.
+ *
+ *  Value: "OTHER_TYPE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_RuntimeSession_Type_OtherType;
+/**
+ *  Not used.
+ *
+ *  Value: "TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_RuntimeSession_Type_TypeUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRAIPlatformNotebooks_SaveAttempt.failureReason
+
+/**
+ *  The file changed on disk after JupyterLab loaded it.
+ *
+ *  Value: "CONFLICT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_SaveAttempt_FailureReason_Conflict;
+/**
+ *  The disk is full.
+ *
+ *  Value: "DISK_FULL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_SaveAttempt_FailureReason_DiskFull;
+/**
+ *  Not used.
+ *
+ *  Value: "FAILURE_REASON_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_SaveAttempt_FailureReason_FailureReasonUnspecified;
+/**
+ *  Jupyter Server never responded.
+ *
+ *  Value: "NETWORK_ERROR"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_SaveAttempt_FailureReason_NetworkError;
+/**
+ *  Any other failure.
+ *
+ *  Value: "OTHER_FAILURE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_SaveAttempt_FailureReason_OtherFailure;
+/**
+ *  The notebook's folder isn't writable.
+ *
+ *  Value: "PERMISSION_DENIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_SaveAttempt_FailureReason_PermissionDenied;
+/**
+ *  The save timed out.
+ *
+ *  Value: "TIMEOUT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_SaveAttempt_FailureReason_Timeout;
+
+// ----------------------------------------------------------------------------
+// GTLRAIPlatformNotebooks_SaveAttempt.storageType
+
+/**
+ *  A Cloud Storage bucket mounted with Cloud Storage FUSE.
+ *
+ *  Value: "GCS_FUSE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_SaveAttempt_StorageType_GcsFuse;
+/**
+ *  A disk attached to the instance.
+ *
+ *  Value: "LOCAL_DISK"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_SaveAttempt_StorageType_LocalDisk;
+/**
+ *  An NFS share.
+ *
+ *  Value: "NFS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_SaveAttempt_StorageType_Nfs;
+/**
+ *  Any other storage.
+ *
+ *  Value: "OTHER_STORAGE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_SaveAttempt_StorageType_OtherStorage;
+/**
+ *  Not used.
+ *
+ *  Value: "STORAGE_TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_SaveAttempt_StorageType_StorageTypeUnspecified;
 
 // ----------------------------------------------------------------------------
 // GTLRAIPlatformNotebooks_UpgradeHistoryEntry.action
@@ -714,6 +1305,197 @@ FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_UpgradeHistoryEntry_
  *  zone of the instance.
  */
 @property(nonatomic, copy, nullable) NSString *externalIp;
+
+@end
+
+
+/**
+ *  An AI agent session started on the instance.
+ */
+@interface GTLRAIPlatformNotebooks_AgentSessionStart : GTLRObject
+
+/**
+ *  Required. The agent.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAIPlatformNotebooks_AgentSessionStart_Agent_AgentUnspecified
+ *        Not used. (Value: "AGENT_UNSPECIFIED")
+ *    @arg @c kGTLRAIPlatformNotebooks_AgentSessionStart_Agent_Antigravity The
+ *        Antigravity CLI. (Value: "ANTIGRAVITY")
+ */
+@property(nonatomic, copy, nullable) NSString *agent;
+
+/**
+ *  Required. Where the user started the session.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAIPlatformNotebooks_AgentSessionStart_Surface_NonInteractive
+ *        A single request without the interactive interface. (Value:
+ *        "NON_INTERACTIVE")
+ *    @arg @c kGTLRAIPlatformNotebooks_AgentSessionStart_Surface_NotebookMagic A
+ *        notebook cell that runs the %%agy magic. (Value: "NOTEBOOK_MAGIC")
+ *    @arg @c kGTLRAIPlatformNotebooks_AgentSessionStart_Surface_SurfaceUnspecified
+ *        Not used. (Value: "SURFACE_UNSPECIFIED")
+ *    @arg @c kGTLRAIPlatformNotebooks_AgentSessionStart_Surface_Terminal An
+ *        interactive session in a terminal. (Value: "TERMINAL")
+ */
+@property(nonatomic, copy, nullable) NSString *surface;
+
+@end
+
+
+/**
+ *  A use of a feature of the BigQuery JupyterLab plugin.
+ */
+@interface GTLRAIPlatformNotebooks_BigQueryFeatureUse : GTLRObject
+
+/**
+ *  Required. The feature that was used.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_CopyDataframeCode
+ *        Copy code that runs the editor's query into a DataFrame. (Value:
+ *        "COPY_DATAFRAME_CODE")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_CopySelectStatement
+ *        Copy a SELECT statement for a table. (Value: "COPY_SELECT_STATEMENT")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_CopyTableId
+ *        Copy a table's ID. (Value: "COPY_TABLE_ID")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_FeatureUnspecified
+ *        Not used. (Value: "FEATURE_UNSPECIFIED")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_FormatSql
+ *        Format SQL in the query editor. (Value: "FORMAT_SQL")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_GenerateStats
+ *        Generate statistics for a table's columns. (Value: "GENERATE_STATS")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_OpenDetails
+ *        Open a dataset's or table's details. (Value: "OPEN_DETAILS")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_OpenHistory
+ *        Open the query history panel. (Value: "OPEN_HISTORY")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_OtherFeature
+ *        Any other feature. (Value: "OTHER_FEATURE")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_Search Search
+ *        tables and datasets. (Value: "SEARCH")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_TablePreview
+ *        Load a table's preview rows. (Value: "TABLE_PREVIEW")
+ */
+@property(nonatomic, copy, nullable) NSString *feature;
+
+@end
+
+
+/**
+ *  A query that the BigQuery JupyterLab plugin ran.
+ */
+@interface GTLRAIPlatformNotebooks_BigQueryJob : GTLRObject
+
+/**
+ *  Whether BigQuery answered from its cache of query results.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *cacheHit;
+
+/**
+ *  Optional. Time from submitting the query until it ended, in milliseconds.
+ *
+ *  Uses NSNumber of longLongValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *durationMs;
+
+/**
+ *  Optional. Why the query failed. Set only when it failed.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_AccessDenied
+ *        Access was denied. (Value: "ACCESS_DENIED")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_BackendError An
+ *        error inside BigQuery. (Value: "BACKEND_ERROR")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_BillingNotEnabled
+ *        Billing isn't enabled for the project that runs the query. (Value:
+ *        "BILLING_NOT_ENABLED")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_FailureReasonUnspecified
+ *        Not used. (Value: "FAILURE_REASON_UNSPECIFIED")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_InvalidRequest
+ *        BigQuery rejected the request. (Value: "INVALID_REQUEST")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_NotFound A
+ *        resource was not found. (Value: "NOT_FOUND")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_OtherFailure
+ *        Any other failure. (Value: "OTHER_FAILURE")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_PolicyViolation
+ *        A policy blocked the query. (Value: "POLICY_VIOLATION")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_QuotaExceeded A
+ *        quota or rate limit was exceeded. (Value: "QUOTA_EXCEEDED")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_ResourcesExceeded
+ *        The query needed more resources than it was allowed. (Value:
+ *        "RESOURCES_EXCEEDED")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_ResponseTooLarge
+ *        The query's results were too large to return. (Value:
+ *        "RESPONSE_TOO_LARGE")
+ */
+@property(nonatomic, copy, nullable) NSString *failureReason;
+
+/**
+ *  Required. How the query ended.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryJob_Outcome_Cancelled The user
+ *        cancelled the query. (Value: "CANCELLED")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryJob_Outcome_Failed The query
+ *        failed. (Value: "FAILED")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryJob_Outcome_OutcomeUnspecified
+ *        Not used. (Value: "OUTCOME_UNSPECIFIED")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryJob_Outcome_Succeeded The query
+ *        succeeded. (Value: "SUCCEEDED")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryJob_Outcome_TimedOut The plugin
+ *        stopped waiting for the query to finish. (Value: "TIMED_OUT")
+ */
+@property(nonatomic, copy, nullable) NSString *outcome;
+
+/**
+ *  Bytes that BigQuery reported as processed.
+ *
+ *  Uses NSNumber of longLongValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *processedBytes;
+
+/**
+ *  Whether the query editor ran only the selected text.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *ranSelection;
+
+/**
+ *  Optional. The kind of statement. Set whatever the outcome when the kind is
+ *  known.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryJob_StatementKind_Ddl A data
+ *        definition statement. (Value: "DDL")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryJob_StatementKind_Dml A data
+ *        manipulation statement. (Value: "DML")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryJob_StatementKind_OtherStatement
+ *        Any other statement. (Value: "OTHER_STATEMENT")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryJob_StatementKind_Script A
+ *        multi-statement script. (Value: "SCRIPT")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryJob_StatementKind_Select A SELECT
+ *        statement. (Value: "SELECT")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryJob_StatementKind_StatementKindUnspecified
+ *        Not used. (Value: "STATEMENT_KIND_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *statementKind;
+
+/**
+ *  Required. Where in the plugin the query ran.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryJob_Surface_QueryEditor The query
+ *        editor. (Value: "QUERY_EDITOR")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryJob_Surface_SurfaceUnspecified
+ *        Not used. (Value: "SURFACE_UNSPECIFIED")
+ *    @arg @c kGTLRAIPlatformNotebooks_BigQueryJob_Surface_TableStats Generate
+ *        statistics in a table's details. (Value: "TABLE_STATS")
+ */
+@property(nonatomic, copy, nullable) NSString *surface;
 
 @end
 
@@ -881,6 +1663,23 @@ FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_UpgradeHistoryEntry_
  *  The request message for Operations.CancelOperation.
  */
 @interface GTLRAIPlatformNotebooks_CancelOperationRequest : GTLRObject
+@end
+
+
+/**
+ *  A notebook cell finished running.
+ */
+@interface GTLRAIPlatformNotebooks_CellExecution : GTLRObject
+
+/** Optional. Tags on the cell that are on a Google-maintained allowlist. */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *cellTags;
+
+/**
+ *  Optional. Packages that the cell imports and that are on a Google-maintained
+ *  allowlist.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *importedPackages;
+
 @end
 
 
@@ -1190,6 +1989,21 @@ FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_UpgradeHistoryEntry_
 
 
 /**
+ *  A notebook was open in JupyterLab until the user closed it or left it idle.
+ */
+@interface GTLRAIPlatformNotebooks_EditingSession : GTLRObject
+
+/**
+ *  Optional. How long the notebook was open, in milliseconds.
+ *
+ *  Uses NSNumber of longLongValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *durationMs;
+
+@end
+
+
+/**
  *  A generic empty message that you can re-use to avoid defining duplicated
  *  empty messages in your APIs. A typical example is to use it as the request
  *  or the response type of an API method. For instance: service Foo { rpc
@@ -1295,6 +2109,28 @@ FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_UpgradeHistoryEntry_
  *  purpose. This can be used e.g. in UIs which allow to enter the expression.
  */
 @property(nonatomic, copy, nullable) NSString *title;
+
+@end
+
+
+/**
+ *  The user used a JupyterLab extension.
+ */
+@interface GTLRAIPlatformNotebooks_ExtensionUsage : GTLRObject
+
+/**
+ *  Optional. How long the user worked in a panel that the extension adds, in
+ *  milliseconds. Unset when the use was a command.
+ *
+ *  Uses NSNumber of longLongValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *durationMs;
+
+/**
+ *  Optional. Package name of the extension, when it is on a Google-maintained
+ *  allowlist.
+ */
+@property(nonatomic, copy, nullable) NSString *extensionName;
 
 @end
 
@@ -1533,6 +2369,48 @@ FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_UpgradeHistoryEntry_
 
 
 /**
+ *  An installed package.
+ */
+@interface GTLRAIPlatformNotebooks_InstalledPackage : GTLRObject
+
+/**
+ *  Optional. The package manager that installed the package.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAIPlatformNotebooks_InstalledPackage_Manager_Conda conda,
+ *        mamba or micromamba. (Value: "CONDA")
+ *    @arg @c kGTLRAIPlatformNotebooks_InstalledPackage_Manager_ManagerUnspecified
+ *        Not used. (Value: "MANAGER_UNSPECIFIED")
+ *    @arg @c kGTLRAIPlatformNotebooks_InstalledPackage_Manager_OtherManager Any
+ *        other package manager. (Value: "OTHER_MANAGER")
+ *    @arg @c kGTLRAIPlatformNotebooks_InstalledPackage_Manager_Pip pip. (Value:
+ *        "PIP")
+ *    @arg @c kGTLRAIPlatformNotebooks_InstalledPackage_Manager_R R's own
+ *        installer. (Value: "R")
+ */
+@property(nonatomic, copy, nullable) NSString *manager;
+
+/** Optional. The package name. */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/** Optional. The public release version. */
+@property(nonatomic, copy, nullable) NSString *version;
+
+@end
+
+
+/**
+ *  The packages installed in one kernel environment on the instance.
+ */
+@interface GTLRAIPlatformNotebooks_InstalledPackages : GTLRObject
+
+/** Optional. Packages whose names are on a Google-maintained allowlist. */
+@property(nonatomic, strong, nullable) NSArray<GTLRAIPlatformNotebooks_InstalledPackage *> *packages;
+
+@end
+
+
+/**
  *  The definition of a notebook instance.
  */
 @interface GTLRAIPlatformNotebooks_Instance : GTLRObject
@@ -1737,6 +2615,51 @@ FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_UpgradeHistoryEntry_
 
 
 /**
+ *  A kernel.
+ */
+@interface GTLRAIPlatformNotebooks_Kernel : GTLRObject
+
+/**
+ *  Optional. The kernel's language.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAIPlatformNotebooks_Kernel_Language_Julia Julia. (Value:
+ *        "JULIA")
+ *    @arg @c kGTLRAIPlatformNotebooks_Kernel_Language_LanguageUnspecified Not
+ *        used. (Value: "LANGUAGE_UNSPECIFIED")
+ *    @arg @c kGTLRAIPlatformNotebooks_Kernel_Language_OtherLanguage Any other
+ *        language. (Value: "OTHER_LANGUAGE")
+ *    @arg @c kGTLRAIPlatformNotebooks_Kernel_Language_Python Python. (Value:
+ *        "PYTHON")
+ *    @arg @c kGTLRAIPlatformNotebooks_Kernel_Language_R R. (Value: "R")
+ *    @arg @c kGTLRAIPlatformNotebooks_Kernel_Language_Scala Scala. (Value:
+ *        "SCALA")
+ */
+@property(nonatomic, copy, nullable) NSString *language;
+
+/**
+ *  Optional. Where the kernel spec comes from.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAIPlatformNotebooks_Kernel_Origin_DataprocCluster A Dataproc
+ *        cluster runs the kernel. (Value: "DATAPROC_CLUSTER")
+ *    @arg @c kGTLRAIPlatformNotebooks_Kernel_Origin_DataprocServerless Dataproc
+ *        Serverless runs the kernel. (Value: "DATAPROC_SERVERLESS")
+ *    @arg @c kGTLRAIPlatformNotebooks_Kernel_Origin_ImageProvided The kernel
+ *        spec ships with the Workbench image. (Value: "IMAGE_PROVIDED")
+ *    @arg @c kGTLRAIPlatformNotebooks_Kernel_Origin_OriginUnspecified Not used.
+ *        (Value: "ORIGIN_UNSPECIFIED")
+ *    @arg @c kGTLRAIPlatformNotebooks_Kernel_Origin_OtherRemote The kernel runs
+ *        remotely somewhere else. (Value: "OTHER_REMOTE")
+ *    @arg @c kGTLRAIPlatformNotebooks_Kernel_Origin_UserCreated The kernel spec
+ *        was added on the instance. (Value: "USER_CREATED")
+ */
+@property(nonatomic, copy, nullable) NSString *origin;
+
+@end
+
+
+/**
  *  Response for listing notebook instances.
  *
  *  @note This class supports NSFastEnumeration and indexed subscripting over
@@ -1762,9 +2685,8 @@ FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_UpgradeHistoryEntry_
 
 /**
  *  Unordered list. Locations that could not be reached. For example,
- *  ['projects/{project_id}/locations/us-west1-a',
- *  'projects/{project_id}/locations/us-central1-b']. A ListInstancesResponse
- *  will only contain either instances or unreachables,
+ *  ['us-west1-a', 'us-central1-b']. A ListInstancesResponse will only contain
+ *  either instances or unreachables,
  */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *unreachable;
 
@@ -1934,6 +2856,53 @@ FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_UpgradeHistoryEntry_
  *  `projects/{project_id}/regions/{region}/subnetworks/{subnetwork_id}`
  */
 @property(nonatomic, copy, nullable) NSString *subnet;
+
+@end
+
+
+/**
+ *  A file operation on a notebook (.ipynb) file in JupyterLab.
+ */
+@interface GTLRAIPlatformNotebooks_NotebookFileAction : GTLRObject
+
+/**
+ *  Required. The operation.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAIPlatformNotebooks_NotebookFileAction_Action_ActionUnspecified
+ *        Not used. (Value: "ACTION_UNSPECIFIED")
+ *    @arg @c kGTLRAIPlatformNotebooks_NotebookFileAction_Action_Copy The user
+ *        copied or duplicated a notebook. (Value: "COPY")
+ *    @arg @c kGTLRAIPlatformNotebooks_NotebookFileAction_Action_Create The user
+ *        created a new notebook. (Value: "CREATE")
+ *    @arg @c kGTLRAIPlatformNotebooks_NotebookFileAction_Action_Delete The user
+ *        deleted a notebook. (Value: "DELETE")
+ *    @arg @c kGTLRAIPlatformNotebooks_NotebookFileAction_Action_Open The user
+ *        opened the notebook. (Value: "OPEN")
+ *    @arg @c kGTLRAIPlatformNotebooks_NotebookFileAction_Action_Rename The user
+ *        renamed or moved a notebook. (Value: "RENAME")
+ *    @arg @c kGTLRAIPlatformNotebooks_NotebookFileAction_Action_Save JupyterLab
+ *        saved the notebook, because the user asked or through autosave.
+ *        (Value: "SAVE")
+ *    @arg @c kGTLRAIPlatformNotebooks_NotebookFileAction_Action_Upload The user
+ *        uploaded a notebook from their computer. (Value: "UPLOAD")
+ */
+@property(nonatomic, copy, nullable) NSString *action;
+
+@end
+
+
+/**
+ *  Number of notebooks on the instance.
+ */
+@interface GTLRAIPlatformNotebooks_NotebookInventory : GTLRObject
+
+/**
+ *  Notebook (.ipynb) files under the Jupyter root directory.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *notebookCount;
 
 @end
 
@@ -2163,6 +3132,37 @@ FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_UpgradeHistoryEntry_
 
 
 /**
+ *  Request for a Workbench instance to report usage events.
+ */
+@interface GTLRAIPlatformNotebooks_ReportInstanceTelemetryRequest : GTLRObject
+
+/**
+ *  Required. The events to report, in the order they happened. At most 1,000
+ *  per request.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRAIPlatformNotebooks_UsageEvent *> *events;
+
+/**
+ *  Required. The VM identity token (a JWT) for authenticating the VM.
+ *  https://cloud.google.com/compute/docs/instances/verifying-instance-identity
+ */
+@property(nonatomic, copy, nullable) NSString *vmId;
+
+@end
+
+
+/**
+ *  Response for a Workbench instance's report of usage events.
+ */
+@interface GTLRAIPlatformNotebooks_ReportInstanceTelemetryResponse : GTLRObject
+
+/** How long the instance should wait before its next report. */
+@property(nonatomic, strong, nullable) GTLRDuration *nextReportDelay;
+
+@end
+
+
+/**
  *  A reservation that an instance can consume from.
  */
 @interface GTLRAIPlatformNotebooks_ReservationAffinity : GTLRObject
@@ -2227,6 +3227,85 @@ FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_UpgradeHistoryEntry_
 
 
 /**
+ *  CPU, GPU and disk use on the instance over a window of time. Percentages are
+ *  rounded to whole numbers.
+ */
+@interface GTLRAIPlatformNotebooks_ResourceUsage : GTLRObject
+
+/**
+ *  Size of the boot disk's filesystem, in bytes.
+ *
+ *  Uses NSNumber of longLongValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *bootDiskTotalBytes;
+
+/**
+ *  Highest share of the boot disk's space in use, from 0 to 100.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *bootDiskUsedPercent;
+
+/**
+ *  The highest CPU utilization over a single sample, from 0 to 100.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *cpuUtilizationMaxPercent;
+
+/**
+ *  Share of the time that the vCPUs were busy, from 0 to 100.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *cpuUtilizationPercent;
+
+/**
+ *  Size of the data disk's filesystem, in bytes.
+ *
+ *  Uses NSNumber of longLongValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *dataDiskTotalBytes;
+
+/**
+ *  Highest share of the data disk's space in use, from 0 to 100.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *dataDiskUsedPercent;
+
+/**
+ *  Number of GPUs sampled. Unset when there are none.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *gpuCount;
+
+/**
+ *  Share of GPU memory in use, from 0 to 100, averaged over the GPUs.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *gpuMemoryUsedPercent;
+
+/**
+ *  GPU utilization, from 0 to 100, averaged over the GPUs.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *gpuUtilizationPercent;
+
+/**
+ *  Optional. Length of the window, in milliseconds.
+ *
+ *  Uses NSNumber of longLongValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *windowMs;
+
+@end
+
+
+/**
  *  Request for restoring the notebook instance from a BackupSource.
  */
 @interface GTLRAIPlatformNotebooks_RestoreInstanceRequest : GTLRObject
@@ -2250,6 +3329,113 @@ FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_UpgradeHistoryEntry_
  *  "projects/test-project/global/snapshots/krwlzipynril".
  */
 @property(nonatomic, copy, nullable) NSString *targetSnapshot;
+
+@end
+
+
+/**
+ *  A Jupyter Server session ended.
+ */
+@interface GTLRAIPlatformNotebooks_RuntimeSession : GTLRObject
+
+/**
+ *  Optional. How long the session lasted, in milliseconds.
+ *
+ *  Uses NSNumber of longLongValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *durationMs;
+
+/**
+ *  Optional. Why the session ended.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAIPlatformNotebooks_RuntimeSession_EndReason_EndReasonUnspecified
+ *        Not used. (Value: "END_REASON_UNSPECIFIED")
+ *    @arg @c kGTLRAIPlatformNotebooks_RuntimeSession_EndReason_ServerStopped
+ *        Jupyter Server stopped. (Value: "SERVER_STOPPED")
+ *    @arg @c kGTLRAIPlatformNotebooks_RuntimeSession_EndReason_ShutDown The
+ *        session closed while Jupyter Server kept running. (Value: "SHUT_DOWN")
+ */
+@property(nonatomic, copy, nullable) NSString *endReason;
+
+/** Optional. The kernel when the session ended. */
+@property(nonatomic, strong, nullable) GTLRAIPlatformNotebooks_Kernel *kernel;
+
+/**
+ *  Optional. What the session connects to the kernel.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAIPlatformNotebooks_RuntimeSession_Type_Console A console.
+ *        (Value: "CONSOLE")
+ *    @arg @c kGTLRAIPlatformNotebooks_RuntimeSession_Type_Notebook A notebook.
+ *        (Value: "NOTEBOOK")
+ *    @arg @c kGTLRAIPlatformNotebooks_RuntimeSession_Type_OtherType Anything
+ *        else. (Value: "OTHER_TYPE")
+ *    @arg @c kGTLRAIPlatformNotebooks_RuntimeSession_Type_TypeUnspecified Not
+ *        used. (Value: "TYPE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *type;
+
+@end
+
+
+/**
+ *  JupyterLab tried to save a notebook.
+ */
+@interface GTLRAIPlatformNotebooks_SaveAttempt : GTLRObject
+
+/**
+ *  Optional. Time from the save request until Jupyter Server responded or the
+ *  request failed, in milliseconds.
+ *
+ *  Uses NSNumber of longLongValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *durationMs;
+
+/**
+ *  Optional. Why the save failed. Set only when it failed.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAIPlatformNotebooks_SaveAttempt_FailureReason_Conflict The
+ *        file changed on disk after JupyterLab loaded it. (Value: "CONFLICT")
+ *    @arg @c kGTLRAIPlatformNotebooks_SaveAttempt_FailureReason_DiskFull The
+ *        disk is full. (Value: "DISK_FULL")
+ *    @arg @c kGTLRAIPlatformNotebooks_SaveAttempt_FailureReason_FailureReasonUnspecified
+ *        Not used. (Value: "FAILURE_REASON_UNSPECIFIED")
+ *    @arg @c kGTLRAIPlatformNotebooks_SaveAttempt_FailureReason_NetworkError
+ *        Jupyter Server never responded. (Value: "NETWORK_ERROR")
+ *    @arg @c kGTLRAIPlatformNotebooks_SaveAttempt_FailureReason_OtherFailure
+ *        Any other failure. (Value: "OTHER_FAILURE")
+ *    @arg @c kGTLRAIPlatformNotebooks_SaveAttempt_FailureReason_PermissionDenied
+ *        The notebook's folder isn't writable. (Value: "PERMISSION_DENIED")
+ *    @arg @c kGTLRAIPlatformNotebooks_SaveAttempt_FailureReason_Timeout The
+ *        save timed out. (Value: "TIMEOUT")
+ */
+@property(nonatomic, copy, nullable) NSString *failureReason;
+
+/**
+ *  Optional. Where the notebook is stored.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAIPlatformNotebooks_SaveAttempt_StorageType_GcsFuse A Cloud
+ *        Storage bucket mounted with Cloud Storage FUSE. (Value: "GCS_FUSE")
+ *    @arg @c kGTLRAIPlatformNotebooks_SaveAttempt_StorageType_LocalDisk A disk
+ *        attached to the instance. (Value: "LOCAL_DISK")
+ *    @arg @c kGTLRAIPlatformNotebooks_SaveAttempt_StorageType_Nfs An NFS share.
+ *        (Value: "NFS")
+ *    @arg @c kGTLRAIPlatformNotebooks_SaveAttempt_StorageType_OtherStorage Any
+ *        other storage. (Value: "OTHER_STORAGE")
+ *    @arg @c kGTLRAIPlatformNotebooks_SaveAttempt_StorageType_StorageTypeUnspecified
+ *        Not used. (Value: "STORAGE_TYPE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *storageType;
+
+/**
+ *  Whether the save succeeded.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *succeeded;
 
 @end
 
@@ -2531,6 +3717,53 @@ FOUNDATION_EXTERN NSString * const kGTLRAIPlatformNotebooks_UpgradeHistoryEntry_
  *  https://cloud.google.com/compute/docs/instances/verifying-instance-identity
  */
 @property(nonatomic, copy, nullable) NSString *vmId;
+
+@end
+
+
+/**
+ *  A usage event from a Workbench instance.
+ */
+@interface GTLRAIPlatformNotebooks_UsageEvent : GTLRObject
+
+/** An AI agent session started on the instance. */
+@property(nonatomic, strong, nullable) GTLRAIPlatformNotebooks_AgentSessionStart *agentSessionStart;
+
+/** The user used a feature of the BigQuery JupyterLab plugin. */
+@property(nonatomic, strong, nullable) GTLRAIPlatformNotebooks_BigQueryFeatureUse *bigqueryFeatureUse;
+
+/** The BigQuery JupyterLab plugin ran a query. */
+@property(nonatomic, strong, nullable) GTLRAIPlatformNotebooks_BigQueryJob *bigqueryJob;
+
+/** A notebook cell finished running. */
+@property(nonatomic, strong, nullable) GTLRAIPlatformNotebooks_CellExecution *cellExecution;
+
+/** A notebook was open in JupyterLab. */
+@property(nonatomic, strong, nullable) GTLRAIPlatformNotebooks_EditingSession *editingSession;
+
+/** Required. When the event happened on the instance. */
+@property(nonatomic, strong, nullable) GTLRDateTime *eventTime;
+
+/** The user used a JupyterLab extension. */
+@property(nonatomic, strong, nullable) GTLRAIPlatformNotebooks_ExtensionUsage *extensionUsage;
+
+/** The packages installed in one kernel environment. */
+@property(nonatomic, strong, nullable) GTLRAIPlatformNotebooks_InstalledPackages *installedPackages;
+
+/** A file operation on a notebook. */
+@property(nonatomic, strong, nullable) GTLRAIPlatformNotebooks_NotebookFileAction *notebookFileAction;
+
+/** Number of notebooks on the instance. */
+@property(nonatomic, strong, nullable) GTLRAIPlatformNotebooks_NotebookInventory *notebookInventory;
+
+/** CPU, GPU and disk use on the instance over a window of time. */
+@property(nonatomic, strong, nullable) GTLRAIPlatformNotebooks_ResourceUsage *resourceUsage;
+
+/** A Jupyter Server session ended. */
+@property(nonatomic, strong, nullable) GTLRAIPlatformNotebooks_RuntimeSession *runtimeSession;
+
+/** JupyterLab tried to save a notebook. */
+@property(nonatomic, strong, nullable) GTLRAIPlatformNotebooks_SaveAttempt *saveAttempt;
 
 @end
 

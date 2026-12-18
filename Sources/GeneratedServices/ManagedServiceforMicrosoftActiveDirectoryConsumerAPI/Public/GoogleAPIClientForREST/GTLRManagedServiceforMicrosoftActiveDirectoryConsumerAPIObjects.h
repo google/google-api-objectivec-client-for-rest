@@ -605,7 +605,7 @@ FOUNDATION_EXTERN NSString * const kGTLRManagedServiceforMicrosoftActiveDirector
 @property(nonatomic, strong, nullable) GTLRManagedServiceforMicrosoftActiveDirectoryConsumerAPI_Backup_Labels *labels;
 
 /**
- *  Output only. The unique name of the Backup in the form of
+ *  Identifier. The unique name of the Backup in the form of
  *  `projects/{project_id}/locations/global/domains/{domain_name}/backups/{name}`
  */
 @property(nonatomic, copy, nullable) NSString *name;
@@ -2370,7 +2370,7 @@ FOUNDATION_EXTERN NSString * const kGTLRManagedServiceforMicrosoftActiveDirector
 @property(nonatomic, strong, nullable) GTLRManagedServiceforMicrosoftActiveDirectoryConsumerAPI_Peering_Labels *labels;
 
 /**
- *  Output only. Unique name of the peering in this scope including projects and
+ *  Identifier. Unique name of the peering in this scope including projects and
  *  location using the form:
  *  `projects/{project_id}/locations/global/peerings/{peering_id}`.
  */

@@ -1465,7 +1465,8 @@ FOUNDATION_EXTERN NSString * const kGTLRClassroom_StudentSubmission_State_Turned
 
 /**
  *  Optional time of day, in UTC, that submissions for this course work are due.
- *  This must be specified if `due_date` is specified.
+ *  If `due_time` is not specified on course work with a `due_date`, the course
+ *  work's `due_time` is set to `23:59` on the due date.
  */
 @property(nonatomic, strong, nullable) GTLRClassroom_TimeOfDay *dueTime;
 

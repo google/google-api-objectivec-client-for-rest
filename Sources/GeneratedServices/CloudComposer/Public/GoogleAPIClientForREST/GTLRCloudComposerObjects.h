@@ -15,6 +15,8 @@
 #endif
 
 @class GTLRCloudComposer_AirflowMetadataRetentionPolicyConfig;
+@class GTLRCloudComposer_AirflowRbacBinding;
+@class GTLRCloudComposer_AirflowRbacConfig;
 @class GTLRCloudComposer_AllowedIpRange;
 @class GTLRCloudComposer_CheckUpgradeResponse_PypiDependencies;
 @class GTLRCloudComposer_CidrBlock;
@@ -45,6 +47,7 @@
 @class GTLRCloudComposer_PrivateClusterConfig;
 @class GTLRCloudComposer_PrivateEnvironmentConfig;
 @class GTLRCloudComposer_RecoveryConfig;
+@class GTLRCloudComposer_ScheduledHibernationConfig;
 @class GTLRCloudComposer_ScheduledSnapshotsConfig;
 @class GTLRCloudComposer_SchedulerResource;
 @class GTLRCloudComposer_SoftwareConfig;
@@ -56,10 +59,12 @@
 @class GTLRCloudComposer_StorageConfig;
 @class GTLRCloudComposer_TaskLogsRetentionConfig;
 @class GTLRCloudComposer_TriggererResource;
+@class GTLRCloudComposer_UserWorkloadsConfig;
 @class GTLRCloudComposer_UserWorkloadsConfigMap;
 @class GTLRCloudComposer_UserWorkloadsConfigMap_Data;
 @class GTLRCloudComposer_UserWorkloadsSecret;
 @class GTLRCloudComposer_UserWorkloadsSecret_Data;
+@class GTLRCloudComposer_UserWorkloadsServiceAccount;
 @class GTLRCloudComposer_WebServerConfig;
 @class GTLRCloudComposer_WebServerNetworkAccessControl;
 @class GTLRCloudComposer_WebServerResource;
@@ -616,6 +621,52 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudComposer_TaskLogsRetentionConfig_St
  *        "RETENTION_MODE_UNSPECIFIED")
  */
 @property(nonatomic, copy, nullable) NSString *retentionMode;
+
+@end
+
+
+/**
+ *  A binding for identities to a specific Airflow role.
+ */
+@interface GTLRCloudComposer_AirflowRbacBinding : GTLRObject
+
+/**
+ *  Required. Specifies the identities to which the role is granted. Each
+ *  identity has one of the following forms: * `user:{email}`: the email address
+ *  of a user account. For example, `user:alice\@example.com`. *
+ *  `group:{email}`: the email address of a group. For example,
+ *  `group:admins\@example.com`. * `serviceAccount:{email}`: the email address
+ *  of a service account. For example,
+ *  `serviceAccount:my-sa\@my-project.iam.gserviceaccount.com`. *
+ *  `principal://iam.googleapis.com/locations/global/workforcePools/{pool_id}/subject/{subject_attribute_value}`:
+ *  a single identity in a workforce identity pool. Each `user:`, `group:`, or
+ *  `serviceAccount:` identity must exist when it is added, and its prefix must
+ *  match its type. All bindings together can list at most 1000 members,
+ *  counting repetitions, and at most 50 distinct groups.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *members;
+
+/** Required. Specifies the name of the Airflow role. */
+@property(nonatomic, copy, nullable) NSString *role;
+
+@end
+
+
+/**
+ *  Declarative configuration for Airflow RBAC. The following example: ``` {
+ *  "bindings": [ { "role":"Admin", "members":
+ *  ["group:example-group\@example.com"] }, { "role":"Viewer", "members":
+ *  ["user:example-user\@example.com", "group:example-group\@example.com"] } ] }
+ *  ``` would define an Airflow RBAC configuration with 2 bindings.
+ */
+@interface GTLRCloudComposer_AirflowRbacConfig : GTLRObject
+
+/**
+ *  Required. Binds the identities (users, groups, service accounts, and
+ *  workforce identity pool principals) to the Airflow roles. Must contain at
+ *  least one binding.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRCloudComposer_AirflowRbacBinding *> *bindings;
 
 @end
 
@@ -1287,9 +1338,24 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudComposer_TaskLogsRetentionConfig_St
 @property(nonatomic, copy, nullable) NSString *resilienceMode;
 
 /**
+ *  Optional. The configuration for hibernating and resuming the environment on
+ *  a schedule. Supported for environments that have `mode` set to
+ *  `DEVELOPMENT`.
+ */
+@property(nonatomic, strong, nullable) GTLRCloudComposer_ScheduledHibernationConfig *scheduledHibernationConfig;
+
+/**
  *  Optional. The configuration settings for software inside the environment.
  */
 @property(nonatomic, strong, nullable) GTLRCloudComposer_SoftwareConfig *softwareConfig;
+
+/**
+ *  Optional. The configuration for the user workloads (Kubernetes pods started
+ *  using KubernetesPodOperator) running in the composer-user-workloads
+ *  namespace. This field is supported for Cloud Composer environments in
+ *  versions `composer-3-airflow-*.*.*` and newer.
+ */
+@property(nonatomic, strong, nullable) GTLRCloudComposer_UserWorkloadsConfig *userWorkloadsConfig;
 
 /**
  *  Optional. The configuration settings for the Airflow web server App Engine
@@ -1721,6 +1787,14 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudComposer_TaskLogsRetentionConfig_St
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *skipAirflowOverridesSetting;
+
+/**
+ *  Optional. Whether or not to skip setting Airflow RBAC configuration when
+ *  loading the environment's state.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *skipAirflowRbacConfigSetting;
 
 /**
  *  Whether or not to skip setting environment variables when loading the
@@ -2394,6 +2468,41 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudComposer_TaskLogsRetentionConfig_St
 
 
 /**
+ *  The configuration for hibernating and resuming the environment on a
+ *  schedule. Supported for environments that have `mode` set to `DEVELOPMENT`.
+ */
+@interface GTLRCloudComposer_ScheduledHibernationConfig : GTLRObject
+
+/**
+ *  Optional. Whether hibernating and resuming the environment on a schedule is
+ *  enabled.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *enabled;
+
+/**
+ *  Optional. The cron expressions representing the times when the environment
+ *  will automatically hibernate, entering the `HIBERNATED` state.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *hibernationSchedules;
+
+/**
+ *  Optional. The cron expressions representing the times when the environment
+ *  will automatically resume, entering the `RUNNING` state.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *resumptionSchedules;
+
+/**
+ *  Optional. Time zone that sets the context to interpret the schedule
+ *  expressions. Expected format is "UTC+05", "UTC-03", etc.
+ */
+@property(nonatomic, copy, nullable) NSString *timeZone;
+
+@end
+
+
+/**
  *  The configuration for scheduled snapshot creation mechanism.
  */
 @interface GTLRCloudComposer_ScheduledSnapshotsConfig : GTLRObject
@@ -2486,6 +2595,9 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudComposer_TaskLogsRetentionConfig_St
  *  overridden.
  */
 @property(nonatomic, strong, nullable) GTLRCloudComposer_SoftwareConfig_AirflowConfigOverrides *airflowConfigOverrides;
+
+/** Optional. The Airflow Role-Based Access Control (RBAC) configuration. */
+@property(nonatomic, strong, nullable) GTLRCloudComposer_AirflowRbacConfig *airflowRbacConfig;
 
 /**
  *  Optional. The selected mode of audit logs replication. This field is
@@ -2812,6 +2924,23 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudComposer_TaskLogsRetentionConfig_St
 
 
 /**
+ *  Configuration for user workloads in a Composer environment.
+ */
+@interface GTLRCloudComposer_UserWorkloadsConfig : GTLRObject
+
+/**
+ *  Optional. A list of service accounts used by user workloads. Currently, only
+ *  KubernetesPodOperator workloads support usage of custom service accounts
+ *  different from the environment service account. There is a limit of 100 user
+ *  workloads service accounts per Composer environment. Only used in Composer
+ *  3.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRCloudComposer_UserWorkloadsServiceAccount *> *serviceAccounts;
+
+@end
+
+
+/**
  *  User workloads ConfigMap used by Airflow tasks that run with Kubernetes
  *  executor or KubernetesPodOperator.
  */
@@ -2888,6 +3017,27 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudComposer_TaskLogsRetentionConfig_St
  *        fetch them all at once.
  */
 @interface GTLRCloudComposer_UserWorkloadsSecret_Data : GTLRObject
+@end
+
+
+/**
+ *  Describes a Kubernetes Service Account and its corresponding Google Service
+ *  Account.
+ */
+@interface GTLRCloudComposer_UserWorkloadsServiceAccount : GTLRObject
+
+/**
+ *  Required. The email address of the Google Service Account that will be used
+ *  by the Kubernetes Service Account.
+ */
+@property(nonatomic, copy, nullable) NSString *googleServiceAccount;
+
+/**
+ *  Required. The name of the Kubernetes Service Account to be created in the
+ *  Kubernetes cluster.
+ */
+@property(nonatomic, copy, nullable) NSString *kubernetesServiceAccount;
+
 @end
 
 

@@ -913,7 +913,7 @@ NSString * const kGTLRGKEOnPrem_VmwareNodePool_State_Stopping  = @"STOPPING";
 @implementation GTLRGKEOnPrem_BareMetalNodePool
 @dynamic annotations, createTime, deleteTime, displayName, ETag, name,
          nodePoolConfig, reconciling, state, status, uid, updateTime,
-         upgradePolicy;
+         upgradePolicy, validationCheck;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"ETag" : @"etag" };

@@ -291,6 +291,7 @@ NSString * const kGTLRGKEHub_ServiceMeshCondition_Code_MeshIamCrossProjectPermis
 NSString * const kGTLRGKEHub_ServiceMeshCondition_Code_MeshIamPermissionDenied = @"MESH_IAM_PERMISSION_DENIED";
 NSString * const kGTLRGKEHub_ServiceMeshCondition_Code_MissingControlPlaneConfig = @"MISSING_CONTROL_PLANE_CONFIG";
 NSString * const kGTLRGKEHub_ServiceMeshCondition_Code_ModernizationAborted = @"MODERNIZATION_ABORTED";
+NSString * const kGTLRGKEHub_ServiceMeshCondition_Code_ModernizationAccessApprovalEnabled = @"MODERNIZATION_ACCESS_APPROVAL_ENABLED";
 NSString * const kGTLRGKEHub_ServiceMeshCondition_Code_ModernizationAwaitingManualWorkloadRestart = @"MODERNIZATION_AWAITING_MANUAL_WORKLOAD_RESTART";
 NSString * const kGTLRGKEHub_ServiceMeshCondition_Code_ModernizationCompatible = @"MODERNIZATION_COMPATIBLE";
 NSString * const kGTLRGKEHub_ServiceMeshCondition_Code_ModernizationCompleted = @"MODERNIZATION_COMPLETED";
@@ -413,6 +414,10 @@ NSString * const kGTLRGKEHub_WorkloadCertificateSpec_CertificateManagement_Enabl
 NSString * const kGTLRGKEHub_WorkloadIdentityIdentityProviderStateDetail_Code_IdentityProviderStateError = @"IDENTITY_PROVIDER_STATE_ERROR";
 NSString * const kGTLRGKEHub_WorkloadIdentityIdentityProviderStateDetail_Code_IdentityProviderStateOk = @"IDENTITY_PROVIDER_STATE_OK";
 NSString * const kGTLRGKEHub_WorkloadIdentityIdentityProviderStateDetail_Code_IdentityProviderStateUnspecified = @"IDENTITY_PROVIDER_STATE_UNSPECIFIED";
+
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Wdeprecated-declarations"
+#pragma clang diagnostic ignored "-Wdeprecated-implementations"
 
 // ----------------------------------------------------------------------------
 //
@@ -1845,3 +1850,5 @@ NSString * const kGTLRGKEHub_WorkloadIdentityIdentityProviderStateDetail_Code_Id
 }
 
 @end
+
+#pragma clang diagnostic pop

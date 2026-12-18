@@ -570,7 +570,9 @@ NS_ASSUME_NONNULL_BEGIN
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthLoggedSymptomsWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthMindfulnessWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthNutritionWriteonly
+ *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthPregnancyWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthReproductiveHealthWriteonly
+ *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSexualHealthWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSleepWriteonly
  */
 @interface GTLRGoogleHealthAPIQuery_UsersDataTypesDataPointsBatchDelete : GTLRGoogleHealthAPIQuery
@@ -624,7 +626,9 @@ NS_ASSUME_NONNULL_BEGIN
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthLoggedSymptomsWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthMindfulnessWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthNutritionWriteonly
+ *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthPregnancyWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthReproductiveHealthWriteonly
+ *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSexualHealthWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSleepWriteonly
  */
 @interface GTLRGoogleHealthAPIQuery_UsersDataTypesDataPointsCreate : GTLRGoogleHealthAPIQuery
@@ -675,8 +679,12 @@ NS_ASSUME_NONNULL_BEGIN
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthMindfulnessReadonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthMindfulnessWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthNutritionWriteonly
+ *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthPregnancyReadonly
+ *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthPregnancyWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthReproductiveHealthReadonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthReproductiveHealthWriteonly
+ *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSexualHealthReadonly
+ *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSexualHealthWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSleepReadonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSleepWriteonly
  */
@@ -831,8 +839,12 @@ NS_ASSUME_NONNULL_BEGIN
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthMindfulnessReadonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthMindfulnessWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthNutritionWriteonly
+ *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthPregnancyReadonly
+ *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthPregnancyWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthReproductiveHealthReadonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthReproductiveHealthWriteonly
+ *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSexualHealthReadonly
+ *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSexualHealthWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSleepReadonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSleepWriteonly
  */
@@ -887,8 +899,12 @@ NS_ASSUME_NONNULL_BEGIN
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthMindfulnessReadonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthMindfulnessWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthNutritionWriteonly
+ *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthPregnancyReadonly
+ *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthPregnancyWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthReproductiveHealthReadonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthReproductiveHealthWriteonly
+ *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSexualHealthReadonly
+ *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSexualHealthWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSleepReadonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSleepWriteonly
  */
@@ -1045,7 +1061,9 @@ NS_ASSUME_NONNULL_BEGIN
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthLoggedSymptomsWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthMindfulnessWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthNutritionWriteonly
+ *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthPregnancyWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthReproductiveHealthWriteonly
+ *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSexualHealthWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSleepWriteonly
  */
 @interface GTLRGoogleHealthAPIQuery_UsersDataTypesDataPointsPatch : GTLRGoogleHealthAPIQuery
@@ -1061,9 +1079,8 @@ NS_ASSUME_NONNULL_BEGIN
  *  numeric Health User ID, which can be retrieved by calling GetIdentity (see
  *  Identity.health_user_id). The `{data_type}` ID corresponds to the kebab-case
  *  version of the field names in the DataPoint data union field, e.g.
- *  `heart-rate` for the `heart_rate` field. The `{data_point}` ID can be
- *  client-provided or system-generated. If client-provided, it must be a string
- *  of 4-63 characters, containing only lowercase letters, numbers, and hyphens.
+ *  `heart-rate` for the `heart_rate` field. The `{data_point}` ID is
+ *  system-generated.
  */
 @property(nonatomic, copy, nullable) NSString *name;
 
@@ -1085,10 +1102,8 @@ NS_ASSUME_NONNULL_BEGIN
  *    numeric Health User ID, which can be retrieved by calling GetIdentity (see
  *    Identity.health_user_id). The `{data_type}` ID corresponds to the
  *    kebab-case version of the field names in the DataPoint data union field,
- *    e.g. `heart-rate` for the `heart_rate` field. The `{data_point}` ID can be
- *    client-provided or system-generated. If client-provided, it must be a
- *    string of 4-63 characters, containing only lowercase letters, numbers, and
- *    hyphens.
+ *    e.g. `heart-rate` for the `heart_rate` field. The `{data_point}` ID is
+ *    system-generated.
  *
  *  @return GTLRGoogleHealthAPIQuery_UsersDataTypesDataPointsPatch
  */
@@ -1115,8 +1130,12 @@ NS_ASSUME_NONNULL_BEGIN
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthMindfulnessReadonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthMindfulnessWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthNutritionWriteonly
+ *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthPregnancyReadonly
+ *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthPregnancyWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthReproductiveHealthReadonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthReproductiveHealthWriteonly
+ *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSexualHealthReadonly
+ *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSexualHealthWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSleepReadonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSleepWriteonly
  */
@@ -1219,8 +1238,12 @@ NS_ASSUME_NONNULL_BEGIN
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthMindfulnessReadonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthMindfulnessWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthNutritionWriteonly
+ *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthPregnancyReadonly
+ *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthPregnancyWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthReproductiveHealthReadonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthReproductiveHealthWriteonly
+ *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSexualHealthReadonly
+ *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSexualHealthWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSleepReadonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSleepWriteonly
  */
@@ -1279,12 +1302,16 @@ NS_ASSUME_NONNULL_BEGIN
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthMindfulnessReadonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthMindfulnessWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthNutritionWriteonly
+ *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthPregnancyReadonly
+ *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthPregnancyWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthProfileReadonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthProfileWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthReproductiveHealthReadonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthReproductiveHealthWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSettingsReadonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSettingsWriteonly
+ *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSexualHealthReadonly
+ *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSexualHealthWriteonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSleepReadonly
  *    @c kGTLRAuthScopeGoogleHealthAPIGooglehealthSleepWriteonly
  */
@@ -1528,7 +1555,8 @@ NS_ASSUME_NONNULL_BEGIN
 @end
 
 /**
- *  Updates the user's settings details.
+ *  Updates the user's settings details. Setting enum fields to `*_UNSPECIFIED`
+ *  values is not supported and returns an `INVALID_ARGUMENT` error.
  *
  *  Method: health.users.updateSettings
  *
@@ -1557,7 +1585,8 @@ NS_ASSUME_NONNULL_BEGIN
 /**
  *  Fetches a @c GTLRGoogleHealthAPI_Settings.
  *
- *  Updates the user's settings details.
+ *  Updates the user's settings details. Setting enum fields to `*_UNSPECIFIED`
+ *  values is not supported and returns an `INVALID_ARGUMENT` error.
  *
  *  @param object The @c GTLRGoogleHealthAPI_Settings to include in the query.
  *  @param name Identifier. The resource name of this Settings resource. Format:

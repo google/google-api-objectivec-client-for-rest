@@ -19,14 +19,26 @@ NSString * const kGTLRAuthScopeGmailAddonsCurrentMessageAction = @"https://www.g
 NSString * const kGTLRAuthScopeGmailAddonsCurrentMessageMetadata = @"https://www.googleapis.com/auth/gmail.addons.current.message.metadata";
 NSString * const kGTLRAuthScopeGmailAddonsCurrentMessageReadonly = @"https://www.googleapis.com/auth/gmail.addons.current.message.readonly";
 NSString * const kGTLRAuthScopeGmailCompose                    = @"https://www.googleapis.com/auth/gmail.compose";
+NSString * const kGTLRAuthScopeGmailDrafts                     = @"https://www.googleapis.com/auth/gmail.drafts";
+NSString * const kGTLRAuthScopeGmailDraftsCreate               = @"https://www.googleapis.com/auth/gmail.drafts.create";
+NSString * const kGTLRAuthScopeGmailDraftsReadonly             = @"https://www.googleapis.com/auth/gmail.drafts.readonly";
 NSString * const kGTLRAuthScopeGmailInsert                     = @"https://www.googleapis.com/auth/gmail.insert";
 NSString * const kGTLRAuthScopeGmailLabels                     = @"https://www.googleapis.com/auth/gmail.labels";
+NSString * const kGTLRAuthScopeGmailLabelsCreate               = @"https://www.googleapis.com/auth/gmail.labels.create";
+NSString * const kGTLRAuthScopeGmailLabelsReadonly             = @"https://www.googleapis.com/auth/gmail.labels.readonly";
 NSString * const kGTLRAuthScopeGmailMailGoogleCom              = @"https://mail.google.com/";
+NSString * const kGTLRAuthScopeGmailMessages                   = @"https://www.googleapis.com/auth/gmail.messages";
+NSString * const kGTLRAuthScopeGmailMessagesDelete             = @"https://www.googleapis.com/auth/gmail.messages.delete";
+NSString * const kGTLRAuthScopeGmailMessagesModify             = @"https://www.googleapis.com/auth/gmail.messages.modify";
+NSString * const kGTLRAuthScopeGmailMessagesReadonly           = @"https://www.googleapis.com/auth/gmail.messages.readonly";
 NSString * const kGTLRAuthScopeGmailMetadata                   = @"https://www.googleapis.com/auth/gmail.metadata";
 NSString * const kGTLRAuthScopeGmailModify                     = @"https://www.googleapis.com/auth/gmail.modify";
 NSString * const kGTLRAuthScopeGmailReadonly                   = @"https://www.googleapis.com/auth/gmail.readonly";
 NSString * const kGTLRAuthScopeGmailSend                       = @"https://www.googleapis.com/auth/gmail.send";
+NSString * const kGTLRAuthScopeGmailSendSelf                   = @"https://www.googleapis.com/auth/gmail.send.self";
 NSString * const kGTLRAuthScopeGmailSettingsBasic              = @"https://www.googleapis.com/auth/gmail.settings.basic";
+NSString * const kGTLRAuthScopeGmailSettingsFilters            = @"https://www.googleapis.com/auth/gmail.settings.filters";
+NSString * const kGTLRAuthScopeGmailSettingsFiltersReadonly    = @"https://www.googleapis.com/auth/gmail.settings.filters.readonly";
 NSString * const kGTLRAuthScopeGmailSettingsSharing            = @"https://www.googleapis.com/auth/gmail.settings.sharing";
 
 // ----------------------------------------------------------------------------

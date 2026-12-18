@@ -3795,7 +3795,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudKMS_SingleTenantHsmInstanceProposal
 @property(nonatomic, strong, nullable) GTLRCloudKMS_CryptoKey_Labels *labels;
 
 /**
- *  Output only. The resource name for this CryptoKey in the format `projects/ *
+ *  Identifier. The resource name for this CryptoKey in the format `projects/ *
  *  /locations/ * /keyRings/ * /cryptoKeys/ *`.
  */
 @property(nonatomic, copy, nullable) NSString *name;
@@ -4123,7 +4123,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudKMS_SingleTenantHsmInstanceProposal
 @property(nonatomic, strong, nullable) GTLRDateTime *importTime;
 
 /**
- *  Output only. The resource name for this CryptoKeyVersion in the format
+ *  Identifier. The resource name for this CryptoKeyVersion in the format
  *  `projects/ * /locations/ * /keyRings/ * /cryptoKeys/ * /cryptoKeyVersions/
  *  *`.
  */
@@ -4740,7 +4740,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudKMS_SingleTenantHsmInstanceProposal
 @property(nonatomic, copy, nullable) NSString *defaultEkmConnection;
 
 /**
- *  Output only. The resource name for the EkmConfig in the format `projects/ *
+ *  Identifier. The resource name for the EkmConfig in the format `projects/ *
  *  /locations/ * /ekmConfig`.
  */
 @property(nonatomic, copy, nullable) NSString *name;
@@ -4798,8 +4798,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudKMS_SingleTenantHsmInstanceProposal
 @property(nonatomic, copy, nullable) NSString *keyManagementMode;
 
 /**
- *  Output only. The resource name for the EkmConnection in the format
- *  `projects/ * /locations/ * /ekmConnections/ *`.
+ *  Identifier. The resource name for the EkmConnection in the format `projects/
+ *  * /locations/ * /ekmConnections/ *`.
  */
 @property(nonatomic, copy, nullable) NSString *name;
 
@@ -5378,7 +5378,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudKMS_SingleTenantHsmInstanceProposal
 
 /**
  *  Optional. Whether trusted wrapping will be enabled on the imported
- *  [CryptoKeyVersion]. This field is only supported for keys with
+ *  CryptoKeyVersion. This field is only supported for keys with
  *  CryptoKeyVersionTemplate.protection_level HSM_SINGLE_TENANT. This field is
  *  supported for all CryptoKeyPurposes besides ENCRYPT_DECRYPT.
  *
@@ -5545,7 +5545,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudKMS_SingleTenantHsmInstanceProposal
 @property(nonatomic, copy, nullable) NSString *importMethod;
 
 /**
- *  Output only. The resource name for this ImportJob in the format `projects/ *
+ *  Identifier. The resource name for this ImportJob in the format `projects/ *
  *  /locations/ * /keyRings/ * /importJobs/ *`.
  */
 @property(nonatomic, copy, nullable) NSString *name;
@@ -5991,7 +5991,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudKMS_SingleTenantHsmInstanceProposal
 @property(nonatomic, strong, nullable) GTLRDateTime *createTime;
 
 /**
- *  Output only. The resource name for the KeyRing in the format `projects/ *
+ *  Identifier. The resource name for the KeyRing in the format `projects/ *
  *  /locations/ * /keyRings/ *`.
  */
 @property(nonatomic, copy, nullable) NSString *name;

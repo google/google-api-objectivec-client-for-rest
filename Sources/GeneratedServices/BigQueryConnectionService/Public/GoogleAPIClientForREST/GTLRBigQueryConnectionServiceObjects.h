@@ -42,7 +42,9 @@
 @class GTLRBigQueryConnectionService_CrossCloudCacheOptions;
 @class GTLRBigQueryConnectionService_Expr;
 @class GTLRBigQueryConnectionService_GetPolicyOptions;
+@class GTLRBigQueryConnectionService_McpProperties;
 @class GTLRBigQueryConnectionService_MetastoreServiceConfig;
+@class GTLRBigQueryConnectionService_OAuthConfig;
 @class GTLRBigQueryConnectionService_Policy;
 @class GTLRBigQueryConnectionService_SalesforceDataCloudProperties;
 @class GTLRBigQueryConnectionService_SparkHistoryServerConfig;
@@ -150,6 +152,58 @@ FOUNDATION_EXTERN NSString * const kGTLRBigQueryConnectionService_ConnectorConfi
  */
 FOUNDATION_EXTERN NSString * const kGTLRBigQueryConnectionService_ConnectorConfigurationTls_Mode_ModeUnspecified;
 
+// ----------------------------------------------------------------------------
+// GTLRBigQueryConnectionService_McpProperties.allowedTools
+
+/**
+ *  No tool restriction specified. Defaults to `READ_ONLY_TOOLS`.
+ *
+ *  Value: "ALLOWED_TOOLS_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigQueryConnectionService_McpProperties_AllowedTools_AllowedToolsUnspecified;
+/**
+ *  All tools (both read and write) are allowed to be executed.
+ *
+ *  Value: "ALL_TOOLS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigQueryConnectionService_McpProperties_AllowedTools_AllTools;
+/**
+ *  Only read-only tools are allowed to be executed.
+ *
+ *  Value: "READ_ONLY_TOOLS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigQueryConnectionService_McpProperties_AllowedTools_ReadOnlyTools;
+
+// ----------------------------------------------------------------------------
+// GTLRBigQueryConnectionService_OAuthConfig.grantType
+
+/**
+ *  Standard OAuth 2.0 Authorization Code grant flow (per-user 3-legged OAuth).
+ *  Each user who uses the connection must complete a one-time OAuth consent
+ *  flow (see `OAuthConfig.consent_url`), and requests to the remote service are
+ *  authenticated using that individual user's OAuth credentials.
+ *
+ *  Value: "AUTHORIZATION_CODE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigQueryConnectionService_OAuthConfig_GrantType_AuthorizationCode;
+/**
+ *  OAuth 2.0 Client Credentials grant flow (machine-to-machine, 2-legged
+ *  OAuth). BigQuery authenticates to the remote service as the configured OAuth
+ *  client application (`client_id`) rather than on behalf of individual users.
+ *  No per-user consent is required; all users of the connection share the same
+ *  application identity.
+ *
+ *  Value: "CLIENT_CREDENTIALS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigQueryConnectionService_OAuthConfig_GrantType_ClientCredentials;
+/**
+ *  Indicates that no grant type is specified (`GRANT_TYPE_UNSPECIFIED`).
+ *  Defaults to `AUTHORIZATION_CODE`.
+ *
+ *  Value: "GRANT_TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigQueryConnectionService_OAuthConfig_GrantType_GrantTypeUnspecified;
+
 /**
  *  Specifies the audit configuration for a service. The configuration
  *  determines which permission types are logged, and what identities, if any,
@@ -234,6 +288,14 @@ FOUNDATION_EXTERN NSString * const kGTLRBigQueryConnectionService_ConnectorConfi
  */
 @property(nonatomic, copy, nullable) NSString *identity;
 
+/**
+ *  Output only. The email address of the Google-owned service account that
+ *  represents the connection's identity. Grant IAM roles to this service
+ *  account, for example, to let the connection resolve the Service Directory
+ *  service in `AwsProperties.service_directory_service`.
+ */
+@property(nonatomic, copy, nullable) NSString *serviceAccountId;
+
 @end
 
 
@@ -253,6 +315,14 @@ FOUNDATION_EXTERN NSString * const kGTLRBigQueryConnectionService_ConnectorConfi
  *  files.
  */
 @property(nonatomic, strong, nullable) GTLRBigQueryConnectionService_CrossCloudCacheOptions *crossCloudCacheOptions;
+
+/**
+ *  Optional. The Service Directory resource name for routing traffic to AWS
+ *  over a private network connection through Cross-Cloud Interconnect, in the
+ *  format
+ *  `projects/{project_id}/locations/{location}/namespaces/{namespace_id}/services/{service_id}`.
+ */
+@property(nonatomic, copy, nullable) NSString *serviceDirectoryService;
 
 @end
 
@@ -298,6 +368,21 @@ FOUNDATION_EXTERN NSString * const kGTLRBigQueryConnectionService_ConnectorConfi
  *  setup.
  */
 @property(nonatomic, copy, nullable) NSString *redirectUri;
+
+/**
+ *  Output only. The email address of the Google-owned service account that
+ *  represents the connection's identity. Grant IAM roles to this service
+ *  account, for example, to let the connection resolve the Service Directory
+ *  service in `AzureProperties.service_directory_service`.
+ */
+@property(nonatomic, copy, nullable) NSString *serviceAccountId;
+
+/**
+ *  Optional. The service directory resource name for routing traffic over a
+ *  private network connection through Cross-Cloud Interconnect, in the format
+ *  `projects/{project_id}/locations/{location}/namespaces/{namespace_id}/services/{service_id}`.
+ */
+@property(nonatomic, copy, nullable) NSString *serviceDirectoryService;
 
 @end
 
@@ -579,6 +664,9 @@ FOUNDATION_EXTERN NSString * const kGTLRBigQueryConnectionService_ConnectorConfi
  *  Uses NSNumber of longLongValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *lastModifiedTime;
+
+/** Optional. Model Context Protocol (MCP) properties. */
+@property(nonatomic, strong, nullable) GTLRBigQueryConnectionService_McpProperties *mcp;
 
 /**
  *  Output only. The resource name of the connection in the form of:
@@ -1034,6 +1122,46 @@ FOUNDATION_EXTERN NSString * const kGTLRBigQueryConnectionService_ConnectorConfi
 
 
 /**
+ *  Contains connection properties specific to Model Context Protocol (MCP)
+ *  servers.
+ */
+@interface GTLRBigQueryConnectionService_McpProperties : GTLRObject
+
+/**
+ *  Optional. Specifies which tools on the remote MCP server can be called. If
+ *  omitted or set to `ALLOWED_TOOLS_UNSPECIFIED`, defaults to
+ *  `READ_ONLY_TOOLS`.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRBigQueryConnectionService_McpProperties_AllowedTools_AllowedToolsUnspecified
+ *        No tool restriction specified. Defaults to `READ_ONLY_TOOLS`. (Value:
+ *        "ALLOWED_TOOLS_UNSPECIFIED")
+ *    @arg @c kGTLRBigQueryConnectionService_McpProperties_AllowedTools_AllTools
+ *        All tools (both read and write) are allowed to be executed. (Value:
+ *        "ALL_TOOLS")
+ *    @arg @c kGTLRBigQueryConnectionService_McpProperties_AllowedTools_ReadOnlyTools
+ *        Only read-only tools are allowed to be executed. (Value:
+ *        "READ_ONLY_TOOLS")
+ */
+@property(nonatomic, copy, nullable) NSString *allowedTools;
+
+/**
+ *  Optional. OAuth 2.0 configuration for authenticating to the remote MCP
+ *  server.
+ */
+@property(nonatomic, strong, nullable) GTLRBigQueryConnectionService_OAuthConfig *oauthConfig;
+
+/**
+ *  Optional. The base URL of the remote MCP server, including the `https://`
+ *  scheme, host, and optional path (for example,
+ *  `https://example.googleapis.com/mcp`).
+ */
+@property(nonatomic, copy, nullable) NSString *serverUrl;
+
+@end
+
+
+/**
  *  Configuration of the Dataproc Metastore Service.
  */
 @interface GTLRBigQueryConnectionService_MetastoreServiceConfig : GTLRObject
@@ -1043,6 +1171,131 @@ FOUNDATION_EXTERN NSString * const kGTLRBigQueryConnectionService_ConnectorConfi
  *  * `projects/[project_id]/locations/[region]/services/[service_id]`
  */
 @property(nonatomic, copy, nullable) NSString *metastoreService;
+
+@end
+
+
+/**
+ *  Configures authentication to a remote service using OAuth 2.0.
+ */
+@interface GTLRBigQueryConnectionService_OAuthConfig : GTLRObject
+
+/**
+ *  Optional. The OAuth 2.0 authorization endpoint URL of the external identity
+ *  provider (for example,
+ *  `https://login.microsoftonline.com/{tenant}/oauth2/v2.0/authorize` or
+ *  `https://github.com/login/oauth/authorize?allow_signup=true`), where users
+ *  are directed to grant consent. This URL can include query parameters
+ *  required or supported by the identity provider (for example,
+ *  `?prompt=consent`, `?access_type=offline`, or `?allow_signup=true`).
+ *  Required when connecting to a third-party service with `grant_type` set to
+ *  `AUTHORIZATION_CODE`. Omit for Google (`*.googleapis.com`) services or when
+ *  `grant_type` is `CLIENT_CREDENTIALS`. Unlike `consent_url` (which is an
+ *  output-only, per-user link containing dynamic session parameters), this
+ *  field is the static endpoint URL configured by the connection administrator.
+ */
+@property(nonatomic, copy, nullable) NSString *authorizationUrl;
+
+/**
+ *  Optional. The OAuth 2.0 client ID issued by the external identity provider
+ *  when registering the OAuth application. Required when connecting to a
+ *  third-party service (for both `AUTHORIZATION_CODE` and `CLIENT_CREDENTIALS`
+ *  grant types). Omit for Google (`*.googleapis.com`) services.
+ */
+@property(nonatomic, copy, nullable) NSString *clientId;
+
+/**
+ *  Optional. Input only. The plaintext OAuth 2.0 client secret corresponding to
+ *  `client_id`. This value is write-only: it is securely stored for token
+ *  exchanges and is never returned in read responses (see `client_secret_set`
+ *  to check whether a secret has been configured). Required for third-party
+ *  services unless `client_secret_version` is specified instead. Mutually
+ *  exclusive with `client_secret_version`.
+ */
+@property(nonatomic, copy, nullable) NSString *clientSecret;
+
+/**
+ *  Output only. Indicates whether a `client_secret` has been configured on this
+ *  connection (since `client_secret` itself is input-only and omitted from read
+ *  responses).
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *clientSecretSet;
+
+/**
+ *  Optional. The Secret Manager resource name of a secret version containing
+ *  the OAuth 2.0 client secret corresponding to `client_id`. Format:
+ *  `projects/{project}/secrets/{secret}/versions/{version}` Use this field
+ *  instead of `client_secret` to manage and rotate the client secret in your
+ *  own Secret Manager project. Mutually exclusive with `client_secret`.
+ */
+@property(nonatomic, copy, nullable) NSString *clientSecretVersion;
+
+/**
+ *  Output only. The per-user OAuth 2.0 consent URL that the caller must visit
+ *  in a browser to grant consent for this connection. This field is dynamically
+ *  computed for the calling principal on `ConnectionService.GetConnection` and
+ *  is not persisted on the connection. It is populated only when the
+ *  connection's `grant_type` requires per-user consent.
+ */
+@property(nonatomic, copy, nullable) NSString *consentUrl;
+
+/**
+ *  Optional. The OAuth 2.0 grant type that determines how credentials are
+ *  obtained and whose identity is presented to the remote service. If omitted
+ *  or set to `GRANT_TYPE_UNSPECIFIED`, defaults to `AUTHORIZATION_CODE`.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRBigQueryConnectionService_OAuthConfig_GrantType_AuthorizationCode
+ *        Standard OAuth 2.0 Authorization Code grant flow (per-user 3-legged
+ *        OAuth). Each user who uses the connection must complete a one-time
+ *        OAuth consent flow (see `OAuthConfig.consent_url`), and requests to
+ *        the remote service are authenticated using that individual user's
+ *        OAuth credentials. (Value: "AUTHORIZATION_CODE")
+ *    @arg @c kGTLRBigQueryConnectionService_OAuthConfig_GrantType_ClientCredentials
+ *        OAuth 2.0 Client Credentials grant flow (machine-to-machine, 2-legged
+ *        OAuth). BigQuery authenticates to the remote service as the configured
+ *        OAuth client application (`client_id`) rather than on behalf of
+ *        individual users. No per-user consent is required; all users of the
+ *        connection share the same application identity. (Value:
+ *        "CLIENT_CREDENTIALS")
+ *    @arg @c kGTLRBigQueryConnectionService_OAuthConfig_GrantType_GrantTypeUnspecified
+ *        Indicates that no grant type is specified (`GRANT_TYPE_UNSPECIFIED`).
+ *        Defaults to `AUTHORIZATION_CODE`. (Value: "GRANT_TYPE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *grantType;
+
+/**
+ *  Output only. The OAuth 2.0 redirect URI (callback URL) generated by BigQuery
+ *  for this connection. Populated when connecting to a third-party service with
+ *  `grant_type` set to `AUTHORIZATION_CODE`. The connection administrator must
+ *  register this URL as an allowed redirect URI in their third-party OAuth
+ *  application settings so that the identity provider can redirect users back
+ *  to Google Cloud after they grant consent via `consent_url`.
+ */
+@property(nonatomic, copy, nullable) NSString *redirectUrl;
+
+/**
+ *  Optional. The OAuth 2.0 scopes to request from the authorization server when
+ *  obtaining credentials (for example,
+ *  `https://www.googleapis.com/auth/drive.readonly`). When per-user consent is
+ *  required, the user is prompted to grant the union of these scopes on the
+ *  authorization server's consent screen.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *scopes;
+
+/**
+ *  Optional. The OAuth 2.0 token endpoint URL of the external identity provider
+ *  (for example,
+ *  `https://login.microsoftonline.com/{tenant}/oauth2/v2.0/token`), used to
+ *  exchange authorization codes or client credentials for access tokens.
+ *  Required when connecting to a third-party service (for both
+ *  `AUTHORIZATION_CODE` and `CLIENT_CREDENTIALS` grant types). Omit for Google
+ *  (`*.googleapis.com`) services, which use Google's built-in OAuth endpoints
+ *  automatically.
+ */
+@property(nonatomic, copy, nullable) NSString *tokenUrl;
 
 @end
 

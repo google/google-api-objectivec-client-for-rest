@@ -78,6 +78,7 @@
 @class GTLRSecurityCommandCenter_DataAccessEvent;
 @class GTLRSecurityCommandCenter_Database;
 @class GTLRSecurityCommandCenter_DataFlowEvent;
+@class GTLRSecurityCommandCenter_Dataproc;
 @class GTLRSecurityCommandCenter_DataRetentionDeletionEvent;
 @class GTLRSecurityCommandCenter_Dataset;
 @class GTLRSecurityCommandCenter_Denied;
@@ -112,10 +113,12 @@
 @class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1Binding;
 @class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1CustomConfig;
 @class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1CustomOutputSpec;
+@class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1DataprocCluster;
 @class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1EffectiveSecurityHealthAnalyticsCustomModule;
 @class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1ExternalSystem;
 @class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1IamDetails;
 @class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1IamRolePermission;
+@class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1KubernetesCluster;
 @class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1MuteConfig;
 @class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1p1beta1Finding;
 @class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1p1beta1Finding_SourceProperties;
@@ -184,6 +187,8 @@
 @class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2DataAccessEvent;
 @class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Database;
 @class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2DataFlowEvent;
+@class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Dataproc;
+@class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2DataprocCluster;
 @class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2DataRetentionDeletionEvent;
 @class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Dataset;
 @class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Denied;
@@ -242,6 +247,7 @@
 @class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Job;
 @class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2KernelRootkit;
 @class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Kubernetes;
+@class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2KubernetesCluster;
 @class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Label;
 @class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2LoadBalancer;
 @class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2LogEntry;
@@ -274,6 +280,7 @@
 @class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2ResourcePathNode;
 @class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2ResourceValueConfig_ResourceLabelsSelector;
 @class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Role;
+@class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo;
 @class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Secret;
 @class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2SecretEnvironmentVariable;
 @class GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2SecretFilePath;
@@ -343,6 +350,7 @@
 @class GTLRSecurityCommandCenter_ResourcePathNode;
 @class GTLRSecurityCommandCenter_ResourceValueConfigMetadata;
 @class GTLRSecurityCommandCenter_Role;
+@class GTLRSecurityCommandCenter_RuntimeInfo;
 @class GTLRSecurityCommandCenter_Secret;
 @class GTLRSecurityCommandCenter_SecretEnvironmentVariable;
 @class GTLRSecurityCommandCenter_SecretFilePath;
@@ -748,6 +756,16 @@ FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_EventThreatDetecti
 FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_EventThreatDetectionCustomModule_EnablementState_EnablementStateUnspecified;
 /** Value: "INHERITED" */
 FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_EventThreatDetectionCustomModule_EnablementState_Inherited;
+
+// ----------------------------------------------------------------------------
+// GTLRSecurityCommandCenter_ExternalExposure.firewallDirection
+
+/** Value: "FIREWALL_DIRECTION_EGRESS" */
+FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_ExternalExposure_FirewallDirection_FirewallDirectionEgress;
+/** Value: "FIREWALL_DIRECTION_INGRESS" */
+FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_ExternalExposure_FirewallDirection_FirewallDirectionIngress;
+/** Value: "FIREWALL_DIRECTION_UNSPECIFIED" */
+FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_ExternalExposure_FirewallDirection_FirewallDirectionUnspecified;
 
 // ----------------------------------------------------------------------------
 // GTLRSecurityCommandCenter_File.fileLoadState
@@ -1364,6 +1382,16 @@ FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecurit
 FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2DiscoveredWorkload_WorkloadType_WorkloadTypeUnspecified;
 
 // ----------------------------------------------------------------------------
+// GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2ExternalExposure.firewallDirection
+
+/** Value: "FIREWALL_DIRECTION_EGRESS" */
+FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2ExternalExposure_FirewallDirection_FirewallDirectionEgress;
+/** Value: "FIREWALL_DIRECTION_INGRESS" */
+FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2ExternalExposure_FirewallDirection_FirewallDirectionIngress;
+/** Value: "FIREWALL_DIRECTION_UNSPECIFIED" */
+FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2ExternalExposure_FirewallDirection_FirewallDirectionUnspecified;
+
+// ----------------------------------------------------------------------------
 // GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2File.fileLoadState
 
 /** Value: "FILE_LOAD_STATE_UNSPECIFIED" */
@@ -1710,6 +1738,8 @@ FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecurit
 FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2MitreAttack_AdditionalTechniques_CloudInfrastructureDiscovery;
 /** Value: "CLOUD_SERVICE_DISCOVERY" */
 FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2MitreAttack_AdditionalTechniques_CloudServiceDiscovery;
+/** Value: "CLOUD_STORAGE_OBJECT_DISCOVERY" */
+FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2MitreAttack_AdditionalTechniques_CloudStorageObjectDiscovery;
 /** Value: "COMMAND_AND_SCRIPTING_INTERPRETER" */
 FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2MitreAttack_AdditionalTechniques_CommandAndScriptingInterpreter;
 /** Value: "COMMAND_OBFUSCATION" */
@@ -2026,6 +2056,8 @@ FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecurit
 FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2MitreAttack_PrimaryTechniques_CloudInfrastructureDiscovery;
 /** Value: "CLOUD_SERVICE_DISCOVERY" */
 FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2MitreAttack_PrimaryTechniques_CloudServiceDiscovery;
+/** Value: "CLOUD_STORAGE_OBJECT_DISCOVERY" */
+FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2MitreAttack_PrimaryTechniques_CloudStorageObjectDiscovery;
 /** Value: "COMMAND_AND_SCRIPTING_INTERPRETER" */
 FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2MitreAttack_PrimaryTechniques_CommandAndScriptingInterpreter;
 /** Value: "COMMAND_OBFUSCATION" */
@@ -2382,6 +2414,32 @@ FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecurit
 FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Role_Kind_Role;
 
 // ----------------------------------------------------------------------------
+// GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo.evidence
+
+/** Value: "RUNTIME_EVIDENCE_UNSPECIFIED" */
+FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo_Evidence_RuntimeEvidenceUnspecified;
+/** Value: "VULNERABLE_CLASS_OR_SCRIPT_LOADED" */
+FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo_Evidence_VulnerableClassOrScriptLoaded;
+/** Value: "VULNERABLE_FUNCTION_EXECUTED" */
+FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo_Evidence_VulnerableFunctionExecuted;
+/** Value: "VULNERABLE_PACKAGE_LOADED" */
+FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo_Evidence_VulnerablePackageLoaded;
+/** Value: "VULNERABLE_PACKAGE_NOT_LOADED" */
+FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo_Evidence_VulnerablePackageNotLoaded;
+
+// ----------------------------------------------------------------------------
+// GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo.impact
+
+/** Value: "ACTIVE_IMPACT" */
+FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo_Impact_ActiveImpact;
+/** Value: "NO_IMPACT" */
+FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo_Impact_NoImpact;
+/** Value: "POTENTIAL_IMPACT" */
+FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo_Impact_PotentialImpact;
+/** Value: "RUNTIME_IMPACT_UNSPECIFIED" */
+FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo_Impact_RuntimeImpactUnspecified;
+
+// ----------------------------------------------------------------------------
 // GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2SecretStatus.validity
 
 /** Value: "SECRET_VALIDITY_FAILED" */
@@ -2612,6 +2670,8 @@ FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_MitreAttack_Additi
 FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_MitreAttack_AdditionalTechniques_CloudInfrastructureDiscovery;
 /** Value: "CLOUD_SERVICE_DISCOVERY" */
 FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_MitreAttack_AdditionalTechniques_CloudServiceDiscovery;
+/** Value: "CLOUD_STORAGE_OBJECT_DISCOVERY" */
+FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_MitreAttack_AdditionalTechniques_CloudStorageObjectDiscovery;
 /** Value: "COMMAND_AND_SCRIPTING_INTERPRETER" */
 FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_MitreAttack_AdditionalTechniques_CommandAndScriptingInterpreter;
 /** Value: "COMMAND_OBFUSCATION" */
@@ -2928,6 +2988,8 @@ FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_MitreAttack_Primar
 FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_MitreAttack_PrimaryTechniques_CloudInfrastructureDiscovery;
 /** Value: "CLOUD_SERVICE_DISCOVERY" */
 FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_MitreAttack_PrimaryTechniques_CloudServiceDiscovery;
+/** Value: "CLOUD_STORAGE_OBJECT_DISCOVERY" */
+FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_MitreAttack_PrimaryTechniques_CloudStorageObjectDiscovery;
 /** Value: "COMMAND_AND_SCRIPTING_INTERPRETER" */
 FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_MitreAttack_PrimaryTechniques_CommandAndScriptingInterpreter;
 /** Value: "COMMAND_OBFUSCATION" */
@@ -3220,6 +3282,32 @@ FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_Role_Kind_KindUnsp
 FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_Role_Kind_Role;
 
 // ----------------------------------------------------------------------------
+// GTLRSecurityCommandCenter_RuntimeInfo.evidence
+
+/** Value: "RUNTIME_EVIDENCE_UNSPECIFIED" */
+FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_RuntimeInfo_Evidence_RuntimeEvidenceUnspecified;
+/** Value: "VULNERABLE_CLASS_OR_SCRIPT_LOADED" */
+FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_RuntimeInfo_Evidence_VulnerableClassOrScriptLoaded;
+/** Value: "VULNERABLE_FUNCTION_EXECUTED" */
+FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_RuntimeInfo_Evidence_VulnerableFunctionExecuted;
+/** Value: "VULNERABLE_PACKAGE_LOADED" */
+FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_RuntimeInfo_Evidence_VulnerablePackageLoaded;
+/** Value: "VULNERABLE_PACKAGE_NOT_LOADED" */
+FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_RuntimeInfo_Evidence_VulnerablePackageNotLoaded;
+
+// ----------------------------------------------------------------------------
+// GTLRSecurityCommandCenter_RuntimeInfo.impact
+
+/** Value: "ACTIVE_IMPACT" */
+FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_RuntimeInfo_Impact_ActiveImpact;
+/** Value: "NO_IMPACT" */
+FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_RuntimeInfo_Impact_NoImpact;
+/** Value: "POTENTIAL_IMPACT" */
+FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_RuntimeInfo_Impact_PotentialImpact;
+/** Value: "RUNTIME_IMPACT_UNSPECIFIED" */
+FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_RuntimeInfo_Impact_RuntimeImpactUnspecified;
+
+// ----------------------------------------------------------------------------
 // GTLRSecurityCommandCenter_SecretStatus.validity
 
 /** Value: "SECRET_VALIDITY_FAILED" */
@@ -3387,6 +3475,7 @@ FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnaps
 
 @property(nonatomic, strong, nullable) GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1ResourceApplicationAttributes *attributes;
 @property(nonatomic, copy, nullable) NSString *name;
+@property(nonatomic, copy, nullable) NSString *targetResource;
 
 @end
 
@@ -3397,6 +3486,7 @@ FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnaps
 @interface GTLRSecurityCommandCenter_AdcApplicationTemplateRevision : GTLRObject
 
 @property(nonatomic, copy, nullable) NSString *name;
+@property(nonatomic, copy, nullable) NSString *targetResource;
 
 @end
 
@@ -3407,6 +3497,7 @@ FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnaps
 @interface GTLRSecurityCommandCenter_AdcSharedTemplateRevision : GTLRObject
 
 @property(nonatomic, copy, nullable) NSString *name;
+@property(nonatomic, copy, nullable) NSString *targetResource;
 
 @end
 
@@ -4654,6 +4745,16 @@ FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnaps
 
 
 /**
+ *  GTLRSecurityCommandCenter_Dataproc
+ */
+@interface GTLRSecurityCommandCenter_Dataproc : GTLRObject
+
+@property(nonatomic, strong, nullable) NSArray<GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1DataprocCluster *> *clusters;
+
+@end
+
+
+/**
  *  GTLRSecurityCommandCenter_DataRetentionDeletionEvent
  */
 @interface GTLRSecurityCommandCenter_DataRetentionDeletionEvent : GTLRObject
@@ -5067,16 +5168,61 @@ FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnaps
 
 @property(nonatomic, copy, nullable) NSString *backendBucket;
 @property(nonatomic, copy, nullable) NSString *backendService;
+@property(nonatomic, copy, nullable) NSString *detector;
 @property(nonatomic, copy, nullable) NSString *exposedApplication;
 @property(nonatomic, copy, nullable) NSString *exposedEndpoint;
 @property(nonatomic, copy, nullable) NSString *exposedService;
+
+/**
+ *  firewallDirection
+ *
+ *  Likely values:
+ *    @arg @c kGTLRSecurityCommandCenter_ExternalExposure_FirewallDirection_FirewallDirectionEgress
+ *        Value "FIREWALL_DIRECTION_EGRESS"
+ *    @arg @c kGTLRSecurityCommandCenter_ExternalExposure_FirewallDirection_FirewallDirectionIngress
+ *        Value "FIREWALL_DIRECTION_INGRESS"
+ *    @arg @c kGTLRSecurityCommandCenter_ExternalExposure_FirewallDirection_FirewallDirectionUnspecified
+ *        Value "FIREWALL_DIRECTION_UNSPECIFIED"
+ */
+@property(nonatomic, copy, nullable) NSString *firewallDirection;
+
+/**
+ *  firewallPolicyPriority
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *firewallPolicyPriority;
+
+/**
+ *  firewallPriority
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *firewallPriority;
+
+@property(nonatomic, copy, nullable) NSString *firewallRuleType;
+@property(nonatomic, strong, nullable) NSArray<NSString *> *firewallSecureTargetTags;
+@property(nonatomic, copy, nullable) NSString *firewallServiceAccount;
+@property(nonatomic, strong, nullable) NSArray<NSString *> *firewallSourceRanges;
+@property(nonatomic, strong, nullable) NSArray<NSString *> *firewallTargetTags;
+@property(nonatomic, copy, nullable) NSString *firewallTargetType;
 @property(nonatomic, copy, nullable) NSString *forwardingRule;
 @property(nonatomic, copy, nullable) NSString *hostnameUri;
 @property(nonatomic, strong, nullable) NSArray<GTLRSecurityCommandCenter_HttpResponse *> *httpResponse;
+
+/**
+ *  iapEnabled
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *iapEnabled;
+
 @property(nonatomic, copy, nullable) NSString *instanceGroup;
 @property(nonatomic, copy, nullable) NSString *internalBackendService;
 @property(nonatomic, copy, nullable) NSString *loadBalancerFirewallPolicy;
+@property(nonatomic, copy, nullable) NSString *loadBalancerType;
 @property(nonatomic, copy, nullable) NSString *networkEndpointGroup;
+@property(nonatomic, copy, nullable) NSString *networkEndpointGroupType;
 @property(nonatomic, copy, nullable) NSString *networkIngressFirewallPolicy;
 @property(nonatomic, strong, nullable) GTLRDateTime *networkPathInsightsGenerationTime;
 @property(nonatomic, copy, nullable) NSString *privateIpAddress;
@@ -5196,6 +5342,7 @@ FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnaps
 @property(nonatomic, strong, nullable) NSArray<GTLRSecurityCommandCenter_DataAccessEvent *> *dataAccessEvents;
 @property(nonatomic, strong, nullable) GTLRSecurityCommandCenter_Database *database;
 @property(nonatomic, strong, nullable) NSArray<GTLRSecurityCommandCenter_DataFlowEvent *> *dataFlowEvents;
+@property(nonatomic, strong, nullable) GTLRSecurityCommandCenter_Dataproc *dataproc;
 @property(nonatomic, strong, nullable) NSArray<GTLRSecurityCommandCenter_DataRetentionDeletionEvent *> *dataRetentionDeletionEvents;
 
 /**
@@ -5572,6 +5719,16 @@ FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnaps
 
 
 /**
+ *  GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1DataprocCluster
+ */
+@interface GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1DataprocCluster : GTLRObject
+
+@property(nonatomic, copy, nullable) NSString *name;
+
+@end
+
+
+/**
  *  GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1EffectiveSecurityHealthAnalyticsCustomModule
  */
 @interface GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1EffectiveSecurityHealthAnalyticsCustomModule : GTLRObject
@@ -5649,6 +5806,16 @@ FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnaps
 
 @property(nonatomic, copy, nullable) NSString *name;
 @property(nonatomic, copy, nullable) NSString *role;
+
+@end
+
+
+/**
+ *  GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1KubernetesCluster
+ */
+@interface GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1KubernetesCluster : GTLRObject
+
+@property(nonatomic, copy, nullable) NSString *name;
 
 @end
 
@@ -6251,6 +6418,7 @@ FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnaps
 
 @property(nonatomic, strong, nullable) GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2ResourceApplicationAttributes *attributes;
 @property(nonatomic, copy, nullable) NSString *name;
+@property(nonatomic, copy, nullable) NSString *targetResource;
 
 @end
 
@@ -6261,6 +6429,7 @@ FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnaps
 @interface GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2AdcApplicationTemplateRevision : GTLRObject
 
 @property(nonatomic, copy, nullable) NSString *name;
+@property(nonatomic, copy, nullable) NSString *targetResource;
 
 @end
 
@@ -6271,6 +6440,7 @@ FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnaps
 @interface GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2AdcSharedTemplateRevision : GTLRObject
 
 @property(nonatomic, copy, nullable) NSString *name;
+@property(nonatomic, copy, nullable) NSString *targetResource;
 
 @end
 
@@ -7297,6 +7467,26 @@ FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnaps
 
 
 /**
+ *  GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Dataproc
+ */
+@interface GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Dataproc : GTLRObject
+
+@property(nonatomic, strong, nullable) NSArray<GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2DataprocCluster *> *clusters;
+
+@end
+
+
+/**
+ *  GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2DataprocCluster
+ */
+@interface GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2DataprocCluster : GTLRObject
+
+@property(nonatomic, copy, nullable) NSString *name;
+
+@end
+
+
+/**
  *  GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2DataRetentionDeletionEvent
  */
 @interface GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2DataRetentionDeletionEvent : GTLRObject
@@ -7536,16 +7726,61 @@ FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnaps
 
 @property(nonatomic, copy, nullable) NSString *backendBucket;
 @property(nonatomic, copy, nullable) NSString *backendService;
+@property(nonatomic, copy, nullable) NSString *detector;
 @property(nonatomic, copy, nullable) NSString *exposedApplication;
 @property(nonatomic, copy, nullable) NSString *exposedEndpoint;
 @property(nonatomic, copy, nullable) NSString *exposedService;
+
+/**
+ *  firewallDirection
+ *
+ *  Likely values:
+ *    @arg @c kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2ExternalExposure_FirewallDirection_FirewallDirectionEgress
+ *        Value "FIREWALL_DIRECTION_EGRESS"
+ *    @arg @c kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2ExternalExposure_FirewallDirection_FirewallDirectionIngress
+ *        Value "FIREWALL_DIRECTION_INGRESS"
+ *    @arg @c kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2ExternalExposure_FirewallDirection_FirewallDirectionUnspecified
+ *        Value "FIREWALL_DIRECTION_UNSPECIFIED"
+ */
+@property(nonatomic, copy, nullable) NSString *firewallDirection;
+
+/**
+ *  firewallPolicyPriority
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *firewallPolicyPriority;
+
+/**
+ *  firewallPriority
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *firewallPriority;
+
+@property(nonatomic, copy, nullable) NSString *firewallRuleType;
+@property(nonatomic, strong, nullable) NSArray<NSString *> *firewallSecureTargetTags;
+@property(nonatomic, copy, nullable) NSString *firewallServiceAccount;
+@property(nonatomic, strong, nullable) NSArray<NSString *> *firewallSourceRanges;
+@property(nonatomic, strong, nullable) NSArray<NSString *> *firewallTargetTags;
+@property(nonatomic, copy, nullable) NSString *firewallTargetType;
 @property(nonatomic, copy, nullable) NSString *forwardingRule;
 @property(nonatomic, copy, nullable) NSString *hostnameUri;
 @property(nonatomic, strong, nullable) NSArray<GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2HttpResponse *> *httpResponse;
+
+/**
+ *  iapEnabled
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *iapEnabled;
+
 @property(nonatomic, copy, nullable) NSString *instanceGroup;
 @property(nonatomic, copy, nullable) NSString *internalBackendService;
 @property(nonatomic, copy, nullable) NSString *loadBalancerFirewallPolicy;
+@property(nonatomic, copy, nullable) NSString *loadBalancerType;
 @property(nonatomic, copy, nullable) NSString *networkEndpointGroup;
+@property(nonatomic, copy, nullable) NSString *networkEndpointGroupType;
 @property(nonatomic, copy, nullable) NSString *networkIngressFirewallPolicy;
 @property(nonatomic, strong, nullable) GTLRDateTime *networkPathInsightsGenerationTime;
 @property(nonatomic, copy, nullable) NSString *privateIpAddress;
@@ -7689,6 +7924,7 @@ FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnaps
 @property(nonatomic, strong, nullable) NSArray<GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2DataAccessEvent *> *dataAccessEvents;
 @property(nonatomic, strong, nullable) GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Database *database;
 @property(nonatomic, strong, nullable) NSArray<GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2DataFlowEvent *> *dataFlowEvents;
+@property(nonatomic, strong, nullable) GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Dataproc *dataproc;
 @property(nonatomic, strong, nullable) NSArray<GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2DataRetentionDeletionEvent *> *dataRetentionDeletionEvents;
 
 /**
@@ -8594,11 +8830,22 @@ FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnaps
 
 @property(nonatomic, strong, nullable) NSArray<GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2AccessReview *> *accessReviews;
 @property(nonatomic, strong, nullable) NSArray<GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Binding *> *bindings;
+@property(nonatomic, strong, nullable) NSArray<GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2KubernetesCluster *> *clusters;
 @property(nonatomic, strong, nullable) NSArray<GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2NodePool *> *nodePools;
 @property(nonatomic, strong, nullable) NSArray<GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Node *> *nodes;
 @property(nonatomic, strong, nullable) NSArray<GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Object *> *objects;
 @property(nonatomic, strong, nullable) NSArray<GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Pod *> *pods;
 @property(nonatomic, strong, nullable) NSArray<GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Role *> *roles;
+
+@end
+
+
+/**
+ *  GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2KubernetesCluster
+ */
+@interface GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2KubernetesCluster : GTLRObject
+
+@property(nonatomic, copy, nullable) NSString *name;
 
 @end
 
@@ -9337,6 +9584,50 @@ FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnaps
 
 
 /**
+ *  GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo
+ */
+@interface GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo : GTLRObject
+
+/**
+ *  evidence
+ *
+ *  Likely values:
+ *    @arg @c kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo_Evidence_RuntimeEvidenceUnspecified
+ *        Value "RUNTIME_EVIDENCE_UNSPECIFIED"
+ *    @arg @c kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo_Evidence_VulnerableClassOrScriptLoaded
+ *        Value "VULNERABLE_CLASS_OR_SCRIPT_LOADED"
+ *    @arg @c kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo_Evidence_VulnerableFunctionExecuted
+ *        Value "VULNERABLE_FUNCTION_EXECUTED"
+ *    @arg @c kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo_Evidence_VulnerablePackageLoaded
+ *        Value "VULNERABLE_PACKAGE_LOADED"
+ *    @arg @c kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo_Evidence_VulnerablePackageNotLoaded
+ *        Value "VULNERABLE_PACKAGE_NOT_LOADED"
+ */
+@property(nonatomic, copy, nullable) NSString *evidence;
+
+@property(nonatomic, strong, nullable) GTLRDateTime *firstObservedTime;
+
+/**
+ *  impact
+ *
+ *  Likely values:
+ *    @arg @c kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo_Impact_ActiveImpact
+ *        Value "ACTIVE_IMPACT"
+ *    @arg @c kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo_Impact_NoImpact
+ *        Value "NO_IMPACT"
+ *    @arg @c kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo_Impact_PotentialImpact
+ *        Value "POTENTIAL_IMPACT"
+ *    @arg @c kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo_Impact_RuntimeImpactUnspecified
+ *        Value "RUNTIME_IMPACT_UNSPECIFIED"
+ */
+@property(nonatomic, copy, nullable) NSString *impact;
+
+@property(nonatomic, strong, nullable) GTLRDateTime *lastObservedTime;
+
+@end
+
+
+/**
  *  GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Secret
  */
 @interface GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Secret : GTLRObject
@@ -9677,6 +9968,7 @@ FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnaps
  */
 @property(nonatomic, strong, nullable) NSNumber *reachable;
 
+@property(nonatomic, strong, nullable) GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo *runtimeInfo;
 @property(nonatomic, strong, nullable) GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2SecurityBulletin *securityBulletin;
 
 @end
@@ -10070,6 +10362,7 @@ FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnaps
 
 @property(nonatomic, strong, nullable) NSArray<GTLRSecurityCommandCenter_AccessReview *> *accessReviews;
 @property(nonatomic, strong, nullable) NSArray<GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1Binding *> *bindings;
+@property(nonatomic, strong, nullable) NSArray<GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1KubernetesCluster *> *clusters;
 @property(nonatomic, strong, nullable) NSArray<GTLRSecurityCommandCenter_NodePool *> *nodePools;
 @property(nonatomic, strong, nullable) NSArray<GTLRSecurityCommandCenter_Node *> *nodes;
 @property(nonatomic, strong, nullable) NSArray<GTLRSecurityCommandCenter_Object *> *objects;
@@ -11218,6 +11511,50 @@ FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnaps
 
 
 /**
+ *  GTLRSecurityCommandCenter_RuntimeInfo
+ */
+@interface GTLRSecurityCommandCenter_RuntimeInfo : GTLRObject
+
+/**
+ *  evidence
+ *
+ *  Likely values:
+ *    @arg @c kGTLRSecurityCommandCenter_RuntimeInfo_Evidence_RuntimeEvidenceUnspecified
+ *        Value "RUNTIME_EVIDENCE_UNSPECIFIED"
+ *    @arg @c kGTLRSecurityCommandCenter_RuntimeInfo_Evidence_VulnerableClassOrScriptLoaded
+ *        Value "VULNERABLE_CLASS_OR_SCRIPT_LOADED"
+ *    @arg @c kGTLRSecurityCommandCenter_RuntimeInfo_Evidence_VulnerableFunctionExecuted
+ *        Value "VULNERABLE_FUNCTION_EXECUTED"
+ *    @arg @c kGTLRSecurityCommandCenter_RuntimeInfo_Evidence_VulnerablePackageLoaded
+ *        Value "VULNERABLE_PACKAGE_LOADED"
+ *    @arg @c kGTLRSecurityCommandCenter_RuntimeInfo_Evidence_VulnerablePackageNotLoaded
+ *        Value "VULNERABLE_PACKAGE_NOT_LOADED"
+ */
+@property(nonatomic, copy, nullable) NSString *evidence;
+
+@property(nonatomic, strong, nullable) GTLRDateTime *firstObservedTime;
+
+/**
+ *  impact
+ *
+ *  Likely values:
+ *    @arg @c kGTLRSecurityCommandCenter_RuntimeInfo_Impact_ActiveImpact Value
+ *        "ACTIVE_IMPACT"
+ *    @arg @c kGTLRSecurityCommandCenter_RuntimeInfo_Impact_NoImpact Value
+ *        "NO_IMPACT"
+ *    @arg @c kGTLRSecurityCommandCenter_RuntimeInfo_Impact_PotentialImpact
+ *        Value "POTENTIAL_IMPACT"
+ *    @arg @c kGTLRSecurityCommandCenter_RuntimeInfo_Impact_RuntimeImpactUnspecified
+ *        Value "RUNTIME_IMPACT_UNSPECIFIED"
+ */
+@property(nonatomic, copy, nullable) NSString *impact;
+
+@property(nonatomic, strong, nullable) GTLRDateTime *lastObservedTime;
+
+@end
+
+
+/**
  *  GTLRSecurityCommandCenter_Secret
  */
 @interface GTLRSecurityCommandCenter_Secret : GTLRObject
@@ -11816,6 +12153,7 @@ FOUNDATION_EXTERN NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnaps
  */
 @property(nonatomic, strong, nullable) NSNumber *reachable;
 
+@property(nonatomic, strong, nullable) GTLRSecurityCommandCenter_RuntimeInfo *runtimeInfo;
 @property(nonatomic, strong, nullable) GTLRSecurityCommandCenter_SecurityBulletin *securityBulletin;
 
 @end

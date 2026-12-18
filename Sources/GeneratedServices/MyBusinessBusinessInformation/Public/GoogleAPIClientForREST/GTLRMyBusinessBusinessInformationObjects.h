@@ -1073,11 +1073,13 @@ FOUNDATION_EXTERN NSString * const kGTLRMyBusinessBusinessInformation_TimePeriod
 @property(nonatomic, strong, nullable) NSNumber *canDelete;
 
 /**
- *  Output only. Indicates if the listing is eligible for business calls.
+ *  Output only. Deprecated: Relates to the Call Tracking feature which is no
+ *  longer supported. Indicates whether the location is eligible for business
+ *  calls.
  *
  *  Uses NSNumber of boolValue.
  */
-@property(nonatomic, strong, nullable) NSNumber *canHaveBusinessCalls;
+@property(nonatomic, strong, nullable) NSNumber *canHaveBusinessCalls GTLR_DEPRECATED;
 
 /**
  *  Output only. Indicates if the listing is eligible for food menu.
@@ -1165,9 +1167,9 @@ FOUNDATION_EXTERN NSString * const kGTLRMyBusinessBusinessInformation_TimePeriod
 @property(nonatomic, copy, nullable) NSString *newReviewUri NS_RETURNS_NOT_RETAINED;
 
 /**
- *  Output only. If this locationappears on Google Maps, this field is populated
- *  with the place ID for the location. This ID can be used in various Places
- *  APIs. This field can be set during Create calls, but not for Update.
+ *  Output only. If this location appears on Google Maps, this field is
+ *  populated with the place ID for the location. This ID can be used in various
+ *  Places APIs. This field can be set during Create calls, but not for Update.
  */
 @property(nonatomic, copy, nullable) NSString *placeId;
 

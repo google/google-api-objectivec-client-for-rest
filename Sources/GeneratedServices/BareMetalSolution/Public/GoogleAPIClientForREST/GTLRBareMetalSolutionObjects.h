@@ -2557,7 +2557,7 @@ FOUNDATION_EXTERN NSString * const kGTLRBareMetalSolution_VRF_State_StateUnspeci
 @property(nonatomic, copy, nullable) NSString *location;
 
 /**
- *  Output only. The system-generated name of the provisioning config. This
+ *  Identifier. The system-generated name of the provisioning config. This
  *  follows the UUID format.
  */
 @property(nonatomic, copy, nullable) NSString *name;

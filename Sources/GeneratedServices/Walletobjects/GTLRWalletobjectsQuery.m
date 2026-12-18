@@ -19,6 +19,38 @@
 
 @end
 
+@implementation GTLRWalletobjectsQuery_AnalyticsQueryAnalytics
+
+@dynamic classId, endDateDay, endDateMonth, endDateYear, issuerId, startDateDay,
+         startDateMonth, startDateYear;
+
++ (NSDictionary<NSString *, NSString *> *)parameterNameMap {
+  NSDictionary<NSString *, NSString *> *map = @{
+    @"endDateDay" : @"endDate.day",
+    @"endDateMonth" : @"endDate.month",
+    @"endDateYear" : @"endDate.year",
+    @"startDateDay" : @"startDate.day",
+    @"startDateMonth" : @"startDate.month",
+    @"startDateYear" : @"startDate.year"
+  };
+  return map;
+}
+
++ (instancetype)queryWithIssuerId:(long long)issuerId {
+  NSArray *pathParams = @[ @"issuerId" ];
+  NSString *pathURITemplate = @"walletobjects/v1/analytics/{issuerId}";
+  GTLRWalletobjectsQuery_AnalyticsQueryAnalytics *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:nil
+                       pathParameterNames:pathParams];
+  query.issuerId = issuerId;
+  query.expectedObjectClass = [GTLRWalletobjects_QueryAnalyticsResponse class];
+  query.loggingName = @"walletobjects.analytics.queryAnalytics";
+  return query;
+}
+
+@end
+
 @implementation GTLRWalletobjectsQuery_EventticketclassAddmessage
 
 @dynamic resourceId;

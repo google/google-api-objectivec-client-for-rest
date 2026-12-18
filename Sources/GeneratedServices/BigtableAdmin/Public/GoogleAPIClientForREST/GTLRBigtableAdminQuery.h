@@ -1253,9 +1253,10 @@ FOUNDATION_EXTERN NSString * const kGTLRBigtableAdminViewViewUnspecified;
 @end
 
 /**
- *  Updates a cluster within an instance. Note that UpdateCluster does not
- *  support updating cluster_config.cluster_autoscaling_config. In order to
- *  update it, you must use PartialUpdateCluster.
+ *  Updates a cluster within an instance. This method updates only the
+ *  serve_nodes for a Cluster, and can only be used on manually scaled clusters.
+ *  To update autoscaled clusters or enable autoscaling via
+ *  cluster_config.cluster_autoscaling_config, use PartialUpdateCluster.
  *
  *  Method: bigtableadmin.projects.instances.clusters.update
  *
@@ -1278,9 +1279,10 @@ FOUNDATION_EXTERN NSString * const kGTLRBigtableAdminViewViewUnspecified;
 /**
  *  Fetches a @c GTLRBigtableAdmin_Operation.
  *
- *  Updates a cluster within an instance. Note that UpdateCluster does not
- *  support updating cluster_config.cluster_autoscaling_config. In order to
- *  update it, you must use PartialUpdateCluster.
+ *  Updates a cluster within an instance. This method updates only the
+ *  serve_nodes for a Cluster, and can only be used on manually scaled clusters.
+ *  To update autoscaled clusters or enable autoscaling via
+ *  cluster_config.cluster_autoscaling_config, use PartialUpdateCluster.
  *
  *  @param object The @c GTLRBigtableAdmin_Cluster to include in the query.
  *  @param name The unique name of the cluster. Values are of the form
@@ -1335,6 +1337,74 @@ FOUNDATION_EXTERN NSString * const kGTLRBigtableAdminViewViewUnspecified;
  *  @return GTLRBigtableAdminQuery_ProjectsInstancesClustersUpdateMemoryLayer
  */
 + (instancetype)queryWithObject:(GTLRBigtableAdmin_MemoryLayer *)object
+                           name:(NSString *)name;
+
+@end
+
+/**
+ *  Update a cluster's node scaling factor. This updates the cluster's
+ *  `node_scaling_factor` to the requested value. Changing the node scaling
+ *  factor adjusts the node count granularity requirements (e.g. node counts
+ *  must be multiples of the target node scaling factor) when manually scaling
+ *  or configuring autoscaling. See
+ *  https://docs.cloud.google.com/bigtable/docs/scaling#node-scaling To qualify
+ *  for a node scaling factor update: * For manually scaled clusters,
+ *  `serve_nodes` must be a multiple of the target node scaling factor (e.g., an
+ *  even node count when updating to `NODE_SCALING_FACTOR_2X`). * For autoscaled
+ *  clusters, `min_serve_nodes` and `max_serve_nodes` in
+ *  `cluster_config.cluster_autoscaling_config.autoscaling_limits` must be
+ *  multiples of the target node scaling factor. If the current `serve_nodes` is
+ *  not a multiple of the target node scaling factor, it is rounded up to the
+ *  nearest multiple during the update. Note that node scaling factor updates
+ *  are only supported for SSD clusters, and downgrading the node scaling factor
+ *  is not supported.
+ *
+ *  Method: bigtableadmin.projects.instances.clusters.updateNodeScalingFactor
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeBigtableAdminBigtableAdmin
+ *    @c kGTLRAuthScopeBigtableAdminBigtableAdminCluster
+ *    @c kGTLRAuthScopeBigtableAdminBigtableAdminInstance
+ *    @c kGTLRAuthScopeBigtableAdminCloudBigtableAdmin
+ *    @c kGTLRAuthScopeBigtableAdminCloudBigtableAdminCluster
+ *    @c kGTLRAuthScopeBigtableAdminCloudPlatform
+ */
+@interface GTLRBigtableAdminQuery_ProjectsInstancesClustersUpdateNodeScalingFactor : GTLRBigtableAdminQuery
+
+/**
+ *  Required. The unique name of the cluster to update. Values are of the form
+ *  `projects/{project}/instances/{instance}/clusters/{cluster}`.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRBigtableAdmin_Operation.
+ *
+ *  Update a cluster's node scaling factor. This updates the cluster's
+ *  `node_scaling_factor` to the requested value. Changing the node scaling
+ *  factor adjusts the node count granularity requirements (e.g. node counts
+ *  must be multiples of the target node scaling factor) when manually scaling
+ *  or configuring autoscaling. See
+ *  https://docs.cloud.google.com/bigtable/docs/scaling#node-scaling To qualify
+ *  for a node scaling factor update: * For manually scaled clusters,
+ *  `serve_nodes` must be a multiple of the target node scaling factor (e.g., an
+ *  even node count when updating to `NODE_SCALING_FACTOR_2X`). * For autoscaled
+ *  clusters, `min_serve_nodes` and `max_serve_nodes` in
+ *  `cluster_config.cluster_autoscaling_config.autoscaling_limits` must be
+ *  multiples of the target node scaling factor. If the current `serve_nodes` is
+ *  not a multiple of the target node scaling factor, it is rounded up to the
+ *  nearest multiple during the update. Note that node scaling factor updates
+ *  are only supported for SSD clusters, and downgrading the node scaling factor
+ *  is not supported.
+ *
+ *  @param object The @c GTLRBigtableAdmin_UpdateNodeScalingFactorRequest to
+ *    include in the query.
+ *  @param name Required. The unique name of the cluster to update. Values are
+ *    of the form `projects/{project}/instances/{instance}/clusters/{cluster}`.
+ *
+ *  @return GTLRBigtableAdminQuery_ProjectsInstancesClustersUpdateNodeScalingFactor
+ */
++ (instancetype)queryWithObject:(GTLRBigtableAdmin_UpdateNodeScalingFactorRequest *)object
                            name:(NSString *)name;
 
 @end
@@ -2935,7 +3005,7 @@ FOUNDATION_EXTERN NSString * const kGTLRBigtableAdminViewViewUnspecified;
  *  Generates a consistency token for a Table, which can be used in
  *  CheckConsistency to check whether mutations to the table that finished
  *  before this call started have been replicated. The tokens will be available
- *  for 90 days.
+ *  for 30 days.
  *
  *  Method: bigtableadmin.projects.instances.tables.generateConsistencyToken
  *
@@ -2961,7 +3031,7 @@ FOUNDATION_EXTERN NSString * const kGTLRBigtableAdminViewViewUnspecified;
  *  Generates a consistency token for a Table, which can be used in
  *  CheckConsistency to check whether mutations to the table that finished
  *  before this call started have been replicated. The tokens will be available
- *  for 90 days.
+ *  for 30 days.
  *
  *  @param object The @c GTLRBigtableAdmin_GenerateConsistencyTokenRequest to
  *    include in the query.
@@ -3215,7 +3285,16 @@ FOUNDATION_EXTERN NSString * const kGTLRBigtableAdminViewViewUnspecified;
  */
 @interface GTLRBigtableAdminQuery_ProjectsInstancesTablesPatch : GTLRBigtableAdminQuery
 
-/** Optional. If true, ignore safety checks when updating the table. */
+/**
+ *  Optional. If true, ignore the following safety checks when updating the
+ *  table: * Clearing `row_key_schema` on the table, which might be a
+ *  backward-incompatible change. Otherwise, clearing an existing
+ *  `row_key_schema` fails with an `INVALID_ARGUMENT` error. * Enabling
+ *  `tiered_storage_config` on an existing table, which can increase read
+ *  latency if appropriate time range filters are missing. Otherwise, enabling
+ *  tiered storage on an existing table fails with a `FAILED_PRECONDITION`
+ *  error.
+ */
 @property(nonatomic, assign) BOOL ignoreWarnings;
 
 /**
@@ -3234,8 +3313,11 @@ FOUNDATION_EXTERN NSString * const kGTLRBigtableAdminViewViewUnspecified;
  *  `change_stream_config.retention_period` * `deletion_protection` *
  *  `automated_backup_policy` * `automated_backup_policy.retention_period` *
  *  `automated_backup_policy.frequency` * `automated_backup_policy.locations` *
- *  `row_key_schema` If `column_families` is set in `update_mask`, it will
- *  return an UNIMPLEMENTED error.
+ *  `row_key_schema` * `tiered_storage_config` *
+ *  `tiered_storage_config.infrequent_access` *
+ *  `tiered_storage_config.infrequent_access.include_if_older_than` If
+ *  `column_families` is set in `update_mask`, it will return an UNIMPLEMENTED
+ *  error.
  *
  *  String format is a comma-separated list of fields.
  */

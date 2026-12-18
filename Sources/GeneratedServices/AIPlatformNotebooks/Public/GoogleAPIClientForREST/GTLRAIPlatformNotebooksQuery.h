@@ -104,6 +104,7 @@ NS_ASSUME_NONNULL_BEGIN
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAIPlatformNotebooks
  *    @c kGTLRAuthScopeAIPlatformNotebooksCloudPlatform
+ *    @c kGTLRAuthScopeAIPlatformNotebooksReadonly
  */
 @interface GTLRAIPlatformNotebooksQuery_ProjectsLocationsInstancesCheckUpgradability : GTLRAIPlatformNotebooksQuery
 
@@ -276,6 +277,7 @@ NS_ASSUME_NONNULL_BEGIN
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAIPlatformNotebooks
  *    @c kGTLRAuthScopeAIPlatformNotebooksCloudPlatform
+ *    @c kGTLRAuthScopeAIPlatformNotebooksReadonly
  */
 @interface GTLRAIPlatformNotebooksQuery_ProjectsLocationsInstancesGet : GTLRAIPlatformNotebooksQuery
 
@@ -307,6 +309,7 @@ NS_ASSUME_NONNULL_BEGIN
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAIPlatformNotebooks
  *    @c kGTLRAuthScopeAIPlatformNotebooksCloudPlatform
+ *    @c kGTLRAuthScopeAIPlatformNotebooksReadonly
  */
 @interface GTLRAIPlatformNotebooksQuery_ProjectsLocationsInstancesGetConfig : GTLRAIPlatformNotebooksQuery
 
@@ -384,6 +387,7 @@ NS_ASSUME_NONNULL_BEGIN
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAIPlatformNotebooks
  *    @c kGTLRAuthScopeAIPlatformNotebooksCloudPlatform
+ *    @c kGTLRAuthScopeAIPlatformNotebooksReadonly
  */
 @interface GTLRAIPlatformNotebooksQuery_ProjectsLocationsInstancesList : GTLRAIPlatformNotebooksQuery
 
@@ -405,12 +409,7 @@ NS_ASSUME_NONNULL_BEGIN
  */
 @property(nonatomic, copy, nullable) NSString *pageToken;
 
-/**
- *  Required. The parent of the instance. Formats: -
- *  `projects/{project_id}/locations/{location}` to list instances in a specific
- *  zone. - `projects/{project_id}/locations/-` to list instances in all
- *  locations.
- */
+/** Required. Format: `parent=projects/{project_id}/locations/{location}` */
 @property(nonatomic, copy, nullable) NSString *parent;
 
 /**
@@ -418,10 +417,8 @@ NS_ASSUME_NONNULL_BEGIN
  *
  *  Lists instances in a given project and location.
  *
- *  @param parent Required. The parent of the instance. Formats: -
- *    `projects/{project_id}/locations/{location}` to list instances in a
- *    specific zone. - `projects/{project_id}/locations/-` to list instances in
- *    all locations.
+ *  @param parent Required. Format:
+ *    `parent=projects/{project_id}/locations/{location}`
  *
  *  @return GTLRAIPlatformNotebooksQuery_ProjectsLocationsInstancesList
  *
@@ -533,6 +530,44 @@ NS_ASSUME_NONNULL_BEGIN
  *  @return GTLRAIPlatformNotebooksQuery_ProjectsLocationsInstancesReportInfoSystem
  */
 + (instancetype)queryWithObject:(GTLRAIPlatformNotebooks_ReportInstanceInfoSystemRequest *)object
+                           name:(NSString *)name;
+
+@end
+
+/**
+ *  Called by the telemetry agent on Workbench Instances to report usage events,
+ *  such as notebook file actions in JupyterLab. Do not use this method
+ *  directly. Design doc: go/wbi_telemetry
+ *
+ *  Method: notebooks.projects.locations.instances.reportTelemetry
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAIPlatformNotebooks
+ *    @c kGTLRAuthScopeAIPlatformNotebooksCloudPlatform
+ */
+@interface GTLRAIPlatformNotebooksQuery_ProjectsLocationsInstancesReportTelemetry : GTLRAIPlatformNotebooksQuery
+
+/**
+ *  Required. Format:
+ *  `projects/{project_id}/locations/{location}/instances/{instance_id}`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRAIPlatformNotebooks_ReportInstanceTelemetryResponse.
+ *
+ *  Called by the telemetry agent on Workbench Instances to report usage events,
+ *  such as notebook file actions in JupyterLab. Do not use this method
+ *  directly. Design doc: go/wbi_telemetry
+ *
+ *  @param object The @c GTLRAIPlatformNotebooks_ReportInstanceTelemetryRequest
+ *    to include in the query.
+ *  @param name Required. Format:
+ *    `projects/{project_id}/locations/{location}/instances/{instance_id}`
+ *
+ *  @return GTLRAIPlatformNotebooksQuery_ProjectsLocationsInstancesReportTelemetry
+ */
++ (instancetype)queryWithObject:(GTLRAIPlatformNotebooks_ReportInstanceTelemetryRequest *)object
                            name:(NSString *)name;
 
 @end
@@ -1062,6 +1097,7 @@ NS_ASSUME_NONNULL_BEGIN
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeAIPlatformNotebooks
  *    @c kGTLRAuthScopeAIPlatformNotebooksCloudPlatform
+ *    @c kGTLRAuthScopeAIPlatformNotebooksReadonly
  */
 @interface GTLRAIPlatformNotebooksQuery_ProjectsLocationsOperationsGet : GTLRAIPlatformNotebooksQuery
 

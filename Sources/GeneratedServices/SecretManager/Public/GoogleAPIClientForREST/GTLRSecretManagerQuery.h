@@ -35,6 +35,242 @@ NS_ASSUME_NONNULL_BEGIN
 @end
 
 /**
+ *  Creates a new Backup in a given project and location.
+ *
+ *  Method: secretmanager.projects.locations.backups.create
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeSecretManagerCloudPlatform
+ */
+@interface GTLRSecretManagerQuery_ProjectsLocationsBackupsCreate : GTLRSecretManagerQuery
+
+/**
+ *  Required. The ID to use for the backup, which will become the final
+ *  component of the backup's resource name.
+ */
+@property(nonatomic, copy, nullable) NSString *backupId;
+
+/**
+ *  Required. The resource name of the location where the Backup will be
+ *  created, in the format `projects/{project}/locations/{location}`.
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c GTLRSecretManager_Operation.
+ *
+ *  Creates a new Backup in a given project and location.
+ *
+ *  @param object The @c GTLRSecretManager_Backup to include in the query.
+ *  @param parent Required. The resource name of the location where the Backup
+ *    will be created, in the format `projects/{project}/locations/{location}`.
+ *
+ *  @return GTLRSecretManagerQuery_ProjectsLocationsBackupsCreate
+ */
++ (instancetype)queryWithObject:(GTLRSecretManager_Backup *)object
+                         parent:(NSString *)parent;
+
+@end
+
+/**
+ *  Deletes a single Backup.
+ *
+ *  Method: secretmanager.projects.locations.backups.delete
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeSecretManagerCloudPlatform
+ */
+@interface GTLRSecretManagerQuery_ProjectsLocationsBackupsDelete : GTLRSecretManagerQuery
+
+/**
+ *  Optional. If set, the request will only succeed if it matches the etag of
+ *  the currently stored Backup.
+ */
+@property(nonatomic, copy, nullable) NSString *ETag;
+
+/**
+ *  Required. The resource name of the Backup to delete, in the format
+ *  `projects/{project}/locations/{location}/backups/{backup}`.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRSecretManager_Operation.
+ *
+ *  Deletes a single Backup.
+ *
+ *  @param name Required. The resource name of the Backup to delete, in the
+ *    format `projects/{project}/locations/{location}/backups/{backup}`.
+ *
+ *  @return GTLRSecretManagerQuery_ProjectsLocationsBackupsDelete
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Gets details of a single Backup.
+ *
+ *  Method: secretmanager.projects.locations.backups.get
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeSecretManagerCloudPlatform
+ */
+@interface GTLRSecretManagerQuery_ProjectsLocationsBackupsGet : GTLRSecretManagerQuery
+
+/**
+ *  Required. The resource name of the Backup, in the format
+ *  `projects/{project}/locations/{location}/backups/{backup}`.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRSecretManager_Backup.
+ *
+ *  Gets details of a single Backup.
+ *
+ *  @param name Required. The resource name of the Backup, in the format
+ *    `projects/{project}/locations/{location}/backups/{backup}`.
+ *
+ *  @return GTLRSecretManagerQuery_ProjectsLocationsBackupsGet
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Lists Backups in a given project and location.
+ *
+ *  Method: secretmanager.projects.locations.backups.list
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeSecretManagerCloudPlatform
+ */
+@interface GTLRSecretManagerQuery_ProjectsLocationsBackupsList : GTLRSecretManagerQuery
+
+/** Optional. Filter expression to restrict the returned Backups. */
+@property(nonatomic, copy, nullable) NSString *filter;
+
+/** Optional. Field specification for sorting the results in the response. */
+@property(nonatomic, copy, nullable) NSString *orderBy;
+
+/**
+ *  Optional. Maximum number of backups to return. The service may return fewer
+ *  than this value. If unspecified, at most 50 backups will be returned. The
+ *  maximum value is 1000; values above 1000 will be coerced to 1000.
+ */
+@property(nonatomic, assign) NSInteger pageSize;
+
+/**
+ *  Optional. A token identifying a page of results the server should return.
+ */
+@property(nonatomic, copy, nullable) NSString *pageToken;
+
+/**
+ *  Required. The resource name of the location associated with the Backups, in
+ *  the format `projects/{project}/locations/{location}`.
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c GTLRSecretManager_ListBackupsResponse.
+ *
+ *  Lists Backups in a given project and location.
+ *
+ *  @param parent Required. The resource name of the location associated with
+ *    the Backups, in the format `projects/{project}/locations/{location}`.
+ *
+ *  @return GTLRSecretManagerQuery_ProjectsLocationsBackupsList
+ *
+ *  @note Automatic pagination will be done when @c shouldFetchNextPages is
+ *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
+ *        information.
+ */
++ (instancetype)queryWithParent:(NSString *)parent;
+
+@end
+
+/**
+ *  Updates the parameters of a single Backup.
+ *
+ *  Method: secretmanager.projects.locations.backups.patch
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeSecretManagerCloudPlatform
+ */
+@interface GTLRSecretManagerQuery_ProjectsLocationsBackupsPatch : GTLRSecretManagerQuery
+
+/**
+ *  Identifier. Resource name of the backup. Format:
+ *  `projects/{project}/locations/{location}/backups/{backup}`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Optional. Field mask is used to specify the fields to be overwritten in the
+ *  Backup resource by the update. The fields specified in the `update_mask` are
+ *  relative to the resource, not the full request. A field will be overwritten
+ *  if it is in the mask. If the user does not provide a mask then all fields
+ *  present in the request will be overwritten.
+ *
+ *  String format is a comma-separated list of fields.
+ */
+@property(nonatomic, copy, nullable) NSString *updateMask;
+
+/**
+ *  Fetches a @c GTLRSecretManager_Operation.
+ *
+ *  Updates the parameters of a single Backup.
+ *
+ *  @param object The @c GTLRSecretManager_Backup to include in the query.
+ *  @param name Identifier. Resource name of the backup. Format:
+ *    `projects/{project}/locations/{location}/backups/{backup}`
+ *
+ *  @return GTLRSecretManagerQuery_ProjectsLocationsBackupsPatch
+ */
++ (instancetype)queryWithObject:(GTLRSecretManager_Backup *)object
+                           name:(NSString *)name;
+
+@end
+
+/**
+ *  Restores a Secret from the given Backup. This creates a *new* Secret
+ *  resource. The LRO tracks the restoration process, and the result of the LRO
+ *  is the newly created Secret.
+ *
+ *  Method: secretmanager.projects.locations.backups.restore
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeSecretManagerCloudPlatform
+ */
+@interface GTLRSecretManagerQuery_ProjectsLocationsBackupsRestore : GTLRSecretManagerQuery
+
+/**
+ *  Required. The resource name of the Backup to restore from. Format:
+ *  `projects/{project}/locations/{location}/backups/{backup}`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRSecretManager_Operation.
+ *
+ *  Restores a Secret from the given Backup. This creates a *new* Secret
+ *  resource. The LRO tracks the restoration process, and the result of the LRO
+ *  is the newly created Secret.
+ *
+ *  @param object The @c GTLRSecretManager_RestoreBackupRequest to include in
+ *    the query.
+ *  @param name Required. The resource name of the Backup to restore from.
+ *    Format: `projects/{project}/locations/{location}/backups/{backup}`
+ *
+ *  @return GTLRSecretManagerQuery_ProjectsLocationsBackupsRestore
+ */
++ (instancetype)queryWithObject:(GTLRSecretManager_RestoreBackupRequest *)object
+                           name:(NSString *)name;
+
+@end
+
+/**
  *  Gets information about a location.
  *
  *  Method: secretmanager.projects.locations.get
@@ -126,6 +362,130 @@ NS_ASSUME_NONNULL_BEGIN
  *  @param name The resource that owns the locations collection, if applicable.
  *
  *  @return GTLRSecretManagerQuery_ProjectsLocationsList
+ *
+ *  @note Automatic pagination will be done when @c shouldFetchNextPages is
+ *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
+ *        information.
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Starts asynchronous cancellation on a long-running operation. The server
+ *  makes a best effort to cancel the operation, but success is not guaranteed.
+ *  If the server doesn't support this method, it returns
+ *  `google.rpc.Code.UNIMPLEMENTED`. Clients can use Operations.GetOperation or
+ *  other methods to check whether the cancellation succeeded or whether the
+ *  operation completed despite cancellation. On successful cancellation, the
+ *  operation is not deleted; instead, it becomes an operation with an
+ *  Operation.error value with a google.rpc.Status.code of `1`, corresponding to
+ *  `Code.CANCELLED`.
+ *
+ *  Method: secretmanager.projects.locations.operations.cancel
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeSecretManagerCloudPlatform
+ */
+@interface GTLRSecretManagerQuery_ProjectsLocationsOperationsCancel : GTLRSecretManagerQuery
+
+/** The name of the operation resource to be cancelled. */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRSecretManager_Empty.
+ *
+ *  Starts asynchronous cancellation on a long-running operation. The server
+ *  makes a best effort to cancel the operation, but success is not guaranteed.
+ *  If the server doesn't support this method, it returns
+ *  `google.rpc.Code.UNIMPLEMENTED`. Clients can use Operations.GetOperation or
+ *  other methods to check whether the cancellation succeeded or whether the
+ *  operation completed despite cancellation. On successful cancellation, the
+ *  operation is not deleted; instead, it becomes an operation with an
+ *  Operation.error value with a google.rpc.Status.code of `1`, corresponding to
+ *  `Code.CANCELLED`.
+ *
+ *  @param name The name of the operation resource to be cancelled.
+ *
+ *  @return GTLRSecretManagerQuery_ProjectsLocationsOperationsCancel
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Gets the latest state of a long-running operation. Clients can use this
+ *  method to poll the operation result at intervals as recommended by the API
+ *  service.
+ *
+ *  Method: secretmanager.projects.locations.operations.get
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeSecretManagerCloudPlatform
+ */
+@interface GTLRSecretManagerQuery_ProjectsLocationsOperationsGet : GTLRSecretManagerQuery
+
+/** The name of the operation resource. */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRSecretManager_Operation.
+ *
+ *  Gets the latest state of a long-running operation. Clients can use this
+ *  method to poll the operation result at intervals as recommended by the API
+ *  service.
+ *
+ *  @param name The name of the operation resource.
+ *
+ *  @return GTLRSecretManagerQuery_ProjectsLocationsOperationsGet
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Lists operations that match the specified filter in the request. If the
+ *  server doesn't support this method, it returns `UNIMPLEMENTED`.
+ *
+ *  Method: secretmanager.projects.locations.operations.list
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeSecretManagerCloudPlatform
+ */
+@interface GTLRSecretManagerQuery_ProjectsLocationsOperationsList : GTLRSecretManagerQuery
+
+/** The standard list filter. */
+@property(nonatomic, copy, nullable) NSString *filter;
+
+/** The name of the operation's parent resource. */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/** The standard list page size. */
+@property(nonatomic, assign) NSInteger pageSize;
+
+/** The standard list page token. */
+@property(nonatomic, copy, nullable) NSString *pageToken;
+
+/**
+ *  When set to `true`, operations that are reachable are returned as normal,
+ *  and those that are unreachable are returned in the
+ *  ListOperationsResponse.unreachable field. This can only be `true` when
+ *  reading across collections. For example, when `parent` is set to
+ *  `"projects/example/locations/-"`. This field is not supported by default and
+ *  will result in an `UNIMPLEMENTED` error if set unless explicitly documented
+ *  otherwise in service or product specific documentation.
+ */
+@property(nonatomic, assign) BOOL returnPartialSuccess;
+
+/**
+ *  Fetches a @c GTLRSecretManager_ListOperationsResponse.
+ *
+ *  Lists operations that match the specified filter in the request. If the
+ *  server doesn't support this method, it returns `UNIMPLEMENTED`.
+ *
+ *  @param name The name of the operation's parent resource.
+ *
+ *  @return GTLRSecretManagerQuery_ProjectsLocationsOperationsList
  *
  *  @note Automatic pagination will be done when @c shouldFetchNextPages is
  *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
@@ -435,7 +795,7 @@ NS_ASSUME_NONNULL_BEGIN
 @interface GTLRSecretManagerQuery_ProjectsLocationsSecretsPatch : GTLRSecretManagerQuery
 
 /**
- *  Output only. The resource name of the Secret in the format `projects/ *
+ *  Identifier. The resource name of the Secret in the format `projects/ *
  *  /secrets/ *`.
  */
 @property(nonatomic, copy, nullable) NSString *name;
@@ -453,7 +813,7 @@ NS_ASSUME_NONNULL_BEGIN
  *  Updates metadata of an existing Secret.
  *
  *  @param object The @c GTLRSecretManager_Secret to include in the query.
- *  @param name Output only. The resource name of the Secret in the format
+ *  @param name Identifier. The resource name of the Secret in the format
  *    `projects/ * /secrets/ *`.
  *
  *  @return GTLRSecretManagerQuery_ProjectsLocationsSecretsPatch
@@ -1128,7 +1488,7 @@ NS_ASSUME_NONNULL_BEGIN
 @interface GTLRSecretManagerQuery_ProjectsSecretsPatch : GTLRSecretManagerQuery
 
 /**
- *  Output only. The resource name of the Secret in the format `projects/ *
+ *  Identifier. The resource name of the Secret in the format `projects/ *
  *  /secrets/ *`.
  */
 @property(nonatomic, copy, nullable) NSString *name;
@@ -1146,7 +1506,7 @@ NS_ASSUME_NONNULL_BEGIN
  *  Updates metadata of an existing Secret.
  *
  *  @param object The @c GTLRSecretManager_Secret to include in the query.
- *  @param name Output only. The resource name of the Secret in the format
+ *  @param name Identifier. The resource name of the Secret in the format
  *    `projects/ * /secrets/ *`.
  *
  *  @return GTLRSecretManagerQuery_ProjectsSecretsPatch

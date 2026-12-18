@@ -122,6 +122,11 @@ NSString * const kGTLRBigtableAdmin_TableProgress_State_Copying = @"COPYING";
 NSString * const kGTLRBigtableAdmin_TableProgress_State_Pending = @"PENDING";
 NSString * const kGTLRBigtableAdmin_TableProgress_State_StateUnspecified = @"STATE_UNSPECIFIED";
 
+// GTLRBigtableAdmin_UpdateNodeScalingFactorRequest.nodeScalingFactor
+NSString * const kGTLRBigtableAdmin_UpdateNodeScalingFactorRequest_NodeScalingFactor_NodeScalingFactor1x = @"NODE_SCALING_FACTOR_1X";
+NSString * const kGTLRBigtableAdmin_UpdateNodeScalingFactorRequest_NodeScalingFactor_NodeScalingFactor2x = @"NODE_SCALING_FACTOR_2X";
+NSString * const kGTLRBigtableAdmin_UpdateNodeScalingFactorRequest_NodeScalingFactor_NodeScalingFactorUnspecified = @"NODE_SCALING_FACTOR_UNSPECIFIED";
+
 #pragma clang diagnostic push
 #pragma clang diagnostic ignored "-Wdeprecated-declarations"
 #pragma clang diagnostic ignored "-Wdeprecated-implementations"
@@ -773,7 +778,6 @@ NSString * const kGTLRBigtableAdmin_TableProgress_State_StateUnspecified = @"STA
 //
 
 @implementation GTLRBigtableAdmin_GoogleBigtableAdminV2MemoryLayerMemoryConfig
-@dynamic storageSizeGib;
 @end
 
 
@@ -1813,7 +1817,7 @@ NSString * const kGTLRBigtableAdmin_TableProgress_State_StateUnspecified = @"STA
 //
 
 @implementation GTLRBigtableAdmin_RestoreTableRequest
-@dynamic backup, tableId;
+@dynamic backup, table, tableId, updateMask;
 @end
 
 
@@ -2175,6 +2179,26 @@ NSString * const kGTLRBigtableAdmin_TableProgress_State_StateUnspecified = @"STA
 
 @implementation GTLRBigtableAdmin_UpdateMemoryLayerRequest
 @dynamic memoryLayer, updateMask;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRBigtableAdmin_UpdateNodeScalingFactorMetadata
+//
+
+@implementation GTLRBigtableAdmin_UpdateNodeScalingFactorMetadata
+@dynamic finishTime, originalRequest, requestTime;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRBigtableAdmin_UpdateNodeScalingFactorRequest
+//
+
+@implementation GTLRBigtableAdmin_UpdateNodeScalingFactorRequest
+@dynamic name, nodeScalingFactor;
 @end
 
 

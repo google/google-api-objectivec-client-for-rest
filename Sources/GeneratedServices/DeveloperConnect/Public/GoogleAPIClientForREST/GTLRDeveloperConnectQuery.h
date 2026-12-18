@@ -658,6 +658,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnectViewFull;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeveloperConnectCloudPlatform
+ *    @c kGTLRAuthScopeDeveloperConnectReadWrite
  */
 @interface GTLRDeveloperConnectQuery_ProjectsLocationsConnectionsCreate : GTLRDeveloperConnectQuery
 
@@ -866,6 +867,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnectViewFull;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeveloperConnectCloudPlatform
+ *    @c kGTLRAuthScopeDeveloperConnectReadWrite
  */
 @interface GTLRDeveloperConnectQuery_ProjectsLocationsConnectionsGitRepositoryLinksAddPullRequestComment : GTLRDeveloperConnectQuery
 
@@ -900,6 +902,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnectViewFull;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeveloperConnectCloudPlatform
+ *    @c kGTLRAuthScopeDeveloperConnectReadWrite
  */
 @interface GTLRDeveloperConnectQuery_ProjectsLocationsConnectionsGitRepositoryLinksAddPullRequestReviewComment : GTLRDeveloperConnectQuery
 
@@ -939,6 +942,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnectViewFull;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeveloperConnectCloudPlatform
+ *    @c kGTLRAuthScopeDeveloperConnectReadWrite
  */
 @interface GTLRDeveloperConnectQuery_ProjectsLocationsConnectionsGitRepositoryLinksCreate : GTLRDeveloperConnectQuery
 
@@ -1049,6 +1053,8 @@ FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnectViewFull;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeveloperConnectCloudPlatform
+ *    @c kGTLRAuthScopeDeveloperConnectReadOnly
+ *    @c kGTLRAuthScopeDeveloperConnectReadWrite
  */
 @interface GTLRDeveloperConnectQuery_ProjectsLocationsConnectionsGitRepositoryLinksDiffCommit : GTLRDeveloperConnectQuery
 
@@ -1058,7 +1064,10 @@ FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnectViewFull;
 /** Required. The head commit SHA or ref. */
 @property(nonatomic, copy, nullable) NSString *headSha;
 
-/** Required. The resource name of the GitRepositoryLink. */
+/**
+ *  Required. The resource name of the GitRepositoryLink in the format
+ *  `projects/ * /locations/ * /connections/ * /gitRepositoryLinks/ *`.
+ */
 @property(nonatomic, copy, nullable) NSString *name;
 
 /**
@@ -1075,7 +1084,8 @@ FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnectViewFull;
  *
  *  Diff commits for a GitRepositoryLink.
  *
- *  @param name Required. The resource name of the GitRepositoryLink.
+ *  @param name Required. The resource name of the GitRepositoryLink in the
+ *    format `projects/ * /locations/ * /connections/ * /gitRepositoryLinks/ *`.
  *
  *  @return GTLRDeveloperConnectQuery_ProjectsLocationsConnectionsGitRepositoryLinksDiffCommit
  */
@@ -1090,6 +1100,8 @@ FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnectViewFull;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeveloperConnectCloudPlatform
+ *    @c kGTLRAuthScopeDeveloperConnectReadOnly
+ *    @c kGTLRAuthScopeDeveloperConnectReadWrite
  */
 @interface GTLRDeveloperConnectQuery_ProjectsLocationsConnectionsGitRepositoryLinksFetchCommit : GTLRDeveloperConnectQuery
 
@@ -1152,6 +1164,8 @@ FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnectViewFull;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeveloperConnectCloudPlatform
+ *    @c kGTLRAuthScopeDeveloperConnectReadOnly
+ *    @c kGTLRAuthScopeDeveloperConnectReadWrite
  */
 @interface GTLRDeveloperConnectQuery_ProjectsLocationsConnectionsGitRepositoryLinksFetchCommitList : GTLRDeveloperConnectQuery
 
@@ -1223,6 +1237,8 @@ FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnectViewFull;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeveloperConnectCloudPlatform
+ *    @c kGTLRAuthScopeDeveloperConnectReadOnly
+ *    @c kGTLRAuthScopeDeveloperConnectReadWrite
  */
 @interface GTLRDeveloperConnectQuery_ProjectsLocationsConnectionsGitRepositoryLinksFetchFileBlame : GTLRDeveloperConnectQuery
 
@@ -1323,6 +1339,8 @@ FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnectViewFull;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeveloperConnectCloudPlatform
+ *    @c kGTLRAuthScopeDeveloperConnectReadOnly
+ *    @c kGTLRAuthScopeDeveloperConnectReadWrite
  */
 @interface GTLRDeveloperConnectQuery_ProjectsLocationsConnectionsGitRepositoryLinksFetchPullRequest : GTLRDeveloperConnectQuery
 
@@ -1356,6 +1374,8 @@ FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnectViewFull;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeveloperConnectCloudPlatform
+ *    @c kGTLRAuthScopeDeveloperConnectReadOnly
+ *    @c kGTLRAuthScopeDeveloperConnectReadWrite
  */
 @interface GTLRDeveloperConnectQuery_ProjectsLocationsConnectionsGitRepositoryLinksFetchPullRequestList : GTLRDeveloperConnectQuery
 
@@ -1510,6 +1530,8 @@ FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnectViewFull;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeveloperConnectCloudPlatform
+ *    @c kGTLRAuthScopeDeveloperConnectReadOnly
+ *    @c kGTLRAuthScopeDeveloperConnectReadWrite
  */
 @interface GTLRDeveloperConnectQuery_ProjectsLocationsConnectionsGitRepositoryLinksList : GTLRDeveloperConnectQuery
 
@@ -1558,6 +1580,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnectViewFull;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeveloperConnectCloudPlatform
+ *    @c kGTLRAuthScopeDeveloperConnectReadWrite
  */
 @interface GTLRDeveloperConnectQuery_ProjectsLocationsConnectionsGitRepositoryLinksModifyPullRequest : GTLRDeveloperConnectQuery
 
@@ -1594,6 +1617,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnectViewFull;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeveloperConnectCloudPlatform
+ *    @c kGTLRAuthScopeDeveloperConnectReadWrite
  */
 @interface GTLRDeveloperConnectQuery_ProjectsLocationsConnectionsGitRepositoryLinksOpenPullRequest : GTLRDeveloperConnectQuery
 
@@ -1762,6 +1786,8 @@ FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnectViewFull;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeveloperConnectCloudPlatform
+ *    @c kGTLRAuthScopeDeveloperConnectReadOnly
+ *    @c kGTLRAuthScopeDeveloperConnectReadWrite
  */
 @interface GTLRDeveloperConnectQuery_ProjectsLocationsConnectionsList : GTLRDeveloperConnectQuery
 
@@ -2344,6 +2370,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnectViewFull;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeveloperConnectCloudPlatform
+ *    @c kGTLRAuthScopeDeveloperConnectReadWrite
  */
 @interface GTLRDeveloperConnectQuery_ProjectsLocationsOperationsCancel : GTLRDeveloperConnectQuery
 
@@ -2384,6 +2411,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnectViewFull;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeveloperConnectCloudPlatform
+ *    @c kGTLRAuthScopeDeveloperConnectReadWrite
  */
 @interface GTLRDeveloperConnectQuery_ProjectsLocationsOperationsDelete : GTLRDeveloperConnectQuery
 
@@ -2415,6 +2443,8 @@ FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnectViewFull;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeveloperConnectCloudPlatform
+ *    @c kGTLRAuthScopeDeveloperConnectReadOnly
+ *    @c kGTLRAuthScopeDeveloperConnectReadWrite
  */
 @interface GTLRDeveloperConnectQuery_ProjectsLocationsOperationsGet : GTLRDeveloperConnectQuery
 
@@ -2444,6 +2474,8 @@ FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnectViewFull;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeveloperConnectCloudPlatform
+ *    @c kGTLRAuthScopeDeveloperConnectReadOnly
+ *    @c kGTLRAuthScopeDeveloperConnectReadWrite
  */
 @interface GTLRDeveloperConnectQuery_ProjectsLocationsOperationsList : GTLRDeveloperConnectQuery
 

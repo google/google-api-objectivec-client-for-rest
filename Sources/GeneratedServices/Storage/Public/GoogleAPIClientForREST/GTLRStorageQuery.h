@@ -311,40 +311,7 @@ FOUNDATION_EXTERN NSString * const kGTLRStorageProjectionNoAcl;
 @end
 
 /**
- *  Pauses an Anywhere Cache instance.
- *
- *  Method: storage.anywhereCaches.pause
- *
- *  Authorization scope(s):
- *    @c kGTLRAuthScopeStorageCloudPlatform
- *    @c kGTLRAuthScopeStorageDevstorageFullControl
- *    @c kGTLRAuthScopeStorageDevstorageReadWrite
- */
-@interface GTLRStorageQuery_AnywhereCachesPause : GTLRStorageQuery
-
-/** The ID of requested Anywhere Cache instance. */
-@property(nonatomic, copy, nullable) NSString *anywhereCacheId;
-
-/** Name of the parent bucket. */
-@property(nonatomic, copy, nullable) NSString *bucket;
-
-/**
- *  Fetches a @c GTLRStorage_AnywhereCache.
- *
- *  Pauses an Anywhere Cache instance.
- *
- *  @param bucket Name of the parent bucket.
- *  @param anywhereCacheId The ID of requested Anywhere Cache instance.
- *
- *  @return GTLRStorageQuery_AnywhereCachesPause
- */
-+ (instancetype)queryWithBucket:(NSString *)bucket
-                anywhereCacheId:(NSString *)anywhereCacheId;
-
-@end
-
-/**
- *  Resumes a paused or disabled Anywhere Cache instance.
+ *  Resumes a disabled Anywhere Cache instance.
  *
  *  Method: storage.anywhereCaches.resume
  *
@@ -364,7 +331,7 @@ FOUNDATION_EXTERN NSString * const kGTLRStorageProjectionNoAcl;
 /**
  *  Fetches a @c GTLRStorage_AnywhereCache.
  *
- *  Resumes a paused or disabled Anywhere Cache instance.
+ *  Resumes a disabled Anywhere Cache instance.
  *
  *  @param bucket Name of the parent bucket.
  *  @param anywhereCacheId The ID of requested Anywhere Cache instance.

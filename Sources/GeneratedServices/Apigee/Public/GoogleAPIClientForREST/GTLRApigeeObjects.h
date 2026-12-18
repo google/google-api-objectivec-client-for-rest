@@ -33,6 +33,7 @@
 @class GTLRApigee_GoogleCloudApigeeV1ApiDebugSession;
 @class GTLRApigee_GoogleCloudApigeeV1ApiDoc;
 @class GTLRApigee_GoogleCloudApigeeV1ApiDocDocumentation;
+@class GTLRApigee_GoogleCloudApigeeV1ApiKeyBinding;
 @class GTLRApigee_GoogleCloudApigeeV1ApimServiceExtension;
 @class GTLRApigee_GoogleCloudApigeeV1ApimServiceExtensionExtension;
 @class GTLRApigee_GoogleCloudApigeeV1ApimServiceExtensionNetworkConfig;
@@ -55,15 +56,23 @@
 @class GTLRApigee_GoogleCloudApigeeV1AsyncQuery;
 @class GTLRApigee_GoogleCloudApigeeV1AsyncQueryResult;
 @class GTLRApigee_GoogleCloudApigeeV1Attribute;
+@class GTLRApigee_GoogleCloudApigeeV1AuthProvider;
+@class GTLRApigee_GoogleCloudApigeeV1AwsIamConfig;
 @class GTLRApigee_GoogleCloudApigeeV1BatchComputeSecurityAssessmentResultsRequestApiHubApiArray;
 @class GTLRApigee_GoogleCloudApigeeV1BatchComputeSecurityAssessmentResultsRequestApiHubGatewayArray;
 @class GTLRApigee_GoogleCloudApigeeV1BatchComputeSecurityAssessmentResultsRequestIncludeAll;
 @class GTLRApigee_GoogleCloudApigeeV1BatchComputeSecurityAssessmentResultsRequestResourceArray;
 @class GTLRApigee_GoogleCloudApigeeV1BatchComputeSecurityAssessmentResultsRequestResourceArrayResource;
+@class GTLRApigee_GoogleCloudApigeeV1Caching;
 @class GTLRApigee_GoogleCloudApigeeV1CanaryEvaluationMetricLabels;
 @class GTLRApigee_GoogleCloudApigeeV1Certificate;
 @class GTLRApigee_GoogleCloudApigeeV1CertInfo;
+@class GTLRApigee_GoogleCloudApigeeV1ClaimMappings;
+@class GTLRApigee_GoogleCloudApigeeV1ClaimMappings_Custom;
+@class GTLRApigee_GoogleCloudApigeeV1ClientAuth;
+@class GTLRApigee_GoogleCloudApigeeV1ClientCredentialsConfig;
 @class GTLRApigee_GoogleCloudApigeeV1CommonNameConfig;
+@class GTLRApigee_GoogleCloudApigeeV1ComputeAuthProvidersResponseComputedAuthProvider;
 @class GTLRApigee_GoogleCloudApigeeV1ComputeEnvironmentScoresRequestFilter;
 @class GTLRApigee_GoogleCloudApigeeV1ConfigVersion;
 @class GTLRApigee_GoogleCloudApigeeV1ConnectorsPlatformConfig;
@@ -77,6 +86,7 @@
 @class GTLRApigee_GoogleCloudApigeeV1DateRange;
 @class GTLRApigee_GoogleCloudApigeeV1DebugMask;
 @class GTLRApigee_GoogleCloudApigeeV1DebugMask_Namespaces;
+@class GTLRApigee_GoogleCloudApigeeV1Delivery;
 @class GTLRApigee_GoogleCloudApigeeV1Deployment;
 @class GTLRApigee_GoogleCloudApigeeV1DeploymentChangeReportRoutingChange;
 @class GTLRApigee_GoogleCloudApigeeV1DeploymentChangeReportRoutingConflict;
@@ -96,6 +106,7 @@
 @class GTLRApigee_GoogleCloudApigeeV1EndpointAttachment;
 @class GTLRApigee_GoogleCloudApigeeV1EndpointChainingRule;
 @class GTLRApigee_GoogleCloudApigeeV1EntityMetadata;
+@class GTLRApigee_GoogleCloudApigeeV1EntraOboConfig;
 @class GTLRApigee_GoogleCloudApigeeV1EnvironmentClientIPResolutionConfig;
 @class GTLRApigee_GoogleCloudApigeeV1EnvironmentClientIPResolutionConfigHeaderIndexAlgorithm;
 @class GTLRApigee_GoogleCloudApigeeV1EnvironmentConfig_FeatureFlags;
@@ -113,12 +124,14 @@
 @class GTLRApigee_GoogleCloudApigeeV1GraphQLOperationGroup;
 @class GTLRApigee_GoogleCloudApigeeV1GrpcOperationConfig;
 @class GTLRApigee_GoogleCloudApigeeV1GrpcOperationGroup;
+@class GTLRApigee_GoogleCloudApigeeV1IdentityBinding;
 @class GTLRApigee_GoogleCloudApigeeV1Instance;
 @class GTLRApigee_GoogleCloudApigeeV1InstanceAttachment;
 @class GTLRApigee_GoogleCloudApigeeV1InstanceDeploymentStatus;
 @class GTLRApigee_GoogleCloudApigeeV1InstanceDeploymentStatusDeployedRevision;
 @class GTLRApigee_GoogleCloudApigeeV1InstanceDeploymentStatusDeployedRoute;
 @class GTLRApigee_GoogleCloudApigeeV1IntegrationConfig;
+@class GTLRApigee_GoogleCloudApigeeV1JwtBearerAssertionConfig;
 @class GTLRApigee_GoogleCloudApigeeV1KeyAliasReference;
 @class GTLRApigee_GoogleCloudApigeeV1KeystoreConfig;
 @class GTLRApigee_GoogleCloudApigeeV1KeyValueEntry;
@@ -135,6 +148,7 @@
 @class GTLRApigee_GoogleCloudApigeeV1NatAddress;
 @class GTLRApigee_GoogleCloudApigeeV1NodeConfig;
 @class GTLRApigee_GoogleCloudApigeeV1OASDocumentation;
+@class GTLRApigee_GoogleCloudApigeeV1OidcVerifierConfig;
 @class GTLRApigee_GoogleCloudApigeeV1Operation;
 @class GTLRApigee_GoogleCloudApigeeV1OperationConfig;
 @class GTLRApigee_GoogleCloudApigeeV1OperationGroup;
@@ -225,13 +239,18 @@
 @class GTLRApigee_GoogleCloudApigeeV1Session;
 @class GTLRApigee_GoogleCloudApigeeV1SharedFlow;
 @class GTLRApigee_GoogleCloudApigeeV1SharedFlowRevision_EntityMetaDataAsProperties;
+@class GTLRApigee_GoogleCloudApigeeV1SigningKey;
 @class GTLRApigee_GoogleCloudApigeeV1Space;
+@class GTLRApigee_GoogleCloudApigeeV1StaticSecretConfig;
 @class GTLRApigee_GoogleCloudApigeeV1StatsEnvironmentStats;
 @class GTLRApigee_GoogleCloudApigeeV1StatsHostStats;
+@class GTLRApigee_GoogleCloudApigeeV1SubjectMapping;
+@class GTLRApigee_GoogleCloudApigeeV1SubjectMappingTransform;
 @class GTLRApigee_GoogleCloudApigeeV1TargetServerConfig;
 @class GTLRApigee_GoogleCloudApigeeV1TlsInfo;
 @class GTLRApigee_GoogleCloudApigeeV1TlsInfoCommonName;
 @class GTLRApigee_GoogleCloudApigeeV1TlsInfoConfig;
+@class GTLRApigee_GoogleCloudApigeeV1TokenExchangeConfig;
 @class GTLRApigee_GoogleCloudApigeeV1TraceConfigOtelMtlsConfig;
 @class GTLRApigee_GoogleCloudApigeeV1TraceConfigOverride;
 @class GTLRApigee_GoogleCloudApigeeV1TraceSamplingConfig;
@@ -244,6 +263,7 @@
 @class GTLRApigee_GoogleLongrunningOperation;
 @class GTLRApigee_GoogleLongrunningOperation_Metadata;
 @class GTLRApigee_GoogleLongrunningOperation_Response;
+@class GTLRApigee_GoogleProtobufEmpty;
 @class GTLRApigee_GoogleRpcPreconditionFailure;
 @class GTLRApigee_GoogleRpcPreconditionFailureViolation;
 @class GTLRApigee_GoogleRpcStatus;
@@ -340,6 +360,22 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1AnalyticsConfi
  *  Value: "ENABLING"
  */
 FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1AnalyticsConfig_State_Enabling;
+
+// ----------------------------------------------------------------------------
+// GTLRApigee_GoogleCloudApigeeV1ApiKeyBinding.targetField
+
+/**
+ *  The app's `consumerKey` (Developer App or AppGroup app).
+ *
+ *  Value: "APIGEE_CONSUMER_KEY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1ApiKeyBinding_TargetField_ApigeeConsumerKey;
+/**
+ *  Not specified. Rejected.
+ *
+ *  Value: "TARGET_FIELD_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1ApiKeyBinding_TargetField_TargetFieldUnspecified;
 
 // ----------------------------------------------------------------------------
 // GTLRApigee_GoogleCloudApigeeV1ApimServiceExtension.state
@@ -468,14 +504,15 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1ApiProduct_Quo
  */
 FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1ApiProxy_ApiProxyType_ApiProxyTypeUnspecified;
 /**
- *  Configurable API Proxies enable you to develop efficient APIs using simple
- *  configuration while complex execution control flow logic is handled by
- *  Apigee. This type only works with the ARCHIVE deployment type and cannot be
- *  combined with the PROXY deployment type.
+ *  Deprecated: Configurable API proxies are no longer supported. Configurable
+ *  API Proxies enable you to develop efficient APIs using simple configuration
+ *  while complex execution control flow logic is handled by Apigee. This type
+ *  only works with the ARCHIVE deployment type and cannot be combined with the
+ *  PROXY deployment type.
  *
  *  Value: "CONFIGURABLE"
  */
-FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1ApiProxy_ApiProxyType_Configurable;
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1ApiProxy_ApiProxyType_Configurable GTLR_DEPRECATED;
 /**
  *  Programmable API Proxies enable you to develop APIs with highly flexible
  *  behavior using bundled policy configuration and one or more programming
@@ -510,6 +547,22 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1AppGroupMoneti
 FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1AppGroupMonetizationConfig_BillingType_Prepaid;
 
 // ----------------------------------------------------------------------------
+// GTLRApigee_GoogleCloudApigeeV1AwsIamConfig.authModel
+
+/**
+ *  Not specified. Rejected.
+ *
+ *  Value: "AUTH_MODEL_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1AwsIamConfig_AuthModel_AuthModelUnspecified;
+/**
+ *  `AssumeRoleWithWebIdentity` with a Google-signed ID token.
+ *
+ *  Value: "WORKLOAD_IDENTITY_FEDERATION"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1AwsIamConfig_AuthModel_WorkloadIdentityFederation;
+
+// ----------------------------------------------------------------------------
 // GTLRApigee_GoogleCloudApigeeV1BatchComputeSecurityAssessmentResultsRequestResourceArrayResource.type
 
 /**
@@ -530,6 +583,33 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1BatchComputeSe
  *  Value: "RESOURCE_TYPE_UNSPECIFIED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1BatchComputeSecurityAssessmentResultsRequestResourceArrayResource_Type_ResourceTypeUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRApigee_GoogleCloudApigeeV1Caching.keyStrategy
+
+/**
+ *  Defaults to `SUBJECT_AND_AUDIENCE` for user-delegated archetypes and
+ *  `PER_PROVIDER_AND_SCOPE` otherwise.
+ *
+ *  Value: "KEY_STRATEGY_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1Caching_KeyStrategy_KeyStrategyUnspecified;
+/**
+ *  One shared entry per AuthProvider, service account and scopes. Rejected for
+ *  user-delegated archetypes (`TOKEN_EXCHANGE`, `ENTRA_OBO`, and
+ *  `JWT_BEARER_ASSERTION` with `DYNAMIC_USER`): sharing one caller's delegated
+ *  credential across callers would leak it between users.
+ *
+ *  Value: "PER_PROVIDER_AND_SCOPE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1Caching_KeyStrategy_PerProviderAndScope;
+/**
+ *  One entry per mapped subject, audience and scopes. Keyed per AuthProvider
+ *  and service account so credentials are never shared across callers.
+ *
+ *  Value: "SUBJECT_AND_AUDIENCE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1Caching_KeyStrategy_SubjectAndAudience;
 
 // ----------------------------------------------------------------------------
 // GTLRApigee_GoogleCloudApigeeV1CanaryEvaluation.state
@@ -580,6 +660,46 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1CanaryEvaluati
  *  Value: "VERDICT_UNSPECIFIED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1CanaryEvaluation_Verdict_VerdictUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRApigee_GoogleCloudApigeeV1ClientAuth.method
+
+/**
+ *  HTTP Basic with `client_id` and `client_secret`.
+ *
+ *  Value: "CLIENT_SECRET_BASIC"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1ClientAuth_Method_ClientSecretBasic;
+/**
+ *  Form-encoded `client_id` and `client_secret`.
+ *
+ *  Value: "CLIENT_SECRET_POST"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1ClientAuth_Method_ClientSecretPost;
+/**
+ *  Not specified. Rejected.
+ *
+ *  Value: "METHOD_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1ClientAuth_Method_MethodUnspecified;
+/**
+ *  RFC 7523 `client_assertion` signed by Cloud KMS.
+ *
+ *  Value: "PRIVATE_KEY_JWT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1ClientAuth_Method_PrivateKeyJwt;
+/**
+ *  RFC 8705 mTLS client certificate.
+ *
+ *  Value: "TLS_CLIENT_AUTH"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1ClientAuth_Method_TlsClientAuth;
+/**
+ *  Google-signed ID token as `client_assertion`.
+ *
+ *  Value: "WORKLOAD_IDENTITY_FEDERATION"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1ClientAuth_Method_WorkloadIdentityFederation;
 
 // ----------------------------------------------------------------------------
 // GTLRApigee_GoogleCloudApigeeV1DataCollector.type
@@ -660,6 +780,34 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1DataCollectorC
  *  Value: "TYPE_UNSPECIFIED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1DataCollectorConfig_Type_TypeUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRApigee_GoogleCloudApigeeV1Delivery.type
+
+/**
+ *  A cookie.
+ *
+ *  Value: "COOKIE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1Delivery_Type_Cookie;
+/**
+ *  An HTTP header.
+ *
+ *  Value: "HEADER"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1Delivery_Type_Header;
+/**
+ *  A URL query parameter.
+ *
+ *  Value: "QUERY_PARAM"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1Delivery_Type_QueryParam;
+/**
+ *  Defaults to `HEADER`.
+ *
+ *  Value: "TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1Delivery_Type_TypeUnspecified;
 
 // ----------------------------------------------------------------------------
 // GTLRApigee_GoogleCloudApigeeV1Deployment.proxyDeploymentType
@@ -901,14 +1049,15 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1EndpointAttach
  */
 FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1Environment_ApiProxyType_ApiProxyTypeUnspecified;
 /**
- *  Configurable API Proxies enable you to develop efficient APIs using simple
- *  configuration while complex execution control flow logic is handled by
- *  Apigee. This type only works with the ARCHIVE deployment type and cannot be
- *  combined with the PROXY deployment type.
+ *  Deprecated: Configurable API proxies are no longer supported. Configurable
+ *  API Proxies enable you to develop efficient APIs using simple configuration
+ *  while complex execution control flow logic is handled by Apigee. This type
+ *  only works with the ARCHIVE deployment type and cannot be combined with the
+ *  PROXY deployment type.
  *
  *  Value: "CONFIGURABLE"
  */
-FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1Environment_ApiProxyType_Configurable;
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1Environment_ApiProxyType_Configurable GTLR_DEPRECATED;
 /**
  *  Programmable API Proxies enable you to develop APIs with highly flexible
  *  behavior using bundled policy configuration and one or more programming
@@ -1134,6 +1283,28 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1Instance_State
  *  Value: "UPDATING"
  */
 FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1Instance_State_Updating;
+
+// ----------------------------------------------------------------------------
+// GTLRApigee_GoogleCloudApigeeV1JwtBearerAssertionConfig.subjectStrategy
+
+/**
+ *  From the caller's verified claim (user-delegated).
+ *
+ *  Value: "DYNAMIC_USER"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1JwtBearerAssertionConfig_SubjectStrategy_DynamicUser;
+/**
+ *  The fixed `static_subject` (machine-to-machine).
+ *
+ *  Value: "STATIC_SERVICE_USER"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1JwtBearerAssertionConfig_SubjectStrategy_StaticServiceUser;
+/**
+ *  Not specified. Rejected.
+ *
+ *  Value: "SUBJECT_STRATEGY_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1JwtBearerAssertionConfig_SubjectStrategy_SubjectStrategyUnspecified;
 
 // ----------------------------------------------------------------------------
 // GTLRApigee_GoogleCloudApigeeV1MaintenanceUpdatePolicy.maintenanceChannel
@@ -2322,6 +2493,62 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1SecurityProfil
 FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1SecurityProfileV2ProfileAssessmentConfigApiHubGatewayTypeArray_GatewayTypes_ApiHubGatewayTypeUnspecified;
 
 // ----------------------------------------------------------------------------
+// GTLRApigee_GoogleCloudApigeeV1SigningKey.algorithm
+
+/**
+ *  Not specified. Rejected.
+ *
+ *  Value: "ALGORITHM_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1SigningKey_Algorithm_AlgorithmUnspecified;
+/**
+ *  ECDSA P-256 with SHA-256.
+ *
+ *  Value: "ES256"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1SigningKey_Algorithm_Es256;
+/**
+ *  RSASSA-PSS with SHA-256.
+ *
+ *  Value: "PS256"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1SigningKey_Algorithm_Ps256;
+/**
+ *  RSASSA-PKCS1-v1_5 with SHA-256.
+ *
+ *  Value: "RS256"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1SigningKey_Algorithm_Rs256;
+
+// ----------------------------------------------------------------------------
+// GTLRApigee_GoogleCloudApigeeV1SubjectMappingTransform.type
+
+/**
+ *  No rewrite.
+ *
+ *  Value: "NONE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1SubjectMappingTransform_Type_None;
+/**
+ *  Applies the RE2 `pattern` and `replacement`.
+ *
+ *  Value: "REGEX"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1SubjectMappingTransform_Type_Regex;
+/**
+ *  Substitutes the claim value for `{claim}` in `template_value`.
+ *
+ *  Value: "TEMPLATE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1SubjectMappingTransform_Type_Template;
+/**
+ *  Defaults to `NONE`.
+ *
+ *  Value: "TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1SubjectMappingTransform_Type_TypeUnspecified;
+
+// ----------------------------------------------------------------------------
 // GTLRApigee_GoogleCloudApigeeV1TargetServer.protocol
 
 /**
@@ -2402,6 +2629,45 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1TargetServerCo
  *  Value: "PROTOCOL_UNSPECIFIED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1TargetServerConfig_Protocol_ProtocolUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRApigee_GoogleCloudApigeeV1TokenExchangeConfig.delegationMode
+
+/**
+ *  Also sends an `actor_token`, so the exchanged token carries an `act` claim
+ *  naming Apigee.
+ *
+ *  Value: "DELEGATION"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1TokenExchangeConfig_DelegationMode_Delegation;
+/**
+ *  Not specified. Rejected.
+ *
+ *  Value: "DELEGATION_MODE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1TokenExchangeConfig_DelegationMode_DelegationModeUnspecified;
+/**
+ *  Sends `subject_token` only.
+ *
+ *  Value: "IMPERSONATION"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1TokenExchangeConfig_DelegationMode_Impersonation;
+
+// ----------------------------------------------------------------------------
+// GTLRApigee_GoogleCloudApigeeV1TokenExchangeConfig.exchangeProtocol
+
+/**
+ *  Defaults to `RFC8693`.
+ *
+ *  Value: "EXCHANGE_PROTOCOL_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1TokenExchangeConfig_ExchangeProtocol_ExchangeProtocolUnspecified;
+/**
+ *  RFC 8693 OAuth 2.0 Token Exchange.
+ *
+ *  Value: "RFC8693"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleCloudApigeeV1TokenExchangeConfig_ExchangeProtocol_Rfc8693;
 
 // ----------------------------------------------------------------------------
 // GTLRApigee_GoogleCloudApigeeV1TraceConfig.exporter
@@ -3021,7 +3287,32 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType
  */
 @interface GTLRApigee_GoogleCloudApigeeV1AliasRevisionConfig : GTLRObject
 
-/** Location of the alias file. For example, a Google Cloud Storage URI. */
+/**
+ *  Location of the certificate-only file for an alias whose private key is
+ *  provisioned in the hybrid runtime cluster (`key_ref` set, `cert_ref` empty).
+ *  `location` is empty for such aliases.
+ */
+@property(nonatomic, copy, nullable) NSString *certLocation;
+
+/**
+ *  Reference to the certificate chain provisioned in the hybrid runtime
+ *  cluster, in the same form as `key_ref`. When set, `location` and
+ *  `cert_location` are empty and the runtime loads the certificate locally.
+ */
+@property(nonatomic, copy, nullable) NSString *certRef;
+
+/**
+ *  Reference to the private key provisioned in the hybrid runtime cluster, in
+ *  the form `NAME`, `k8s://NAME`, `csi://NAME` or `file:///PATH`. When set,
+ *  `location` is empty and the runtime pairs the locally provisioned key with
+ *  the certificate at `cert_location`, or with `cert_ref` if that is set.
+ */
+@property(nonatomic, copy, nullable) NSString *keyRef;
+
+/**
+ *  Location of the alias file. For example, a Google Cloud Storage URI. Set
+ *  only for aliases without `key_ref` or `cert_ref`.
+ */
 @property(nonatomic, copy, nullable) NSString *location;
 
 /**
@@ -3031,7 +3322,7 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType
 @property(nonatomic, copy, nullable) NSString *name;
 
 /**
- *  type
+ *  Type of alias.
  *
  *  Likely values:
  *    @arg @c kGTLRApigee_GoogleCloudApigeeV1AliasRevisionConfig_Type_AliasTypeUnspecified
@@ -3382,6 +3673,40 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType
 
 
 /**
+ *  Binds a verified token claim to an app key (Developer App or AppGroup app).
+ */
+@interface GTLRApigee_GoogleCloudApigeeV1ApiKeyBinding : GTLRObject
+
+/**
+ *  Optional. If true, loads the app and its approved API Products into the
+ *  request context.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *contextHydrationEnabled;
+
+/**
+ *  Optional. Top-level claim name to read. If unset (recommended), the value
+ *  mapped by `claim_mappings.client_id` is used.
+ */
+@property(nonatomic, copy, nullable) NSString *sourceClaim;
+
+/**
+ *  Required. The Apigee field to match.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1ApiKeyBinding_TargetField_ApigeeConsumerKey
+ *        The app's `consumerKey` (Developer App or AppGroup app). (Value:
+ *        "APIGEE_CONSUMER_KEY")
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1ApiKeyBinding_TargetField_TargetFieldUnspecified
+ *        Not specified. Rejected. (Value: "TARGET_FIELD_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *targetField;
+
+@end
+
+
+/**
  *  APIM Service Extension is a resource under an Apigee Organization that is
  *  used to create APIM Service Extension to route traffic to existing X
  *  instances.
@@ -3614,6 +3939,20 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType
 @property(nonatomic, strong, nullable) GTLRApigee_GoogleCloudApigeeV1GrpcOperationGroup *grpcOperationGroup;
 
 /**
+ *  Optional. Grants this API product to callers that an AuthProvider verifies,
+ *  without a developer app. Each binding names an AuthProvider in the
+ *  organization's project and a CEL expression over `identity`. The API product
+ *  is granted when any binding evaluates to true. Once any API product in the
+ *  organization names an AuthProvider, every API proxy that uses that
+ *  AuthProvider requires a matching API product ("enforced"). Until then, the
+ *  AuthProvider only verifies callers ("verify-only"). AuthProviders with an
+ *  API key binding are always enforced. You can specify a maximum of 10
+ *  bindings. An update replaces the whole list: an empty or omitted list
+ *  removes all bindings from the API product.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRApigee_GoogleCloudApigeeV1IdentityBinding *> *identityBindings;
+
+/**
  *  Response only. Modified time of this environment as milliseconds since
  *  epoch.
  *
@@ -3807,6 +4146,7 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType
  *    @arg @c kGTLRApigee_GoogleCloudApigeeV1ApiProxy_ApiProxyType_ApiProxyTypeUnspecified
  *        API proxy type not specified. (Value: "API_PROXY_TYPE_UNSPECIFIED")
  *    @arg @c kGTLRApigee_GoogleCloudApigeeV1ApiProxy_ApiProxyType_Configurable
+ *        Deprecated: Configurable API proxies are no longer supported.
  *        Configurable API Proxies enable you to develop efficient APIs using
  *        simple configuration while complex execution control flow logic is
  *        handled by Apigee. This type only works with the ARCHIVE deployment
@@ -3969,6 +4309,32 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType
 
 /** List of resource files included in the API proxy revision. */
 @property(nonatomic, strong, nullable) GTLRApigee_GoogleCloudApigeeV1ResourceFiles *resourceFiles;
+
+/**
+ *  Output only. Total number of resource file validation findings from the
+ *  create or update call that produced this revision, including findings left
+ *  out of `resource_file_validation_errors` because of its size limit.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *resourceFileValidationErrorCount;
+
+/**
+ *  Output only. Resource file validation findings, such as problems in OpenAPI
+ *  specs, from the create or update call that produced this revision. Findings
+ *  are stored with the revision and returned on later `Get` calls. Each finding
+ *  keeps the severity it had when the upload was checked. Without
+ *  `treat_resource_file_validation_errors_as_warnings`, any finding, `WARNING`
+ *  included, would have blocked the upload. The severity only says how serious
+ *  the problem is. At most 100 findings are returned, errors before warnings.
+ *  The total number of findings is in `resource_file_validation_error_count`.
+ *  Each entry's `details` include a `google.rpc.ErrorInfo` with domain
+ *  `apigee.googleapis.com`. Its `reason` is the finding category in
+ *  UPPER_SNAKE_CASE (for example, `PARSE_ERROR`), and its `metadata` has the
+ *  `file`, the `location` in the file as an RFC 6901 JSON Pointer (for example,
+ *  `/paths/~1pets/get`), and the `severity` (`ERROR` or `WARNING`).
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRApigee_GoogleRpcStatus *> *resourceFileValidationErrors;
 
 /**
  *  List of the resources included in the API proxy revision formatted as
@@ -4688,6 +5054,120 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType
 
 
 /**
+ *  A named configuration for one IdP (ingress) or one backend token service
+ *  (egress).
+ */
+@interface GTLRApigee_GoogleCloudApigeeV1AuthProvider : GTLRObject
+
+/** Configuration for `AWS_IAM`. */
+@property(nonatomic, strong, nullable) GTLRApigee_GoogleCloudApigeeV1AwsIamConfig *awsIamConfig;
+
+/** Optional. Egress only. How runtimes cache the credential. */
+@property(nonatomic, strong, nullable) GTLRApigee_GoogleCloudApigeeV1Caching *caching;
+
+/** Configuration for `CLIENT_CREDENTIALS`. */
+@property(nonatomic, strong, nullable) GTLRApigee_GoogleCloudApigeeV1ClientCredentialsConfig *clientCredentialsConfig;
+
+/** Output only. Creation time. */
+@property(nonatomic, strong, nullable) GTLRDateTime *createTime;
+
+/**
+ *  Optional. Egress only. OAuth scopes requested when the binding names none.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *defaultScopes;
+
+/**
+ *  Optional. Egress only. How the credential is written onto the outbound
+ *  request.
+ */
+@property(nonatomic, strong, nullable) GTLRApigee_GoogleCloudApigeeV1Delivery *delivery;
+
+/**
+ *  Optional. Description, at most 1024 characters.
+ *
+ *  Remapped to 'descriptionProperty' to avoid NSObject's 'description'.
+ */
+@property(nonatomic, copy, nullable) NSString *descriptionProperty;
+
+/** Optional. Human-readable name, at most 63 characters. */
+@property(nonatomic, copy, nullable) NSString *displayName;
+
+/** Configuration for `ENTRA_OBO`. */
+@property(nonatomic, strong, nullable) GTLRApigee_GoogleCloudApigeeV1EntraOboConfig *entraOboConfig;
+
+/**
+ *  Present to use the deployment service account of the proxy or shared flow
+ *  that holds the binding. A shared flow never falls back to the calling
+ *  proxy's service account.
+ */
+@property(nonatomic, strong, nullable) GTLRApigee_GoogleProtobufEmpty *gatewayServiceAccount;
+
+/** Email of a service account that the runtime acts as. */
+@property(nonatomic, copy, nullable) NSString *gcpServiceAccount;
+
+/** Configuration for `JWT_BEARER_ASSERTION`. */
+@property(nonatomic, strong, nullable) GTLRApigee_GoogleCloudApigeeV1JwtBearerAssertionConfig *jwtBearerAssertionConfig;
+
+/**
+ *  Identifier. Format:
+ *  `projects/{project}/locations/{location}/authProviders/{auth_provider}`.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/** Configuration for `OIDC_VERIFIER`. */
+@property(nonatomic, strong, nullable) GTLRApigee_GoogleCloudApigeeV1OidcVerifierConfig *oidcVerifierConfig;
+
+/** Configuration for `STATIC_SECRET`. */
+@property(nonatomic, strong, nullable) GTLRApigee_GoogleCloudApigeeV1StaticSecretConfig *staticSecretConfig;
+
+/** Configuration for `TOKEN_EXCHANGE`. */
+@property(nonatomic, strong, nullable) GTLRApigee_GoogleCloudApigeeV1TokenExchangeConfig *tokenExchangeConfig;
+
+/** Output only. Last update time. */
+@property(nonatomic, strong, nullable) GTLRDateTime *updateTime;
+
+@end
+
+
+/**
+ *  Configuration for `AWS_IAM`.
+ */
+@interface GTLRApigee_GoogleCloudApigeeV1AwsIamConfig : GTLRObject
+
+/** Optional. The Google ID token's `aud`. Defaults to `sts.amazonaws.com`. */
+@property(nonatomic, copy, nullable) NSString *audience;
+
+/**
+ *  Required. How Apigee obtains AWS credentials.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1AwsIamConfig_AuthModel_AuthModelUnspecified
+ *        Not specified. Rejected. (Value: "AUTH_MODEL_UNSPECIFIED")
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1AwsIamConfig_AuthModel_WorkloadIdentityFederation
+ *        `AssumeRoleWithWebIdentity` with a Google-signed ID token. (Value:
+ *        "WORKLOAD_IDENTITY_FEDERATION")
+ */
+@property(nonatomic, copy, nullable) NSString *authModel;
+
+/** Optional. Overrides the AuthProvider's `google_identity` for this step. */
+@property(nonatomic, copy, nullable) NSString *gcpServiceAccount;
+
+/** Required. AWS region, for example `us-east-1`. */
+@property(nonatomic, copy, nullable) NSString *region;
+
+/**
+ *  Required. The IAM role to assume, for example
+ *  `arn:aws:iam::123456789012:role/ApigeeBedrockCallerRole`.
+ */
+@property(nonatomic, copy, nullable) NSString *roleArn;
+
+/** Required. SigV4 service name, for example `bedrock` or `s3`. */
+@property(nonatomic, copy, nullable) NSString *service;
+
+@end
+
+
+/**
  *  Request for BatchComputeSecurityAssessmentResults.
  */
 @interface GTLRApigee_GoogleCloudApigeeV1BatchComputeSecurityAssessmentResultsRequest : GTLRObject
@@ -4868,6 +5348,57 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType
 
 
 /**
+ *  How runtimes cache an egress credential.
+ */
+@interface GTLRApigee_GoogleCloudApigeeV1Caching : GTLRObject
+
+/**
+ *  Optional. How cache entries are keyed.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1Caching_KeyStrategy_KeyStrategyUnspecified
+ *        Defaults to `SUBJECT_AND_AUDIENCE` for user-delegated archetypes and
+ *        `PER_PROVIDER_AND_SCOPE` otherwise. (Value:
+ *        "KEY_STRATEGY_UNSPECIFIED")
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1Caching_KeyStrategy_PerProviderAndScope
+ *        One shared entry per AuthProvider, service account and scopes.
+ *        Rejected for user-delegated archetypes (`TOKEN_EXCHANGE`, `ENTRA_OBO`,
+ *        and `JWT_BEARER_ASSERTION` with `DYNAMIC_USER`): sharing one caller's
+ *        delegated credential across callers would leak it between users.
+ *        (Value: "PER_PROVIDER_AND_SCOPE")
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1Caching_KeyStrategy_SubjectAndAudience
+ *        One entry per mapped subject, audience and scopes. Keyed per
+ *        AuthProvider and service account so credentials are never shared
+ *        across callers. (Value: "SUBJECT_AND_AUDIENCE")
+ */
+@property(nonatomic, copy, nullable) NSString *keyStrategy;
+
+/**
+ *  Optional. Disables background refresh of credentials before they expire.
+ *  Defaults to false, so preemptive refresh is enabled.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *preemptiveRefreshDisabled;
+
+/**
+ *  Optional. Machine-to-machine credentials: refresh at this percentage of
+ *  their lifetime. Unset applies the default 80.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *refreshThresholdPercent;
+
+/**
+ *  Optional. User-delegated credentials: refresh this long before they expire.
+ *  Defaults to 60s.
+ */
+@property(nonatomic, strong, nullable) GTLRDuration *ttlBuffer;
+
+@end
+
+
+/**
  *  CanaryEvaluation represents the canary analysis between two versions of the
  *  runtime that is serving requests.
  */
@@ -4949,7 +5480,7 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType
 
 
 /**
- *  GTLRApigee_GoogleCloudApigeeV1Certificate
+ *  Chain of X.509 certificates.
  */
 @interface GTLRApigee_GoogleCloudApigeeV1Certificate : GTLRObject
 
@@ -5016,6 +5547,148 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType
 
 
 /**
+ *  Maps verified IdP claims to `identity.*` flow variables. Each value is a
+ *  claim name or a JSONPath into the verified claims.
+ */
+@interface GTLRApigee_GoogleCloudApigeeV1ClaimMappings : GTLRObject
+
+/**
+ *  Optional. Claim holding the OAuth client ID, for example `cid`, `client_id`,
+ *  `azp` or `appid`. Populates `identity.clientId`.
+ */
+@property(nonatomic, copy, nullable) NSString *clientId;
+
+/** Optional. Populates `identity.custom.` for each entry. */
+@property(nonatomic, strong, nullable) GTLRApigee_GoogleCloudApigeeV1ClaimMappings_Custom *custom;
+
+/** Optional. Populates `identity.displayName`. */
+@property(nonatomic, copy, nullable) NSString *displayName;
+
+/**
+ *  Optional. Populates `identity.groups`, normalized to a list of at most 1,000
+ *  strings.
+ */
+@property(nonatomic, copy, nullable) NSString *groups;
+
+/**
+ *  Required. Claim holding the caller's stable ID, for example `sub` or `oid`.
+ *  Never email. Populates `identity.principal`.
+ */
+@property(nonatomic, copy, nullable) NSString *principal;
+
+/**
+ *  Optional. Populates `identity.scopes`. If unset, `scope` then `scp` is used.
+ */
+@property(nonatomic, copy, nullable) NSString *scopes;
+
+/**
+ *  Optional. Populates `identity.team`, which AX records as `identity_team`.
+ */
+@property(nonatomic, copy, nullable) NSString *team;
+
+@end
+
+
+/**
+ *  Optional. Populates `identity.custom.` for each entry.
+ *
+ *  @note This class is documented as having more properties of NSString. Use @c
+ *        -additionalJSONKeys and @c -additionalPropertyForName: to get the list
+ *        of properties and then fetch them; or @c -additionalProperties to
+ *        fetch them all at once.
+ */
+@interface GTLRApigee_GoogleCloudApigeeV1ClaimMappings_Custom : GTLRObject
+@end
+
+
+/**
+ *  How an egress AuthProvider authenticates to its token endpoint. Secrets are
+ *  always Secret Manager references, never inline values.
+ */
+@interface GTLRApigee_GoogleCloudApigeeV1ClientAuth : GTLRObject
+
+/**
+ *  Optional. `WORKLOAD_IDENTITY_FEDERATION` only. The Google ID token's `aud`.
+ *  Defaults to `api://AzureADTokenExchange`, the Microsoft Entra ID value, so
+ *  the default is meaningful only for `ENTRA_OBO`. With `TOKEN_EXCHANGE` or
+ *  `CLIENT_CREDENTIALS`, set `audience` explicitly.
+ */
+@property(nonatomic, copy, nullable) NSString *audience;
+
+/**
+ *  Optional. PEM CA certificates trusted for the token endpoint, in addition to
+ *  public roots.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *caCertificates;
+
+/** Required. The OAuth client ID. */
+@property(nonatomic, copy, nullable) NSString *clientId;
+
+/**
+ *  Optional. Required for `CLIENT_SECRET_*`. Format: `projects/ * /secrets/ *
+ *  /versions/ *`.
+ */
+@property(nonatomic, copy, nullable) NSString *clientSecret;
+
+/** Optional. Overrides the AuthProvider's `google_identity` for this step. */
+@property(nonatomic, copy, nullable) NSString *gcpServiceAccount;
+
+/**
+ *  Required. The client authentication method.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1ClientAuth_Method_ClientSecretBasic
+ *        HTTP Basic with `client_id` and `client_secret`. (Value:
+ *        "CLIENT_SECRET_BASIC")
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1ClientAuth_Method_ClientSecretPost
+ *        Form-encoded `client_id` and `client_secret`. (Value:
+ *        "CLIENT_SECRET_POST")
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1ClientAuth_Method_MethodUnspecified
+ *        Not specified. Rejected. (Value: "METHOD_UNSPECIFIED")
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1ClientAuth_Method_PrivateKeyJwt RFC
+ *        7523 `client_assertion` signed by Cloud KMS. (Value:
+ *        "PRIVATE_KEY_JWT")
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1ClientAuth_Method_TlsClientAuth RFC
+ *        8705 mTLS client certificate. (Value: "TLS_CLIENT_AUTH")
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1ClientAuth_Method_WorkloadIdentityFederation
+ *        Google-signed ID token as `client_assertion`. (Value:
+ *        "WORKLOAD_IDENTITY_FEDERATION")
+ */
+@property(nonatomic, copy, nullable) NSString *method;
+
+/** Optional. Required for `PRIVATE_KEY_JWT`. */
+@property(nonatomic, strong, nullable) GTLRApigee_GoogleCloudApigeeV1SigningKey *signingKey;
+
+/**
+ *  Optional. Required for `TLS_CLIENT_AUTH`. Secret version holding the PEM
+ *  certificate chain.
+ */
+@property(nonatomic, copy, nullable) NSString *tlsClientCertificate;
+
+/**
+ *  Optional. Required for `TLS_CLIENT_AUTH`. Secret version holding the PEM
+ *  private key.
+ */
+@property(nonatomic, copy, nullable) NSString *tlsClientKey;
+
+@end
+
+
+/**
+ *  Configuration for `CLIENT_CREDENTIALS`.
+ */
+@interface GTLRApigee_GoogleCloudApigeeV1ClientCredentialsConfig : GTLRObject
+
+/** Required. How Apigee authenticates to the token endpoint. */
+@property(nonatomic, strong, nullable) GTLRApigee_GoogleCloudApigeeV1ClientAuth *clientAuth;
+
+/** Required. The token endpoint URL. Must be HTTPS. */
+@property(nonatomic, copy, nullable) NSString *tokenEndpoint;
+
+@end
+
+
+/**
  *  GTLRApigee_GoogleCloudApigeeV1CommonNameConfig
  */
 @interface GTLRApigee_GoogleCloudApigeeV1CommonNameConfig : GTLRObject
@@ -5028,6 +5701,46 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType
 @property(nonatomic, strong, nullable) NSNumber *matchWildCards;
 
 @property(nonatomic, copy, nullable) NSString *name;
+
+@end
+
+
+/**
+ *  Response for ComputeAuthProviders. Contains Secret Manager and Cloud KMS
+ *  references, never secret values.
+ */
+@interface GTLRApigee_GoogleCloudApigeeV1ComputeAuthProvidersResponse : GTLRObject
+
+/**
+ *  All AuthProviders in the project and location. Empty when `unchanged` is
+ *  true.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRApigee_GoogleCloudApigeeV1ComputeAuthProvidersResponseComputedAuthProvider *> *authProviders;
+
+/** Opaque unique identifier for the state described by this response. */
+@property(nonatomic, copy, nullable) NSString *ETag;
+
+/** The response data were up-to-date as of this time. */
+@property(nonatomic, strong, nullable) GTLRDateTime *readTime;
+
+/**
+ *  True if the request `etag` matched the current state, in which case
+ *  `auth_providers` is empty.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *unchanged;
+
+@end
+
+
+/**
+ *  Groups an AuthProvider with any future child resources.
+ */
+@interface GTLRApigee_GoogleCloudApigeeV1ComputeAuthProvidersResponseComputedAuthProvider : GTLRObject
+
+/** The AuthProvider. */
+@property(nonatomic, strong, nullable) GTLRApigee_GoogleCloudApigeeV1AuthProvider *authProvider;
 
 @end
 
@@ -5767,6 +6480,51 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType
 
 /** Status of the operation. */
 @property(nonatomic, copy, nullable) NSString *status;
+
+@end
+
+
+/**
+ *  How an egress credential is written onto the outbound request. The
+ *  credential is written only at send time and never into flow variables.
+ */
+@interface GTLRApigee_GoogleCloudApigeeV1Delivery : GTLRObject
+
+/**
+ *  Optional. Whether the caller's inbound `Authorization` header is kept on the
+ *  outbound request. Defaults to false, so the header is stripped, which
+ *  enforces the MCP no-token-passthrough rule.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *incomingAuthHeaderPreserved;
+
+/**
+ *  Optional. Name of the header, query parameter or cookie. Defaults to
+ *  `Authorization`.
+ */
+@property(nonatomic, copy, nullable) NSString *parameter;
+
+/**
+ *  Optional. Value prefix. Unset applies the default `Bearer ` for `HEADER`; an
+ *  explicit empty string sends the credential with no prefix.
+ */
+@property(nonatomic, copy, nullable) NSString *prefix;
+
+/**
+ *  Optional. Where the credential goes.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1Delivery_Type_Cookie A cookie.
+ *        (Value: "COOKIE")
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1Delivery_Type_Header An HTTP
+ *        header. (Value: "HEADER")
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1Delivery_Type_QueryParam A URL
+ *        query parameter. (Value: "QUERY_PARAM")
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1Delivery_Type_TypeUnspecified
+ *        Defaults to `HEADER`. (Value: "TYPE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *type;
 
 @end
 
@@ -6671,6 +7429,29 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType
 
 
 /**
+ *  Configuration for `ENTRA_OBO`.
+ */
+@interface GTLRApigee_GoogleCloudApigeeV1EntraOboConfig : GTLRObject
+
+/**
+ *  Required. How Apigee authenticates to Entra ID. One of `CLIENT_SECRET_POST`,
+ *  `PRIVATE_KEY_JWT` or `WORKLOAD_IDENTITY_FEDERATION`.
+ */
+@property(nonatomic, strong, nullable) GTLRApigee_GoogleCloudApigeeV1ClientAuth *clientAuth;
+
+/** Required. The Microsoft Entra directory (tenant) ID. */
+@property(nonatomic, copy, nullable) NSString *tenantId;
+
+/**
+ *  Optional. The token endpoint URL. Defaults to
+ *  `https://login.microsoftonline.com/{tenant_id}/oauth2/v2.0/token`.
+ */
+@property(nonatomic, copy, nullable) NSString *tokenEndpoint;
+
+@end
+
+
+/**
  *  GTLRApigee_GoogleCloudApigeeV1Environment
  */
 @interface GTLRApigee_GoogleCloudApigeeV1Environment : GTLRObject
@@ -6683,6 +7464,7 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType
  *    @arg @c kGTLRApigee_GoogleCloudApigeeV1Environment_ApiProxyType_ApiProxyTypeUnspecified
  *        API proxy type not specified. (Value: "API_PROXY_TYPE_UNSPECIFIED")
  *    @arg @c kGTLRApigee_GoogleCloudApigeeV1Environment_ApiProxyType_Configurable
+ *        Deprecated: Configurable API proxies are no longer supported.
  *        Configurable API Proxies enable you to develop efficient APIs using
  *        simple configuration while complex execution control flow logic is
  *        handled by Apigee. This type only works with the ARCHIVE deployment
@@ -6874,11 +7656,12 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType
 @property(nonatomic, strong, nullable) GTLRApigee_GoogleCloudApigeeV1RuntimeAddonsConfig *addonsConfig;
 
 /**
- *  The location for the config blob of API Runtime Control, aka Envoy Adapter,
- *  for op-based authentication as a URI, e.g. a Cloud Storage URI. This is only
+ *  Deprecated: Envoy-based configurable gateways are no longer supported. The
+ *  location for the config blob of API Runtime Control, aka Envoy Adapter, for
+ *  op-based authentication as a URI, e.g. a Cloud Storage URI. This is only
  *  used by Envoy-based gateways.
  */
-@property(nonatomic, copy, nullable) NSString *arcConfigLocation;
+@property(nonatomic, copy, nullable) NSString *arcConfigLocation GTLR_DEPRECATED;
 
 /** The algorithm to resolve IP. */
 @property(nonatomic, strong, nullable) GTLRApigee_GoogleCloudApigeeV1EnvironmentConfigClientIPResolutionConfig *clientIpResolutionConfig;
@@ -6921,10 +7704,11 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType
 @property(nonatomic, copy, nullable) NSString *forwardProxyUri;
 
 /**
- *  The location for the gateway config blob as a URI, e.g. a Cloud Storage URI.
+ *  Deprecated: Envoy-based configurable gateways are no longer supported. The
+ *  location for the gateway config blob as a URI, e.g. a Cloud Storage URI.
  *  This is only used by Envoy-based gateways.
  */
-@property(nonatomic, copy, nullable) NSString *gatewayConfigLocation;
+@property(nonatomic, copy, nullable) NSString *gatewayConfigLocation GTLR_DEPRECATED;
 
 /** List of keystores in the environment. */
 @property(nonatomic, strong, nullable) NSArray<GTLRApigee_GoogleCloudApigeeV1KeystoreConfig *> *keystores;
@@ -7259,7 +8043,8 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType
 
 
 /**
- *  GTLRApigee_GoogleCloudApigeeV1FlowHook
+ *  A flow hook point in an environment, and the shared flow attached to it.
+ *  Every environment has all four flow hook points.
  */
 @interface GTLRApigee_GoogleCloudApigeeV1FlowHook : GTLRObject
 
@@ -7573,6 +8358,33 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType
 
 
 /**
+ *  Grants an API product to the callers that one AuthProvider verifies and that
+ *  match a CEL expression.
+ */
+@interface GTLRApigee_GoogleCloudApigeeV1IdentityBinding : GTLRObject
+
+/**
+ *  Required. Resource name of an AuthProvider in the organization's project.
+ *  Use the following structure in your request:
+ *  `projects/{project}/locations/{location}/authProviders/{auth_provider}`
+ *  Apigee does not check that the AuthProvider exists. A binding that names an
+ *  AuthProvider that does not exist never matches.
+ */
+@property(nonatomic, copy, nullable) NSString *authProvider;
+
+/**
+ *  Required. CEL expression that returns a boolean. The only variable is
+ *  `identity`, which has the fields `principal`, `clientId`, `displayName`,
+ *  `provider`, `issuer`, `team`, `groups`, `scopes`, and `custom`. For example:
+ *  `"admins" in identity.groups` The expression can have a maximum of 4,096
+ *  characters and a maximum nesting depth of 32.
+ */
+@property(nonatomic, copy, nullable) NSString *match;
+
+@end
+
+
+/**
  *  GTLRApigee_GoogleCloudApigeeV1IngressConfig
  */
 @interface GTLRApigee_GoogleCloudApigeeV1IngressConfig : GTLRObject
@@ -7873,6 +8685,53 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *enabled;
+
+@end
+
+
+/**
+ *  Configuration for `JWT_BEARER_ASSERTION`.
+ */
+@interface GTLRApigee_GoogleCloudApigeeV1JwtBearerAssertionConfig : GTLRObject
+
+/** Required. The assertion's `aud`. */
+@property(nonatomic, copy, nullable) NSString *audience;
+
+/**
+ *  Optional. How Apigee authenticates to the token endpoint, for token
+ *  endpoints that require client authentication alongside the assertion.
+ */
+@property(nonatomic, strong, nullable) GTLRApigee_GoogleCloudApigeeV1ClientAuth *clientAuth;
+
+/** Required. The assertion's `iss`, usually the backend's client ID. */
+@property(nonatomic, copy, nullable) NSString *issuer;
+
+/** Required. The Cloud KMS key that signs the assertion. */
+@property(nonatomic, strong, nullable) GTLRApigee_GoogleCloudApigeeV1SigningKey *signingKey;
+
+/** Optional. Required for `STATIC_SERVICE_USER`; rejected otherwise. */
+@property(nonatomic, copy, nullable) NSString *staticSubject;
+
+/** Optional. Required for `DYNAMIC_USER`; rejected otherwise. */
+@property(nonatomic, strong, nullable) GTLRApigee_GoogleCloudApigeeV1SubjectMapping *subjectMapping;
+
+/**
+ *  Required. Where the assertion's `sub` comes from.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1JwtBearerAssertionConfig_SubjectStrategy_DynamicUser
+ *        From the caller's verified claim (user-delegated). (Value:
+ *        "DYNAMIC_USER")
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1JwtBearerAssertionConfig_SubjectStrategy_StaticServiceUser
+ *        The fixed `static_subject` (machine-to-machine). (Value:
+ *        "STATIC_SERVICE_USER")
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1JwtBearerAssertionConfig_SubjectStrategy_SubjectStrategyUnspecified
+ *        Not specified. Rejected. (Value: "SUBJECT_STRATEGY_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *subjectStrategy;
+
+/** Required. The token endpoint URL. Must be HTTPS. */
+@property(nonatomic, copy, nullable) NSString *tokenEndpoint;
 
 @end
 
@@ -8273,6 +9132,30 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType
 
 /** The asynchronous queries belong to requested resource name. */
 @property(nonatomic, strong, nullable) NSArray<GTLRApigee_GoogleCloudApigeeV1AsyncQuery *> *queries;
+
+@end
+
+
+/**
+ *  Response for ListAuthProviders.
+ *
+ *  @note This class supports NSFastEnumeration and indexed subscripting over
+ *        its "authProviders" property. If returned as the result of a query, it
+ *        should support automatic pagination (when @c shouldFetchNextPages is
+ *        enabled).
+ */
+@interface GTLRApigee_GoogleCloudApigeeV1ListAuthProvidersResponse : GTLRCollectionObject
+
+/**
+ *  The AuthProviders.
+ *
+ *  @note This property is used to support NSFastEnumeration and indexed
+ *        subscripting on this class.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRApigee_GoogleCloudApigeeV1AuthProvider *> *authProviders;
+
+/** Token for the next page. Empty if there are no more pages. */
+@property(nonatomic, copy, nullable) NSString *nextPageToken;
 
 @end
 
@@ -9424,6 +10307,43 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType
  *  JSON and YAML file formats are supported.
  */
 @property(nonatomic, strong, nullable) GTLRApigee_GoogleCloudApigeeV1DocumentationFile *spec;
+
+@end
+
+
+/**
+ *  Configuration for `OIDC_VERIFIER`. Accepts only asymmetric signing
+ *  algorithms (RS*, PS256, ES*).
+ */
+@interface GTLRApigee_GoogleCloudApigeeV1OidcVerifierConfig : GTLRObject
+
+/**
+ *  Optional. If set, resolves the caller's app (Developer App or AppGroup app)
+ *  from a token claim (the app-centric model). If unset, API Products match
+ *  through `identityBindings` (the app-less model).
+ */
+@property(nonatomic, strong, nullable) GTLRApigee_GoogleCloudApigeeV1ApiKeyBinding *apiKeyBinding;
+
+/** Required. Maps IdP claims to `identity.*` flow variables. */
+@property(nonatomic, strong, nullable) GTLRApigee_GoogleCloudApigeeV1ClaimMappings *claimMappings;
+
+/**
+ *  Optional. Allowed clock skew for `exp`, `nbf` and `iat`. Defaults to 60s; at
+ *  most 300s.
+ */
+@property(nonatomic, strong, nullable) GTLRDuration *clockSkew;
+
+/** Required. URL of the IdP's OIDC discovery document. Must be HTTPS. */
+@property(nonatomic, copy, nullable) NSString *discoveryUri;
+
+/**
+ *  Optional. Accepted `aud` values, at most 20. A proxy can override them with
+ *  ``.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *expectedAudiences;
+
+/** Required. Accepted `iss` values. */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *requiredIssuers;
 
 @end
 
@@ -13328,6 +14248,32 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType
 @property(nonatomic, strong, nullable) GTLRApigee_GoogleCloudApigeeV1ResourceFiles *resourceFiles;
 
 /**
+ *  Output only. Total number of resource file validation findings from the
+ *  create or update call that produced this revision, including findings left
+ *  out of `resource_file_validation_errors` because of its size limit.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *resourceFileValidationErrorCount;
+
+/**
+ *  Output only. Resource file validation findings, such as problems in OpenAPI
+ *  specs, from the create or update call that produced this revision. Findings
+ *  are stored with the revision and returned on later `Get` calls. Each finding
+ *  keeps the severity it had when the upload was checked. Without
+ *  `treat_resource_file_validation_errors_as_warnings`, any finding, `WARNING`
+ *  included, would have blocked the upload. The severity only says how serious
+ *  the problem is. At most 100 findings are returned, errors before warnings.
+ *  The total number of findings is in `resource_file_validation_error_count`.
+ *  Each entry's `details` include a `google.rpc.ErrorInfo` with domain
+ *  `apigee.googleapis.com`. Its `reason` is the finding category in
+ *  UPPER_SNAKE_CASE (for example, `PARSE_ERROR`), and its `metadata` has the
+ *  `file`, the `location` in the file as an RFC 6901 JSON Pointer (for example,
+ *  `/paths/~1pets/get`), and the `severity` (`ERROR` or `WARNING`).
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRApigee_GoogleRpcStatus *> *resourceFileValidationErrors;
+
+/**
  *  A list of the resources included in this shared flow revision formatted as
  *  "{type}://{name}".
  */
@@ -13358,6 +14304,41 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType
 
 
 /**
+ *  A Cloud KMS signing key.
+ */
+@interface GTLRApigee_GoogleCloudApigeeV1SigningKey : GTLRObject
+
+/**
+ *  Required. The JWS signing algorithm. Must match the key version.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1SigningKey_Algorithm_AlgorithmUnspecified
+ *        Not specified. Rejected. (Value: "ALGORITHM_UNSPECIFIED")
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1SigningKey_Algorithm_Es256 ECDSA
+ *        P-256 with SHA-256. (Value: "ES256")
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1SigningKey_Algorithm_Ps256
+ *        RSASSA-PSS with SHA-256. (Value: "PS256")
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1SigningKey_Algorithm_Rs256
+ *        RSASSA-PKCS1-v1_5 with SHA-256. (Value: "RS256")
+ */
+@property(nonatomic, copy, nullable) NSString *algorithm;
+
+/**
+ *  Required. Format: `projects/ * /locations/ * /keyRings/ * /cryptoKeys/ *
+ *  /cryptoKeyVersions/ *`.
+ */
+@property(nonatomic, copy, nullable) NSString *kmsKeyVersion;
+
+/**
+ *  Optional. SHA-256 certificate thumbprint, sent as the JWS `x5t#S256` header.
+ *  Required by Microsoft Entra ID.
+ */
+@property(nonatomic, copy, nullable) NSString *x5tS256;
+
+@end
+
+
+/**
  *  Organization space resource.
  */
 @interface GTLRApigee_GoogleCloudApigeeV1Space : GTLRObject
@@ -13376,6 +14357,21 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType
 
 /** Output only. Last modified timestamp of the space. */
 @property(nonatomic, strong, nullable) GTLRDateTime *updateTime;
+
+@end
+
+
+/**
+ *  Configuration for `STATIC_SECRET`.
+ */
+@interface GTLRApigee_GoogleCloudApigeeV1StaticSecretConfig : GTLRObject
+
+/**
+ *  Required. The Secret Manager secret version holding the API key or token.
+ *  Format: `projects/ * /secrets/ * /versions/ *`. `versions/latest` is polled
+ *  for rotation.
+ */
+@property(nonatomic, copy, nullable) NSString *secretVersion;
 
 @end
 
@@ -13452,6 +14448,68 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType
 
 /** Hostname used in query. */
 @property(nonatomic, copy, nullable) NSString *name;
+
+@end
+
+
+/**
+ *  Selects and rewrites the user's subject for user-delegated archetypes.
+ */
+@interface GTLRApigee_GoogleCloudApigeeV1SubjectMapping : GTLRObject
+
+/** Optional. Claims tried in order when `source_claim` is absent. */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *fallbackClaims;
+
+/**
+ *  Optional. If set, the mapped subject is also sent in this request parameter,
+ *  for example `requested_subject`.
+ */
+@property(nonatomic, copy, nullable) NSString *requestParam;
+
+/** Required. A claim verified at ingress, for example `email`. */
+@property(nonatomic, copy, nullable) NSString *sourceClaim;
+
+/**
+ *  Optional. RFC 8693 `subject_token_type`. Defaults to
+ *  `urn:ietf:params:oauth:token-type:jwt`.
+ */
+@property(nonatomic, copy, nullable) NSString *subjectTokenType;
+
+/** Optional. Optional rewrite of the selected value. */
+@property(nonatomic, strong, nullable) GTLRApigee_GoogleCloudApigeeV1SubjectMappingTransform *transform;
+
+@end
+
+
+/**
+ *  An in-memory rewrite of the selected claim value.
+ */
+@interface GTLRApigee_GoogleCloudApigeeV1SubjectMappingTransform : GTLRObject
+
+/** Optional. `REGEX` only. RE2 pattern. */
+@property(nonatomic, copy, nullable) NSString *pattern;
+
+/** Optional. `REGEX` only. Replacement string. */
+@property(nonatomic, copy, nullable) NSString *replacement;
+
+/** Optional. `TEMPLATE` only, for example `{claim}\@salesforce.corp.com`. */
+@property(nonatomic, copy, nullable) NSString *templateValue;
+
+/**
+ *  Required. The rewrite type.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1SubjectMappingTransform_Type_None
+ *        No rewrite. (Value: "NONE")
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1SubjectMappingTransform_Type_Regex
+ *        Applies the RE2 `pattern` and `replacement`. (Value: "REGEX")
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1SubjectMappingTransform_Type_Template
+ *        Substitutes the claim value for `{claim}` in `template_value`. (Value:
+ *        "TEMPLATE")
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1SubjectMappingTransform_Type_TypeUnspecified
+ *        Defaults to `NONE`. (Value: "TYPE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *type;
 
 @end
 
@@ -13804,6 +14862,68 @@ FOUNDATION_EXTERN NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType
  *  `organizations/{org}/environments/{env}/references/{reference}`
  */
 @property(nonatomic, copy, nullable) NSString *trustStore;
+
+@end
+
+
+/**
+ *  Configuration for `TOKEN_EXCHANGE`.
+ */
+@interface GTLRApigee_GoogleCloudApigeeV1TokenExchangeConfig : GTLRObject
+
+/**
+ *  Optional. `DELEGATION` only. Service account for the actor token. Overrides
+ *  the AuthProvider's `google_identity`.
+ */
+@property(nonatomic, copy, nullable) NSString *actorServiceAccount;
+
+/** Required. How Apigee authenticates to the token endpoint. */
+@property(nonatomic, strong, nullable) GTLRApigee_GoogleCloudApigeeV1ClientAuth *clientAuth;
+
+/**
+ *  Required. Delegation or impersonation.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1TokenExchangeConfig_DelegationMode_Delegation
+ *        Also sends an `actor_token`, so the exchanged token carries an `act`
+ *        claim naming Apigee. (Value: "DELEGATION")
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1TokenExchangeConfig_DelegationMode_DelegationModeUnspecified
+ *        Not specified. Rejected. (Value: "DELEGATION_MODE_UNSPECIFIED")
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1TokenExchangeConfig_DelegationMode_Impersonation
+ *        Sends `subject_token` only. (Value: "IMPERSONATION")
+ */
+@property(nonatomic, copy, nullable) NSString *delegationMode;
+
+/**
+ *  Optional. The exchange protocol.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1TokenExchangeConfig_ExchangeProtocol_ExchangeProtocolUnspecified
+ *        Defaults to `RFC8693`. (Value: "EXCHANGE_PROTOCOL_UNSPECIFIED")
+ *    @arg @c kGTLRApigee_GoogleCloudApigeeV1TokenExchangeConfig_ExchangeProtocol_Rfc8693
+ *        RFC 8693 OAuth 2.0 Token Exchange. (Value: "RFC8693")
+ */
+@property(nonatomic, copy, nullable) NSString *exchangeProtocol;
+
+/**
+ *  Optional. RFC 8693 `requested_token_type`. Defaults to
+ *  `urn:ietf:params:oauth:token-type:access_token`.
+ */
+@property(nonatomic, copy, nullable) NSString *requestedTokenType;
+
+/**
+ *  Required. How the user's subject is derived from the verified caller token.
+ */
+@property(nonatomic, strong, nullable) GTLRApigee_GoogleCloudApigeeV1SubjectMapping *subjectMapping;
+
+/** Optional. RFC 8693 `audience` parameter. */
+@property(nonatomic, copy, nullable) NSString *targetAudience;
+
+/** Optional. RFC 8693 / RFC 8707 `resource` parameters. */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *targetResources;
+
+/** Required. The token endpoint URL. Must be HTTPS. */
+@property(nonatomic, copy, nullable) NSString *tokenEndpoint;
 
 @end
 

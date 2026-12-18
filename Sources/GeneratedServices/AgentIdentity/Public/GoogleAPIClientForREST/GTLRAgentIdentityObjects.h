@@ -40,6 +40,7 @@
 @class GTLRAgentIdentity_Location_Metadata;
 @class GTLRAgentIdentity_Policy;
 @class GTLRAgentIdentity_Pool;
+@class GTLRAgentIdentity_ResourcePolicyMember;
 @class GTLRAgentIdentity_ThreeLeggedOAuth;
 @class GTLRAgentIdentity_TwoLeggedOAuth;
 @class GTLRAgentIdentity_WorkforceIdentityFederation;
@@ -267,12 +268,19 @@ FOUNDATION_EXTERN NSString * const kGTLRAgentIdentity_AuthProvider_State_StateUn
 
 
 /**
- *  Configuration for API key authentication.
+ *  Provides configuration for API key authentication.
  */
 @interface GTLRAgentIdentity_ApiKeyParams : GTLRObject
 
 /** Optional. Input only. The API key for this auth provider. */
 @property(nonatomic, copy, nullable) NSString *apiKey;
+
+/**
+ *  Optional. Secret Manager secret version for the API key. This field is
+ *  mutually exclusive with `api_key`. If both are provided, the request will
+ *  fail.
+ */
+@property(nonatomic, copy, nullable) NSString *apiKeySecretVersion;
 
 @end
 
@@ -440,6 +448,12 @@ FOUNDATION_EXTERN NSString * const kGTLRAgentIdentity_AuthProvider_State_StateUn
 @property(nonatomic, copy, nullable) NSString *name;
 
 /**
+ *  Output only. The IAM principal identifiers for this auth provider's resource
+ *  identity, used to represent this resource in IAM policies.
+ */
+@property(nonatomic, strong, nullable) GTLRAgentIdentity_ResourcePolicyMember *policyMember;
+
+/**
  *  Output only. The state of the auth provider.
  *
  *  Likely values:
@@ -590,7 +604,8 @@ FOUNDATION_EXTERN NSString * const kGTLRAgentIdentity_AuthProvider_State_StateUn
 
 
 /**
- *  Configuration for client ID and client assertion JWT authentication.
+ *  Provides configuration for client ID and client assertion JWT
+ *  authentication.
  */
 @interface GTLRAgentIdentity_ClientAssertionJwtAuth : GTLRObject
 
@@ -601,7 +616,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAgentIdentity_AuthProvider_State_StateUn
 
 
 /**
- *  Configuration for client ID and client secret authentication.
+ *  Provides configuration for client ID and client secret authentication.
  */
 @interface GTLRAgentIdentity_ClientSecretAuth : GTLRObject
 
@@ -615,7 +630,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAgentIdentity_AuthProvider_State_StateUn
 
 
 /**
- *  Configuration parameters for the Connector Reference auth provider.
+ *  Provides configuration parameters for the Connector Reference auth provider.
  */
 @interface GTLRAgentIdentity_ConnectorReferenceAuthProvider : GTLRObject
 
@@ -625,7 +640,13 @@ FOUNDATION_EXTERN NSString * const kGTLRAgentIdentity_AuthProvider_State_StateUn
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRAgentIdentity_ConnectorReferenceAuthProvider_AuthorizationDetails_Item *> *authorizationDetails;
 
-/** Required. The name of the referenced connector. */
+/**
+ *  Required. The name of the referenced connector. For Gemini Enterprise, this
+ *  is either a Data Connector name
+ *  (`projects/{project}/locations/{location}/collections/{collection}/dataConnector`)
+ *  or an Authorization name
+ *  (`projects/{project}/locations/{location}/authorizations/{authorization}`).
+ */
 @property(nonatomic, copy, nullable) NSString *connector;
 
 @end
@@ -644,7 +665,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAgentIdentity_AuthProvider_State_StateUn
 
 
 /**
- *  Configuration parameters for the Cross-App Access auth provider.
+ *  Provides configuration parameters for the Cross-App Access auth provider.
  */
 @interface GTLRAgentIdentity_CrossAppAccessAuthProvider : GTLRObject
 
@@ -816,7 +837,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAgentIdentity_AuthProvider_State_StateUn
 
 
 /**
- *  Configuration for Gemini Enterprise authentication.
+ *  Provides configuration for Gemini Enterprise authentication.
  */
 @interface GTLRAgentIdentity_GeminiEnterpriseAuthProviderParams : GTLRObject
 @end
@@ -1192,6 +1213,33 @@ FOUNDATION_EXTERN NSString * const kGTLRAgentIdentity_AuthProvider_State_StateUn
 
 
 /**
+ *  Output-only policy member strings of a Google Cloud resource's built-in
+ *  identity.
+ */
+@interface GTLRAgentIdentity_ResourcePolicyMember : GTLRObject
+
+/**
+ *  Output only. IAM policy binding member referring to a Google Cloud resource
+ *  by user-assigned name (https://google.aip.dev/122). If a resource is deleted
+ *  and recreated with the same name, the binding will be applicable to the new
+ *  resource. Example:
+ *  `principal://parametermanager.googleapis.com/projects/12345/name/locations/us-central1-a/parameters/my-parameter`
+ */
+@property(nonatomic, copy, nullable) NSString *iamPolicyNamePrincipal;
+
+/**
+ *  Output only. IAM policy binding member referring to a Google Cloud resource
+ *  by system-assigned unique identifier (https://google.aip.dev/148#uid). If a
+ *  resource is deleted and recreated with the same name, the binding will not
+ *  be applicable to the new resource Example:
+ *  `principal://parametermanager.googleapis.com/projects/12345/uid/locations/us-central1-a/parameters/a918fed5`
+ */
+@property(nonatomic, copy, nullable) NSString *iamPolicyUidPrincipal;
+
+@end
+
+
+/**
  *  Request message for `RevokeAuthorization`.
  */
 @interface GTLRAgentIdentity_RevokeAuthorizationRequest : GTLRObject
@@ -1262,7 +1310,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAgentIdentity_AuthProvider_State_StateUn
 
 
 /**
- *  Configuration for 3-legged OAuth (3LO) authentication.
+ *  Provides configuration for 3-legged OAuth (3LO) authentication.
  */
 @interface GTLRAgentIdentity_ThreeLeggedOAuth : GTLRObject
 
@@ -1277,6 +1325,13 @@ FOUNDATION_EXTERN NSString * const kGTLRAgentIdentity_AuthProvider_State_StateUn
 
 /** Optional. Input only. The client secret of the OAuth client. */
 @property(nonatomic, copy, nullable) NSString *clientSecret;
+
+/**
+ *  Optional. Secret Manager secret version for the client secret. This field is
+ *  mutually exclusive with `client_secret`. If both are provided, the request
+ *  will fail.
+ */
+@property(nonatomic, copy, nullable) NSString *clientSecretSecretVersion;
 
 /**
  *  Optional. The default continue URI for the 3LO flow, used when no continue
@@ -1308,7 +1363,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAgentIdentity_AuthProvider_State_StateUn
 
 
 /**
- *  Configuration for 2-legged OAuth (2LO) authentication.
+ *  Provides configuration for 2-legged OAuth (2LO) authentication.
  */
 @interface GTLRAgentIdentity_TwoLeggedOAuth : GTLRObject
 
@@ -1317,6 +1372,13 @@ FOUNDATION_EXTERN NSString * const kGTLRAgentIdentity_AuthProvider_State_StateUn
 
 /** Optional. Input only. The client secret of the OAuth client. */
 @property(nonatomic, copy, nullable) NSString *clientSecret;
+
+/**
+ *  Optional. Secret Manager secret version for the client secret. This field is
+ *  mutually exclusive with `client_secret`. If both are provided, the request
+ *  will fail.
+ */
+@property(nonatomic, copy, nullable) NSString *clientSecretSecretVersion;
 
 /** Optional. The token endpoint of the OAuth client. */
 @property(nonatomic, copy, nullable) NSString *tokenUrl;

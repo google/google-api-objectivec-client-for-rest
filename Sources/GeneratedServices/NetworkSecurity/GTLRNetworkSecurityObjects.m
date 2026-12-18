@@ -1112,8 +1112,9 @@ NSString * const kGTLRNetworkSecurity_WildfireVerdictChangeRequest_State_Verdict
 
 @implementation GTLRNetworkSecurity_FirewallEndpoint
 @dynamic associatedNetworks, associations, billingProjectId, createTime,
-         descriptionProperty, endpointSettings, labels, name, reconciling,
-         satisfiesPzi, satisfiesPzs, state, updateTime, wildfireSettings;
+         descriptionProperty, endpointSettings, kmsKey, labels, name,
+         reconciling, satisfiesPzi, satisfiesPzs, state, updateTime,
+         wildfireSettings;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"descriptionProperty" : @"description" };
@@ -1668,11 +1669,12 @@ NSString * const kGTLRNetworkSecurity_WildfireVerdictChangeRequest_State_Verdict
 //
 
 @implementation GTLRNetworkSecurity_ListAuthorizationPoliciesResponse
-@dynamic authorizationPolicies, nextPageToken;
+@dynamic authorizationPolicies, nextPageToken, unreachable;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
-    @"authorizationPolicies" : [GTLRNetworkSecurity_AuthorizationPolicy class]
+    @"authorizationPolicies" : [GTLRNetworkSecurity_AuthorizationPolicy class],
+    @"unreachable" : [NSString class]
   };
   return map;
 }

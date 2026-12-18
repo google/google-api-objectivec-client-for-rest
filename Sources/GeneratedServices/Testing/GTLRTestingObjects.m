@@ -250,8 +250,9 @@ NSString * const kGTLRTesting_TestMatrix_State_Validating      = @"VALIDATING";
 //
 
 @implementation GTLRTesting_AndroidInstrumentationTest
-@dynamic appApk, appBundle, appPackageId, orchestratorOption, shardingOption,
-         testApk, testPackageId, testRunnerClass, testTargets;
+@dynamic appApk, appBundle, appPackageId, instrumentInPrivateComputeCore,
+         orchestratorOption, shardingOption, testApk, testPackageId,
+         testRunnerClass, testTargets;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{

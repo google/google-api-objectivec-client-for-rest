@@ -3418,7 +3418,11 @@ FOUNDATION_EXTERN NSString * const kGTLRWebContentPublisher_QuestionTemplate_Con
  */
 @interface GTLRWebContentPublisher_Cta : GTLRObject
 
-/** Required. The user-visible display name of the CTA. */
+/**
+ *  Optional. The user-visible display name of the CTA (up to 40 characters).
+ *  Defaults to a server-specified name based on the CTA type when omitted on
+ *  creation.
+ */
 @property(nonatomic, copy, nullable) NSString *displayName;
 
 /**
@@ -3497,7 +3501,7 @@ FOUNDATION_EXTERN NSString * const kGTLRWebContentPublisher_QuestionTemplate_Con
 @property(nonatomic, copy, nullable) NSString *categoryLabel;
 
 /**
- *  Optional. The question prompt displayed to readers (up to 140 characters).
+ *  Required. The question prompt displayed to readers (up to 140 characters).
  */
 @property(nonatomic, copy, nullable) NSString *displayText;
 

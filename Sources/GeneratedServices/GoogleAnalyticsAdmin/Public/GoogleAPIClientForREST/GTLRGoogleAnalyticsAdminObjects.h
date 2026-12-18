@@ -2997,7 +2997,7 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleAnalyticsAdmin_V1betaSearchChangeH
 
 /**
  *  Optional. If set, only return changes if they are made by a user in this
- *  list.
+ *  list. At most 100 email addresses can be specified.
  */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *actorEmail;
 

@@ -20,28 +20,6 @@
 
 @end
 
-@implementation GTLRDataCatalogQuery_CatalogSearch
-
-+ (instancetype)queryWithObject:(GTLRDataCatalog_GoogleCloudDatacatalogV1SearchCatalogRequest *)object {
-  if (object == nil) {
-#if defined(DEBUG) && DEBUG
-    NSAssert(object != nil, @"Got a nil object");
-#endif
-    return nil;
-  }
-  NSString *pathURITemplate = @"v1/catalog:search";
-  GTLRDataCatalogQuery_CatalogSearch *query =
-    [[self alloc] initWithPathURITemplate:pathURITemplate
-                               HTTPMethod:@"POST"
-                       pathParameterNames:nil];
-  query.bodyObject = object;
-  query.expectedObjectClass = [GTLRDataCatalog_GoogleCloudDatacatalogV1SearchCatalogResponse class];
-  query.loggingName = @"datacatalog.catalog.search";
-  return query;
-}
-
-@end
-
 @implementation GTLRDataCatalogQuery_OrganizationsLocationsRetrieveConfig
 
 @dynamic name;
@@ -102,82 +80,6 @@
   query.name = name;
   query.expectedObjectClass = [GTLRDataCatalog_GoogleCloudDatacatalogV1MigrationConfig class];
   query.loggingName = @"datacatalog.organizations.locations.setConfig";
-  return query;
-}
-
-@end
-
-@implementation GTLRDataCatalogQuery_ProjectsLocationsOperationsCancel
-
-@dynamic name;
-
-+ (instancetype)queryWithName:(NSString *)name {
-  NSArray *pathParams = @[ @"name" ];
-  NSString *pathURITemplate = @"v1/{+name}:cancel";
-  GTLRDataCatalogQuery_ProjectsLocationsOperationsCancel *query =
-    [[self alloc] initWithPathURITemplate:pathURITemplate
-                               HTTPMethod:@"POST"
-                       pathParameterNames:pathParams];
-  query.name = name;
-  query.expectedObjectClass = [GTLRDataCatalog_Empty class];
-  query.loggingName = @"datacatalog.projects.locations.operations.cancel";
-  return query;
-}
-
-@end
-
-@implementation GTLRDataCatalogQuery_ProjectsLocationsOperationsDelete
-
-@dynamic name;
-
-+ (instancetype)queryWithName:(NSString *)name {
-  NSArray *pathParams = @[ @"name" ];
-  NSString *pathURITemplate = @"v1/{+name}";
-  GTLRDataCatalogQuery_ProjectsLocationsOperationsDelete *query =
-    [[self alloc] initWithPathURITemplate:pathURITemplate
-                               HTTPMethod:@"DELETE"
-                       pathParameterNames:pathParams];
-  query.name = name;
-  query.expectedObjectClass = [GTLRDataCatalog_Empty class];
-  query.loggingName = @"datacatalog.projects.locations.operations.delete";
-  return query;
-}
-
-@end
-
-@implementation GTLRDataCatalogQuery_ProjectsLocationsOperationsGet
-
-@dynamic name;
-
-+ (instancetype)queryWithName:(NSString *)name {
-  NSArray *pathParams = @[ @"name" ];
-  NSString *pathURITemplate = @"v1/{+name}";
-  GTLRDataCatalogQuery_ProjectsLocationsOperationsGet *query =
-    [[self alloc] initWithPathURITemplate:pathURITemplate
-                               HTTPMethod:nil
-                       pathParameterNames:pathParams];
-  query.name = name;
-  query.expectedObjectClass = [GTLRDataCatalog_Operation class];
-  query.loggingName = @"datacatalog.projects.locations.operations.get";
-  return query;
-}
-
-@end
-
-@implementation GTLRDataCatalogQuery_ProjectsLocationsOperationsList
-
-@dynamic filter, name, pageSize, pageToken, returnPartialSuccess;
-
-+ (instancetype)queryWithName:(NSString *)name {
-  NSArray *pathParams = @[ @"name" ];
-  NSString *pathURITemplate = @"v1/{+name}/operations";
-  GTLRDataCatalogQuery_ProjectsLocationsOperationsList *query =
-    [[self alloc] initWithPathURITemplate:pathURITemplate
-                               HTTPMethod:nil
-                       pathParameterNames:pathParams];
-  query.name = name;
-  query.expectedObjectClass = [GTLRDataCatalog_ListOperationsResponse class];
-  query.loggingName = @"datacatalog.projects.locations.operations.list";
   return query;
 }
 

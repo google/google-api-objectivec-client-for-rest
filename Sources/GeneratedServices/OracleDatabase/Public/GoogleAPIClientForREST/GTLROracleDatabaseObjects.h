@@ -14723,7 +14723,10 @@ FOUNDATION_EXTERN NSString * const kGTLROracleDatabase_TestGoldengateConnectionA
 /**
  *  Required. The timestamp to which the Autonomous Database refreshable clone
  *  will be refreshed. Changes made in the primary database after this timestamp
- *  are not part of the data refresh.
+ *  are not part of the data refresh. The timestamp must be at least 1 minute in
+ *  the past, at most 7 days in the past, and later than the previous refresh
+ *  point. If more than 7 days pass without a refresh, the clone automatically
+ *  disconnects from its source database and you must re-clone the database.
  */
 @property(nonatomic, strong, nullable) GTLRDateTime *refreshCutoffTime;
 

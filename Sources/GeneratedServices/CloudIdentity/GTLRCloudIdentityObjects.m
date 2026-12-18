@@ -903,6 +903,15 @@ NSString * const kGTLRCloudIdentity_UserInvitation_State_StateUnspecified = @"ST
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRCloudIdentity_GoogleAppsCloudidentityDevicesV1SignoutDeviceUserResponse
+//
+
+@implementation GTLRCloudIdentity_GoogleAppsCloudidentityDevicesV1SignoutDeviceUserResponse
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRCloudIdentity_GoogleAppsCloudidentityDevicesV1UpdateClientStateMetadata
 //
 

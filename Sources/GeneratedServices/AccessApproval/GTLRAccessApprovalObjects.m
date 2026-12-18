@@ -22,12 +22,53 @@ NSString * const kGTLRAccessApproval_AccessReason_Type_GoogleResponseToProductio
 NSString * const kGTLRAccessApproval_AccessReason_Type_ThirdPartyDataRequest = @"THIRD_PARTY_DATA_REQUEST";
 NSString * const kGTLRAccessApproval_AccessReason_Type_TypeUnspecified = @"TYPE_UNSPECIFIED";
 
+// GTLRAccessApproval_ApprovalRequest.requestedPrincipalType
+NSString * const kGTLRAccessApproval_ApprovalRequest_RequestedPrincipalType_PrincipalTypeAgent = @"PRINCIPAL_TYPE_AGENT";
+NSString * const kGTLRAccessApproval_ApprovalRequest_RequestedPrincipalType_PrincipalTypeEmployee = @"PRINCIPAL_TYPE_EMPLOYEE";
+NSString * const kGTLRAccessApproval_ApprovalRequest_RequestedPrincipalType_PrincipalTypeEmployeeAgent = @"PRINCIPAL_TYPE_EMPLOYEE_AGENT";
+NSString * const kGTLRAccessApproval_ApprovalRequest_RequestedPrincipalType_PrincipalTypeUnspecified = @"PRINCIPAL_TYPE_UNSPECIFIED";
+
+// GTLRAccessApproval_CustomerApprovalApprovalPolicy.configAndMetadataPermissionRule
+NSString * const kGTLRAccessApproval_CustomerApprovalApprovalPolicy_ConfigAndMetadataPermissionRule_ConfigAndMetadataPermissionRuleInherited = @"CONFIG_AND_METADATA_PERMISSION_RULE_INHERITED";
+NSString * const kGTLRAccessApproval_CustomerApprovalApprovalPolicy_ConfigAndMetadataPermissionRule_ConfigAndMetadataPermissionRuleReadAndWrite = @"CONFIG_AND_METADATA_PERMISSION_RULE_READ_AND_WRITE";
+NSString * const kGTLRAccessApproval_CustomerApprovalApprovalPolicy_ConfigAndMetadataPermissionRule_ConfigAndMetadataPermissionRuleReadOnly = @"CONFIG_AND_METADATA_PERMISSION_RULE_READ_ONLY";
+NSString * const kGTLRAccessApproval_CustomerApprovalApprovalPolicy_ConfigAndMetadataPermissionRule_ConfigAndMetadataPermissionRuleUnspecified = @"CONFIG_AND_METADATA_PERMISSION_RULE_UNSPECIFIED";
+
+// GTLRAccessApproval_CustomerApprovalApprovalPolicy.customerDataLogsPermissionRule
+NSString * const kGTLRAccessApproval_CustomerApprovalApprovalPolicy_CustomerDataLogsPermissionRule_CustomerDataLogsPermissionRuleCustomerData = @"CUSTOMER_DATA_LOGS_PERMISSION_RULE_CUSTOMER_DATA";
+NSString * const kGTLRAccessApproval_CustomerApprovalApprovalPolicy_CustomerDataLogsPermissionRule_CustomerDataLogsPermissionRuleMetadata = @"CUSTOMER_DATA_LOGS_PERMISSION_RULE_METADATA";
+NSString * const kGTLRAccessApproval_CustomerApprovalApprovalPolicy_CustomerDataLogsPermissionRule_CustomerDataLogsPermissionRuleUnspecified = @"CUSTOMER_DATA_LOGS_PERMISSION_RULE_UNSPECIFIED";
+
+// GTLRAccessApproval_CustomerApprovalApprovalPolicy.customerDataPermissionRule
+NSString * const kGTLRAccessApproval_CustomerApprovalApprovalPolicy_CustomerDataPermissionRule_CustomerDataPermissionRuleInherited = @"CUSTOMER_DATA_PERMISSION_RULE_INHERITED";
+NSString * const kGTLRAccessApproval_CustomerApprovalApprovalPolicy_CustomerDataPermissionRule_CustomerDataPermissionRuleNoAccess = @"CUSTOMER_DATA_PERMISSION_RULE_NO_ACCESS";
+NSString * const kGTLRAccessApproval_CustomerApprovalApprovalPolicy_CustomerDataPermissionRule_CustomerDataPermissionRuleReadAndWrite = @"CUSTOMER_DATA_PERMISSION_RULE_READ_AND_WRITE";
+NSString * const kGTLRAccessApproval_CustomerApprovalApprovalPolicy_CustomerDataPermissionRule_CustomerDataPermissionRuleReadOnly = @"CUSTOMER_DATA_PERMISSION_RULE_READ_ONLY";
+NSString * const kGTLRAccessApproval_CustomerApprovalApprovalPolicy_CustomerDataPermissionRule_CustomerDataPermissionRuleUnspecified = @"CUSTOMER_DATA_PERMISSION_RULE_UNSPECIFIED";
+
 // GTLRAccessApproval_CustomerApprovalApprovalPolicy.justificationBasedApprovalPolicy
 NSString * const kGTLRAccessApproval_CustomerApprovalApprovalPolicy_JustificationBasedApprovalPolicy_JustificationBasedApprovalEnabledAll = @"JUSTIFICATION_BASED_APPROVAL_ENABLED_ALL";
 NSString * const kGTLRAccessApproval_CustomerApprovalApprovalPolicy_JustificationBasedApprovalPolicy_JustificationBasedApprovalEnabledExternalJustifications = @"JUSTIFICATION_BASED_APPROVAL_ENABLED_EXTERNAL_JUSTIFICATIONS";
 NSString * const kGTLRAccessApproval_CustomerApprovalApprovalPolicy_JustificationBasedApprovalPolicy_JustificationBasedApprovalInherited = @"JUSTIFICATION_BASED_APPROVAL_INHERITED";
 NSString * const kGTLRAccessApproval_CustomerApprovalApprovalPolicy_JustificationBasedApprovalPolicy_JustificationBasedApprovalNotEnabled = @"JUSTIFICATION_BASED_APPROVAL_NOT_ENABLED";
 NSString * const kGTLRAccessApproval_CustomerApprovalApprovalPolicy_JustificationBasedApprovalPolicy_JustificationBasedApprovalPolicyUnspecified = @"JUSTIFICATION_BASED_APPROVAL_POLICY_UNSPECIFIED";
+
+// GTLRAccessApproval_DataAccessPermissionRules.customerDataLogsPermissionRule
+NSString * const kGTLRAccessApproval_DataAccessPermissionRules_CustomerDataLogsPermissionRule_CustomerDataLogsPermissionRuleCustomerData = @"CUSTOMER_DATA_LOGS_PERMISSION_RULE_CUSTOMER_DATA";
+NSString * const kGTLRAccessApproval_DataAccessPermissionRules_CustomerDataLogsPermissionRule_CustomerDataLogsPermissionRuleMetadata = @"CUSTOMER_DATA_LOGS_PERMISSION_RULE_METADATA";
+NSString * const kGTLRAccessApproval_DataAccessPermissionRules_CustomerDataLogsPermissionRule_CustomerDataLogsPermissionRuleUnspecified = @"CUSTOMER_DATA_LOGS_PERMISSION_RULE_UNSPECIFIED";
+
+// GTLRAccessApproval_DataAccessPermissionRules.customerDataRule
+NSString * const kGTLRAccessApproval_DataAccessPermissionRules_CustomerDataRule_CustomerDataRuleNone = @"CUSTOMER_DATA_RULE_NONE";
+NSString * const kGTLRAccessApproval_DataAccessPermissionRules_CustomerDataRule_CustomerDataRuleRead = @"CUSTOMER_DATA_RULE_READ";
+NSString * const kGTLRAccessApproval_DataAccessPermissionRules_CustomerDataRule_CustomerDataRuleUnspecified = @"CUSTOMER_DATA_RULE_UNSPECIFIED";
+NSString * const kGTLRAccessApproval_DataAccessPermissionRules_CustomerDataRule_CustomerDataRuleWrite = @"CUSTOMER_DATA_RULE_WRITE";
+
+// GTLRAccessApproval_DataAccessPermissionRules.metadataRule
+NSString * const kGTLRAccessApproval_DataAccessPermissionRules_MetadataRule_MetadataRuleNone = @"METADATA_RULE_NONE";
+NSString * const kGTLRAccessApproval_DataAccessPermissionRules_MetadataRule_MetadataRuleRead = @"METADATA_RULE_READ";
+NSString * const kGTLRAccessApproval_DataAccessPermissionRules_MetadataRule_MetadataRuleUnspecified = @"METADATA_RULE_UNSPECIFIED";
+NSString * const kGTLRAccessApproval_DataAccessPermissionRules_MetadataRule_MetadataRuleWrite = @"METADATA_RULE_WRITE";
 
 // GTLRAccessApproval_EnrolledService.enrollmentLevel
 NSString * const kGTLRAccessApproval_EnrolledService_EnrollmentLevel_BlockAll = @"BLOCK_ALL";
@@ -118,8 +159,9 @@ NSString * const kGTLRAccessApproval_SignatureInfo_GoogleKeyAlgorithm_RsaSignRaw
 
 @implementation GTLRAccessApproval_ApprovalRequest
 @dynamic approve, dismiss, name, requestedAugmentedInfo, requestedDuration,
-         requestedExpiration, requestedLocations, requestedReason,
-         requestedResourceName, requestedResourceProperties, requestTime;
+         requestedExpiration, requestedLocations, requestedPermissionRules,
+         requestedPrincipalType, requestedReason, requestedResourceName,
+         requestedResourceProperties, requestTime;
 @end
 
 
@@ -129,7 +171,7 @@ NSString * const kGTLRAccessApproval_SignatureInfo_GoogleKeyAlgorithm_RsaSignRaw
 //
 
 @implementation GTLRAccessApproval_ApproveApprovalRequestMessage
-@dynamic expireTime;
+@dynamic expireTime, permissionRules;
 @end
 
 
@@ -139,8 +181,8 @@ NSString * const kGTLRAccessApproval_SignatureInfo_GoogleKeyAlgorithm_RsaSignRaw
 //
 
 @implementation GTLRAccessApproval_ApproveDecision
-@dynamic approveTime, autoApproved, expireTime, invalidateTime, policyApproved,
-         signatureInfo;
+@dynamic approveTime, autoApproved, expireTime, invalidateTime, permissionRules,
+         policyApproved, signatureInfo;
 @end
 
 
@@ -160,7 +202,18 @@ NSString * const kGTLRAccessApproval_SignatureInfo_GoogleKeyAlgorithm_RsaSignRaw
 //
 
 @implementation GTLRAccessApproval_CustomerApprovalApprovalPolicy
-@dynamic justificationBasedApprovalPolicy;
+@dynamic configAndMetadataPermissionRule, customerDataLogsPermissionRule,
+         customerDataPermissionRule, justificationBasedApprovalPolicy;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAccessApproval_DataAccessPermissionRules
+//
+
+@implementation GTLRAccessApproval_DataAccessPermissionRules
+@dynamic customerDataLogsPermissionRule, customerDataRule, metadataRule;
 @end
 
 
@@ -259,8 +312,9 @@ NSString * const kGTLRAccessApproval_SignatureInfo_GoogleKeyAlgorithm_RsaSignRaw
 //
 
 @implementation GTLRAccessApproval_Settings
-@dynamic activeKeyVersion, ancestorHasActiveKeyVersion,
-         ancestorsEnrolledServices, approvalPolicy, effectiveApprovalPolicy,
+@dynamic activeKeyVersion, agentApprovalPolicy, ancestorHasActiveKeyVersion,
+         ancestorsEnrolledServices, approvalPolicy,
+         effectiveAgentApprovalPolicy, effectiveApprovalPolicy,
          enrolledAncestor, enrolledServices, invalidKeyVersion, name,
          notificationEmails, notificationPubsubTopic,
          preferNoBroadApprovalRequests, preferredRequestExpirationDays,

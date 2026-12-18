@@ -417,6 +417,14 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudWorkstations_WorkstationConfig_Idle
 @property(nonatomic, strong, nullable) NSNumber *bootDiskSizeGb;
 
 /**
+ *  Optional. Indicates if this boost config is eligible for automatic failover
+ *  when the service cannot provision the default VM type. Defaults to `false`.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *enableAutomaticFailover;
+
+/**
  *  Optional. Whether to enable nested virtualization on boosted Cloud
  *  Workstations VMs running using this boost configuration. Defaults to false.
  *  Nested virtualization lets you run virtual machine (VM) instances inside
@@ -506,12 +514,12 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudWorkstations_WorkstationConfig_Idle
 @property(nonatomic, copy, nullable) NSString *image;
 
 /**
- *  Optional. If set, overrides the USER specified in the image with the given
- *  uid.
+ *  Optional. Deprecated: Specify USER in your container image instead. This
+ *  still runs the container in privileged mode.
  *
  *  Uses NSNumber of intValue.
  */
-@property(nonatomic, strong, nullable) NSNumber *runAsUser;
+@property(nonatomic, strong, nullable) NSNumber *runAsUser GTLR_DEPRECATED;
 
 /** Optional. If set, overrides the default DIR specified by the image. */
 @property(nonatomic, copy, nullable) NSString *workingDir;
@@ -694,6 +702,24 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudWorkstations_WorkstationConfig_Idle
  *  Uses NSNumber of intValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *maxSizeGb;
+
+/**
+ *  Optional. Indicates how many IOPS to provision for the disk. This sets the
+ *  number of I/O operations per second that the disk can handle. Values must be
+ *  between 3,000 and 100,000.
+ *
+ *  Uses NSNumber of longLongValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *provisionedIops;
+
+/**
+ *  Optional. Indicates how much throughput to provision for the disk. This sets
+ *  the number of throughput MB per second that the disk can handle. Values must
+ *  be between 1 and 2,400.
+ *
+ *  Uses NSNumber of longLongValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *provisionedThroughput;
 
 /**
  *  Optional. Whether the persistent disk should be deleted when the workstation
@@ -2109,6 +2135,16 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudWorkstations_WorkstationConfig_Idle
  *  state.
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRCloudWorkstations_Status *> *conditions;
+
+/**
+ *  Optional. Specifies a custom base URL for the Google Cloud Console. This
+ *  field is intended to be user-configurable to support data residency for
+ *  Cloud Workstations users. This will be used generally for user journeys
+ *  where users need to go to the Cloud Console from Code OSS. When the Auth and
+ *  Launch URLs are unset, this will be used as the base URL for those endpoints
+ *  if set.
+ */
+@property(nonatomic, copy, nullable) NSString *consoleBaseUrl;
 
 /**
  *  Output only. The private IP address of the control plane for this

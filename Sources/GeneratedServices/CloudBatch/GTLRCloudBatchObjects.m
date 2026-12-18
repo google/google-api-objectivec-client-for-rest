@@ -614,10 +614,11 @@ NSString * const kGTLRCloudBatch_TaskStatus_State_Unexecuted   = @"UNEXECUTED";
 //
 
 @implementation GTLRCloudBatch_InstanceSelection
-@dynamic machineTypes, rank;
+@dynamic bootDisk, disks, machineTypes, rank;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
+    @"disks" : [GTLRCloudBatch_AttachedDisk class],
     @"machineTypes" : [NSString class]
   };
   return map;

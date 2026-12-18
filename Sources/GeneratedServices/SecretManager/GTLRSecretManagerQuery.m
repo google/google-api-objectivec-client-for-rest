@@ -17,6 +17,148 @@
 
 @end
 
+@implementation GTLRSecretManagerQuery_ProjectsLocationsBackupsCreate
+
+@dynamic backupId, parent;
+
++ (instancetype)queryWithObject:(GTLRSecretManager_Backup *)object
+                         parent:(NSString *)parent {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[ @"parent" ];
+  NSString *pathURITemplate = @"v1/{+parent}/backups";
+  GTLRSecretManagerQuery_ProjectsLocationsBackupsCreate *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"POST"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.parent = parent;
+  query.expectedObjectClass = [GTLRSecretManager_Operation class];
+  query.loggingName = @"secretmanager.projects.locations.backups.create";
+  return query;
+}
+
+@end
+
+@implementation GTLRSecretManagerQuery_ProjectsLocationsBackupsDelete
+
+@dynamic ETag, name;
+
++ (NSDictionary<NSString *, NSString *> *)parameterNameMap {
+  return @{ @"ETag" : @"etag" };
+}
+
++ (instancetype)queryWithName:(NSString *)name {
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}";
+  GTLRSecretManagerQuery_ProjectsLocationsBackupsDelete *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"DELETE"
+                       pathParameterNames:pathParams];
+  query.name = name;
+  query.expectedObjectClass = [GTLRSecretManager_Operation class];
+  query.loggingName = @"secretmanager.projects.locations.backups.delete";
+  return query;
+}
+
+@end
+
+@implementation GTLRSecretManagerQuery_ProjectsLocationsBackupsGet
+
+@dynamic name;
+
++ (instancetype)queryWithName:(NSString *)name {
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}";
+  GTLRSecretManagerQuery_ProjectsLocationsBackupsGet *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:nil
+                       pathParameterNames:pathParams];
+  query.name = name;
+  query.expectedObjectClass = [GTLRSecretManager_Backup class];
+  query.loggingName = @"secretmanager.projects.locations.backups.get";
+  return query;
+}
+
+@end
+
+@implementation GTLRSecretManagerQuery_ProjectsLocationsBackupsList
+
+@dynamic filter, orderBy, pageSize, pageToken, parent;
+
++ (instancetype)queryWithParent:(NSString *)parent {
+  NSArray *pathParams = @[ @"parent" ];
+  NSString *pathURITemplate = @"v1/{+parent}/backups";
+  GTLRSecretManagerQuery_ProjectsLocationsBackupsList *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:nil
+                       pathParameterNames:pathParams];
+  query.parent = parent;
+  query.expectedObjectClass = [GTLRSecretManager_ListBackupsResponse class];
+  query.loggingName = @"secretmanager.projects.locations.backups.list";
+  return query;
+}
+
+@end
+
+@implementation GTLRSecretManagerQuery_ProjectsLocationsBackupsPatch
+
+@dynamic name, updateMask;
+
++ (instancetype)queryWithObject:(GTLRSecretManager_Backup *)object
+                           name:(NSString *)name {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}";
+  GTLRSecretManagerQuery_ProjectsLocationsBackupsPatch *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"PATCH"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.name = name;
+  query.expectedObjectClass = [GTLRSecretManager_Operation class];
+  query.loggingName = @"secretmanager.projects.locations.backups.patch";
+  return query;
+}
+
+@end
+
+@implementation GTLRSecretManagerQuery_ProjectsLocationsBackupsRestore
+
+@dynamic name;
+
++ (instancetype)queryWithObject:(GTLRSecretManager_RestoreBackupRequest *)object
+                           name:(NSString *)name {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}:restore";
+  GTLRSecretManagerQuery_ProjectsLocationsBackupsRestore *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"POST"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.name = name;
+  query.expectedObjectClass = [GTLRSecretManager_Operation class];
+  query.loggingName = @"secretmanager.projects.locations.backups.restore";
+  return query;
+}
+
+@end
+
 @implementation GTLRSecretManagerQuery_ProjectsLocationsGet
 
 @dynamic name;
@@ -57,6 +199,63 @@
   query.name = name;
   query.expectedObjectClass = [GTLRSecretManager_ListLocationsResponse class];
   query.loggingName = @"secretmanager.projects.locations.list";
+  return query;
+}
+
+@end
+
+@implementation GTLRSecretManagerQuery_ProjectsLocationsOperationsCancel
+
+@dynamic name;
+
++ (instancetype)queryWithName:(NSString *)name {
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}:cancel";
+  GTLRSecretManagerQuery_ProjectsLocationsOperationsCancel *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"POST"
+                       pathParameterNames:pathParams];
+  query.name = name;
+  query.expectedObjectClass = [GTLRSecretManager_Empty class];
+  query.loggingName = @"secretmanager.projects.locations.operations.cancel";
+  return query;
+}
+
+@end
+
+@implementation GTLRSecretManagerQuery_ProjectsLocationsOperationsGet
+
+@dynamic name;
+
++ (instancetype)queryWithName:(NSString *)name {
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}";
+  GTLRSecretManagerQuery_ProjectsLocationsOperationsGet *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:nil
+                       pathParameterNames:pathParams];
+  query.name = name;
+  query.expectedObjectClass = [GTLRSecretManager_Operation class];
+  query.loggingName = @"secretmanager.projects.locations.operations.get";
+  return query;
+}
+
+@end
+
+@implementation GTLRSecretManagerQuery_ProjectsLocationsOperationsList
+
+@dynamic filter, name, pageSize, pageToken, returnPartialSuccess;
+
++ (instancetype)queryWithName:(NSString *)name {
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}/operations";
+  GTLRSecretManagerQuery_ProjectsLocationsOperationsList *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:nil
+                       pathParameterNames:pathParams];
+  query.name = name;
+  query.expectedObjectClass = [GTLRSecretManager_ListOperationsResponse class];
+  query.loggingName = @"secretmanager.projects.locations.operations.list";
   return query;
 }
 

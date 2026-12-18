@@ -706,7 +706,7 @@ NSString * const kGTLRFirebaseManagement_WebApp_State_StateUnspecified = @"STATE
 //
 
 @implementation GTLRFirebaseManagement_WebApp
-@dynamic apiKeyId, appId, appUrls, displayName, ETag, expireTime, name,
+@dynamic apiKeyId, appId, appUrls, displayName, ETag, expireTime, labels, name,
          projectId, state, webId;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
@@ -718,6 +718,20 @@ NSString * const kGTLRFirebaseManagement_WebApp_State_StateUnspecified = @"STATE
     @"appUrls" : [NSString class]
   };
   return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRFirebaseManagement_WebApp_Labels
+//
+
+@implementation GTLRFirebaseManagement_WebApp_Labels
+
++ (Class)classForAdditionalProperties {
+  return [NSString class];
 }
 
 @end

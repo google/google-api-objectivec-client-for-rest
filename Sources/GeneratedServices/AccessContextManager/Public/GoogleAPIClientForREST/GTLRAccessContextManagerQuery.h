@@ -1336,8 +1336,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAccessContextManagerDeletedPrincipalSynt
 @end
 
 /**
- *  Looks up the configured service perimeter for a given resource. Format:
- *  `['projects/{projectNumber}', 'folders/{folderNumber}']`.
+ *  Looks up the configured ServicePerimeter for a given resource.
  *
  *  Method: accesscontextmanager.folders.lookupConfiguredServicePerimeter
  *
@@ -1347,8 +1346,8 @@ FOUNDATION_EXTERN NSString * const kGTLRAccessContextManagerDeletedPrincipalSynt
 @interface GTLRAccessContextManagerQuery_FoldersLookupConfiguredServicePerimeter : GTLRAccessContextManagerQuery
 
 /**
- *  Required. The resource to resolve (for example, `projects/123` or
- *  `folders/456`).
+ *  Required. The resource name. Format: `projects/{project_number}` or
+ *  `folders/{folder_number}` (for example, `projects/123` or `folders/456`)
  */
 @property(nonatomic, copy, nullable) NSString *resource;
 
@@ -1356,11 +1355,11 @@ FOUNDATION_EXTERN NSString * const kGTLRAccessContextManagerDeletedPrincipalSynt
  *  Fetches a @c
  *  GTLRAccessContextManager_LookupConfiguredServicePerimeterResponse.
  *
- *  Looks up the configured service perimeter for a given resource. Format:
- *  `['projects/{projectNumber}', 'folders/{folderNumber}']`.
+ *  Looks up the configured ServicePerimeter for a given resource.
  *
- *  @param resource Required. The resource to resolve (for example,
- *    `projects/123` or `folders/456`).
+ *  @param resource Required. The resource name. Format:
+ *    `projects/{project_number}` or `folders/{folder_number}` (for example,
+ *    `projects/123` or `folders/456`)
  *
  *  @return GTLRAccessContextManagerQuery_FoldersLookupConfiguredServicePerimeter
  */
@@ -1785,8 +1784,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAccessContextManagerDeletedPrincipalSynt
 @end
 
 /**
- *  Looks up the configured service perimeter for a given resource. Format:
- *  `['projects/{projectNumber}', 'folders/{folderNumber}']`.
+ *  Looks up the configured ServicePerimeter for a given resource.
  *
  *  Method: accesscontextmanager.projects.lookupConfiguredServicePerimeter
  *
@@ -1796,8 +1794,8 @@ FOUNDATION_EXTERN NSString * const kGTLRAccessContextManagerDeletedPrincipalSynt
 @interface GTLRAccessContextManagerQuery_ProjectsLookupConfiguredServicePerimeter : GTLRAccessContextManagerQuery
 
 /**
- *  Required. The resource to resolve (for example, `projects/123` or
- *  `folders/456`).
+ *  Required. The resource name. Format: `projects/{project_number}` or
+ *  `folders/{folder_number}` (for example, `projects/123` or `folders/456`)
  */
 @property(nonatomic, copy, nullable) NSString *resource;
 
@@ -1805,11 +1803,11 @@ FOUNDATION_EXTERN NSString * const kGTLRAccessContextManagerDeletedPrincipalSynt
  *  Fetches a @c
  *  GTLRAccessContextManager_LookupConfiguredServicePerimeterResponse.
  *
- *  Looks up the configured service perimeter for a given resource. Format:
- *  `['projects/{projectNumber}', 'folders/{folderNumber}']`.
+ *  Looks up the configured ServicePerimeter for a given resource.
  *
- *  @param resource Required. The resource to resolve (for example,
- *    `projects/123` or `folders/456`).
+ *  @param resource Required. The resource name. Format:
+ *    `projects/{project_number}` or `folders/{folder_number}` (for example,
+ *    `projects/123` or `folders/456`)
  *
  *  @return GTLRAccessContextManagerQuery_ProjectsLookupConfiguredServicePerimeter
  */

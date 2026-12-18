@@ -31,6 +31,7 @@
 @class GTLRCloudDataplex_GoogleCloudDataplexV1AspectTypeAuthorization;
 @class GTLRCloudDataplex_GoogleCloudDataplexV1AspectTypeMetadataTemplate;
 @class GTLRCloudDataplex_GoogleCloudDataplexV1AspectTypeMetadataTemplateAnnotations;
+@class GTLRCloudDataplex_GoogleCloudDataplexV1AspectTypeMetadataTemplateAnnotationsSearch;
 @class GTLRCloudDataplex_GoogleCloudDataplexV1AspectTypeMetadataTemplateConstraints;
 @class GTLRCloudDataplex_GoogleCloudDataplexV1AspectTypeMetadataTemplateEnumValue;
 @class GTLRCloudDataplex_GoogleCloudDataplexV1Asset;
@@ -51,6 +52,7 @@
 @class GTLRCloudDataplex_GoogleCloudDataplexV1BatchChangeMetadataResponse;
 @class GTLRCloudDataplex_GoogleCloudDataplexV1BatchChangeMetadataResponse_FailedRequests;
 @class GTLRCloudDataplex_GoogleCloudDataplexV1BatchOperationMetadata_FailedRequests;
+@class GTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent;
 @class GTLRCloudDataplex_GoogleCloudDataplexV1ChangeRequest;
 @class GTLRCloudDataplex_GoogleCloudDataplexV1ChangeRequest_Labels;
 @class GTLRCloudDataplex_GoogleCloudDataplexV1ContactIdentity;
@@ -115,6 +117,10 @@
 @class GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityResultAnomalyDetectionGeneratedAssets;
 @class GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityResultPostScanActionsResult;
 @class GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityResultPostScanActionsResultBigQueryExportResult;
+@class GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityRollupDimensionResult;
+@class GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityRollupDimensionThreshold;
+@class GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityRollupResult;
+@class GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityRollupSpec;
 @class GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityRule;
 @class GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityRule_Attributes;
 @class GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityRuleDebugQuery;
@@ -191,6 +197,14 @@
 @class GTLRCloudDataplex_GoogleCloudDataplexV1EntryLink;
 @class GTLRCloudDataplex_GoogleCloudDataplexV1EntryLink_Aspects;
 @class GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkEntryReference;
+@class GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkType;
+@class GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkType_Labels;
+@class GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeAspectInfo;
+@class GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeAuthorization;
+@class GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeDirectedConfig;
+@class GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeEntryConfig;
+@class GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeEntryConfigEntryTypeList;
+@class GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeUndirectedConfig;
 @class GTLRCloudDataplex_GoogleCloudDataplexV1EntrySource;
 @class GTLRCloudDataplex_GoogleCloudDataplexV1EntrySource_Labels;
 @class GTLRCloudDataplex_GoogleCloudDataplexV1EntrySourceAncestor;
@@ -231,6 +245,7 @@
 @class GTLRCloudDataplex_GoogleCloudDataplexV1MetadataJobStatus;
 @class GTLRCloudDataplex_GoogleCloudDataplexV1Partition;
 @class GTLRCloudDataplex_GoogleCloudDataplexV1RequestBatchMetadataChangeRequest_Labels;
+@class GTLRCloudDataplex_GoogleCloudDataplexV1ResourceState;
 @class GTLRCloudDataplex_GoogleCloudDataplexV1RunTaskRequest_Args;
 @class GTLRCloudDataplex_GoogleCloudDataplexV1RunTaskRequest_Labels;
 @class GTLRCloudDataplex_GoogleCloudDataplexV1ScannedData;
@@ -239,6 +254,8 @@
 @class GTLRCloudDataplex_GoogleCloudDataplexV1SchemaPartitionField;
 @class GTLRCloudDataplex_GoogleCloudDataplexV1SchemaSchemaField;
 @class GTLRCloudDataplex_GoogleCloudDataplexV1SearchEntriesResult;
+@class GTLRCloudDataplex_GoogleCloudDataplexV1SearchEntriesResultAspectFieldValue;
+@class GTLRCloudDataplex_GoogleCloudDataplexV1SearchEntriesResultAspectFieldValue_StructValue;
 @class GTLRCloudDataplex_GoogleCloudDataplexV1SearchEntriesResultSnippets;
 @class GTLRCloudDataplex_GoogleCloudDataplexV1SessionEventQueryDetail;
 @class GTLRCloudDataplex_GoogleCloudDataplexV1StorageAccess;
@@ -643,6 +660,62 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1Busin
 FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1BusinessGlossaryEvent_EventType_GlossaryUpdate;
 
 // ----------------------------------------------------------------------------
+// GTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent.actionType
+
+/**
+ *  Action type is unspecified.
+ *
+ *  Value: "ACTION_TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent_ActionType_ActionTypeUnspecified;
+/**
+ *  The resource was created.
+ *
+ *  Value: "CREATE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent_ActionType_Create;
+/**
+ *  The resource was deleted.
+ *
+ *  Value: "DELETE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent_ActionType_Delete;
+/**
+ *  The resource was updated.
+ *
+ *  Value: "UPDATE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent_ActionType_Update;
+
+// ----------------------------------------------------------------------------
+// GTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent.resourceType
+
+/**
+ *  The resource is an Entry.
+ *
+ *  Value: "ENTRY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent_ResourceType_Entry;
+/**
+ *  The resource is an EntryGroup.
+ *
+ *  Value: "ENTRY_GROUP"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent_ResourceType_EntryGroup;
+/**
+ *  The resource is an EntryLink.
+ *
+ *  Value: "ENTRY_LINK"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent_ResourceType_EntryLink;
+/**
+ *  Resource type is unspecified.
+ *
+ *  Value: "RESOURCE_TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent_ResourceType_ResourceTypeUnspecified;
+
+// ----------------------------------------------------------------------------
 // GTLRCloudDataplex_GoogleCloudDataplexV1ChangeRequest.changeType
 
 /**
@@ -800,6 +873,29 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1Chang
  *  Value: "STATE_UNSPECIFIED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeRequest_State_StateUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRCloudDataplex_GoogleCloudDataplexV1DataAsset.assetType
+
+/**
+ *  Asset type is unspecified.
+ *
+ *  Value: "ASSET_TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataAsset_AssetType_AssetTypeUnspecified;
+/**
+ *  Represents a context resource (e.g. Catalog Entry Group or Context Set).
+ *
+ *  Value: "CONTEXT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataAsset_AssetType_Context;
+/**
+ *  Represents a data resource (e.g. BigQuery table or dataset, Cloud Storage
+ *  bucket).
+ *
+ *  Value: "DATA"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataAsset_AssetType_Data;
 
 // ----------------------------------------------------------------------------
 // GTLRCloudDataplex_GoogleCloudDataplexV1DataAssetAccessGroupConfig.state
@@ -1273,6 +1369,12 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataS
  */
 FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataScan_Type_DataQuality;
 /**
+ *  Data quality rollup scan.
+ *
+ *  Value: "DATA_QUALITY_ROLLUP"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataScan_Type_DataQualityRollup;
+/**
  *  The data scan type is unspecified.
  *
  *  Value: "DATA_SCAN_TYPE_UNSPECIFIED"
@@ -1419,6 +1521,12 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataS
  */
 FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataScanEvent_Type_DataQuality;
 /**
+ *  Data scan for data quality rollup.
+ *
+ *  Value: "DATA_QUALITY_ROLLUP"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataScanEvent_Type_DataQualityRollup;
+/**
  *  An unspecified data scan type.
  *
  *  Value: "SCAN_TYPE_UNSPECIFIED"
@@ -1533,6 +1641,12 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataS
  *  Value: "DATA_QUALITY"
  */
 FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataScanJob_Type_DataQuality;
+/**
+ *  Data quality rollup scan.
+ *
+ *  Value: "DATA_QUALITY_ROLLUP"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleCloudDataplexV1DataScanJob_Type_DataQualityRollup;
 /**
  *  The data scan type is unspecified.
  *
@@ -3605,6 +3719,12 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_
 @property(nonatomic, strong, nullable) NSNumber *displayOrder;
 
 /**
+ *  Optional. The Search annotation defines how a field is indexed and retrieved
+ *  in search.
+ */
+@property(nonatomic, strong, nullable) GTLRCloudDataplex_GoogleCloudDataplexV1AspectTypeMetadataTemplateAnnotationsSearch *search;
+
+/**
  *  Optional. You can use String Type annotations to specify special meaning to
  *  string fields. The following values are supported: richText: The field must
  *  be interpreted as a rich text field. markdown: The field must be interpreted
@@ -3618,6 +3738,26 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_
  *  values to users through console.
  */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *stringValues;
+
+@end
+
+
+/**
+ *  The Search annotation defines how a field is indexed and retrieved in
+ *  search.
+ */
+@interface GTLRCloudDataplex_GoogleCloudDataplexV1AspectTypeMetadataTemplateAnnotationsSearch : GTLRObject
+
+/**
+ *  Optional. Marks a field as retrievable so that its value is returned in
+ *  SearchEntriesResult.aspect_field_values of semantic search results
+ *  (SearchEntriesRequest.semantic_search set to true). Can only be set on
+ *  primitive and enum fields, including the items of arrays and maps. Ignored
+ *  for aspect types whose data_classification is METADATA_AND_DATA.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *retrievable;
 
 @end
 
@@ -4159,7 +4299,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_
 
 /**
  *  Optional. The name of the job that created the batch change. For example:
- *  projects/{project_number}/locations/{location_id}/enrichmentTasks/{enrichment_task_id}/runs/{enrichment_run_id}
+ *  projects/{project_number}/locations/{location_id}/agentTasks/{agent_task_id}/runs/{agent_run_id}
  */
 @property(nonatomic, copy, nullable) NSString *name;
 
@@ -4325,6 +4465,131 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_
  *  Cancel metadata job request.
  */
 @interface GTLRCloudDataplex_GoogleCloudDataplexV1CancelMetadataJobRequest : GTLRObject
+@end
+
+
+/**
+ *  A change event represents a single change to a resource in the Knowledge
+ *  Catalog.The old_state and new_state fields (of type ResourceState) represent
+ *  the state of the resource before and after the change, respectively. For
+ *  CREATE events, old_state is not set. For DELETE events, new_state is not
+ *  set.These states are not full copies of the resource, but are stripped down
+ *  to contain only: The fields that were actually modified in this change, as
+ *  specified in the change_mask. Resource identifiers and required fields
+ *  necessary to identify and interpret the resource: For EntryGroup: name is
+ *  omitted as it is already present in ChangeEvent.resource. For Entry:
+ *  entry_type (Required). name is omitted as it is already present in
+ *  ChangeEvent.resource. For EntryLink: entry_link_type (Required).
+ *  entry_references is included for CREATE and DELETE events. name is omitted
+ *  as it is already present in ChangeEvent.resource. Modified aspects
+ *  (contained within Entry or EntryLink), whose keys are listed in aspect_keys.
+ *  The populated fields of each Aspect depend on how the aspect changed: For
+ *  created aspects (present only in new_state): only data and, if set,
+ *  aspect_source are populated. Other fields such as aspect_type and path are
+ *  omitted (they can be derived from the aspect map key). For updated aspects
+ *  (present in old_state and new_state): only the modified fields among data
+ *  and aspect_source are populated. For example, an aspect_source-only update
+ *  populates only aspect_source and omits data (omitting data does not indicate
+ *  that data was cleared). Other fields such as aspect_type and path are
+ *  omitted. For deleted aspects (present only in old_state): the full Aspect
+ *  before deletion is populated, including aspect_type, path (for Entry), data,
+ *  aspect_source (if set), and output-only metadata fields (create_time and
+ *  update_time).Output-only metadata fields of the resource, create_time and
+ *  update_time, are excluded from old_state and new_state as they are redundant
+ *  with the ChangeEvent's own event_time.
+ */
+@interface GTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent : GTLRObject
+
+/**
+ *  Output only. The type of action that triggered this change event.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent_ActionType_ActionTypeUnspecified
+ *        Action type is unspecified. (Value: "ACTION_TYPE_UNSPECIFIED")
+ *    @arg @c kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent_ActionType_Create
+ *        The resource was created. (Value: "CREATE")
+ *    @arg @c kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent_ActionType_Delete
+ *        The resource was deleted. (Value: "DELETE")
+ *    @arg @c kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent_ActionType_Update
+ *        The resource was updated. (Value: "UPDATE")
+ */
+@property(nonatomic, copy, nullable) NSString *actionType;
+
+/**
+ *  Output only. The keys of the Aspects that were modified in this change. Only
+ *  populated if the changed resource is an Entry or EntryLink. Uses the same
+ *  key format as Entry.aspects and EntryLink.aspects:
+ *  {project_number}.{location_id}.{aspect_type_id} for top-level aspects, or
+ *  {project_number}.{location_id}.{aspect_type_id}\@{path} for path-level Entry
+ *  aspects.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *aspectKeys;
+
+/**
+ *  Output only. The email address of the user or service account that initiated
+ *  the change.
+ */
+@property(nonatomic, copy, nullable) NSString *author;
+
+/**
+ *  Output only. The field mask containing the paths of the fields modified in
+ *  this change. For CREATE and DELETE actions, this mask contains a single path
+ *  '*' representing a full change of all fields in the resource.
+ *
+ *  String format is a comma-separated list of fields.
+ */
+@property(nonatomic, copy, nullable) NSString *changeMask;
+
+/** Output only. The time when the change was applied to the catalog. */
+@property(nonatomic, strong, nullable) GTLRDateTime *eventTime;
+
+/**
+ *  Output only. Identifier. The relative resource name of the change event, in
+ *  the format:
+ *  projects/{project_id_or_number}/locations/{location_id}/entryGroups/{entry_group_id}/changeEvents/{change_event_id}.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Output only. The state of the resource after this change was applied. In
+ *  case of DELETE, this field is not set. This sub-message is populated ONLY
+ *  with the fields specified in the change_mask and ONLY with the aspects
+ *  specified in aspect_keys. This field is omitted in ListChangeEvents and only
+ *  returned in GetChangeEvent.
+ */
+@property(nonatomic, strong, nullable) GTLRCloudDataplex_GoogleCloudDataplexV1ResourceState *newState NS_RETURNS_NOT_RETAINED;
+
+/**
+ *  Output only. The state of the resource before this change was applied. In
+ *  case of CREATE, this field is not set. This sub-message is populated ONLY
+ *  with the fields specified in the change_mask and ONLY with the aspects
+ *  specified in aspect_keys. This field is omitted in ListChangeEvents and only
+ *  returned in GetChangeEvent.
+ */
+@property(nonatomic, strong, nullable) GTLRCloudDataplex_GoogleCloudDataplexV1ResourceState *oldState;
+
+/**
+ *  Output only. The relative resource name of the resource that was changed,
+ *  e.g.:
+ *  projects/{project_id}/locations/{location_id}/entryGroups/{entry_group_id}/entries/{entry_id}.
+ */
+@property(nonatomic, copy, nullable) NSString *resource;
+
+/**
+ *  Output only. The type of resource that was changed.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent_ResourceType_Entry
+ *        The resource is an Entry. (Value: "ENTRY")
+ *    @arg @c kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent_ResourceType_EntryGroup
+ *        The resource is an EntryGroup. (Value: "ENTRY_GROUP")
+ *    @arg @c kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent_ResourceType_EntryLink
+ *        The resource is an EntryLink. (Value: "ENTRY_LINK")
+ *    @arg @c kGTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent_ResourceType_ResourceTypeUnspecified
+ *        Resource type is unspecified. (Value: "RESOURCE_TYPE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *resourceType;
+
 @end
 
 
@@ -4533,18 +4798,22 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_
  */
 @interface GTLRCloudDataplex_GoogleCloudDataplexV1ContactIdentity : GTLRObject
 
-/** Optional. Email ID or freeform ID of the Contact person. */
+/**
+ *  Optional. Email ID or freeform ID of the Contact person. If provided, must
+ *  not be blank and cannot have leading or trailing whitespace.
+ */
 @property(nonatomic, copy, nullable) NSString *contactId;
 
 /**
- *  Required. Name of the contact person for the Data Domain; unvalidated
- *  freeform text.
+ *  Required. Name of the contact person for the Data Domain; freeform text.
+ *  Must not be blank and cannot have leading or trailing whitespace.
  */
 @property(nonatomic, copy, nullable) NSString *contactName;
 
 /**
  *  Required. Designation of the person i.e. Data Steward or Data Analyst.
- *  Example values: owner, steward, producer, admin.
+ *  Example values: owner, steward, producer, admin. Must not be blank and
+ *  cannot have leading or trailing whitespace.
  */
 @property(nonatomic, copy, nullable) NSString *contactRole;
 
@@ -4557,7 +4826,10 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_
  */
 @interface GTLRCloudDataplex_GoogleCloudDataplexV1Contacts : GTLRObject
 
-/** Required. Identities of the business contacts. */
+/**
+ *  Required. Identities of the business contacts. Must not be empty, and at
+ *  least one contact must have the role owner.
+ */
 @property(nonatomic, strong, nullable) NSArray<GTLRCloudDataplex_GoogleCloudDataplexV1ContactIdentity *> *identities;
 
 @end
@@ -4710,6 +4982,21 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_
  *  https://cloud.google.com/iam/docs/creating-custom-roles.
  */
 @property(nonatomic, strong, nullable) GTLRCloudDataplex_GoogleCloudDataplexV1DataAsset_AccessGroupConfigs *accessGroupConfigs;
+
+/**
+ *  Output only. Type of the data asset.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRCloudDataplex_GoogleCloudDataplexV1DataAsset_AssetType_AssetTypeUnspecified
+ *        Asset type is unspecified. (Value: "ASSET_TYPE_UNSPECIFIED")
+ *    @arg @c kGTLRCloudDataplex_GoogleCloudDataplexV1DataAsset_AssetType_Context
+ *        Represents a context resource (e.g. Catalog Entry Group or Context
+ *        Set). (Value: "CONTEXT")
+ *    @arg @c kGTLRCloudDataplex_GoogleCloudDataplexV1DataAsset_AssetType_Data
+ *        Represents a data resource (e.g. BigQuery table or dataset, Cloud
+ *        Storage bucket). (Value: "DATA")
+ */
+@property(nonatomic, copy, nullable) NSString *assetType;
 
 /** Output only. The time at which the data asset was created. */
 @property(nonatomic, strong, nullable) GTLRDateTime *createTime;
@@ -6356,6 +6643,123 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_
 
 
 /**
+ *  DataQualityRollupDimensionResult provides a per-dimension view of the rollup
+ *  results.
+ */
+@interface GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityRollupDimensionResult : GTLRObject
+
+/**
+ *  Output only. The dimension config specified in the DataQualityRollupSpec, as
+ *  is.
+ */
+@property(nonatomic, strong, nullable) GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityRollupDimensionThreshold *dimension;
+
+/**
+ *  Output only. Number of member assets evaluated for this dimension in a Data
+ *  Product scan.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *evaluatedAssetCount;
+
+/**
+ *  Output only. Whether the dimension passed or failed.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *passed;
+
+/**
+ *  Output only. The dimension-level data quality score for this data scan
+ *  job.The score ranges between 0.0, 100.0.
+ *
+ *  Uses NSNumber of floatValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *score;
+
+@end
+
+
+/**
+ *  DataQualityRollupDimensionThreshold provides a threshold for a dimension.
+ */
+@interface GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityRollupDimensionThreshold : GTLRObject
+
+/**
+ *  Required. The name of the dimension. Only predefined dimensions are
+ *  supported. Allowed values are: COMPLETENESS, ACCURACY, CONSISTENCY,
+ *  VALIDITY, UNIQUENESS, FRESHNESS, and VOLUME.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Required. The minimum passing quality score threshold in 0.0, 100.0.
+ *
+ *  Uses NSNumber of floatValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *threshold;
+
+@end
+
+
+/**
+ *  The output of a data quality rollup scan.
+ */
+@interface GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityRollupResult : GTLRObject
+
+/**
+ *  Output only. The status of publishing the data scan as Dataplex Universal
+ *  Catalog metadata.
+ */
+@property(nonatomic, strong, nullable) GTLRCloudDataplex_GoogleCloudDataplexV1DataScanCatalogPublishingStatus *catalogPublishingStatus;
+
+/** Output only. A list of results at the dimension level. */
+@property(nonatomic, strong, nullable) NSArray<GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityRollupDimensionResult *> *dimensionResults;
+
+/**
+ *  Output only. Overall data quality result -- true if all thresholds passed.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *passed;
+
+/**
+ *  Output only. The overall data quality score in 0.0, 100.0.
+ *
+ *  Uses NSNumber of floatValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *score;
+
+@end
+
+
+/**
+ *  Settings for a data quality rollup scan.
+ */
+@interface GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityRollupSpec : GTLRObject
+
+/**
+ *  Optional. If set, the latest DataScan job result will be published as
+ *  Dataplex Universal Catalog metadata.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *catalogPublishingEnabled;
+
+/** Optional. The dimension thresholds for the data quality rollup scan. */
+@property(nonatomic, strong, nullable) NSArray<GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityRollupDimensionThreshold *> *dimensionThresholds;
+
+/**
+ *  Optional. The minimum passing quality score threshold in 0.0, 100.0.
+ *
+ *  Uses NSNumber of floatValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *overallScoreThreshold;
+
+@end
+
+
+/**
  *  A rule captures data quality intent about a data source.
  */
 @interface GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityRule : GTLRObject
@@ -7364,7 +7768,9 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_
  *  insights. For tables, insights include descriptions and sample SQL queries.
  *  For datasets, insights include descriptions, schema relationships and sample
  *  SQL queries. For more information, see Generate data insights in BigQuery
- *  (https://cloud.google.com/bigquery/docs/data-insights).
+ *  (https://cloud.google.com/bigquery/docs/data-insights). Data quality rollup:
+ *  computes overall and per-dimension data quality scores for a data product
+ *  and evaluates them against the configured thresholds.
  */
 @interface GTLRCloudDataplex_GoogleCloudDataplexV1DataScan : GTLRObject
 
@@ -7394,6 +7800,12 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_
 
 /** Output only. The result of a data quality scan. */
 @property(nonatomic, strong, nullable) GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityResult *dataQualityResult;
+
+/** Output only. The result of a data quality rollup scan. */
+@property(nonatomic, strong, nullable) GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityRollupResult *dataQualityRollupResult;
+
+/** Optional. Settings for a data quality rollup scan. */
+@property(nonatomic, strong, nullable) GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityRollupSpec *dataQualityRollupSpec;
 
 /** Settings for a data quality scan. */
 @property(nonatomic, strong, nullable) GTLRCloudDataplex_GoogleCloudDataplexV1DataQualitySpec *dataQualitySpec;
@@ -7464,6 +7876,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_
  *        Data profile scan. (Value: "DATA_PROFILE")
  *    @arg @c kGTLRCloudDataplex_GoogleCloudDataplexV1DataScan_Type_DataQuality
  *        Data quality scan. (Value: "DATA_QUALITY")
+ *    @arg @c kGTLRCloudDataplex_GoogleCloudDataplexV1DataScan_Type_DataQualityRollup
+ *        Data quality rollup scan. (Value: "DATA_QUALITY_ROLLUP")
  *    @arg @c kGTLRCloudDataplex_GoogleCloudDataplexV1DataScan_Type_DataScanTypeUnspecified
  *        The data scan type is unspecified. (Value:
  *        "DATA_SCAN_TYPE_UNSPECIFIED")
@@ -7627,6 +8041,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_
  *        Data scan for data profile. (Value: "DATA_PROFILE")
  *    @arg @c kGTLRCloudDataplex_GoogleCloudDataplexV1DataScanEvent_Type_DataQuality
  *        Data scan for data quality. (Value: "DATA_QUALITY")
+ *    @arg @c kGTLRCloudDataplex_GoogleCloudDataplexV1DataScanEvent_Type_DataQualityRollup
+ *        Data scan for data quality rollup. (Value: "DATA_QUALITY_ROLLUP")
  *    @arg @c kGTLRCloudDataplex_GoogleCloudDataplexV1DataScanEvent_Type_ScanTypeUnspecified
  *        An unspecified data scan type. (Value: "SCAN_TYPE_UNSPECIFIED")
  */
@@ -7987,6 +8403,12 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_
 /** Output only. The result of a data quality scan. */
 @property(nonatomic, strong, nullable) GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityResult *dataQualityResult;
 
+/** Output only. The result of a data quality rollup scan. */
+@property(nonatomic, strong, nullable) GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityRollupResult *dataQualityRollupResult;
+
+/** Output only. Settings for a data quality rollup scan. */
+@property(nonatomic, strong, nullable) GTLRCloudDataplex_GoogleCloudDataplexV1DataQualityRollupSpec *dataQualityRollupSpec;
+
 /** Output only. Settings for a data quality scan. */
 @property(nonatomic, strong, nullable) GTLRCloudDataplex_GoogleCloudDataplexV1DataQualitySpec *dataQualitySpec;
 
@@ -8049,6 +8471,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_
  *        Data profile scan. (Value: "DATA_PROFILE")
  *    @arg @c kGTLRCloudDataplex_GoogleCloudDataplexV1DataScanJob_Type_DataQuality
  *        Data quality scan. (Value: "DATA_QUALITY")
+ *    @arg @c kGTLRCloudDataplex_GoogleCloudDataplexV1DataScanJob_Type_DataQualityRollup
+ *        Data quality rollup scan. (Value: "DATA_QUALITY_ROLLUP")
  *    @arg @c kGTLRCloudDataplex_GoogleCloudDataplexV1DataScanJob_Type_DataScanTypeUnspecified
  *        The data scan type is unspecified. (Value:
  *        "DATA_SCAN_TYPE_UNSPECIFIED")
@@ -8082,7 +8506,9 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_
  *  DataProfileScan/DataQualityScan/DataDocumentationScan Format:
  *  //bigquery.googleapis.com/projects/PROJECT_ID/datasets/DATASET_ID/tables/TABLE_ID
  *  or BigQuery dataset for DataDocumentationScan only Format:
- *  //bigquery.googleapis.com/projects/PROJECT_ID/datasets/DATASET_ID
+ *  //bigquery.googleapis.com/projects/PROJECT_ID/datasets/DATASET_ID or Data
+ *  product for DataQualityRollupScan only Format:
+ *  //dataplex.googleapis.com/projects/PROJECT_ID/locations/LOCATION_ID/dataProducts/DATA_PRODUCT_ID
  */
 @property(nonatomic, copy, nullable) NSString *resource;
 
@@ -8966,6 +9392,181 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_
 
 
 /**
+ *  Entry Link Type is a template for creating Entry Links.
+ */
+@interface GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkType : GTLRObject
+
+/** Optional. Immutable. Authorization defined for this type. */
+@property(nonatomic, strong, nullable) GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeAuthorization *authorization;
+
+/** Output only. The time when the EntryLinkType was created. */
+@property(nonatomic, strong, nullable) GTLRDateTime *createTime;
+
+/**
+ *  Optional. Description of the EntryLinkType.
+ *
+ *  Remapped to 'descriptionProperty' to avoid NSObject's 'description'.
+ */
+@property(nonatomic, copy, nullable) NSString *descriptionProperty;
+
+/** Defines the configuration of a directional EntryLinkType. */
+@property(nonatomic, strong, nullable) GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeDirectedConfig *directed;
+
+/** Optional. The display name of the EntryLinkType. */
+@property(nonatomic, copy, nullable) NSString *displayName;
+
+/**
+ *  This checksum is computed by the service, and might be sent on update and
+ *  delete requests to ensure the client has an up-to-date value before
+ *  proceeding.
+ */
+@property(nonatomic, copy, nullable) NSString *ETag;
+
+/** Optional. User-defined labels for the EntryLinkType. */
+@property(nonatomic, strong, nullable) GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkType_Labels *labels;
+
+/**
+ *  Output only. Immutable. Identifier. The relative resource name of
+ *  EntryLinkType, of the form:
+ *  projects/{project_number}/locations/{location_id}/entryLinkTypes/{entry_link_type}.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  List of AspectInfo containing the resource names of Aspect Types that are
+ *  considered required for entry links of this type. Currently, only a single
+ *  Dataplex-owned Aspect Type is allowed.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeAspectInfo *> *requiredAspects;
+
+/**
+ *  Output only. System generated globally unique ID for the EntryLinkType. This
+ *  ID will be different if the EntryLinkType is deleted and re-created with the
+ *  same name.
+ */
+@property(nonatomic, copy, nullable) NSString *uid;
+
+/** Defines the configuration of a non-directional EntryLinkType. */
+@property(nonatomic, strong, nullable) GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeUndirectedConfig *undirected;
+
+/** Output only. The time when the EntryLinkType was last updated. */
+@property(nonatomic, strong, nullable) GTLRDateTime *updateTime;
+
+@end
+
+
+/**
+ *  Optional. User-defined labels for the EntryLinkType.
+ *
+ *  @note This class is documented as having more properties of NSString. Use @c
+ *        -additionalJSONKeys and @c -additionalPropertyForName: to get the list
+ *        of properties and then fetch them; or @c -additionalProperties to
+ *        fetch them all at once.
+ */
+@interface GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkType_Labels : GTLRObject
+@end
+
+
+/**
+ *  Defines the information about an aspect that is required for the entry link
+ *  type.
+ */
+@interface GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeAspectInfo : GTLRObject
+
+/**
+ *  Required. Resource name of the aspect type that is required for the entry
+ *  link type.
+ */
+@property(nonatomic, copy, nullable) NSString *type;
+
+@end
+
+
+/**
+ *  Authorization for an EntryLinkType.
+ */
+@interface GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeAuthorization : GTLRObject
+
+/**
+ *  Optional. Immutable. The IAM permission grantable on the EntryGroup to allow
+ *  access to instantiate EntryLinks of Knowledge Catalog owned EntryLinkTypes,
+ *  only settable for Knowledge Catalog owned Types.
+ */
+@property(nonatomic, copy, nullable) NSString *alternateUsePermission;
+
+@end
+
+
+/**
+ *  Defines the configuration of a directional EntryLinkType.
+ */
+@interface GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeDirectedConfig : GTLRObject
+
+/** Required. Entry configuration for the source entry. */
+@property(nonatomic, strong, nullable) GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeEntryConfig *source;
+
+/** Required. Entry configuration for the target entry. */
+@property(nonatomic, strong, nullable) GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeEntryConfig *target;
+
+@end
+
+
+/**
+ *  Defines the type of entries that are allowed to be referenced in the entry
+ *  links.
+ */
+@interface GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeEntryConfig : GTLRObject
+
+/**
+ *  Optional. If true, all Entry Types are allowed. Explicitly setting this to
+ *  false is not supported.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *allowAllTypes;
+
+/** Optional. List of allowed Entry Types. */
+@property(nonatomic, strong, nullable) GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeEntryConfigEntryTypeList *allowedTypes;
+
+/**
+ *  Optional. Immutable. If set to true, source system read permission check is
+ *  skipped on the underlying source system resource represented by the Entry
+ *  when looking up EntryLinks.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *disableAuthorizedRetrieval;
+
+/**
+ *  Optional. Immutable. If set to true, IAM permission validation on the
+ *  authorizing target is bypassed when creating an EntryLink.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *disablePermissionCheck;
+
+@end
+
+
+/**
+ *  List of Entry Types.
+ */
+@interface GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeEntryConfigEntryTypeList : GTLRObject
+
+/**
+ *  Optional. The list of Entry Types. Must be non-empty on create, with a
+ *  maximum of 100 elements. Each referenced EntryType must be in global or in
+ *  the same location as the EntryLinkType. Updates are additive-only (existing
+ *  EntryTypes cannot be removed). The EntryTypes must be specified in the
+ *  format:
+ *  "projects/{project_id_or_number}/locations/{location_id}/entryTypes/{entry_type_id}".
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *names;
+
+@end
+
+
+/**
  *  Payload associated with EntryLinkType related log events.
  */
 @interface GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeEvent : GTLRObject
@@ -8990,6 +9591,17 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_
 
 /** The log message. */
 @property(nonatomic, copy, nullable) NSString *message;
+
+@end
+
+
+/**
+ *  Defines the configuration of a non-directional EntryLinkType.
+ */
+@interface GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeUndirectedConfig : GTLRObject
+
+/** Required. Entry configuration for the referenced entries. */
+@property(nonatomic, strong, nullable) GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkTypeEntryConfig *entries;
 
 @end
 
@@ -10057,6 +10669,33 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_
 
 
 /**
+ *  Response message for ListChangeEvents.
+ *
+ *  @note This class supports NSFastEnumeration and indexed subscripting over
+ *        its "changeEvents" property. If returned as the result of a query, it
+ *        should support automatic pagination (when @c shouldFetchNextPages is
+ *        enabled).
+ */
+@interface GTLRCloudDataplex_GoogleCloudDataplexV1ListChangeEventsResponse : GTLRCollectionObject
+
+/**
+ *  The list of ChangeEvents.
+ *
+ *  @note This property is used to support NSFastEnumeration and indexed
+ *        subscripting on this class.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent *> *changeEvents;
+
+/**
+ *  A token, which can be sent as page_token to retrieve the next page. If this
+ *  field is omitted, there are no subsequent pages.
+ */
+@property(nonatomic, copy, nullable) NSString *nextPageToken;
+
+@end
+
+
+/**
  *  Response message for ListChangeRequests.
  *
  *  @note This class supports NSFastEnumeration and indexed subscripting over
@@ -10354,6 +10993,63 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_
 @property(nonatomic, copy, nullable) NSString *nextPageToken;
 
 /** Locations that the service couldn't reach. */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *unreachableLocations;
+
+@end
+
+
+/**
+ *  Response message for ListEntryLinks.
+ *
+ *  @note This class supports NSFastEnumeration and indexed subscripting over
+ *        its "entryLinks" property. If returned as the result of a query, it
+ *        should support automatic pagination (when @c shouldFetchNextPages is
+ *        enabled).
+ */
+@interface GTLRCloudDataplex_GoogleCloudDataplexV1ListEntryLinksResponse : GTLRCollectionObject
+
+/**
+ *  List of entry links under the specified parent.
+ *
+ *  @note This property is used to support NSFastEnumeration and indexed
+ *        subscripting on this class.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRCloudDataplex_GoogleCloudDataplexV1EntryLink *> *entryLinks;
+
+/**
+ *  Token to retrieve the next page of results, or empty if there are no more
+ *  results in the list.
+ */
+@property(nonatomic, copy, nullable) NSString *nextPageToken;
+
+@end
+
+
+/**
+ *  List EntryLinkTypes response.
+ *
+ *  @note This class supports NSFastEnumeration and indexed subscripting over
+ *        its "entryLinkTypes" property. If returned as the result of a query,
+ *        it should support automatic pagination (when @c shouldFetchNextPages
+ *        is enabled).
+ */
+@interface GTLRCloudDataplex_GoogleCloudDataplexV1ListEntryLinkTypesResponse : GTLRCollectionObject
+
+/**
+ *  EntryLinkTypes under the given parent location.
+ *
+ *  @note This property is used to support NSFastEnumeration and indexed
+ *        subscripting on this class.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkType *> *entryLinkTypes;
+
+/**
+ *  Token to retrieve the next page of results, or empty if there are no more
+ *  results in the list.
+ */
+@property(nonatomic, copy, nullable) NSString *nextPageToken;
+
+/** Unordered list. Locations that the service couldn't reach. */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *unreachableLocations;
 
 @end
@@ -11591,6 +12287,25 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_
 
 
 /**
+ *  Wrapper for polymorphic resource payloads. Represents a partial state of a
+ *  resource in a ChangeEvent. See the ChangeEvent documentation for details on
+ *  which fields are populated in this message.
+ */
+@interface GTLRCloudDataplex_GoogleCloudDataplexV1ResourceState : GTLRObject
+
+/** Output only. The state of the Entry. */
+@property(nonatomic, strong, nullable) GTLRCloudDataplex_GoogleCloudDataplexV1Entry *entry;
+
+/** Output only. The state of the EntryGroup. */
+@property(nonatomic, strong, nullable) GTLRCloudDataplex_GoogleCloudDataplexV1EntryGroup *entryGroup;
+
+/** Output only. The state of the EntryLink. */
+@property(nonatomic, strong, nullable) GTLRCloudDataplex_GoogleCloudDataplexV1EntryLink *entryLink;
+
+@end
+
+
+/**
  *  Run DataScan Request
  */
 @interface GTLRCloudDataplex_GoogleCloudDataplexV1RunDataScanRequest : GTLRObject
@@ -11955,6 +12670,12 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_
  */
 @interface GTLRCloudDataplex_GoogleCloudDataplexV1SearchEntriesResult : GTLRObject
 
+/**
+ *  Values of the retrievable fields of the aspects of the entry, populated for
+ *  semantic search (SearchEntriesRequest.semantic_search set to true).
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRCloudDataplex_GoogleCloudDataplexV1SearchEntriesResultAspectFieldValue *> *aspectFieldValues;
+
 @property(nonatomic, strong, nullable) GTLRCloudDataplex_GoogleCloudDataplexV1Entry *dataplexEntry;
 
 /** Linked resource name. */
@@ -11963,6 +12684,40 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplex_GoogleIamV1AuditLogConfig_
 /** Snippets. */
 @property(nonatomic, strong, nullable) GTLRCloudDataplex_GoogleCloudDataplexV1SearchEntriesResultSnippets *snippets GTLR_DEPRECATED;
 
+@end
+
+
+/**
+ *  Represents a single value from an aspect.
+ */
+@interface GTLRCloudDataplex_GoogleCloudDataplexV1SearchEntriesResultAspectFieldValue : GTLRObject
+
+/**
+ *  Canonical path of the aspect field. For struct_value, the aspect key:
+ *  {project_id}.{location}.{aspect_type_id}, followed by \@{path} for an aspect
+ *  on a path of the entry, such as a column.
+ */
+@property(nonatomic, copy, nullable) NSString *path;
+
+/**
+ *  The retrievable fields of an aspect, keyed by field name, with nested
+ *  records as structs and arrays as lists.
+ */
+@property(nonatomic, strong, nullable) GTLRCloudDataplex_GoogleCloudDataplexV1SearchEntriesResultAspectFieldValue_StructValue *structValue;
+
+@end
+
+
+/**
+ *  The retrievable fields of an aspect, keyed by field name, with nested
+ *  records as structs and arrays as lists.
+ *
+ *  @note This class is documented as having more properties of any valid JSON
+ *        type. Use @c -additionalJSONKeys and @c -additionalPropertyForName: to
+ *        get the list of properties and then fetch them; or @c
+ *        -additionalProperties to fetch them all at once.
+ */
+@interface GTLRCloudDataplex_GoogleCloudDataplexV1SearchEntriesResultAspectFieldValue_StructValue : GTLRObject
 @end
 
 

@@ -82,7 +82,7 @@ FOUNDATION_EXTERN NSString * const kGTLRMyBusinessPlaceActions_PlaceActionLink_P
  */
 FOUNDATION_EXTERN NSString * const kGTLRMyBusinessPlaceActions_PlaceActionLink_PlaceActionType_ShopOnline;
 /**
- *  The action type is booking an appointment with a Solopneuer partner.
+ *  The action type is booking an appointment with a solopreneur partner.
  *
  *  Value: "SOLOPRENEUR_APPOINTMENT"
  */
@@ -162,7 +162,7 @@ FOUNDATION_EXTERN NSString * const kGTLRMyBusinessPlaceActions_PlaceActionTypeMe
  */
 FOUNDATION_EXTERN NSString * const kGTLRMyBusinessPlaceActions_PlaceActionTypeMetadata_PlaceActionType_ShopOnline;
 /**
- *  The action type is booking an appointment with a Solopneuer partner.
+ *  The action type is booking an appointment with a solopreneur partner.
  *
  *  Value: "SOLOPRENEUR_APPOINTMENT"
  */
@@ -243,6 +243,17 @@ FOUNDATION_EXTERN NSString * const kGTLRMyBusinessPlaceActions_PlaceActionTypeMe
 @property(nonatomic, strong, nullable) GTLRDateTime *createTime;
 
 /**
+ *  Optional. Whether the merchant disabled this link. Defaults to `false`,
+ *  which means the link is enabled. If `provider_type` is `AGGREGATOR_3P`, the
+ *  merchant can disable or enable this link through `UpdatePlaceActionLink`. If
+ *  `provider_type` is `MERCHANT`, this field is always `false` and
+ *  `UpdatePlaceActionLink` rejects updates to it.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *isDisabled;
+
+/**
  *  Output only. Indicates whether this link can be edited by the client.
  *
  *  Uses NSNumber of boolValue.
@@ -296,7 +307,7 @@ FOUNDATION_EXTERN NSString * const kGTLRMyBusinessPlaceActions_PlaceActionTypeMe
  *        The action type is shopping, that can be delivery and/or pickup.
  *        (Value: "SHOP_ONLINE")
  *    @arg @c kGTLRMyBusinessPlaceActions_PlaceActionLink_PlaceActionType_SolopreneurAppointment
- *        The action type is booking an appointment with a Solopneuer partner.
+ *        The action type is booking an appointment with a solopreneur partner.
  *        (Value: "SOLOPRENEUR_APPOINTMENT")
  */
 @property(nonatomic, copy, nullable) NSString *placeActionType;
@@ -366,7 +377,7 @@ FOUNDATION_EXTERN NSString * const kGTLRMyBusinessPlaceActions_PlaceActionTypeMe
  *        The action type is shopping, that can be delivery and/or pickup.
  *        (Value: "SHOP_ONLINE")
  *    @arg @c kGTLRMyBusinessPlaceActions_PlaceActionTypeMetadata_PlaceActionType_SolopreneurAppointment
- *        The action type is booking an appointment with a Solopneuer partner.
+ *        The action type is booking an appointment with a solopreneur partner.
  *        (Value: "SOLOPRENEUR_APPOINTMENT")
  */
 @property(nonatomic, copy, nullable) NSString *placeActionType;

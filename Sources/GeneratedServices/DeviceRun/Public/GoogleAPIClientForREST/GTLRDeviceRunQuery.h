@@ -41,6 +41,9 @@ NS_ASSUME_NONNULL_BEGIN
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeviceRunCloudPlatform
+ *    @c kGTLRAuthScopeDeviceRunCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeDeviceRunDeveloperDevicePlatform
+ *    @c kGTLRAuthScopeDeviceRunDeveloperDevicePlatformReadonly
  */
 @interface GTLRDeviceRunQuery_ProjectsLocationsDevicesGet : GTLRDeviceRunQuery
 
@@ -71,6 +74,9 @@ NS_ASSUME_NONNULL_BEGIN
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeviceRunCloudPlatform
+ *    @c kGTLRAuthScopeDeviceRunCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeDeviceRunDeveloperDevicePlatform
+ *    @c kGTLRAuthScopeDeviceRunDeveloperDevicePlatformReadonly
  */
 @interface GTLRDeviceRunQuery_ProjectsLocationsDevicesList : GTLRDeviceRunQuery
 
@@ -130,6 +136,9 @@ NS_ASSUME_NONNULL_BEGIN
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeviceRunCloudPlatform
+ *    @c kGTLRAuthScopeDeviceRunCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeDeviceRunDeveloperDevicePlatform
+ *    @c kGTLRAuthScopeDeviceRunDeveloperDevicePlatformReadonly
  */
 @interface GTLRDeviceRunQuery_ProjectsLocationsGet : GTLRDeviceRunQuery
 
@@ -166,6 +175,9 @@ NS_ASSUME_NONNULL_BEGIN
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeviceRunCloudPlatform
+ *    @c kGTLRAuthScopeDeviceRunCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeDeviceRunDeveloperDevicePlatform
+ *    @c kGTLRAuthScopeDeviceRunDeveloperDevicePlatformReadonly
  */
 @interface GTLRDeviceRunQuery_ProjectsLocationsList : GTLRDeviceRunQuery
 
@@ -239,6 +251,7 @@ NS_ASSUME_NONNULL_BEGIN
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeviceRunCloudPlatform
+ *    @c kGTLRAuthScopeDeviceRunDeveloperDevicePlatform
  */
 @interface GTLRDeviceRunQuery_ProjectsLocationsOperationsCancel : GTLRDeviceRunQuery
 
@@ -279,6 +292,7 @@ NS_ASSUME_NONNULL_BEGIN
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeviceRunCloudPlatform
+ *    @c kGTLRAuthScopeDeviceRunDeveloperDevicePlatform
  */
 @interface GTLRDeviceRunQuery_ProjectsLocationsOperationsDelete : GTLRDeviceRunQuery
 
@@ -310,6 +324,9 @@ NS_ASSUME_NONNULL_BEGIN
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeviceRunCloudPlatform
+ *    @c kGTLRAuthScopeDeviceRunCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeDeviceRunDeveloperDevicePlatform
+ *    @c kGTLRAuthScopeDeviceRunDeveloperDevicePlatformReadonly
  */
 @interface GTLRDeviceRunQuery_ProjectsLocationsOperationsGet : GTLRDeviceRunQuery
 
@@ -339,6 +356,9 @@ NS_ASSUME_NONNULL_BEGIN
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeviceRunCloudPlatform
+ *    @c kGTLRAuthScopeDeviceRunCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeDeviceRunDeveloperDevicePlatform
+ *    @c kGTLRAuthScopeDeviceRunDeveloperDevicePlatformReadonly
  */
 @interface GTLRDeviceRunQuery_ProjectsLocationsOperationsList : GTLRDeviceRunQuery
 
@@ -390,6 +410,9 @@ NS_ASSUME_NONNULL_BEGIN
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeviceRunCloudPlatform
+ *    @c kGTLRAuthScopeDeviceRunCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeDeviceRunDeveloperDevicePlatform
+ *    @c kGTLRAuthScopeDeviceRunDeveloperDevicePlatformReadonly
  */
 @interface GTLRDeviceRunQuery_ProjectsLocationsSoftwareVersionsGet : GTLRDeviceRunQuery
 
@@ -420,6 +443,9 @@ NS_ASSUME_NONNULL_BEGIN
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeDeviceRunCloudPlatform
+ *    @c kGTLRAuthScopeDeviceRunCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeDeviceRunDeveloperDevicePlatform
+ *    @c kGTLRAuthScopeDeviceRunDeveloperDevicePlatformReadonly
  */
 @interface GTLRDeviceRunQuery_ProjectsLocationsSoftwareVersionsList : GTLRDeviceRunQuery
 

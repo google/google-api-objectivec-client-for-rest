@@ -2,9 +2,12 @@
 
 // ----------------------------------------------------------------------------
 // API:
-//   Merchant API (merchantapi/reviews_v1beta)
+//   Merchant API (merchantapi/reports_v1)
 // Description:
-//   Programmatically manage your Merchant Center Accounts.
+//   Merchant API is the primary way merchants and partners send product,
+//   inventory, and pricing updates to Merchant Center. Its suite of specialized
+//   sub-APIs helps merchants grow across Google with promotions, loyalty, order
+//   tracking, issue resolution, and competitive insights.
 // Documentation:
 //   https://developers.google.com/merchant/api
 
@@ -12,6 +15,130 @@
 
 // ----------------------------------------------------------------------------
 // Constants
+
+// GTLRMerchant_BestSellersBrandView.previousRelativeDemand
+NSString * const kGTLRMerchant_BestSellersBrandView_PreviousRelativeDemand_High = @"HIGH";
+NSString * const kGTLRMerchant_BestSellersBrandView_PreviousRelativeDemand_Low = @"LOW";
+NSString * const kGTLRMerchant_BestSellersBrandView_PreviousRelativeDemand_Medium = @"MEDIUM";
+NSString * const kGTLRMerchant_BestSellersBrandView_PreviousRelativeDemand_RelativeDemandEnumUnspecified = @"RELATIVE_DEMAND_ENUM_UNSPECIFIED";
+NSString * const kGTLRMerchant_BestSellersBrandView_PreviousRelativeDemand_VeryHigh = @"VERY_HIGH";
+NSString * const kGTLRMerchant_BestSellersBrandView_PreviousRelativeDemand_VeryLow = @"VERY_LOW";
+
+// GTLRMerchant_BestSellersBrandView.relativeDemand
+NSString * const kGTLRMerchant_BestSellersBrandView_RelativeDemand_High = @"HIGH";
+NSString * const kGTLRMerchant_BestSellersBrandView_RelativeDemand_Low = @"LOW";
+NSString * const kGTLRMerchant_BestSellersBrandView_RelativeDemand_Medium = @"MEDIUM";
+NSString * const kGTLRMerchant_BestSellersBrandView_RelativeDemand_RelativeDemandEnumUnspecified = @"RELATIVE_DEMAND_ENUM_UNSPECIFIED";
+NSString * const kGTLRMerchant_BestSellersBrandView_RelativeDemand_VeryHigh = @"VERY_HIGH";
+NSString * const kGTLRMerchant_BestSellersBrandView_RelativeDemand_VeryLow = @"VERY_LOW";
+
+// GTLRMerchant_BestSellersBrandView.relativeDemandChange
+NSString * const kGTLRMerchant_BestSellersBrandView_RelativeDemandChange_Flat = @"FLAT";
+NSString * const kGTLRMerchant_BestSellersBrandView_RelativeDemandChange_RelativeDemandChangeTypeEnumUnspecified = @"RELATIVE_DEMAND_CHANGE_TYPE_ENUM_UNSPECIFIED";
+NSString * const kGTLRMerchant_BestSellersBrandView_RelativeDemandChange_Riser = @"RISER";
+NSString * const kGTLRMerchant_BestSellersBrandView_RelativeDemandChange_Sinker = @"SINKER";
+
+// GTLRMerchant_BestSellersBrandView.reportGranularity
+NSString * const kGTLRMerchant_BestSellersBrandView_ReportGranularity_Monthly = @"MONTHLY";
+NSString * const kGTLRMerchant_BestSellersBrandView_ReportGranularity_ReportGranularityEnumUnspecified = @"REPORT_GRANULARITY_ENUM_UNSPECIFIED";
+NSString * const kGTLRMerchant_BestSellersBrandView_ReportGranularity_Weekly = @"WEEKLY";
+
+// GTLRMerchant_BestSellersProductClusterView.brandInventoryStatus
+NSString * const kGTLRMerchant_BestSellersProductClusterView_BrandInventoryStatus_InStock = @"IN_STOCK";
+NSString * const kGTLRMerchant_BestSellersProductClusterView_BrandInventoryStatus_InventoryStatusUnspecified = @"INVENTORY_STATUS_UNSPECIFIED";
+NSString * const kGTLRMerchant_BestSellersProductClusterView_BrandInventoryStatus_NotInInventory = @"NOT_IN_INVENTORY";
+NSString * const kGTLRMerchant_BestSellersProductClusterView_BrandInventoryStatus_OutOfStock = @"OUT_OF_STOCK";
+
+// GTLRMerchant_BestSellersProductClusterView.inventoryStatus
+NSString * const kGTLRMerchant_BestSellersProductClusterView_InventoryStatus_InStock = @"IN_STOCK";
+NSString * const kGTLRMerchant_BestSellersProductClusterView_InventoryStatus_InventoryStatusUnspecified = @"INVENTORY_STATUS_UNSPECIFIED";
+NSString * const kGTLRMerchant_BestSellersProductClusterView_InventoryStatus_NotInInventory = @"NOT_IN_INVENTORY";
+NSString * const kGTLRMerchant_BestSellersProductClusterView_InventoryStatus_OutOfStock = @"OUT_OF_STOCK";
+
+// GTLRMerchant_BestSellersProductClusterView.previousRelativeDemand
+NSString * const kGTLRMerchant_BestSellersProductClusterView_PreviousRelativeDemand_High = @"HIGH";
+NSString * const kGTLRMerchant_BestSellersProductClusterView_PreviousRelativeDemand_Low = @"LOW";
+NSString * const kGTLRMerchant_BestSellersProductClusterView_PreviousRelativeDemand_Medium = @"MEDIUM";
+NSString * const kGTLRMerchant_BestSellersProductClusterView_PreviousRelativeDemand_RelativeDemandEnumUnspecified = @"RELATIVE_DEMAND_ENUM_UNSPECIFIED";
+NSString * const kGTLRMerchant_BestSellersProductClusterView_PreviousRelativeDemand_VeryHigh = @"VERY_HIGH";
+NSString * const kGTLRMerchant_BestSellersProductClusterView_PreviousRelativeDemand_VeryLow = @"VERY_LOW";
+
+// GTLRMerchant_BestSellersProductClusterView.relativeDemand
+NSString * const kGTLRMerchant_BestSellersProductClusterView_RelativeDemand_High = @"HIGH";
+NSString * const kGTLRMerchant_BestSellersProductClusterView_RelativeDemand_Low = @"LOW";
+NSString * const kGTLRMerchant_BestSellersProductClusterView_RelativeDemand_Medium = @"MEDIUM";
+NSString * const kGTLRMerchant_BestSellersProductClusterView_RelativeDemand_RelativeDemandEnumUnspecified = @"RELATIVE_DEMAND_ENUM_UNSPECIFIED";
+NSString * const kGTLRMerchant_BestSellersProductClusterView_RelativeDemand_VeryHigh = @"VERY_HIGH";
+NSString * const kGTLRMerchant_BestSellersProductClusterView_RelativeDemand_VeryLow = @"VERY_LOW";
+
+// GTLRMerchant_BestSellersProductClusterView.relativeDemandChange
+NSString * const kGTLRMerchant_BestSellersProductClusterView_RelativeDemandChange_Flat = @"FLAT";
+NSString * const kGTLRMerchant_BestSellersProductClusterView_RelativeDemandChange_RelativeDemandChangeTypeEnumUnspecified = @"RELATIVE_DEMAND_CHANGE_TYPE_ENUM_UNSPECIFIED";
+NSString * const kGTLRMerchant_BestSellersProductClusterView_RelativeDemandChange_Riser = @"RISER";
+NSString * const kGTLRMerchant_BestSellersProductClusterView_RelativeDemandChange_Sinker = @"SINKER";
+
+// GTLRMerchant_BestSellersProductClusterView.reportGranularity
+NSString * const kGTLRMerchant_BestSellersProductClusterView_ReportGranularity_Monthly = @"MONTHLY";
+NSString * const kGTLRMerchant_BestSellersProductClusterView_ReportGranularity_ReportGranularityEnumUnspecified = @"REPORT_GRANULARITY_ENUM_UNSPECIFIED";
+NSString * const kGTLRMerchant_BestSellersProductClusterView_ReportGranularity_Weekly = @"WEEKLY";
+
+// GTLRMerchant_CompetitiveVisibilityBenchmarkView.trafficSource
+NSString * const kGTLRMerchant_CompetitiveVisibilityBenchmarkView_TrafficSource_Ads = @"ADS";
+NSString * const kGTLRMerchant_CompetitiveVisibilityBenchmarkView_TrafficSource_All = @"ALL";
+NSString * const kGTLRMerchant_CompetitiveVisibilityBenchmarkView_TrafficSource_Organic = @"ORGANIC";
+NSString * const kGTLRMerchant_CompetitiveVisibilityBenchmarkView_TrafficSource_TrafficSourceEnumUnspecified = @"TRAFFIC_SOURCE_ENUM_UNSPECIFIED";
+
+// GTLRMerchant_CompetitiveVisibilityCompetitorView.trafficSource
+NSString * const kGTLRMerchant_CompetitiveVisibilityCompetitorView_TrafficSource_Ads = @"ADS";
+NSString * const kGTLRMerchant_CompetitiveVisibilityCompetitorView_TrafficSource_All = @"ALL";
+NSString * const kGTLRMerchant_CompetitiveVisibilityCompetitorView_TrafficSource_Organic = @"ORGANIC";
+NSString * const kGTLRMerchant_CompetitiveVisibilityCompetitorView_TrafficSource_TrafficSourceEnumUnspecified = @"TRAFFIC_SOURCE_ENUM_UNSPECIFIED";
+
+// GTLRMerchant_CompetitiveVisibilityTopMerchantView.trafficSource
+NSString * const kGTLRMerchant_CompetitiveVisibilityTopMerchantView_TrafficSource_Ads = @"ADS";
+NSString * const kGTLRMerchant_CompetitiveVisibilityTopMerchantView_TrafficSource_All = @"ALL";
+NSString * const kGTLRMerchant_CompetitiveVisibilityTopMerchantView_TrafficSource_Organic = @"ORGANIC";
+NSString * const kGTLRMerchant_CompetitiveVisibilityTopMerchantView_TrafficSource_TrafficSourceEnumUnspecified = @"TRAFFIC_SOURCE_ENUM_UNSPECIFIED";
+
+// GTLRMerchant_IssueSeverityPerReportingContext.reportingContext
+NSString * const kGTLRMerchant_IssueSeverityPerReportingContext_ReportingContext_CloudRetail = @"CLOUD_RETAIL";
+NSString * const kGTLRMerchant_IssueSeverityPerReportingContext_ReportingContext_DemandGenAds = @"DEMAND_GEN_ADS";
+NSString * const kGTLRMerchant_IssueSeverityPerReportingContext_ReportingContext_DemandGenAdsDiscoverSurface = @"DEMAND_GEN_ADS_DISCOVER_SURFACE";
+NSString * const kGTLRMerchant_IssueSeverityPerReportingContext_ReportingContext_DiscoveryAds = @"DISCOVERY_ADS";
+NSString * const kGTLRMerchant_IssueSeverityPerReportingContext_ReportingContext_DisplayAds = @"DISPLAY_ADS";
+NSString * const kGTLRMerchant_IssueSeverityPerReportingContext_ReportingContext_FreeListings = @"FREE_LISTINGS";
+NSString * const kGTLRMerchant_IssueSeverityPerReportingContext_ReportingContext_FreeListingsUcpCheckout = @"FREE_LISTINGS_UCP_CHECKOUT";
+NSString * const kGTLRMerchant_IssueSeverityPerReportingContext_ReportingContext_FreeLocalListings = @"FREE_LOCAL_LISTINGS";
+NSString * const kGTLRMerchant_IssueSeverityPerReportingContext_ReportingContext_FreeLocalVehicleListings = @"FREE_LOCAL_VEHICLE_LISTINGS";
+NSString * const kGTLRMerchant_IssueSeverityPerReportingContext_ReportingContext_LocalCloudRetail = @"LOCAL_CLOUD_RETAIL";
+NSString * const kGTLRMerchant_IssueSeverityPerReportingContext_ReportingContext_LocalInventoryAds = @"LOCAL_INVENTORY_ADS";
+NSString * const kGTLRMerchant_IssueSeverityPerReportingContext_ReportingContext_MerchantReviews = @"MERCHANT_REVIEWS";
+NSString * const kGTLRMerchant_IssueSeverityPerReportingContext_ReportingContext_ProductReviews = @"PRODUCT_REVIEWS";
+NSString * const kGTLRMerchant_IssueSeverityPerReportingContext_ReportingContext_RentalAds = @"RENTAL_ADS";
+NSString * const kGTLRMerchant_IssueSeverityPerReportingContext_ReportingContext_ReportingContextEnumUnspecified = @"REPORTING_CONTEXT_ENUM_UNSPECIFIED";
+NSString * const kGTLRMerchant_IssueSeverityPerReportingContext_ReportingContext_ShoppingAds = @"SHOPPING_ADS";
+NSString * const kGTLRMerchant_IssueSeverityPerReportingContext_ReportingContext_VehicleInventoryAds = @"VEHICLE_INVENTORY_ADS";
+NSString * const kGTLRMerchant_IssueSeverityPerReportingContext_ReportingContext_VideoAds = @"VIDEO_ADS";
+NSString * const kGTLRMerchant_IssueSeverityPerReportingContext_ReportingContext_YoutubeAffiliate = @"YOUTUBE_AFFILIATE";
+NSString * const kGTLRMerchant_IssueSeverityPerReportingContext_ReportingContext_YoutubeCheckout = @"YOUTUBE_CHECKOUT";
+NSString * const kGTLRMerchant_IssueSeverityPerReportingContext_ReportingContext_YoutubeShopping = @"YOUTUBE_SHOPPING";
+
+// GTLRMerchant_ItemIssue.resolution
+NSString * const kGTLRMerchant_ItemIssue_Resolution_ItemIssueResolutionUnspecified = @"ITEM_ISSUE_RESOLUTION_UNSPECIFIED";
+NSString * const kGTLRMerchant_ItemIssue_Resolution_MerchantAction = @"MERCHANT_ACTION";
+NSString * const kGTLRMerchant_ItemIssue_Resolution_PendingProcessing = @"PENDING_PROCESSING";
+
+// GTLRMerchant_ItemIssueSeverity.aggregatedSeverity
+NSString * const kGTLRMerchant_ItemIssueSeverity_AggregatedSeverity_AggregatedIssueSeverityUnspecified = @"AGGREGATED_ISSUE_SEVERITY_UNSPECIFIED";
+NSString * const kGTLRMerchant_ItemIssueSeverity_AggregatedSeverity_Demoted = @"DEMOTED";
+NSString * const kGTLRMerchant_ItemIssueSeverity_AggregatedSeverity_Disapproved = @"DISAPPROVED";
+NSString * const kGTLRMerchant_ItemIssueSeverity_AggregatedSeverity_Pending = @"PENDING";
+
+// GTLRMerchant_PriceInsightsProductView.effectiveness
+NSString * const kGTLRMerchant_PriceInsightsProductView_Effectiveness_EffectivenessUnspecified = @"EFFECTIVENESS_UNSPECIFIED";
+NSString * const kGTLRMerchant_PriceInsightsProductView_Effectiveness_High = @"HIGH";
+NSString * const kGTLRMerchant_PriceInsightsProductView_Effectiveness_Low = @"LOW";
+NSString * const kGTLRMerchant_PriceInsightsProductView_Effectiveness_Medium = @"MEDIUM";
 
 // GTLRMerchant_ProductChange.reportingContext
 NSString * const kGTLRMerchant_ProductChange_ReportingContext_CloudRetail = @"CLOUD_RETAIL";
@@ -36,61 +163,30 @@ NSString * const kGTLRMerchant_ProductChange_ReportingContext_YoutubeAffiliate =
 NSString * const kGTLRMerchant_ProductChange_ReportingContext_YoutubeCheckout = @"YOUTUBE_CHECKOUT";
 NSString * const kGTLRMerchant_ProductChange_ReportingContext_YoutubeShopping = @"YOUTUBE_SHOPPING";
 
-// GTLRMerchant_ProductReviewAttributes.collectionMethod
-NSString * const kGTLRMerchant_ProductReviewAttributes_CollectionMethod_CollectionMethodUnspecified = @"COLLECTION_METHOD_UNSPECIFIED";
-NSString * const kGTLRMerchant_ProductReviewAttributes_CollectionMethod_PostFulfillment = @"POST_FULFILLMENT";
-NSString * const kGTLRMerchant_ProductReviewAttributes_CollectionMethod_Unsolicited = @"UNSOLICITED";
+// GTLRMerchant_ProductPerformanceView.marketingMethod
+NSString * const kGTLRMerchant_ProductPerformanceView_MarketingMethod_Ads = @"ADS";
+NSString * const kGTLRMerchant_ProductPerformanceView_MarketingMethod_Affiliate = @"AFFILIATE";
+NSString * const kGTLRMerchant_ProductPerformanceView_MarketingMethod_MarketingMethodEnumUnspecified = @"MARKETING_METHOD_ENUM_UNSPECIFIED";
+NSString * const kGTLRMerchant_ProductPerformanceView_MarketingMethod_Organic = @"ORGANIC";
 
-// GTLRMerchant_ProductReviewDestinationStatus.reportingContext
-NSString * const kGTLRMerchant_ProductReviewDestinationStatus_ReportingContext_CloudRetail = @"CLOUD_RETAIL";
-NSString * const kGTLRMerchant_ProductReviewDestinationStatus_ReportingContext_DemandGenAds = @"DEMAND_GEN_ADS";
-NSString * const kGTLRMerchant_ProductReviewDestinationStatus_ReportingContext_DemandGenAdsDiscoverSurface = @"DEMAND_GEN_ADS_DISCOVER_SURFACE";
-NSString * const kGTLRMerchant_ProductReviewDestinationStatus_ReportingContext_DiscoveryAds = @"DISCOVERY_ADS";
-NSString * const kGTLRMerchant_ProductReviewDestinationStatus_ReportingContext_DisplayAds = @"DISPLAY_ADS";
-NSString * const kGTLRMerchant_ProductReviewDestinationStatus_ReportingContext_FreeListings = @"FREE_LISTINGS";
-NSString * const kGTLRMerchant_ProductReviewDestinationStatus_ReportingContext_FreeListingsUcpCheckout = @"FREE_LISTINGS_UCP_CHECKOUT";
-NSString * const kGTLRMerchant_ProductReviewDestinationStatus_ReportingContext_FreeLocalListings = @"FREE_LOCAL_LISTINGS";
-NSString * const kGTLRMerchant_ProductReviewDestinationStatus_ReportingContext_FreeLocalVehicleListings = @"FREE_LOCAL_VEHICLE_LISTINGS";
-NSString * const kGTLRMerchant_ProductReviewDestinationStatus_ReportingContext_LocalCloudRetail = @"LOCAL_CLOUD_RETAIL";
-NSString * const kGTLRMerchant_ProductReviewDestinationStatus_ReportingContext_LocalInventoryAds = @"LOCAL_INVENTORY_ADS";
-NSString * const kGTLRMerchant_ProductReviewDestinationStatus_ReportingContext_MerchantReviews = @"MERCHANT_REVIEWS";
-NSString * const kGTLRMerchant_ProductReviewDestinationStatus_ReportingContext_ProductReviews = @"PRODUCT_REVIEWS";
-NSString * const kGTLRMerchant_ProductReviewDestinationStatus_ReportingContext_RentalAds = @"RENTAL_ADS";
-NSString * const kGTLRMerchant_ProductReviewDestinationStatus_ReportingContext_ReportingContextEnumUnspecified = @"REPORTING_CONTEXT_ENUM_UNSPECIFIED";
-NSString * const kGTLRMerchant_ProductReviewDestinationStatus_ReportingContext_ShoppingAds = @"SHOPPING_ADS";
-NSString * const kGTLRMerchant_ProductReviewDestinationStatus_ReportingContext_VehicleInventoryAds = @"VEHICLE_INVENTORY_ADS";
-NSString * const kGTLRMerchant_ProductReviewDestinationStatus_ReportingContext_VideoAds = @"VIDEO_ADS";
-NSString * const kGTLRMerchant_ProductReviewDestinationStatus_ReportingContext_YoutubeAffiliate = @"YOUTUBE_AFFILIATE";
-NSString * const kGTLRMerchant_ProductReviewDestinationStatus_ReportingContext_YoutubeCheckout = @"YOUTUBE_CHECKOUT";
-NSString * const kGTLRMerchant_ProductReviewDestinationStatus_ReportingContext_YoutubeShopping = @"YOUTUBE_SHOPPING";
+// GTLRMerchant_ProductPerformanceView.network
+NSString * const kGTLRMerchant_ProductPerformanceView_Network_Content = @"CONTENT";
+NSString * const kGTLRMerchant_ProductPerformanceView_Network_Discover = @"DISCOVER";
+NSString * const kGTLRMerchant_ProductPerformanceView_Network_Gmail = @"GMAIL";
+NSString * const kGTLRMerchant_ProductPerformanceView_Network_GoogleOwnedChannels = @"GOOGLE_OWNED_CHANNELS";
+NSString * const kGTLRMerchant_ProductPerformanceView_Network_GoogleTv = @"GOOGLE_TV";
+NSString * const kGTLRMerchant_ProductPerformanceView_Network_Maps = @"MAPS";
+NSString * const kGTLRMerchant_ProductPerformanceView_Network_Mixed = @"MIXED";
+NSString * const kGTLRMerchant_ProductPerformanceView_Network_NetworkEnumUnspecified = @"NETWORK_ENUM_UNSPECIFIED";
+NSString * const kGTLRMerchant_ProductPerformanceView_Network_Search = @"SEARCH";
+NSString * const kGTLRMerchant_ProductPerformanceView_Network_SearchPartners = @"SEARCH_PARTNERS";
+NSString * const kGTLRMerchant_ProductPerformanceView_Network_Unknown = @"UNKNOWN";
+NSString * const kGTLRMerchant_ProductPerformanceView_Network_Youtube = @"YOUTUBE";
 
-// GTLRMerchant_ProductReviewItemLevelIssue.reportingContext
-NSString * const kGTLRMerchant_ProductReviewItemLevelIssue_ReportingContext_CloudRetail = @"CLOUD_RETAIL";
-NSString * const kGTLRMerchant_ProductReviewItemLevelIssue_ReportingContext_DemandGenAds = @"DEMAND_GEN_ADS";
-NSString * const kGTLRMerchant_ProductReviewItemLevelIssue_ReportingContext_DemandGenAdsDiscoverSurface = @"DEMAND_GEN_ADS_DISCOVER_SURFACE";
-NSString * const kGTLRMerchant_ProductReviewItemLevelIssue_ReportingContext_DiscoveryAds = @"DISCOVERY_ADS";
-NSString * const kGTLRMerchant_ProductReviewItemLevelIssue_ReportingContext_DisplayAds = @"DISPLAY_ADS";
-NSString * const kGTLRMerchant_ProductReviewItemLevelIssue_ReportingContext_FreeListings = @"FREE_LISTINGS";
-NSString * const kGTLRMerchant_ProductReviewItemLevelIssue_ReportingContext_FreeListingsUcpCheckout = @"FREE_LISTINGS_UCP_CHECKOUT";
-NSString * const kGTLRMerchant_ProductReviewItemLevelIssue_ReportingContext_FreeLocalListings = @"FREE_LOCAL_LISTINGS";
-NSString * const kGTLRMerchant_ProductReviewItemLevelIssue_ReportingContext_FreeLocalVehicleListings = @"FREE_LOCAL_VEHICLE_LISTINGS";
-NSString * const kGTLRMerchant_ProductReviewItemLevelIssue_ReportingContext_LocalCloudRetail = @"LOCAL_CLOUD_RETAIL";
-NSString * const kGTLRMerchant_ProductReviewItemLevelIssue_ReportingContext_LocalInventoryAds = @"LOCAL_INVENTORY_ADS";
-NSString * const kGTLRMerchant_ProductReviewItemLevelIssue_ReportingContext_MerchantReviews = @"MERCHANT_REVIEWS";
-NSString * const kGTLRMerchant_ProductReviewItemLevelIssue_ReportingContext_ProductReviews = @"PRODUCT_REVIEWS";
-NSString * const kGTLRMerchant_ProductReviewItemLevelIssue_ReportingContext_RentalAds = @"RENTAL_ADS";
-NSString * const kGTLRMerchant_ProductReviewItemLevelIssue_ReportingContext_ReportingContextEnumUnspecified = @"REPORTING_CONTEXT_ENUM_UNSPECIFIED";
-NSString * const kGTLRMerchant_ProductReviewItemLevelIssue_ReportingContext_ShoppingAds = @"SHOPPING_ADS";
-NSString * const kGTLRMerchant_ProductReviewItemLevelIssue_ReportingContext_VehicleInventoryAds = @"VEHICLE_INVENTORY_ADS";
-NSString * const kGTLRMerchant_ProductReviewItemLevelIssue_ReportingContext_VideoAds = @"VIDEO_ADS";
-NSString * const kGTLRMerchant_ProductReviewItemLevelIssue_ReportingContext_YoutubeAffiliate = @"YOUTUBE_AFFILIATE";
-NSString * const kGTLRMerchant_ProductReviewItemLevelIssue_ReportingContext_YoutubeCheckout = @"YOUTUBE_CHECKOUT";
-NSString * const kGTLRMerchant_ProductReviewItemLevelIssue_ReportingContext_YoutubeShopping = @"YOUTUBE_SHOPPING";
-
-// GTLRMerchant_ProductReviewItemLevelIssue.severity
-NSString * const kGTLRMerchant_ProductReviewItemLevelIssue_Severity_Disapproved = @"DISAPPROVED";
-NSString * const kGTLRMerchant_ProductReviewItemLevelIssue_Severity_NotImpacted = @"NOT_IMPACTED";
-NSString * const kGTLRMerchant_ProductReviewItemLevelIssue_Severity_SeverityUnspecified = @"SEVERITY_UNSPECIFIED";
+// GTLRMerchant_ProductPerformanceView.storeType
+NSString * const kGTLRMerchant_ProductPerformanceView_StoreType_LocalStores = @"LOCAL_STORES";
+NSString * const kGTLRMerchant_ProductPerformanceView_StoreType_OnlineStore = @"ONLINE_STORE";
+NSString * const kGTLRMerchant_ProductPerformanceView_StoreType_StoreTypeEnumUnspecified = @"STORE_TYPE_ENUM_UNSPECIFIED";
 
 // GTLRMerchant_ProductStatusChangeMessage.attribute
 NSString * const kGTLRMerchant_ProductStatusChangeMessage_Attribute_AttributeUnspecified = @"ATTRIBUTE_UNSPECIFIED";
@@ -101,79 +197,121 @@ NSString * const kGTLRMerchant_ProductStatusChangeMessage_ResourceType_AccountSe
 NSString * const kGTLRMerchant_ProductStatusChangeMessage_ResourceType_Product = @"PRODUCT";
 NSString * const kGTLRMerchant_ProductStatusChangeMessage_ResourceType_ResourceUnspecified = @"RESOURCE_UNSPECIFIED";
 
-// GTLRMerchant_ReviewAttributes.collectionMethod
-NSString * const kGTLRMerchant_ReviewAttributes_CollectionMethod_AfterFulfillment = @"AFTER_FULFILLMENT";
-NSString * const kGTLRMerchant_ReviewAttributes_CollectionMethod_CollectionMethodUnspecified = @"COLLECTION_METHOD_UNSPECIFIED";
-NSString * const kGTLRMerchant_ReviewAttributes_CollectionMethod_MerchantUnsolicited = @"MERCHANT_UNSOLICITED";
-NSString * const kGTLRMerchant_ReviewAttributes_CollectionMethod_PointOfSale = @"POINT_OF_SALE";
+// GTLRMerchant_ProductView.aggregatedReportingContextStatus
+NSString * const kGTLRMerchant_ProductView_AggregatedReportingContextStatus_AggregatedReportingContextStatusUnspecified = @"AGGREGATED_REPORTING_CONTEXT_STATUS_UNSPECIFIED";
+NSString * const kGTLRMerchant_ProductView_AggregatedReportingContextStatus_Eligible = @"ELIGIBLE";
+NSString * const kGTLRMerchant_ProductView_AggregatedReportingContextStatus_EligibleLimited = @"ELIGIBLE_LIMITED";
+NSString * const kGTLRMerchant_ProductView_AggregatedReportingContextStatus_NotEligibleOrDisapproved = @"NOT_ELIGIBLE_OR_DISAPPROVED";
+NSString * const kGTLRMerchant_ProductView_AggregatedReportingContextStatus_Pending = @"PENDING";
 
-// GTLRMerchant_ReviewDestinationStatus.reportingContext
-NSString * const kGTLRMerchant_ReviewDestinationStatus_ReportingContext_CloudRetail = @"CLOUD_RETAIL";
-NSString * const kGTLRMerchant_ReviewDestinationStatus_ReportingContext_DemandGenAds = @"DEMAND_GEN_ADS";
-NSString * const kGTLRMerchant_ReviewDestinationStatus_ReportingContext_DemandGenAdsDiscoverSurface = @"DEMAND_GEN_ADS_DISCOVER_SURFACE";
-NSString * const kGTLRMerchant_ReviewDestinationStatus_ReportingContext_DiscoveryAds = @"DISCOVERY_ADS";
-NSString * const kGTLRMerchant_ReviewDestinationStatus_ReportingContext_DisplayAds = @"DISPLAY_ADS";
-NSString * const kGTLRMerchant_ReviewDestinationStatus_ReportingContext_FreeListings = @"FREE_LISTINGS";
-NSString * const kGTLRMerchant_ReviewDestinationStatus_ReportingContext_FreeListingsUcpCheckout = @"FREE_LISTINGS_UCP_CHECKOUT";
-NSString * const kGTLRMerchant_ReviewDestinationStatus_ReportingContext_FreeLocalListings = @"FREE_LOCAL_LISTINGS";
-NSString * const kGTLRMerchant_ReviewDestinationStatus_ReportingContext_FreeLocalVehicleListings = @"FREE_LOCAL_VEHICLE_LISTINGS";
-NSString * const kGTLRMerchant_ReviewDestinationStatus_ReportingContext_LocalCloudRetail = @"LOCAL_CLOUD_RETAIL";
-NSString * const kGTLRMerchant_ReviewDestinationStatus_ReportingContext_LocalInventoryAds = @"LOCAL_INVENTORY_ADS";
-NSString * const kGTLRMerchant_ReviewDestinationStatus_ReportingContext_MerchantReviews = @"MERCHANT_REVIEWS";
-NSString * const kGTLRMerchant_ReviewDestinationStatus_ReportingContext_ProductReviews = @"PRODUCT_REVIEWS";
-NSString * const kGTLRMerchant_ReviewDestinationStatus_ReportingContext_RentalAds = @"RENTAL_ADS";
-NSString * const kGTLRMerchant_ReviewDestinationStatus_ReportingContext_ReportingContextEnumUnspecified = @"REPORTING_CONTEXT_ENUM_UNSPECIFIED";
-NSString * const kGTLRMerchant_ReviewDestinationStatus_ReportingContext_ShoppingAds = @"SHOPPING_ADS";
-NSString * const kGTLRMerchant_ReviewDestinationStatus_ReportingContext_VehicleInventoryAds = @"VEHICLE_INVENTORY_ADS";
-NSString * const kGTLRMerchant_ReviewDestinationStatus_ReportingContext_VideoAds = @"VIDEO_ADS";
-NSString * const kGTLRMerchant_ReviewDestinationStatus_ReportingContext_YoutubeAffiliate = @"YOUTUBE_AFFILIATE";
-NSString * const kGTLRMerchant_ReviewDestinationStatus_ReportingContext_YoutubeCheckout = @"YOUTUBE_CHECKOUT";
-NSString * const kGTLRMerchant_ReviewDestinationStatus_ReportingContext_YoutubeShopping = @"YOUTUBE_SHOPPING";
+// GTLRMerchant_ProductView.channel
+NSString * const kGTLRMerchant_ProductView_Channel_ChannelEnumUnspecified = @"CHANNEL_ENUM_UNSPECIFIED";
+NSString * const kGTLRMerchant_ProductView_Channel_Local       = @"LOCAL";
+NSString * const kGTLRMerchant_ProductView_Channel_Online      = @"ONLINE";
 
-// GTLRMerchant_ReviewItemLevelIssue.reportingContext
-NSString * const kGTLRMerchant_ReviewItemLevelIssue_ReportingContext_CloudRetail = @"CLOUD_RETAIL";
-NSString * const kGTLRMerchant_ReviewItemLevelIssue_ReportingContext_DemandGenAds = @"DEMAND_GEN_ADS";
-NSString * const kGTLRMerchant_ReviewItemLevelIssue_ReportingContext_DemandGenAdsDiscoverSurface = @"DEMAND_GEN_ADS_DISCOVER_SURFACE";
-NSString * const kGTLRMerchant_ReviewItemLevelIssue_ReportingContext_DiscoveryAds = @"DISCOVERY_ADS";
-NSString * const kGTLRMerchant_ReviewItemLevelIssue_ReportingContext_DisplayAds = @"DISPLAY_ADS";
-NSString * const kGTLRMerchant_ReviewItemLevelIssue_ReportingContext_FreeListings = @"FREE_LISTINGS";
-NSString * const kGTLRMerchant_ReviewItemLevelIssue_ReportingContext_FreeListingsUcpCheckout = @"FREE_LISTINGS_UCP_CHECKOUT";
-NSString * const kGTLRMerchant_ReviewItemLevelIssue_ReportingContext_FreeLocalListings = @"FREE_LOCAL_LISTINGS";
-NSString * const kGTLRMerchant_ReviewItemLevelIssue_ReportingContext_FreeLocalVehicleListings = @"FREE_LOCAL_VEHICLE_LISTINGS";
-NSString * const kGTLRMerchant_ReviewItemLevelIssue_ReportingContext_LocalCloudRetail = @"LOCAL_CLOUD_RETAIL";
-NSString * const kGTLRMerchant_ReviewItemLevelIssue_ReportingContext_LocalInventoryAds = @"LOCAL_INVENTORY_ADS";
-NSString * const kGTLRMerchant_ReviewItemLevelIssue_ReportingContext_MerchantReviews = @"MERCHANT_REVIEWS";
-NSString * const kGTLRMerchant_ReviewItemLevelIssue_ReportingContext_ProductReviews = @"PRODUCT_REVIEWS";
-NSString * const kGTLRMerchant_ReviewItemLevelIssue_ReportingContext_RentalAds = @"RENTAL_ADS";
-NSString * const kGTLRMerchant_ReviewItemLevelIssue_ReportingContext_ReportingContextEnumUnspecified = @"REPORTING_CONTEXT_ENUM_UNSPECIFIED";
-NSString * const kGTLRMerchant_ReviewItemLevelIssue_ReportingContext_ShoppingAds = @"SHOPPING_ADS";
-NSString * const kGTLRMerchant_ReviewItemLevelIssue_ReportingContext_VehicleInventoryAds = @"VEHICLE_INVENTORY_ADS";
-NSString * const kGTLRMerchant_ReviewItemLevelIssue_ReportingContext_VideoAds = @"VIDEO_ADS";
-NSString * const kGTLRMerchant_ReviewItemLevelIssue_ReportingContext_YoutubeAffiliate = @"YOUTUBE_AFFILIATE";
-NSString * const kGTLRMerchant_ReviewItemLevelIssue_ReportingContext_YoutubeCheckout = @"YOUTUBE_CHECKOUT";
-NSString * const kGTLRMerchant_ReviewItemLevelIssue_ReportingContext_YoutubeShopping = @"YOUTUBE_SHOPPING";
+// GTLRMerchant_ProductView.clickPotential
+NSString * const kGTLRMerchant_ProductView_ClickPotential_ClickPotentialUnspecified = @"CLICK_POTENTIAL_UNSPECIFIED";
+NSString * const kGTLRMerchant_ProductView_ClickPotential_High = @"HIGH";
+NSString * const kGTLRMerchant_ProductView_ClickPotential_Low  = @"LOW";
+NSString * const kGTLRMerchant_ProductView_ClickPotential_Medium = @"MEDIUM";
 
-// GTLRMerchant_ReviewItemLevelIssue.severity
-NSString * const kGTLRMerchant_ReviewItemLevelIssue_Severity_Disapproved = @"DISAPPROVED";
-NSString * const kGTLRMerchant_ReviewItemLevelIssue_Severity_NotImpacted = @"NOT_IMPACTED";
-NSString * const kGTLRMerchant_ReviewItemLevelIssue_Severity_SeverityUnspecified = @"SEVERITY_UNSPECIFIED";
+// GTLRMerchant_ProductView.reportingContext
+NSString * const kGTLRMerchant_ProductView_ReportingContext_CloudRetail = @"CLOUD_RETAIL";
+NSString * const kGTLRMerchant_ProductView_ReportingContext_DemandGenAds = @"DEMAND_GEN_ADS";
+NSString * const kGTLRMerchant_ProductView_ReportingContext_DemandGenAdsDiscoverSurface = @"DEMAND_GEN_ADS_DISCOVER_SURFACE";
+NSString * const kGTLRMerchant_ProductView_ReportingContext_DiscoveryAds = @"DISCOVERY_ADS";
+NSString * const kGTLRMerchant_ProductView_ReportingContext_DisplayAds = @"DISPLAY_ADS";
+NSString * const kGTLRMerchant_ProductView_ReportingContext_FreeListings = @"FREE_LISTINGS";
+NSString * const kGTLRMerchant_ProductView_ReportingContext_FreeListingsUcpCheckout = @"FREE_LISTINGS_UCP_CHECKOUT";
+NSString * const kGTLRMerchant_ProductView_ReportingContext_FreeLocalListings = @"FREE_LOCAL_LISTINGS";
+NSString * const kGTLRMerchant_ProductView_ReportingContext_FreeLocalVehicleListings = @"FREE_LOCAL_VEHICLE_LISTINGS";
+NSString * const kGTLRMerchant_ProductView_ReportingContext_LocalCloudRetail = @"LOCAL_CLOUD_RETAIL";
+NSString * const kGTLRMerchant_ProductView_ReportingContext_LocalInventoryAds = @"LOCAL_INVENTORY_ADS";
+NSString * const kGTLRMerchant_ProductView_ReportingContext_MerchantReviews = @"MERCHANT_REVIEWS";
+NSString * const kGTLRMerchant_ProductView_ReportingContext_ProductReviews = @"PRODUCT_REVIEWS";
+NSString * const kGTLRMerchant_ProductView_ReportingContext_RentalAds = @"RENTAL_ADS";
+NSString * const kGTLRMerchant_ProductView_ReportingContext_ReportingContextEnumUnspecified = @"REPORTING_CONTEXT_ENUM_UNSPECIFIED";
+NSString * const kGTLRMerchant_ProductView_ReportingContext_ShoppingAds = @"SHOPPING_ADS";
+NSString * const kGTLRMerchant_ProductView_ReportingContext_VehicleInventoryAds = @"VEHICLE_INVENTORY_ADS";
+NSString * const kGTLRMerchant_ProductView_ReportingContext_VideoAds = @"VIDEO_ADS";
+NSString * const kGTLRMerchant_ProductView_ReportingContext_YoutubeAffiliate = @"YOUTUBE_AFFILIATE";
+NSString * const kGTLRMerchant_ProductView_ReportingContext_YoutubeCheckout = @"YOUTUBE_CHECKOUT";
+NSString * const kGTLRMerchant_ProductView_ReportingContext_YoutubeShopping = @"YOUTUBE_SHOPPING";
 
-// GTLRMerchant_ReviewLink.type
-NSString * const kGTLRMerchant_ReviewLink_Type_Group           = @"GROUP";
-NSString * const kGTLRMerchant_ReviewLink_Type_Singleton       = @"SINGLETON";
-NSString * const kGTLRMerchant_ReviewLink_Type_TypeUnspecified = @"TYPE_UNSPECIFIED";
+// GTLRMerchant_StatusPerReportingContext.reportingContext
+NSString * const kGTLRMerchant_StatusPerReportingContext_ReportingContext_CloudRetail = @"CLOUD_RETAIL";
+NSString * const kGTLRMerchant_StatusPerReportingContext_ReportingContext_DemandGenAds = @"DEMAND_GEN_ADS";
+NSString * const kGTLRMerchant_StatusPerReportingContext_ReportingContext_DemandGenAdsDiscoverSurface = @"DEMAND_GEN_ADS_DISCOVER_SURFACE";
+NSString * const kGTLRMerchant_StatusPerReportingContext_ReportingContext_DiscoveryAds = @"DISCOVERY_ADS";
+NSString * const kGTLRMerchant_StatusPerReportingContext_ReportingContext_DisplayAds = @"DISPLAY_ADS";
+NSString * const kGTLRMerchant_StatusPerReportingContext_ReportingContext_FreeListings = @"FREE_LISTINGS";
+NSString * const kGTLRMerchant_StatusPerReportingContext_ReportingContext_FreeListingsUcpCheckout = @"FREE_LISTINGS_UCP_CHECKOUT";
+NSString * const kGTLRMerchant_StatusPerReportingContext_ReportingContext_FreeLocalListings = @"FREE_LOCAL_LISTINGS";
+NSString * const kGTLRMerchant_StatusPerReportingContext_ReportingContext_FreeLocalVehicleListings = @"FREE_LOCAL_VEHICLE_LISTINGS";
+NSString * const kGTLRMerchant_StatusPerReportingContext_ReportingContext_LocalCloudRetail = @"LOCAL_CLOUD_RETAIL";
+NSString * const kGTLRMerchant_StatusPerReportingContext_ReportingContext_LocalInventoryAds = @"LOCAL_INVENTORY_ADS";
+NSString * const kGTLRMerchant_StatusPerReportingContext_ReportingContext_MerchantReviews = @"MERCHANT_REVIEWS";
+NSString * const kGTLRMerchant_StatusPerReportingContext_ReportingContext_ProductReviews = @"PRODUCT_REVIEWS";
+NSString * const kGTLRMerchant_StatusPerReportingContext_ReportingContext_RentalAds = @"RENTAL_ADS";
+NSString * const kGTLRMerchant_StatusPerReportingContext_ReportingContext_ReportingContextEnumUnspecified = @"REPORTING_CONTEXT_ENUM_UNSPECIFIED";
+NSString * const kGTLRMerchant_StatusPerReportingContext_ReportingContext_ShoppingAds = @"SHOPPING_ADS";
+NSString * const kGTLRMerchant_StatusPerReportingContext_ReportingContext_VehicleInventoryAds = @"VEHICLE_INVENTORY_ADS";
+NSString * const kGTLRMerchant_StatusPerReportingContext_ReportingContext_VideoAds = @"VIDEO_ADS";
+NSString * const kGTLRMerchant_StatusPerReportingContext_ReportingContext_YoutubeAffiliate = @"YOUTUBE_AFFILIATE";
+NSString * const kGTLRMerchant_StatusPerReportingContext_ReportingContext_YoutubeCheckout = @"YOUTUBE_CHECKOUT";
+NSString * const kGTLRMerchant_StatusPerReportingContext_ReportingContext_YoutubeShopping = @"YOUTUBE_SHOPPING";
+
+// GTLRMerchant_YoutubeCampaignProductsStatsView.contentType
+NSString * const kGTLRMerchant_YoutubeCampaignProductsStatsView_ContentType_ContentTypeUnspecified = @"CONTENT_TYPE_UNSPECIFIED";
+NSString * const kGTLRMerchant_YoutubeCampaignProductsStatsView_ContentType_LiveStream = @"LIVE_STREAM";
+NSString * const kGTLRMerchant_YoutubeCampaignProductsStatsView_ContentType_Post = @"POST";
+NSString * const kGTLRMerchant_YoutubeCampaignProductsStatsView_ContentType_Shorts = @"SHORTS";
+NSString * const kGTLRMerchant_YoutubeCampaignProductsStatsView_ContentType_Story = @"STORY";
+NSString * const kGTLRMerchant_YoutubeCampaignProductsStatsView_ContentType_Video = @"VIDEO";
+
+// GTLRMerchant_YoutubeCampaignVideosStatsView.contentType
+NSString * const kGTLRMerchant_YoutubeCampaignVideosStatsView_ContentType_ContentTypeUnspecified = @"CONTENT_TYPE_UNSPECIFIED";
+NSString * const kGTLRMerchant_YoutubeCampaignVideosStatsView_ContentType_LiveStream = @"LIVE_STREAM";
+NSString * const kGTLRMerchant_YoutubeCampaignVideosStatsView_ContentType_Post = @"POST";
+NSString * const kGTLRMerchant_YoutubeCampaignVideosStatsView_ContentType_Shorts = @"SHORTS";
+NSString * const kGTLRMerchant_YoutubeCampaignVideosStatsView_ContentType_Story = @"STORY";
+NSString * const kGTLRMerchant_YoutubeCampaignVideosStatsView_ContentType_Video = @"VIDEO";
+
+// GTLRMerchant_YoutubeContentPerformanceView.contentType
+NSString * const kGTLRMerchant_YoutubeContentPerformanceView_ContentType_ContentTypeUnspecified = @"CONTENT_TYPE_UNSPECIFIED";
+NSString * const kGTLRMerchant_YoutubeContentPerformanceView_ContentType_LiveStream = @"LIVE_STREAM";
+NSString * const kGTLRMerchant_YoutubeContentPerformanceView_ContentType_Post = @"POST";
+NSString * const kGTLRMerchant_YoutubeContentPerformanceView_ContentType_Shorts = @"SHORTS";
+NSString * const kGTLRMerchant_YoutubeContentPerformanceView_ContentType_Story = @"STORY";
+NSString * const kGTLRMerchant_YoutubeContentPerformanceView_ContentType_Video = @"VIDEO";
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRMerchant_CustomAttribute
+//   GTLRMerchant_BestSellersBrandView
 //
 
-@implementation GTLRMerchant_CustomAttribute
-@dynamic groupValues, name, value;
+@implementation GTLRMerchant_BestSellersBrandView
+@dynamic brand, previousRank, previousRelativeDemand, rank, relativeDemand,
+         relativeDemandChange, reportCategoryId, reportCountryCode, reportDate,
+         reportGranularity;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRMerchant_BestSellersProductClusterView
+//
+
+@implementation GTLRMerchant_BestSellersProductClusterView
+@dynamic brand, brandInventoryStatus, categoryL1, categoryL2, categoryL3,
+         categoryL4, categoryL5, inventoryStatus, previousRank,
+         previousRelativeDemand, rank, relativeDemand, relativeDemandChange,
+         reportCategoryId, reportCountryCode, reportDate, reportGranularity,
+         title, variantGtins;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
-    @"groupValues" : [GTLRMerchant_CustomAttribute class]
+    @"variantGtins" : [NSString class]
   };
   return map;
 }
@@ -183,30 +321,63 @@ NSString * const kGTLRMerchant_ReviewLink_Type_TypeUnspecified = @"TYPE_UNSPECIF
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRMerchant_Empty
+//   GTLRMerchant_CompetitiveVisibilityBenchmarkView
 //
 
-@implementation GTLRMerchant_Empty
+@implementation GTLRMerchant_CompetitiveVisibilityBenchmarkView
+@dynamic categoryBenchmarkVisibilityTrend, date, reportCategoryId,
+         reportCountryCode, trafficSource, yourDomainVisibilityTrend;
 @end
 
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRMerchant_ListMerchantReviewsResponse
+//   GTLRMerchant_CompetitiveVisibilityCompetitorView
 //
 
-@implementation GTLRMerchant_ListMerchantReviewsResponse
-@dynamic merchantReviews, nextPageToken;
+@implementation GTLRMerchant_CompetitiveVisibilityCompetitorView
+@dynamic adsOrganicRatio, date, domain, higherPositionRate, isYourDomain,
+         pageOverlapRate, rank, relativeVisibility, reportCategoryId,
+         reportCountryCode, trafficSource;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRMerchant_CompetitiveVisibilityTopMerchantView
+//
+
+@implementation GTLRMerchant_CompetitiveVisibilityTopMerchantView
+@dynamic adsOrganicRatio, date, domain, higherPositionRate, isYourDomain,
+         pageOverlapRate, rank, reportCategoryId, reportCountryCode,
+         trafficSource;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRMerchant_Date
+//
+
+@implementation GTLRMerchant_Date
+@dynamic day, month, year;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRMerchant_IssueSeverityPerReportingContext
+//
+
+@implementation GTLRMerchant_IssueSeverityPerReportingContext
+@dynamic demotedCountries, disapprovedCountries, reportingContext;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
-    @"merchantReviews" : [GTLRMerchant_Review class]
+    @"demotedCountries" : [NSString class],
+    @"disapprovedCountries" : [NSString class]
   };
   return map;
-}
-
-+ (NSString *)collectionItemsKey {
-  return @"merchantReviews";
 }
 
 @end
@@ -214,21 +385,93 @@ NSString * const kGTLRMerchant_ReviewLink_Type_TypeUnspecified = @"TYPE_UNSPECIF
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRMerchant_ListProductReviewsResponse
+//   GTLRMerchant_ItemIssue
 //
 
-@implementation GTLRMerchant_ListProductReviewsResponse
-@dynamic nextPageToken, productReviews;
+@implementation GTLRMerchant_ItemIssue
+@dynamic resolution, severity, type;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRMerchant_ItemIssueSeverity
+//
+
+@implementation GTLRMerchant_ItemIssueSeverity
+@dynamic aggregatedSeverity, severityPerReportingContext;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
-    @"productReviews" : [GTLRMerchant_ProductReview class]
+    @"severityPerReportingContext" : [GTLRMerchant_IssueSeverityPerReportingContext class]
   };
   return map;
 }
 
-+ (NSString *)collectionItemsKey {
-  return @"productReviews";
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRMerchant_ItemIssueType
+//
+
+@implementation GTLRMerchant_ItemIssueType
+@dynamic canonicalAttribute, code;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRMerchant_NonProductPerformanceView
+//
+
+@implementation GTLRMerchant_NonProductPerformanceView
+@dynamic clicks, clickThroughRate, date, impressions, week;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRMerchant_Price
+//
+
+@implementation GTLRMerchant_Price
+@dynamic amountMicros, currencyCode;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRMerchant_PriceCompetitivenessProductView
+//
+
+@implementation GTLRMerchant_PriceCompetitivenessProductView
+@dynamic benchmarkPrice, brand, categoryL1, categoryL2, categoryL3, categoryL4,
+         categoryL5, identifier, offerId, price, productTypeL1, productTypeL2,
+         productTypeL3, productTypeL4, productTypeL5, reportCountryCode, title;
+
++ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
+  return @{ @"identifier" : @"id" };
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRMerchant_PriceInsightsProductView
+//
+
+@implementation GTLRMerchant_PriceInsightsProductView
+@dynamic brand, categoryL1, categoryL2, categoryL3, categoryL4, categoryL5,
+         effectiveness, identifier, offerId, predictedClicksChangeFraction,
+         predictedConversionsChangeFraction, predictedImpressionsChangeFraction,
+         price, productTypeL1, productTypeL2, productTypeL3, productTypeL4,
+         productTypeL5, suggestedPrice, title;
+
++ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
+  return @{ @"identifier" : @"id" };
 }
 
 @end
@@ -246,97 +489,16 @@ NSString * const kGTLRMerchant_ReviewLink_Type_TypeUnspecified = @"TYPE_UNSPECIF
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRMerchant_ProductReview
+//   GTLRMerchant_ProductPerformanceView
 //
 
-@implementation GTLRMerchant_ProductReview
-@dynamic customAttributes, dataSource, name, productReviewAttributes,
-         productReviewId, productReviewStatus;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"customAttributes" : [GTLRMerchant_CustomAttribute class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRMerchant_ProductReviewAttributes
-//
-
-@implementation GTLRMerchant_ProductReviewAttributes
-@dynamic aggregatorName, asins, brands, collectionMethod, cons, content, gtins,
-         isIncentivizedReview, isSpam, isVerifiedPurchase, maxRating, minRating,
-         mpns, productLinks, productNames, pros, publisherFavicon,
-         publisherName, rating, reviewCountry, reviewerId, reviewerImageLinks,
-         reviewerIsAnonymous, reviewerUsername, reviewLanguage, reviewLink,
-         reviewTime, skus, subclientName, title, transactionId;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"asins" : [NSString class],
-    @"brands" : [NSString class],
-    @"cons" : [NSString class],
-    @"gtins" : [NSString class],
-    @"mpns" : [NSString class],
-    @"productLinks" : [NSString class],
-    @"productNames" : [NSString class],
-    @"pros" : [NSString class],
-    @"reviewerImageLinks" : [NSString class],
-    @"skus" : [NSString class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRMerchant_ProductReviewDestinationStatus
-//
-
-@implementation GTLRMerchant_ProductReviewDestinationStatus
-@dynamic reportingContext;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRMerchant_ProductReviewItemLevelIssue
-//
-
-@implementation GTLRMerchant_ProductReviewItemLevelIssue
-@dynamic attribute, code, descriptionProperty, detail, documentation,
-         reportingContext, resolution, severity;
-
-+ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
-  return @{ @"descriptionProperty" : @"description" };
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRMerchant_ProductReviewStatus
-//
-
-@implementation GTLRMerchant_ProductReviewStatus
-@dynamic createTime, destinationStatuses, itemLevelIssues, lastUpdateTime;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"destinationStatuses" : [GTLRMerchant_ProductReviewDestinationStatus class],
-    @"itemLevelIssues" : [GTLRMerchant_ProductReviewItemLevelIssue class]
-  };
-  return map;
-}
-
+@implementation GTLRMerchant_ProductPerformanceView
+@dynamic brand, categoryL1, categoryL2, categoryL3, categoryL4, categoryL5,
+         clicks, clickThroughRate, conversionRate, conversions, conversionValue,
+         customerCountryCode, customLabel0, customLabel1, customLabel2,
+         customLabel3, customLabel4, date, impressions, marketingMethod,
+         network, offerId, productTypeL1, productTypeL2, productTypeL3,
+         productTypeL4, productTypeL5, storeType, title, week;
 @end
 
 
@@ -361,86 +523,205 @@ NSString * const kGTLRMerchant_ReviewLink_Type_TypeUnspecified = @"TYPE_UNSPECIF
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRMerchant_Review
+//   GTLRMerchant_ProductView
 //
 
-@implementation GTLRMerchant_Review
-@dynamic customAttributes, dataSource, merchantReviewAttributes,
-         merchantReviewId, merchantReviewStatus, name;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"customAttributes" : [GTLRMerchant_CustomAttribute class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRMerchant_ReviewAttributes
-//
-
-@implementation GTLRMerchant_ReviewAttributes
-@dynamic collectionMethod, content, isAnonymous, maxRating, merchantDisplayName,
-         merchantId, merchantLink, merchantRatingLink, minRating, rating,
-         reviewCountry, reviewerId, reviewerUsername, reviewLanguage,
-         reviewTime, title;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRMerchant_ReviewDestinationStatus
-//
-
-@implementation GTLRMerchant_ReviewDestinationStatus
-@dynamic reportingContext;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRMerchant_ReviewItemLevelIssue
-//
-
-@implementation GTLRMerchant_ReviewItemLevelIssue
-@dynamic attribute, code, descriptionProperty, detail, documentation,
-         reportingContext, resolution, severity;
+@implementation GTLRMerchant_ProductView
+@dynamic aggregatedReportingContextStatus, availability, brand, categoryL1,
+         categoryL2, categoryL3, categoryL4, categoryL5, channel,
+         clickPotential, clickPotentialRank, condition, creationTime,
+         expirationDate, feedLabel, gtin, identifier, itemGroupId, itemIssues,
+         languageCode, offerId, price, productTypeL1, productTypeL2,
+         productTypeL3, productTypeL4, productTypeL5, reportingContext,
+         shippingLabel, statusPerReportingContext, thumbnailLink, title;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
-  return @{ @"descriptionProperty" : @"description" };
+  return @{ @"identifier" : @"id" };
 }
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRMerchant_ReviewLink
-//
-
-@implementation GTLRMerchant_ReviewLink
-@dynamic link, type;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRMerchant_ReviewStatus
-//
-
-@implementation GTLRMerchant_ReviewStatus
-@dynamic createTime, destinationStatuses, itemLevelIssues, lastUpdateTime;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
-    @"destinationStatuses" : [GTLRMerchant_ReviewDestinationStatus class],
-    @"itemLevelIssues" : [GTLRMerchant_ReviewItemLevelIssue class]
+    @"gtin" : [NSString class],
+    @"itemIssues" : [GTLRMerchant_ItemIssue class],
+    @"statusPerReportingContext" : [GTLRMerchant_StatusPerReportingContext class]
   };
   return map;
 }
 
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRMerchant_ReportRow
+//
+
+@implementation GTLRMerchant_ReportRow
+@dynamic bestSellersBrandView, bestSellersProductClusterView,
+         competitiveVisibilityBenchmarkView,
+         competitiveVisibilityCompetitorView,
+         competitiveVisibilityTopMerchantView, nonProductPerformanceView,
+         priceCompetitivenessProductView, priceInsightsProductView,
+         productPerformanceView, productView, youtubeCampaignProductsStatsView,
+         youtubeCampaignsStatsView, youtubeCampaignVideosStatsView,
+         youtubeContentPerformanceView, youtubeCreatorPerformanceView,
+         youtubeIndividualCampaignStatsView, youtubeProductSoldStatsView,
+         youtubeProductTaggedStatsView;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRMerchant_SearchRequest
+//
+
+@implementation GTLRMerchant_SearchRequest
+@dynamic pageSize, pageToken, query;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRMerchant_SearchResponse
+//
+
+@implementation GTLRMerchant_SearchResponse
+@dynamic nextPageToken, results;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"results" : [GTLRMerchant_ReportRow class]
+  };
+  return map;
+}
+
++ (NSString *)collectionItemsKey {
+  return @"results";
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRMerchant_StatusPerReportingContext
+//
+
+@implementation GTLRMerchant_StatusPerReportingContext
+@dynamic approvedCountries, disapprovedCountries, pendingCountries,
+         reportingContext;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"approvedCountries" : [NSString class],
+    @"disapprovedCountries" : [NSString class],
+    @"pendingCountries" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRMerchant_YoutubeCampaignProductsStatsView
+//
+
+@implementation GTLRMerchant_YoutubeCampaignProductsStatsView
+@dynamic campaignId, channelTitle, clicks, commissions, contentType,
+         conversionRate, date, grossSales, impressions, netSales, orders,
+         productTitle, videoId, videoTitle, videoUrl, views;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRMerchant_YoutubeCampaignsStatsView
+//
+
+@implementation GTLRMerchant_YoutubeCampaignsStatsView
+@dynamic activeCreators, campaignId, campaignName, clicks, commissions,
+         conversionRate, date, endDate, grossSales, impressions, netSales,
+         orders, startDate, views;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRMerchant_YoutubeCampaignVideosStatsView
+//
+
+@implementation GTLRMerchant_YoutubeCampaignVideosStatsView
+@dynamic campaignId, channelId, clicks, commissions, contentType,
+         conversionRate, date, grossSales, impressions, netSales, orders,
+         productTitles, videoId, videoTitle, views;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRMerchant_YoutubeContentPerformanceView
+//
+
+@implementation GTLRMerchant_YoutubeContentPerformanceView
+@dynamic accountId, channelId, channelTitle, clicks, commissions, contentType,
+         conversionRate, date, grossSales, impressions, netSales, orders,
+         platformCommissions, publishedDate, sellerCommissions, subscriberCount,
+         taggedProductIds, title, videoId, views;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"taggedProductIds" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRMerchant_YoutubeCreatorPerformanceView
+//
+
+@implementation GTLRMerchant_YoutubeCreatorPerformanceView
+@dynamic channelId, clicks, commissions, conversionRate, date, grossSales,
+         impressions, netSales, orders, subscriberCount, title, views;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRMerchant_YoutubeIndividualCampaignStatsView
+//
+
+@implementation GTLRMerchant_YoutubeIndividualCampaignStatsView
+@dynamic campaignId, channelAvatarUri, channelId, channelTitle, clicks,
+         commissions, conversionRate, date, grossSales, impressions, liveCount,
+         netSales, orders, productTitles, shortsCount, storyCount, videoCount,
+         views;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRMerchant_YoutubeProductSoldStatsView
+//
+
+@implementation GTLRMerchant_YoutubeProductSoldStatsView
+@dynamic commissions, date, grossSales, netSales, offerId, orders, productType,
+         title;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRMerchant_YoutubeProductTaggedStatsView
+//
+
+@implementation GTLRMerchant_YoutubeProductTaggedStatsView
+@dynamic clicks, commissions, conversionRate, date, grossSales, impressions,
+         netSales, offerId, orders, productType, taggedCreatorCount,
+         taggedVideoCount, title, views;
 @end

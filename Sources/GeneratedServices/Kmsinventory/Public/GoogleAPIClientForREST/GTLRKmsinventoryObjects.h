@@ -1384,7 +1384,7 @@ FOUNDATION_EXTERN NSString * const kGTLRKmsinventory_GoogleCloudKmsV1KeyOperatio
 @property(nonatomic, strong, nullable) GTLRKmsinventory_GoogleCloudKmsV1CryptoKey_Labels *labels;
 
 /**
- *  Output only. The resource name for this CryptoKey in the format `projects/ *
+ *  Identifier. The resource name for this CryptoKey in the format `projects/ *
  *  /locations/ * /keyRings/ * /cryptoKeys/ *`.
  */
 @property(nonatomic, copy, nullable) NSString *name;
@@ -1717,7 +1717,7 @@ FOUNDATION_EXTERN NSString * const kGTLRKmsinventory_GoogleCloudKmsV1KeyOperatio
 @property(nonatomic, strong, nullable) GTLRDateTime *importTime;
 
 /**
- *  Output only. The resource name for this CryptoKeyVersion in the format
+ *  Identifier. The resource name for this CryptoKeyVersion in the format
  *  `projects/ * /locations/ * /keyRings/ * /cryptoKeys/ * /cryptoKeyVersions/
  *  *`.
  */

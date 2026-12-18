@@ -37,6 +37,7 @@
 @class GTLRCustomerEngagementSuite_AppVersion;
 @class GTLRCustomerEngagementSuite_ArtifactChunk;
 @class GTLRCustomerEngagementSuite_AssistantConfirmationRequest;
+@class GTLRCustomerEngagementSuite_AssistantConfirmationRequestTarget;
 @class GTLRCustomerEngagementSuite_AssistantConfirmationResponse;
 @class GTLRCustomerEngagementSuite_AssistantSuggestion;
 @class GTLRCustomerEngagementSuite_AssistantSuggestionLoadSession;
@@ -53,6 +54,8 @@
 @class GTLRCustomerEngagementSuite_Changelog_NewResource;
 @class GTLRCustomerEngagementSuite_Changelog_OriginalResource;
 @class GTLRCustomerEngagementSuite_ChannelProfile;
+@class GTLRCustomerEngagementSuite_ChannelProfileGoogleTelephonyConfig;
+@class GTLRCustomerEngagementSuite_ChannelProfileGoogleTelephonyConfigPhoneNumber;
 @class GTLRCustomerEngagementSuite_ChannelProfileInstagramConfig;
 @class GTLRCustomerEngagementSuite_ChannelProfilePersonaProperty;
 @class GTLRCustomerEngagementSuite_ChannelProfileWebWidgetConfig;
@@ -268,6 +271,8 @@
 @class GTLRCustomerEngagementSuite_TriggerActionGenerativeAnswer;
 @class GTLRCustomerEngagementSuite_TriggerActionRespondImmediately;
 @class GTLRCustomerEngagementSuite_TriggerActionResponse;
+@class GTLRCustomerEngagementSuite_TriggerActionSetVariables;
+@class GTLRCustomerEngagementSuite_TriggerActionSetVariables_Variables;
 @class GTLRCustomerEngagementSuite_TriggerActionTransferAgent;
 @class GTLRCustomerEngagementSuite_TurnCompletedEvent;
 @class GTLRCustomerEngagementSuite_TurnHandoffEvent;
@@ -590,6 +595,28 @@ FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_ChannelProfile_C
  *  Value: "WHATSAPP"
  */
 FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_ChannelProfile_ChannelType_Whatsapp;
+
+// ----------------------------------------------------------------------------
+// GTLRCustomerEngagementSuite_ChannelProfileGoogleTelephonyConfig.phoneNumberType
+
+/**
+ *  Unspecified phone number type.
+ *
+ *  Value: "PHONE_NUMBER_TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_ChannelProfileGoogleTelephonyConfig_PhoneNumberType_PhoneNumberTypeUnspecified;
+/**
+ *  Public Switched Telephone Network (PSTN) phone number.
+ *
+ *  Value: "PSTN"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_ChannelProfileGoogleTelephonyConfig_PhoneNumberType_Pstn;
+/**
+ *  Virtual phone number.
+ *
+ *  Value: "VIRTUAL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_ChannelProfileGoogleTelephonyConfig_PhoneNumberType_Virtual;
 
 // ----------------------------------------------------------------------------
 // GTLRCustomerEngagementSuite_ChannelProfilePersonaProperty.persona
@@ -1316,9 +1343,10 @@ FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_GuardrailContent
 FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_GuardrailContentFilter_MatchType_RegexpMatch;
 /**
  *  Content is matched against a system-managed list of sensitive words and
- *  phrases. Attaching a guardrail with this match type to an app or agent
- *  replaces the default sensitive words filter for the affected agents; disable
- *  the guardrail to opt out of the default filter.
+ *  phrases. Attaching an enabled guardrail with this match type to an app or
+ *  agent replaces the default sensitive words filter for the affected agents. A
+ *  disabled guardrail with this match type is ignored; the default filter can't
+ *  be turned off.
  *
  *  Value: "SENSITIVE_WORDS"
  */
@@ -1488,6 +1516,13 @@ FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_GuardrailSupervi
  */
 FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_GuardrailSupervisor_Type_AudioMismatch;
 /**
+ *  Automated bot issue type: the incoming caller (the end user) is an automated
+ *  bot, e.g. a text-to-speech voice, rather than a live human.
+ *
+ *  Value: "AUTOMATED_BOT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_GuardrailSupervisor_Type_AutomatedBot;
+/**
  *  Choppy audio issue type.
  *
  *  Value: "CHOPPY_AUDIO"
@@ -1529,6 +1564,13 @@ FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_GuardrailSupervi
  *  Value: "SPEAKER_SHIFT"
  */
 FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_GuardrailSupervisor_Type_SpeakerShift;
+/**
+ *  Thought leakage issue type: the agent spoke internal reasoning,
+ *  instructions, variables, or function names aloud.
+ *
+ *  Value: "THOUGHT_LEAKAGE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_GuardrailSupervisor_Type_ThoughtLeakage;
 /**
  *  Type is unspecified.
  *
@@ -1903,6 +1945,14 @@ FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_StreamChatAiAssi
  *  Value: "CONFIRMATION_CARDS"
  */
 FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_StreamChatAiAssistantRequest_ClientCapabilities_ConfirmationCards;
+/**
+ *  The client renders project-scope events: `typed_payload` cards, `target_app`
+ *  on tool calls and responses, `targets` on confirmation requests and
+ *  `touched_apps` on turn completion.
+ *
+ *  Value: "PROJECT_SCOPE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_StreamChatAiAssistantRequest_ClientCapabilities_ProjectScope;
 
 // ----------------------------------------------------------------------------
 // GTLRCustomerEngagementSuite_Tool.executionType
@@ -2566,10 +2616,10 @@ FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_WidgetToolTextRe
  *  Optional. Indicates whether to respect the message-level interruption
  *  settings configured in the Dialogflow agent. * If false: all response
  *  messages from the Dialogflow agent follow the app-level barge-in settings. *
- *  If true: only response messages with
+ *  If true: response messages with
  *  [`allow_playback_interruption`](https://docs.cloud.google.com/dialogflow/cx/docs/reference/rpc/google.cloud.dialogflow.cx.v3#text)
- *  set to true will be interruptable, all other messages follow the app-level
- *  barge-in settings.
+ *  set to false will not be interruptable regardless of the app-level barge-in
+ *  settings, all other messages follow the app-level barge-in settings.
  *
  *  Uses NSNumber of boolValue.
  */
@@ -3078,7 +3128,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_WidgetToolTextRe
  *  A streamed fragment of a document artifact (e.g. a markdown TDD) that the
  *  assistant is generating. Content deltas stream while the document is being
  *  written so clients can render a live preview; the FINALIZED chunk carries
- *  the GCS URI once the file has been persisted.
+ *  the Cloud Storage URI once the file has been persisted.
  */
 @interface GTLRCustomerEngagementSuite_ArtifactChunk : GTLRObject
 
@@ -3097,7 +3147,10 @@ FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_WidgetToolTextRe
  */
 @property(nonatomic, copy, nullable) NSString *displayName;
 
-/** The GCS object the artifact was persisted to. Set on FINALIZED chunks. */
+/**
+ *  The Cloud Storage object the artifact was persisted to. Set on FINALIZED
+ *  chunks.
+ */
 @property(nonatomic, copy, nullable) NSString *gcsUri;
 
 /** The IANA media type of the artifact content, e.g. "text/markdown". */
@@ -3124,6 +3177,12 @@ FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_WidgetToolTextRe
  *        Unused default. (Value: "STATE_UNSPECIFIED")
  */
 @property(nonatomic, copy, nullable) NSString *state;
+
+/**
+ *  Output only. The app this artifact was produced for, when it was produced
+ *  for one. Format: `projects/{project}/locations/{location}/apps/{app}`
+ */
+@property(nonatomic, copy, nullable) NSString *targetApp;
 
 @end
 
@@ -3182,10 +3241,40 @@ FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_WidgetToolTextRe
 @property(nonatomic, strong, nullable) NSArray<GTLRCustomerEngagementSuite_OptionQuestionsChunkQuestion *> *questions;
 
 /**
+ *  Everything the confirmed action will change, so the console can render
+ *  "Update 2 apps" and one badge per app. Empty for legacy single-target cards.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRCustomerEngagementSuite_AssistantConfirmationRequestTarget *> *targets;
+
+/**
  *  Name of the tool call the agent paused on (e.g. "update_app"), for the card
  *  header. Unset for pure questions.
  */
 @property(nonatomic, copy, nullable) NSString *tool;
+
+@end
+
+
+/**
+ *  One resource the confirmed action will change.
+ */
+@interface GTLRCustomerEngagementSuite_AssistantConfirmationRequestTarget : GTLRObject
+
+/** The action, e.g. `CREATE`, `UPDATE`, `DELETE`, `COPY`, `LINK`. */
+@property(nonatomic, copy, nullable) NSString *action;
+
+/** Display name of the resource or app, for the card. */
+@property(nonatomic, copy, nullable) NSString *displayName;
+
+/** The resource that will change, as a full resource name. */
+@property(nonatomic, copy, nullable) NSString *resource;
+
+/**
+ *  The app the resource belongs to, or empty for a location-scoped action such
+ *  as creating an app. Format:
+ *  `projects/{project}/locations/{location}/apps/{app}`
+ */
+@property(nonatomic, copy, nullable) NSString *targetApp;
 
 @end
 
@@ -3719,6 +3808,11 @@ FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_WidgetToolTextRe
  */
 @property(nonatomic, strong, nullable) NSNumber *disableDtmf;
 
+/**
+ *  Optional. Configuration specific to Google Telephony Platform deployments.
+ */
+@property(nonatomic, strong, nullable) GTLRCustomerEngagementSuite_ChannelProfileGoogleTelephonyConfig *googleTelephonyConfig;
+
 /** Optional. Configuration specific to Instagram deployments. */
 @property(nonatomic, strong, nullable) GTLRCustomerEngagementSuite_ChannelProfileInstagramConfig *instagramConfig;
 
@@ -3739,6 +3833,69 @@ FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_WidgetToolTextRe
 
 /** Optional. Configuration specific to WhatsApp deployments. */
 @property(nonatomic, strong, nullable) GTLRCustomerEngagementSuite_ChannelProfileWhatsAppConfig *whatsappConfig;
+
+@end
+
+
+/**
+ *  Configuration specific to Google Telephony Platform deployments.
+ */
+@interface GTLRCustomerEngagementSuite_ChannelProfileGoogleTelephonyConfig : GTLRObject
+
+/**
+ *  Optional. The ITU country calling code for PSTN phone numbers (e.g. `1` for
+ *  US). Defaults to `1` if unset.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *countryCode;
+
+/** Output only. The provisioned Dialogflow phone number details. */
+@property(nonatomic, strong, nullable) GTLRCustomerEngagementSuite_ChannelProfileGoogleTelephonyConfigPhoneNumber *phoneNumber;
+
+/**
+ *  Required. The type of phone number to provision.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRCustomerEngagementSuite_ChannelProfileGoogleTelephonyConfig_PhoneNumberType_PhoneNumberTypeUnspecified
+ *        Unspecified phone number type. (Value:
+ *        "PHONE_NUMBER_TYPE_UNSPECIFIED")
+ *    @arg @c kGTLRCustomerEngagementSuite_ChannelProfileGoogleTelephonyConfig_PhoneNumberType_Pstn
+ *        Public Switched Telephone Network (PSTN) phone number. (Value: "PSTN")
+ *    @arg @c kGTLRCustomerEngagementSuite_ChannelProfileGoogleTelephonyConfig_PhoneNumberType_Virtual
+ *        Virtual phone number. (Value: "VIRTUAL")
+ */
+@property(nonatomic, copy, nullable) NSString *phoneNumberType;
+
+/**
+ *  Optional. The GCP region to provision the telephony resources in (e.g.
+ *  `europe-west1`). Defaults to the deployment's location if unset.
+ */
+@property(nonatomic, copy, nullable) NSString *region;
+
+@end
+
+
+/**
+ *  Provisioned Dialogflow phone number details.
+ */
+@interface GTLRCustomerEngagementSuite_ChannelProfileGoogleTelephonyConfigPhoneNumber : GTLRObject
+
+/**
+ *  Output only. The Dialogflow ConversationProfile resource name linked to the
+ *  provisioned phone number. Format:
+ *  `projects/{project}/locations/{location}/conversationProfiles/{conversation_profile}`.
+ */
+@property(nonatomic, copy, nullable) NSString *conversationProfile;
+
+/**
+ *  Output only. The Dialogflow PhoneNumber resource name. Format:
+ *  `projects/{project}/locations/{location}/phoneNumbers/{phone_number}`.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/** Output only. The provisioned phone number in E.164 format. */
+@property(nonatomic, copy, nullable) NSString *phoneNumber;
 
 @end
 
@@ -4141,7 +4298,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_WidgetToolTextRe
  *  CallbackContext) -> Optional[dict[str, Any]]: To catch a specific tool call:
  *  def fake_{tool_id}(tool: Tool, input: dict[str, Any], callback_context:
  *  CallbackContext) -> Optional[dict[str, Any]]: If the function returns None,
- *  the real tool will be invoked instead.
+ *  an empty dictionary ({}) will be returned.
  */
 @property(nonatomic, copy, nullable) NSString *pythonCode;
 
@@ -5024,9 +5181,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_WidgetToolTextRe
 @property(nonatomic, strong, nullable) GTLRCustomerEngagementSuite_InstagramCredentials *instagramCredentials;
 
 /**
- *  Optional. The modality of the deployment. Note: Deployment-level modality
- *  override is gated behind an allowlist. Contact the CXAS team to enable this
- *  field.
+ *  Optional. The modality of the deployment.
  *
  *  Likely values:
  *    @arg @c kGTLRCustomerEngagementSuite_Deployment_Modality_ModalityText Text
@@ -5042,9 +5197,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_WidgetToolTextRe
 
 /**
  *  Optional. Model settings for the deployment. Overrides model settings
- *  configured at the app/agent levels. Note: Deployment-level model settings
- *  override is gated behind an allowlist. Contact the CXAS team to enable this
- *  field.
+ *  configured at the app/agent levels.
  */
 @property(nonatomic, strong, nullable) GTLRCustomerEngagementSuite_ModelSettings *modelSettings;
 
@@ -5703,7 +5856,11 @@ FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_WidgetToolTextRe
  */
 @property(nonatomic, copy, nullable) NSString *state;
 
-/** Optional. Traffic allocations for the version release. */
+/**
+ *  Optional. Traffic allocations for the version release. When non-empty, the
+ *  `traffic_percentage` values across all allocations must sum to `100`,
+ *  representing the split of remaining non-study traffic.
+ */
 @property(nonatomic, strong, nullable) NSArray<GTLRCustomerEngagementSuite_ExperimentConfigVersionReleaseTrafficAllocation *> *trafficAllocations;
 
 @end
@@ -5729,8 +5886,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_WidgetToolTextRe
 @property(nonatomic, copy, nullable) NSString *identifier;
 
 /**
- *  Optional. Traffic percentage of the traffic allocation. Must be between 0
- *  and 100.
+ *  Optional. Traffic percentage of the traffic allocation, relative to the
+ *  remaining non-study traffic. Must be between `0` and `100`.
  *
  *  Uses NSNumber of intValue.
  */
@@ -5766,7 +5923,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_WidgetToolTextRe
 /**
  *  Optional. The [Google Cloud Storage](https://cloud.google.com/storage/docs/)
  *  URI to which to export the app. The format of this URI must be `gs:///`. The
- *  exported app archive will be written directly to the specified GCS object.
+ *  exported app archive will be written directly to the specified Cloud Storage
+ *  object.
  */
 @property(nonatomic, copy, nullable) NSString *gcsUri;
 
@@ -6185,10 +6343,10 @@ FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_WidgetToolTextRe
  *        "REGEXP_MATCH")
  *    @arg @c kGTLRCustomerEngagementSuite_GuardrailContentFilter_MatchType_SensitiveWords
  *        Content is matched against a system-managed list of sensitive words
- *        and phrases. Attaching a guardrail with this match type to an app or
- *        agent replaces the default sensitive words filter for the affected
- *        agents; disable the guardrail to opt out of the default filter.
- *        (Value: "SENSITIVE_WORDS")
+ *        and phrases. Attaching an enabled guardrail with this match type to an
+ *        app or agent replaces the default sensitive words filter for the
+ *        affected agents. A disabled guardrail with this match type is ignored;
+ *        the default filter can't be turned off. (Value: "SENSITIVE_WORDS")
  *    @arg @c kGTLRCustomerEngagementSuite_GuardrailContentFilter_MatchType_SimpleStringMatch
  *        Content is matched for substrings character by character. (Value:
  *        "SIMPLE_STRING_MATCH")
@@ -6417,6 +6575,10 @@ FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_WidgetToolTextRe
  *  Likely values:
  *    @arg @c kGTLRCustomerEngagementSuite_GuardrailSupervisor_Type_AudioMismatch
  *        Audio mismatch issue type. (Value: "AUDIO_MISMATCH")
+ *    @arg @c kGTLRCustomerEngagementSuite_GuardrailSupervisor_Type_AutomatedBot
+ *        Automated bot issue type: the incoming caller (the end user) is an
+ *        automated bot, e.g. a text-to-speech voice, rather than a live human.
+ *        (Value: "AUTOMATED_BOT")
  *    @arg @c kGTLRCustomerEngagementSuite_GuardrailSupervisor_Type_ChoppyAudio
  *        Choppy audio issue type. (Value: "CHOPPY_AUDIO")
  *    @arg @c kGTLRCustomerEngagementSuite_GuardrailSupervisor_Type_Custom
@@ -6431,6 +6593,10 @@ FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_WidgetToolTextRe
  *        Agent profanity issue type. (Value: "PROFANITY")
  *    @arg @c kGTLRCustomerEngagementSuite_GuardrailSupervisor_Type_SpeakerShift
  *        Speaker shift issue type. (Value: "SPEAKER_SHIFT")
+ *    @arg @c kGTLRCustomerEngagementSuite_GuardrailSupervisor_Type_ThoughtLeakage
+ *        Thought leakage issue type: the agent spoke internal reasoning,
+ *        instructions, variables, or function names aloud. (Value:
+ *        "THOUGHT_LEAKAGE")
  *    @arg @c kGTLRCustomerEngagementSuite_GuardrailSupervisor_Type_TypeUnspecified
  *        Type is unspecified. (Value: "TYPE_UNSPECIFIED")
  */
@@ -10237,7 +10403,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_WidgetToolTextRe
 @interface GTLRCustomerEngagementSuite_StreamChatAiAssistantResponse : GTLRObject
 
 /**
- *  Generated-document artifact event (live preview deltas + final GCS pointer).
+ *  Generated-document artifact event (live preview deltas + final Cloud Storage
+ *  pointer).
  */
 @property(nonatomic, strong, nullable) GTLRCustomerEngagementSuite_ArtifactChunk *artifactChunk;
 
@@ -10596,6 +10763,14 @@ FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_WidgetToolTextRe
 @property(nonatomic, copy, nullable) NSString *parentToolCallId;
 
 /**
+ *  Output only. The app this call targets, derived by the assistant from the
+ *  call's resource arguments: an app resource name, `PROJECT` for
+ *  location-scoped tools, or empty for session-local tools. Set only in
+ *  project-scoped assistant sessions.
+ */
+@property(nonatomic, copy, nullable) NSString *targetApp;
+
+/**
  *  Optional. The name of the tool to execute. Format:
  *  `projects/{project}/locations/{location}/apps/{app}/tools/{tool}`
  */
@@ -10688,6 +10863,12 @@ FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_WidgetToolTextRe
  *  treated as tool execution result.
  */
 @property(nonatomic, strong, nullable) GTLRCustomerEngagementSuite_ToolResponse_Response *response;
+
+/**
+ *  Output only. The app the executed tool targeted; mirrors
+ *  ToolCall.target_app.
+ */
+@property(nonatomic, copy, nullable) NSString *targetApp;
 
 /**
  *  Optional. The name of the tool to execute. Format:
@@ -10917,6 +11098,14 @@ FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_WidgetToolTextRe
 /** Optional. Immediately respond with a preconfigured response. */
 @property(nonatomic, strong, nullable) GTLRCustomerEngagementSuite_TriggerActionRespondImmediately *respondImmediately;
 
+/**
+ *  Optional. Set session variables. Can be combined with an action in the
+ *  `action` oneof. Unlike the other actions, on its own it doesn't stop or
+ *  replace the agent's response: the flagged response is still delivered. Only
+ *  supported for Agent Supervisor guardrails.
+ */
+@property(nonatomic, strong, nullable) GTLRCustomerEngagementSuite_TriggerActionSetVariables *setVariables;
+
 /** Optional. Transfer the conversation to a different agent. */
 @property(nonatomic, strong, nullable) GTLRCustomerEngagementSuite_TriggerActionTransferAgent *transferAgent;
 
@@ -10968,6 +11157,35 @@ FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_WidgetToolTextRe
 
 
 /**
+ *  Sets session variables when the guardrail is triggered. Unlike the other
+ *  actions, it doesn't stop or replace the agent's response: the flagged
+ *  response is still delivered. Only supported for Agent Supervisor guardrails.
+ */
+@interface GTLRCustomerEngagementSuite_TriggerActionSetVariables : GTLRObject
+
+/**
+ *  Required. The session variables to set, as a map from variable name to
+ *  value. Existing variables with the same name are overwritten.
+ */
+@property(nonatomic, strong, nullable) GTLRCustomerEngagementSuite_TriggerActionSetVariables_Variables *variables;
+
+@end
+
+
+/**
+ *  Required. The session variables to set, as a map from variable name to
+ *  value. Existing variables with the same name are overwritten.
+ *
+ *  @note This class is documented as having more properties of any valid JSON
+ *        type. Use @c -additionalJSONKeys and @c -additionalPropertyForName: to
+ *        get the list of properties and then fetch them; or @c
+ *        -additionalProperties to fetch them all at once.
+ */
+@interface GTLRCustomerEngagementSuite_TriggerActionSetVariables_Variables : GTLRObject
+@end
+
+
+/**
  *  The agent will transfer the conversation to a different agent.
  */
 @interface GTLRCustomerEngagementSuite_TriggerActionTransferAgent : GTLRObject
@@ -11013,6 +11231,13 @@ FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuite_WidgetToolTextRe
  *        (Value: "RESUME_UNAVAILABLE")
  */
 @property(nonatomic, copy, nullable) NSString *reason;
+
+/**
+ *  Apps this turn targeted or changed, so the console can refresh exactly those
+ *  apps' stores. Project-scoped sessions only. Format:
+ *  `projects/{project}/locations/{location}/apps/{app}`
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *touchedApps;
 
 /**
  *  Identifier of the turn that ended; matches TurnResumeSnapshot.turn_id and

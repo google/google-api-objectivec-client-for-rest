@@ -11,10 +11,9 @@
 #import <GoogleAPIClientForREST/GTLRColab.h>
 
 // ----------------------------------------------------------------------------
-// Authorization scopes
+// Authorization scope
 
-NSString * const kGTLRAuthScopeColab         = @"https://www.googleapis.com/auth/colaboratory";
-NSString * const kGTLRAuthScopeColabReadonly = @"https://www.googleapis.com/auth/colaboratory.readonly";
+NSString * const kGTLRAuthScopeColab = @"https://www.googleapis.com/auth/colaboratory";
 
 // ----------------------------------------------------------------------------
 //   GTLRColabService

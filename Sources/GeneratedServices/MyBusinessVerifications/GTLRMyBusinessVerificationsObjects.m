@@ -28,6 +28,7 @@ NSString * const kGTLRMyBusinessVerifications_GenerateInstantVerificationTokenRe
 NSString * const kGTLRMyBusinessVerifications_Verification_Method_Address = @"ADDRESS";
 NSString * const kGTLRMyBusinessVerifications_Verification_Method_Auto = @"AUTO";
 NSString * const kGTLRMyBusinessVerifications_Verification_Method_Email = @"EMAIL";
+NSString * const kGTLRMyBusinessVerifications_Verification_Method_OfflineVideo = @"OFFLINE_VIDEO";
 NSString * const kGTLRMyBusinessVerifications_Verification_Method_PhoneCall = @"PHONE_CALL";
 NSString * const kGTLRMyBusinessVerifications_Verification_Method_Sms = @"SMS";
 NSString * const kGTLRMyBusinessVerifications_Verification_Method_TrustedPartner = @"TRUSTED_PARTNER";
@@ -43,6 +44,7 @@ NSString * const kGTLRMyBusinessVerifications_Verification_State_StateUnspecifie
 NSString * const kGTLRMyBusinessVerifications_VerificationOption_VerificationMethod_Address = @"ADDRESS";
 NSString * const kGTLRMyBusinessVerifications_VerificationOption_VerificationMethod_Auto = @"AUTO";
 NSString * const kGTLRMyBusinessVerifications_VerificationOption_VerificationMethod_Email = @"EMAIL";
+NSString * const kGTLRMyBusinessVerifications_VerificationOption_VerificationMethod_OfflineVideo = @"OFFLINE_VIDEO";
 NSString * const kGTLRMyBusinessVerifications_VerificationOption_VerificationMethod_PhoneCall = @"PHONE_CALL";
 NSString * const kGTLRMyBusinessVerifications_VerificationOption_VerificationMethod_Sms = @"SMS";
 NSString * const kGTLRMyBusinessVerifications_VerificationOption_VerificationMethod_TrustedPartner = @"TRUSTED_PARTNER";
@@ -52,6 +54,7 @@ NSString * const kGTLRMyBusinessVerifications_VerificationOption_VerificationMet
 NSString * const kGTLRMyBusinessVerifications_VerifyLocationRequest_Method_Address = @"ADDRESS";
 NSString * const kGTLRMyBusinessVerifications_VerifyLocationRequest_Method_Auto = @"AUTO";
 NSString * const kGTLRMyBusinessVerifications_VerifyLocationRequest_Method_Email = @"EMAIL";
+NSString * const kGTLRMyBusinessVerifications_VerifyLocationRequest_Method_OfflineVideo = @"OFFLINE_VIDEO";
 NSString * const kGTLRMyBusinessVerifications_VerifyLocationRequest_Method_PhoneCall = @"PHONE_CALL";
 NSString * const kGTLRMyBusinessVerifications_VerifyLocationRequest_Method_Sms = @"SMS";
 NSString * const kGTLRMyBusinessVerifications_VerifyLocationRequest_Method_TrustedPartner = @"TRUSTED_PARTNER";
@@ -179,6 +182,16 @@ NSString * const kGTLRMyBusinessVerifications_VerifyLocationRequest_Method_Verif
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRMyBusinessVerifications_OfflineVideoVerificationData
+//
+
+@implementation GTLRMyBusinessVerifications_OfflineVideoVerificationData
+@dynamic videoCaptureUrl;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRMyBusinessVerifications_PostalAddress
 //
 
@@ -232,7 +245,8 @@ NSString * const kGTLRMyBusinessVerifications_VerifyLocationRequest_Method_Verif
 //
 
 @implementation GTLRMyBusinessVerifications_VerificationOption
-@dynamic addressData, announcement, emailData, phoneNumber, verificationMethod;
+@dynamic addressData, announcement, emailData, offlineVideoData, phoneNumber,
+         verificationMethod;
 @end
 
 

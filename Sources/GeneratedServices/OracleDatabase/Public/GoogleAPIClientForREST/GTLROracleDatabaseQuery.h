@@ -453,12 +453,12 @@ NS_ASSUME_NONNULL_BEGIN
 
 /**
  *  Optional. Field mask is used to specify the fields to be overwritten in the
- *  Exadata resource by the update. The fields specified in the `update_mask`
- *  are relative to the resource, not the full request. A field will be
- *  overwritten if it is in the mask. If the user does not provide a mask then
- *  the service treats this as an implied field mask equivalent to all fields
- *  that are populated (have a non-empty value). To clear or unset a field, the
- *  field must be explicitly specified in the `update_mask`.
+ *  Autonomous Database resource by the update. The fields specified in the
+ *  `update_mask` are relative to the resource, not the full request. A field
+ *  will be overwritten if it is in the mask. If the user does not provide a
+ *  mask then the service treats this as an implied field mask equivalent to all
+ *  fields that are populated (have a non-empty value). To clear or unset a
+ *  field, the field must be explicitly specified in the `update_mask`.
  *
  *  String format is a comma-separated list of fields.
  */
@@ -4638,6 +4638,61 @@ NS_ASSUME_NONNULL_BEGIN
  *        information.
  */
 + (instancetype)queryWithParent:(NSString *)parent;
+
+@end
+
+/**
+ *  Updates the `labels` of a single ODB DNS Zone.
+ *
+ *  Method: oracledatabase.projects.locations.odbNetworks.odbDnsZones.patch
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeOracleDatabaseCloudPlatform
+ */
+@interface GTLROracleDatabaseQuery_ProjectsLocationsOdbNetworksOdbDnsZonesPatch : GTLROracleDatabaseQuery
+
+/**
+ *  Identifier. The name of the OdbDnsZone resource in the following format:
+ *  projects/{project}/locations/{location}/odbNetworks/{odb_network}/odbDnsZones/{odb_dns_zone}
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Optional. An optional ID to identify the request. This value is used to
+ *  identify duplicate requests. If you make a request with the same request ID
+ *  and the original request is still in progress or completed, the server
+ *  ignores the second request. This prevents clients from accidentally creating
+ *  duplicate commitments. The request ID must be a valid UUID with the
+ *  exception that zero UUID is not supported
+ *  (00000000-0000-0000-0000-000000000000).
+ */
+@property(nonatomic, copy, nullable) NSString *requestId;
+
+/**
+ *  Optional. A mask specifying which fields in the OdbDnsZone should be
+ *  updated. A field specified in the mask is updated. If a mask isn't provided,
+ *  the service treats this as an implied field mask equivalent to all fields
+ *  that are populated (have a non-empty value). To clear or unset a field, the
+ *  field must be explicitly specified in the `update_mask`.
+ *
+ *  String format is a comma-separated list of fields.
+ */
+@property(nonatomic, copy, nullable) NSString *updateMask;
+
+/**
+ *  Fetches a @c GTLROracleDatabase_Operation.
+ *
+ *  Updates the `labels` of a single ODB DNS Zone.
+ *
+ *  @param object The @c GTLROracleDatabase_OdbDnsZone to include in the query.
+ *  @param name Identifier. The name of the OdbDnsZone resource in the following
+ *    format:
+ *    projects/{project}/locations/{location}/odbNetworks/{odb_network}/odbDnsZones/{odb_dns_zone}
+ *
+ *  @return GTLROracleDatabaseQuery_ProjectsLocationsOdbNetworksOdbDnsZonesPatch
+ */
++ (instancetype)queryWithObject:(GTLROracleDatabase_OdbDnsZone *)object
+                           name:(NSString *)name;
 
 @end
 

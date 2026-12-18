@@ -48,6 +48,7 @@
 @class GTLRStorage_BucketAccessControl_ProjectTeam;
 @class GTLRStorage_BucketStorageLayout_CustomPlacementConfig;
 @class GTLRStorage_BucketStorageLayout_HierarchicalNamespace;
+@class GTLRStorage_BucketStorageLayout_RapidCacheInfo;
 @class GTLRStorage_ComposeRequest_SourceObjects_Item;
 @class GTLRStorage_ComposeRequest_SourceObjects_Item_ObjectPreconditions;
 @class GTLRStorage_Expr;
@@ -69,6 +70,7 @@
 @class GTLRStorage_Object_Metadata;
 @class GTLRStorage_Object_Owner;
 @class GTLRStorage_Object_Retention;
+@class GTLRStorage_Object_ZonalAvailabilityInfo;
 @class GTLRStorage_ObjectAccessControl;
 @class GTLRStorage_ObjectAccessControl_ProjectTeam;
 @class GTLRStorage_ObjectCustomContextPayload;
@@ -207,8 +209,9 @@ FOUNDATION_EXTERN NSString * const kGTLRStorage_RapidCachePolicy_IngestOnWrite_U
 @property(nonatomic, strong, nullable) GTLRDateTime *createTime;
 
 /**
- *  The ID of the resource, including the project number, bucket name and
- *  anywhere cache ID.
+ *  The ID of the resource, including the bucket name and Anywhere Cache ID, in
+ *  the format {bucket}/{anywhereCacheId}. For example,
+ *  example-bucket/us-east1-b.
  *
  *  identifier property maps to 'id' in JSON (to avoid Objective C's 'id').
  */
@@ -1416,6 +1419,9 @@ FOUNDATION_EXTERN NSString * const kGTLRStorage_RapidCachePolicy_IngestOnWrite_U
 /** The type of the bucket location. */
 @property(nonatomic, copy, nullable) NSString *locationType;
 
+/** The Rapid Cache configuration for the bucket. */
+@property(nonatomic, strong, nullable) GTLRStorage_BucketStorageLayout_RapidCacheInfo *rapidCacheInfo;
+
 @end
 
 
@@ -1441,6 +1447,20 @@ FOUNDATION_EXTERN NSString * const kGTLRStorage_RapidCachePolicy_IngestOnWrite_U
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *enabled;
+
+@end
+
+
+/**
+ *  The Rapid Cache configuration for the bucket.
+ */
+@interface GTLRStorage_BucketStorageLayout_RapidCacheInfo : GTLRObject
+
+/**
+ *  The type of cache in the bucket. Set to `rapid-cache` or
+ *  `rapid-cache-ultra`, only if there is a cache present.
+ */
+@property(nonatomic, copy, nullable) NSString *cacheType;
 
 @end
 
@@ -2344,6 +2364,13 @@ FOUNDATION_EXTERN NSString * const kGTLRStorage_RapidCachePolicy_IngestOnWrite_U
  */
 @property(nonatomic, strong, nullable) GTLRDateTime *updated;
 
+/**
+ *  Information about the object's availability in Rapid Cache Ultra (RCU) zonal
+ *  caches. This field will only populate once the object is loaded into the
+ *  cache.
+ */
+@property(nonatomic, strong, nullable) GTLRStorage_Object_ZonalAvailabilityInfo *zonalAvailabilityInfo;
+
 @end
 
 
@@ -2413,6 +2440,22 @@ FOUNDATION_EXTERN NSString * const kGTLRStorage_RapidCachePolicy_IngestOnWrite_U
  *  A time in RFC 3339 format until which object retention protects this object.
  */
 @property(nonatomic, strong, nullable) GTLRDateTime *retainUntilTime;
+
+@end
+
+
+/**
+ *  Information about the object's availability in Rapid Cache Ultra (RCU) zonal
+ *  caches. This field will only populate once the object is loaded into the
+ *  cache.
+ */
+@interface GTLRStorage_Object_ZonalAvailabilityInfo : GTLRObject
+
+/**
+ *  A list of zones where the object has a zonal copy. The zone names are
+ *  expected to be in lower-dash case format (e.g., 'us-central1-a').
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *availableZones;
 
 @end
 
@@ -2794,8 +2837,8 @@ FOUNDATION_EXTERN NSString * const kGTLRStorage_RapidCachePolicy_IngestOnWrite_U
 @property(nonatomic, strong, nullable) GTLRDateTime *createTime;
 
 /**
- *  The ID of the resource, including the project number, bucket name and rapid
- *  cache ID.
+ *  The ID of the resource, including the bucket name and Rapid Cache ID, in the
+ *  format {bucket}/{rapidCacheId}. For example, example-bucket/us-east1-b.
  *
  *  identifier property maps to 'id' in JSON (to avoid Objective C's 'id').
  */

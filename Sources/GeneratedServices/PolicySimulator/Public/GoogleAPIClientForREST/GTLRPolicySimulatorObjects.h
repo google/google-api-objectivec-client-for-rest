@@ -728,7 +728,7 @@ FOUNDATION_EXTERN NSString * const kGTLRPolicySimulator_GoogleIamV1AuditLogConfi
  *  of the constraint. For example:
  *  `resource.instanceName.matches("(production|test)_(.+_)?[\\d]+")` or,
  *  `resource.management.auto_upgrade == true` The max length of the condition
- *  is 1000 characters.
+ *  is 1,500 characters.
  */
 @property(nonatomic, copy, nullable) NSString *condition;
 

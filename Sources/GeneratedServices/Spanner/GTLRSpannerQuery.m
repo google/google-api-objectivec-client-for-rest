@@ -2292,7 +2292,7 @@ NSString * const kGTLRSpannerViewViewUnspecified = @"VIEW_UNSPECIFIED";
 
 @implementation GTLRSpannerQuery_ScansList
 
-@dynamic filter, pageSize, pageToken, parent, view;
+@dynamic filter, pageSize, pageToken, parent, returnPartialSuccess, view;
 
 + (instancetype)queryWithParent:(NSString *)parent {
   NSArray *pathParams = @[ @"parent" ];

@@ -119,6 +119,7 @@ NSString * const kGTLRHangoutsChat_DeprecatedEvent_Type_AppCommand = @"APP_COMMA
 NSString * const kGTLRHangoutsChat_DeprecatedEvent_Type_CardClicked = @"CARD_CLICKED";
 NSString * const kGTLRHangoutsChat_DeprecatedEvent_Type_Message = @"MESSAGE";
 NSString * const kGTLRHangoutsChat_DeprecatedEvent_Type_RemovedFromSpace = @"REMOVED_FROM_SPACE";
+NSString * const kGTLRHangoutsChat_DeprecatedEvent_Type_SystemCommand = @"SYSTEM_COMMAND";
 NSString * const kGTLRHangoutsChat_DeprecatedEvent_Type_Unspecified = @"UNSPECIFIED";
 NSString * const kGTLRHangoutsChat_DeprecatedEvent_Type_WidgetUpdated = @"WIDGET_UPDATED";
 
@@ -423,6 +424,11 @@ NSString * const kGTLRHangoutsChat_Space_PredefinedPermissionSettings_Announceme
 NSString * const kGTLRHangoutsChat_Space_PredefinedPermissionSettings_CollaborationSpace = @"COLLABORATION_SPACE";
 NSString * const kGTLRHangoutsChat_Space_PredefinedPermissionSettings_PredefinedPermissionSettingsUnspecified = @"PREDEFINED_PERMISSION_SETTINGS_UNSPECIFIED";
 
+// GTLRHangoutsChat_Space.sessionState
+NSString * const kGTLRHangoutsChat_Space_SessionState_NotSupported = @"NOT_SUPPORTED";
+NSString * const kGTLRHangoutsChat_Space_SessionState_SpaceSessionStateUnspecified = @"SPACE_SESSION_STATE_UNSPECIFIED";
+NSString * const kGTLRHangoutsChat_Space_SessionState_Thread   = @"THREAD";
+
 // GTLRHangoutsChat_Space.spaceHistoryState
 NSString * const kGTLRHangoutsChat_Space_SpaceHistoryState_HistoryOff = @"HISTORY_OFF";
 NSString * const kGTLRHangoutsChat_Space_SpaceHistoryState_HistoryOn = @"HISTORY_ON";
@@ -456,6 +462,11 @@ NSString * const kGTLRHangoutsChat_SpaceNotificationSetting_NotificationSetting_
 NSString * const kGTLRHangoutsChat_SpaceNotificationSetting_NotificationSetting_MainConversations = @"MAIN_CONVERSATIONS";
 NSString * const kGTLRHangoutsChat_SpaceNotificationSetting_NotificationSetting_NotificationSettingUnspecified = @"NOTIFICATION_SETTING_UNSPECIFIED";
 NSString * const kGTLRHangoutsChat_SpaceNotificationSetting_NotificationSetting_Off = @"OFF";
+
+// GTLRHangoutsChat_StreamMessage.markupSyntax
+NSString * const kGTLRHangoutsChat_StreamMessage_MarkupSyntax_MarkupSyntaxChat = @"MARKUP_SYNTAX_CHAT";
+NSString * const kGTLRHangoutsChat_StreamMessage_MarkupSyntax_MarkupSyntaxMarkdown = @"MARKUP_SYNTAX_MARKDOWN";
+NSString * const kGTLRHangoutsChat_StreamMessage_MarkupSyntax_MarkupSyntaxUnspecified = @"MARKUP_SYNTAX_UNSPECIFIED";
 
 // GTLRHangoutsChat_User.type
 NSString * const kGTLRHangoutsChat_User_Type_Bot             = @"BOT";
@@ -574,6 +585,24 @@ NSString * const kGTLRHangoutsChat_WorkflowDataSourceMarkup_Type_UserWithFreeFor
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRHangoutsChat_AppendStreamMessageContentRequest
+//
+
+@implementation GTLRHangoutsChat_AppendStreamMessageContentRequest
+@dynamic chunkToken, progressText, streamContentChunks;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"streamContentChunks" : [GTLRHangoutsChat_StreamContentChunk class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRHangoutsChat_AttachedGif
 //
 
@@ -640,6 +669,16 @@ NSString * const kGTLRHangoutsChat_WorkflowDataSourceMarkup_Type_UserWithFreeFor
 
 @implementation GTLRHangoutsChat_CalendarEventLinkData
 @dynamic calendarId, eventId;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRHangoutsChat_CancelStream
+//
+
+@implementation GTLRHangoutsChat_CancelStream
+@dynamic streamMessage;
 @end
 
 
@@ -761,6 +800,34 @@ NSString * const kGTLRHangoutsChat_WorkflowDataSourceMarkup_Type_UserWithFreeFor
 
 @implementation GTLRHangoutsChat_Color
 @dynamic alpha, blue, green, red;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRHangoutsChat_CommitStreamMessageRequest
+//
+
+@implementation GTLRHangoutsChat_CommitStreamMessageRequest
+@dynamic chunkToken, streamContentChunks;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"streamContentChunks" : [GTLRHangoutsChat_StreamContentChunk class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRHangoutsChat_CommitStreamMessageResponse
+//
+
+@implementation GTLRHangoutsChat_CommitStreamMessageResponse
+@dynamic message;
 @end
 
 
@@ -899,8 +966,8 @@ NSString * const kGTLRHangoutsChat_WorkflowDataSourceMarkup_Type_UserWithFreeFor
 
 @implementation GTLRHangoutsChat_DeprecatedEvent
 @dynamic action, appCommandMetadata, common, configCompleteRedirectUrl,
-         dialogEventType, eventTime, isDialogEvent, message, space, thread,
-         threadKey, token, type, user;
+         dialogEventType, eventTime, isDialogEvent, message, space,
+         systemCommandMetadata, thread, threadKey, token, type, user;
 @end
 
 
@@ -960,7 +1027,7 @@ NSString * const kGTLRHangoutsChat_WorkflowDataSourceMarkup_Type_UserWithFreeFor
 //
 
 @implementation GTLRHangoutsChat_Elements
-@dynamic citations, citedSources;
+@dynamic citations, citedSources, steps;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
@@ -1746,6 +1813,16 @@ NSString * const kGTLRHangoutsChat_WorkflowDataSourceMarkup_Type_UserWithFreeFor
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRHangoutsChat_GoogleChatV1Icon
+//
+
+@implementation GTLRHangoutsChat_GoogleChatV1Icon
+@dynamic altText, materialIcon;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRHangoutsChat_GoogleChatV1Section
 //
 
@@ -2008,6 +2085,28 @@ NSString * const kGTLRHangoutsChat_WorkflowDataSourceMarkup_Type_UserWithFreeFor
 
 + (NSString *)collectionItemsKey {
   return @"spaces";
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRHangoutsChat_ListThreadsResponse
+//
+
+@implementation GTLRHangoutsChat_ListThreadsResponse
+@dynamic nextPageToken, threads;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"threads" : [GTLRHangoutsChat_Thread class]
+  };
+  return map;
+}
+
++ (NSString *)collectionItemsKey {
+  return @"threads";
 }
 
 @end
@@ -2701,9 +2800,9 @@ NSString * const kGTLRHangoutsChat_WorkflowDataSourceMarkup_Type_UserWithFreeFor
 @dynamic accessSettings, adminInstalled, createTime, customer, displayName,
          externalUserAllowed, importMode, importModeExpireTime, lastActiveTime,
          membershipCount, name, permissionSettings,
-         predefinedPermissionSettings, singleUserBotDm, spaceDetails,
-         spaceHistoryState, spaceThreadingState, spaceType, spaceUri, threaded,
-         type;
+         predefinedPermissionSettings, sessionEnableTime, sessionState,
+         singleUserBotDm, spaceDetails, spaceHistoryState, spaceThreadingState,
+         spaceType, spaceUri, threaded, type;
 @end
 
 
@@ -2833,6 +2932,68 @@ NSString * const kGTLRHangoutsChat_WorkflowDataSourceMarkup_Type_UserWithFreeFor
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRHangoutsChat_Step
+//
+
+@implementation GTLRHangoutsChat_Step
+@dynamic descriptionProperty, title;
+
++ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
+  return @{ @"descriptionProperty" : @"description" };
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRHangoutsChat_Steps
+//
+
+@implementation GTLRHangoutsChat_Steps
+@dynamic steps;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"steps" : [GTLRHangoutsChat_Step class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRHangoutsChat_StreamContentChunk
+//
+
+@implementation GTLRHangoutsChat_StreamContentChunk
+@dynamic accessoryWidget, card, citation, citedSource, step, text;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRHangoutsChat_StreamMessage
+//
+
+@implementation GTLRHangoutsChat_StreamMessage
+@dynamic markupSyntax, name, nextChunkToken, progressText, referencedMessage,
+         streamContentChunks;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"streamContentChunks" : [GTLRHangoutsChat_StreamContentChunk class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRHangoutsChat_StringInputs
 //
 
@@ -2846,6 +3007,16 @@ NSString * const kGTLRHangoutsChat_WorkflowDataSourceMarkup_Type_UserWithFreeFor
   return map;
 }
 
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRHangoutsChat_SystemCommandMetadata
+//
+
+@implementation GTLRHangoutsChat_SystemCommandMetadata
+@dynamic cancelStream;
 @end
 
 
@@ -2875,7 +3046,17 @@ NSString * const kGTLRHangoutsChat_WorkflowDataSourceMarkup_Type_UserWithFreeFor
 //
 
 @implementation GTLRHangoutsChat_Thread
-@dynamic name, threadKey;
+@dynamic name, threadKey, threadMetadata;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRHangoutsChat_ThreadMetadata
+//
+
+@implementation GTLRHangoutsChat_ThreadMetadata
+@dynamic icon, title;
 @end
 
 

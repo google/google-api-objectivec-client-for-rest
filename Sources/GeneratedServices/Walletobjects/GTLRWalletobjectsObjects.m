@@ -792,6 +792,26 @@ NSString * const kGTLRWalletobjects_TransitObject_TripType_TripTypeUnspecified =
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRWalletobjects_Date
+//
+
+@implementation GTLRWalletobjects_Date
+@dynamic day, month, year;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRWalletobjects_DatedMetric
+//
+
+@implementation GTLRWalletobjects_DatedMetric
+@dynamic endDate, metric, startDate;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRWalletobjects_DateTime
 //
 
@@ -2184,6 +2204,16 @@ NSString * const kGTLRWalletobjects_TransitObject_TripType_TripTypeUnspecified =
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRWalletobjects_Metric
+//
+
+@implementation GTLRWalletobjects_Metric
+@dynamic objectsCreatedCount, passesSavedCount, passViewsCount;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRWalletobjects_ModifyLinkedOfferObjects
 //
 
@@ -2469,6 +2499,24 @@ NSString * const kGTLRWalletobjects_TransitObject_TripType_TripTypeUnspecified =
 @implementation GTLRWalletobjects_PurchaseDetails
 @dynamic accountId, confirmationCode, purchaseDateTime, purchaseReceiptNumber,
          ticketCost;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRWalletobjects_QueryAnalyticsResponse
+//
+
+@implementation GTLRWalletobjects_QueryAnalyticsResponse
+@dynamic metrics;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"metrics" : [GTLRWalletobjects_DatedMetric class]
+  };
+  return map;
+}
+
 @end
 
 

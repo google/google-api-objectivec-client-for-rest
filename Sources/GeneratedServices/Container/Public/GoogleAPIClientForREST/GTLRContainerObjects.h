@@ -107,6 +107,7 @@
 @class GTLRContainer_GPUDirectConfig;
 @class GTLRContainer_GPUDriverInstallationConfig;
 @class GTLRContainer_GPUSharingConfig;
+@class GTLRContainer_GranularNATConfig;
 @class GTLRContainer_HighScaleCheckpointingConfig;
 @class GTLRContainer_HorizontalPodAutoscaling;
 @class GTLRContainer_HostConfig;
@@ -221,6 +222,7 @@
 @class GTLRContainer_RollbackSafeUpgradeStatus;
 @class GTLRContainer_RotationConfig;
 @class GTLRContainer_SandboxConfig;
+@class GTLRContainer_ScaleToZeroConfig;
 @class GTLRContainer_ScheduleUpgradeConfig;
 @class GTLRContainer_SecondaryBootDisk;
 @class GTLRContainer_SecondaryBootDiskUpdateStrategy;
@@ -717,6 +719,34 @@ FOUNDATION_EXTERN NSString * const kGTLRContainer_ClusterUpdate_DesiredInTransit
  *  Value: "IN_TRANSIT_ENCRYPTION_INTER_NODE_TRANSPARENT"
  */
 FOUNDATION_EXTERN NSString * const kGTLRContainer_ClusterUpdate_DesiredInTransitEncryptionConfig_InTransitEncryptionInterNodeTransparent;
+
+// ----------------------------------------------------------------------------
+// GTLRContainer_ClusterUpdate.desiredNetworkSuite
+
+/**
+ *  Premium tier offering enterprise networking capabilities.
+ *
+ *  Value: "NETWORK_SUITE_ENTERPRISE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRContainer_ClusterUpdate_DesiredNetworkSuite_NetworkSuiteEnterprise;
+/**
+ *  Free tier offering basic networking capabilities.
+ *
+ *  Value: "NETWORK_SUITE_ESSENTIALS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRContainer_ClusterUpdate_DesiredNetworkSuite_NetworkSuiteEssentials;
+/**
+ *  Paid tier offering advanced networking capabilities.
+ *
+ *  Value: "NETWORK_SUITE_STANDARD"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRContainer_ClusterUpdate_DesiredNetworkSuite_NetworkSuiteStandard;
+/**
+ *  Default value.
+ *
+ *  Value: "NETWORK_SUITE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRContainer_ClusterUpdate_DesiredNetworkSuite_NetworkSuiteUnspecified;
 
 // ----------------------------------------------------------------------------
 // GTLRContainer_ClusterUpdate.desiredPrivateIpv6GoogleAccess
@@ -1863,6 +1893,34 @@ FOUNDATION_EXTERN NSString * const kGTLRContainer_NetworkConfig_InTransitEncrypt
  *  Value: "IN_TRANSIT_ENCRYPTION_INTER_NODE_TRANSPARENT"
  */
 FOUNDATION_EXTERN NSString * const kGTLRContainer_NetworkConfig_InTransitEncryptionConfig_InTransitEncryptionInterNodeTransparent;
+
+// ----------------------------------------------------------------------------
+// GTLRContainer_NetworkConfig.networkSuite
+
+/**
+ *  Premium tier offering enterprise networking capabilities.
+ *
+ *  Value: "NETWORK_SUITE_ENTERPRISE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRContainer_NetworkConfig_NetworkSuite_NetworkSuiteEnterprise;
+/**
+ *  Free tier offering basic networking capabilities.
+ *
+ *  Value: "NETWORK_SUITE_ESSENTIALS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRContainer_NetworkConfig_NetworkSuite_NetworkSuiteEssentials;
+/**
+ *  Paid tier offering advanced networking capabilities.
+ *
+ *  Value: "NETWORK_SUITE_STANDARD"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRContainer_NetworkConfig_NetworkSuite_NetworkSuiteStandard;
+/**
+ *  Default value.
+ *
+ *  Value: "NETWORK_SUITE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRContainer_NetworkConfig_NetworkSuite_NetworkSuiteUnspecified;
 
 // ----------------------------------------------------------------------------
 // GTLRContainer_NetworkConfig.privateIpv6GoogleAccess
@@ -3381,6 +3439,12 @@ FOUNDATION_EXTERN NSString * const kGTLRContainer_WindowsNodeConfig_OsVersion_Os
  */
 FOUNDATION_EXTERN NSString * const kGTLRContainer_WindowsNodeConfig_OsVersion_OsVersionLtsc2022;
 /**
+ *  LTSC2025 specifies to use LTSC2025 as the Windows Servercore Base Image.
+ *
+ *  Value: "OS_VERSION_LTSC2025"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRContainer_WindowsNodeConfig_OsVersion_OsVersionLtsc2025;
+/**
  *  When OSVersion is not specified.
  *
  *  Value: "OS_VERSION_UNSPECIFIED"
@@ -4658,8 +4722,11 @@ FOUNDATION_EXTERN NSString * const kGTLRContainer_WorkloadMetadataConfig_Mode_Mo
  *  firewall and routes quota. For requests, this field should only be used in
  *  lieu of a "node_pool" object, since this configuration (along with the
  *  "node_config") will be used to create a "NodePool" object with an
- *  auto-generated name. Do not use this and a node_pool at the same time. This
- *  field is deprecated, use node_pool.initial_node_count instead.
+ *  auto-generated name. Do not use this and a node_pool at the same time. If
+ *  this field is unset or 0 and no "node_pool" is specified, the cluster is
+ *  created without any node pool on GKE versions that support it. On earlier
+ *  versions, the request is rejected with an INVALID_ARGUMENT error. This field
+ *  is deprecated, use node_pool.initial_node_count instead.
  *
  *  Uses NSNumber of intValue.
  */
@@ -4784,10 +4851,12 @@ FOUNDATION_EXTERN NSString * const kGTLRContainer_WorkloadMetadataConfig_Mode_Mo
  *  should only be used in lieu of a "node_pool" object, since this
  *  configuration (along with the "initial_node_count") will be used to create a
  *  "NodePool" object with an auto-generated name. Do not use this and a
- *  node_pool at the same time. For responses, this field will be populated with
- *  the node configuration of the first node pool. (For configuration of each
- *  node pool, see `node_pool.config`) If unspecified, the defaults are used.
- *  This field is deprecated, use node_pool.config instead.
+ *  node_pool at the same time. If no node pool is created (see
+ *  "initial_node_count"), this field is ignored. For responses, this field will
+ *  be populated with the node configuration of the first node pool, and is
+ *  unset if the cluster has no node pools. (For configuration of each node
+ *  pool, see `node_pool.config`) If unspecified, the defaults are used. This
+ *  field is deprecated, use node_pool.config instead.
  */
 @property(nonatomic, strong, nullable) GTLRContainer_NodeConfig *nodeConfig GTLR_DEPRECATED;
 
@@ -4817,7 +4886,9 @@ FOUNDATION_EXTERN NSString * const kGTLRContainer_WorkloadMetadataConfig_Mode_Mo
 
 /**
  *  The node pools associated with this cluster. This field should not be set if
- *  "node_config" or "initial_node_count" are specified.
+ *  "node_config" or "initial_node_count" are specified. This list can be empty,
+ *  for example for a cluster created without a node pool (see
+ *  "initial_node_count").
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRContainer_NodePool *> *nodePools;
 
@@ -5063,6 +5134,9 @@ FOUNDATION_EXTERN NSString * const kGTLRContainer_WorkloadMetadataConfig_Mode_Mo
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRContainer_ResourceLimit *> *resourceLimits;
 
+/** Optional. Configuration for scale-to-zero. */
+@property(nonatomic, strong, nullable) GTLRContainer_ScaleToZeroConfig *scaleToZeroConfig;
+
 @end
 
 
@@ -5288,6 +5362,9 @@ FOUNDATION_EXTERN NSString * const kGTLRContainer_WorkloadMetadataConfig_Mode_Mo
 /** The desired GCFS config for the cluster */
 @property(nonatomic, strong, nullable) GTLRContainer_GcfsConfig *desiredGcfsConfig;
 
+/** Optional. The desired Granular NAT configuration for the cluster. */
+@property(nonatomic, strong, nullable) GTLRContainer_GranularNATConfig *desiredGranularNatConfig;
+
 /** The desired Identity Service component configuration. */
 @property(nonatomic, strong, nullable) GTLRContainer_IdentityServiceConfig *desiredIdentityServiceConfig;
 
@@ -5408,6 +5485,24 @@ FOUNDATION_EXTERN NSString * const kGTLRContainer_WorkloadMetadataConfig_Mode_Mo
 
 /** The desired network performance config. */
 @property(nonatomic, strong, nullable) GTLRContainer_ClusterNetworkPerformanceConfig *desiredNetworkPerformanceConfig;
+
+/**
+ *  Optional. The desired network suite tier for the cluster.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRContainer_ClusterUpdate_DesiredNetworkSuite_NetworkSuiteEnterprise
+ *        Premium tier offering enterprise networking capabilities. (Value:
+ *        "NETWORK_SUITE_ENTERPRISE")
+ *    @arg @c kGTLRContainer_ClusterUpdate_DesiredNetworkSuite_NetworkSuiteEssentials
+ *        Free tier offering basic networking capabilities. (Value:
+ *        "NETWORK_SUITE_ESSENTIALS")
+ *    @arg @c kGTLRContainer_ClusterUpdate_DesiredNetworkSuite_NetworkSuiteStandard
+ *        Paid tier offering advanced networking capabilities. (Value:
+ *        "NETWORK_SUITE_STANDARD")
+ *    @arg @c kGTLRContainer_ClusterUpdate_DesiredNetworkSuite_NetworkSuiteUnspecified
+ *        Default value. (Value: "NETWORK_SUITE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *desiredNetworkSuite;
 
 /** The desired network tier configuration for the cluster. */
 @property(nonatomic, strong, nullable) GTLRContainer_NetworkTierConfig *desiredNetworkTierConfig;
@@ -6194,6 +6289,9 @@ GTLR_DEPRECATED
  *  DefaultComputeClassConfig defines default compute class configuration.
  */
 @interface GTLRContainer_DefaultComputeClassConfig : GTLRObject
+
+/** Optional. Name of the default compute class. */
+@property(nonatomic, copy, nullable) NSString *computeClass;
 
 /**
  *  Enables default compute class.
@@ -7147,6 +7245,22 @@ GTLR_DEPRECATED
  *  Uses NSNumber of longLongValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *maxSharedClientsPerGpu;
+
+@end
+
+
+/**
+ *  GranularNATConfig contains the configuration of Granular NAT for the
+ *  cluster.
+ */
+@interface GTLRContainer_GranularNATConfig : GTLRObject
+
+/**
+ *  Optional. Enables Granular NAT for this cluster if true.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *enabled;
 
 @end
 
@@ -8689,6 +8803,9 @@ GTLR_DEPRECATED
  */
 @property(nonatomic, strong, nullable) GTLRContainer_GatewayAPIConfig *gatewayApiConfig;
 
+/** Optional. Configuration of Granular NAT for this cluster. */
+@property(nonatomic, strong, nullable) GTLRContainer_GranularNATConfig *granularNatConfig;
+
 /**
  *  Specify the details of in-transit encryption. Now named inter-node
  *  transparent encryption.
@@ -8717,6 +8834,24 @@ GTLR_DEPRECATED
 
 /** Network bandwidth tier configuration. */
 @property(nonatomic, strong, nullable) GTLRContainer_ClusterNetworkPerformanceConfig *networkPerformanceConfig;
+
+/**
+ *  Optional. The network suite tier for this cluster.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRContainer_NetworkConfig_NetworkSuite_NetworkSuiteEnterprise
+ *        Premium tier offering enterprise networking capabilities. (Value:
+ *        "NETWORK_SUITE_ENTERPRISE")
+ *    @arg @c kGTLRContainer_NetworkConfig_NetworkSuite_NetworkSuiteEssentials
+ *        Free tier offering basic networking capabilities. (Value:
+ *        "NETWORK_SUITE_ESSENTIALS")
+ *    @arg @c kGTLRContainer_NetworkConfig_NetworkSuite_NetworkSuiteStandard
+ *        Paid tier offering advanced networking capabilities. (Value:
+ *        "NETWORK_SUITE_STANDARD")
+ *    @arg @c kGTLRContainer_NetworkConfig_NetworkSuite_NetworkSuiteUnspecified
+ *        Default value. (Value: "NETWORK_SUITE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *networkSuite;
 
 /**
  *  The desired state of IPv6 connectivity to Google Services. By default, no
@@ -11508,6 +11643,32 @@ GTLR_DEPRECATED
 
 
 /**
+ *  ScaleToZeroConfig contains configuration for cluster scale-to-zero.
+ */
+@interface GTLRContainer_ScaleToZeroConfig : GTLRObject
+
+/**
+ *  Optional. Delay before cluster is scaled down to 0 nodes by Cluster
+ *  Autoscaler. Must be between `0` seconds and `3` hours, inclusive. Default
+ *  value is `3` hours. On Standard clusters, `delay` can only be set when
+ *  `enabled` is `true`.
+ */
+@property(nonatomic, strong, nullable) GTLRDuration *delay;
+
+/**
+ *  Optional. Specifies whether Cluster Autoscaler should scale down the cluster
+ *  to 0 nodes when there are no non-system workloads running. Defaults to
+ *  `false` on Standard clusters. On Autopilot clusters, scale-to-zero is always
+ *  enabled and `enabled` can't be set to `false`.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *enabled;
+
+@end
+
+
+/**
  *  Configuration for scheduled upgrades on the cluster.
  */
 @interface GTLRContainer_ScheduleUpgradeConfig : GTLRObject
@@ -13766,6 +13927,9 @@ GTLR_DEPRECATED
  *    @arg @c kGTLRContainer_WindowsNodeConfig_OsVersion_OsVersionLtsc2022
  *        LTSC2022 specifies to use LTSC2022 as the Windows Servercore Base
  *        Image. (Value: "OS_VERSION_LTSC2022")
+ *    @arg @c kGTLRContainer_WindowsNodeConfig_OsVersion_OsVersionLtsc2025
+ *        LTSC2025 specifies to use LTSC2025 as the Windows Servercore Base
+ *        Image. (Value: "OS_VERSION_LTSC2025")
  *    @arg @c kGTLRContainer_WindowsNodeConfig_OsVersion_OsVersionUnspecified
  *        When OSVersion is not specified. (Value: "OS_VERSION_UNSPECIFIED")
  */
@@ -13787,11 +13951,29 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *apiKeySecretUri;
 
 /**
+ *  Output only. The image tag GKE runs for the Wiz Sensor: "v1" when
+ *  `image_tag` is unset, otherwise `image_tag`, unless a pinned version is
+ *  below GKE's minimum supported sensor version, in which case it is that
+ *  minimum.
+ */
+@property(nonatomic, copy, nullable) NSString *effectiveImageTag;
+
+/**
  *  Optional. Whether the Wiz Sensor add-on is enabled for this cluster.
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *enabled;
+
+/**
+ *  Optional. The Wiz Sensor image tag to run. Use "v1" or "v1-prev" to follow
+ *  Wiz's auto-update tags, or a sensor version such as "1.0.12603" to pin the
+ *  sensor to that release. If unset, the sensor runs the "v1" tag; GKE doesn't
+ *  fill in this field. If a pinned version is below GKE's minimum supported
+ *  sensor version, GKE runs the minimum instead and reports it in
+ *  `effective_image_tag`.
+ */
+@property(nonatomic, copy, nullable) NSString *imageTag;
 
 /**
  *  Optional. The GCP Secret Manager URI for the Wiz proxy configuration.
@@ -13807,6 +13989,16 @@ GTLR_DEPRECATED
  *  "projects/{project_id}/locations/{location_id}/secrets/{secret_name}/versions/{version}"
  */
 @property(nonatomic, copy, nullable) NSString *registrySecretUri;
+
+/**
+ *  Optional. When true, the Wiz Sensor DaemonSet runs with the
+ *  system-node-critical priority class, so it can preempt lower-priority pods
+ *  to get scheduled and is among the last pods evicted under node pressure.
+ *  Defaults to false.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *systemCriticalPriorityEnabled;
 
 @end
 

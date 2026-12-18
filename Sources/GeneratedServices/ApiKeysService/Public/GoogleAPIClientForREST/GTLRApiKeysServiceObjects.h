@@ -295,8 +295,9 @@ NS_ASSUME_NONNULL_BEGIN
 @property(nonatomic, copy, nullable) NSString *ETag;
 
 /**
- *  Output only. An encrypted and signed value held by this key. This field can
- *  be accessed only through the `GetKeyString` method.
+ *  Output only. An encrypted and signed value held by this key. This field is
+ *  returned upon initial key creation (`CreateKey`) and can afterward be
+ *  accessed only through the `GetKeyString` method.
  */
 @property(nonatomic, copy, nullable) NSString *keyString;
 

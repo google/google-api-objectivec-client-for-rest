@@ -878,6 +878,114 @@ NSString * const kGTLRVMMigrationServiceViewUtilizationReportViewUnspecified = @
 
 @end
 
+@implementation GTLRVMMigrationServiceQuery_ProjectsLocationsSourcesMigratingVmsBatchCreate
+
+@dynamic parent;
+
++ (instancetype)queryWithObject:(GTLRVMMigrationService_BatchCreateMigratingVmsRequest *)object
+                         parent:(NSString *)parent {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[ @"parent" ];
+  NSString *pathURITemplate = @"v1/{+parent}/migratingVms:batchCreate";
+  GTLRVMMigrationServiceQuery_ProjectsLocationsSourcesMigratingVmsBatchCreate *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"POST"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.parent = parent;
+  query.expectedObjectClass = [GTLRVMMigrationService_Operation class];
+  query.loggingName = @"vmmigration.projects.locations.sources.migratingVms.batchCreate";
+  return query;
+}
+
+@end
+
+@implementation GTLRVMMigrationServiceQuery_ProjectsLocationsSourcesMigratingVmsBatchFinalizeMigrations
+
+@dynamic parent;
+
++ (instancetype)queryWithObject:(GTLRVMMigrationService_BatchFinalizeMigrationsRequest *)object
+                         parent:(NSString *)parent {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[ @"parent" ];
+  NSString *pathURITemplate = @"v1/{+parent}/migratingVms:batchFinalizeMigrations";
+  GTLRVMMigrationServiceQuery_ProjectsLocationsSourcesMigratingVmsBatchFinalizeMigrations *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"POST"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.parent = parent;
+  query.expectedObjectClass = [GTLRVMMigrationService_Operation class];
+  query.loggingName = @"vmmigration.projects.locations.sources.migratingVms.batchFinalizeMigrations";
+  return query;
+}
+
+@end
+
+@implementation GTLRVMMigrationServiceQuery_ProjectsLocationsSourcesMigratingVmsBatchStartMigrations
+
+@dynamic parent;
+
++ (instancetype)queryWithObject:(GTLRVMMigrationService_BatchStartMigrationsRequest *)object
+                         parent:(NSString *)parent {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[ @"parent" ];
+  NSString *pathURITemplate = @"v1/{+parent}/migratingVms:batchStartMigrations";
+  GTLRVMMigrationServiceQuery_ProjectsLocationsSourcesMigratingVmsBatchStartMigrations *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"POST"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.parent = parent;
+  query.expectedObjectClass = [GTLRVMMigrationService_Operation class];
+  query.loggingName = @"vmmigration.projects.locations.sources.migratingVms.batchStartMigrations";
+  return query;
+}
+
+@end
+
+@implementation GTLRVMMigrationServiceQuery_ProjectsLocationsSourcesMigratingVmsCloneJobsBatchCreate
+
+@dynamic parent;
+
++ (instancetype)queryWithObject:(GTLRVMMigrationService_BatchCreateCloneJobsRequest *)object
+                         parent:(NSString *)parent {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[ @"parent" ];
+  NSString *pathURITemplate = @"v1/{+parent}/cloneJobs:batchCreate";
+  GTLRVMMigrationServiceQuery_ProjectsLocationsSourcesMigratingVmsCloneJobsBatchCreate *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"POST"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.parent = parent;
+  query.expectedObjectClass = [GTLRVMMigrationService_Operation class];
+  query.loggingName = @"vmmigration.projects.locations.sources.migratingVms.cloneJobs.batchCreate";
+  return query;
+}
+
+@end
+
 @implementation GTLRVMMigrationServiceQuery_ProjectsLocationsSourcesMigratingVmsCloneJobsCancel
 
 @dynamic name;
@@ -992,6 +1100,33 @@ NSString * const kGTLRVMMigrationServiceViewUtilizationReportViewUnspecified = @
   query.parent = parent;
   query.expectedObjectClass = [GTLRVMMigrationService_Operation class];
   query.loggingName = @"vmmigration.projects.locations.sources.migratingVms.create";
+  return query;
+}
+
+@end
+
+@implementation GTLRVMMigrationServiceQuery_ProjectsLocationsSourcesMigratingVmsCutoverJobsBatchCreate
+
+@dynamic parent;
+
++ (instancetype)queryWithObject:(GTLRVMMigrationService_BatchCreateCutoverJobsRequest *)object
+                         parent:(NSString *)parent {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[ @"parent" ];
+  NSString *pathURITemplate = @"v1/{+parent}/cutoverJobs:batchCreate";
+  GTLRVMMigrationServiceQuery_ProjectsLocationsSourcesMigratingVmsCutoverJobsBatchCreate *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"POST"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.parent = parent;
+  query.expectedObjectClass = [GTLRVMMigrationService_Operation class];
+  query.loggingName = @"vmmigration.projects.locations.sources.migratingVms.cutoverJobs.batchCreate";
   return query;
 }
 

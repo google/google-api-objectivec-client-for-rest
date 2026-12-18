@@ -14,6 +14,53 @@
 // ----------------------------------------------------------------------------
 // Constants
 
+// conditionParameterTypes
+NSString * const kGTLRConnectorsConditionParameterTypesArray   = @"ARRAY";
+NSString * const kGTLRConnectorsConditionParameterTypesBigint  = @"BIGINT";
+NSString * const kGTLRConnectorsConditionParameterTypesBinary  = @"BINARY";
+NSString * const kGTLRConnectorsConditionParameterTypesBit     = @"BIT";
+NSString * const kGTLRConnectorsConditionParameterTypesBlob    = @"BLOB";
+NSString * const kGTLRConnectorsConditionParameterTypesBoolean = @"BOOLEAN";
+NSString * const kGTLRConnectorsConditionParameterTypesChar    = @"CHAR";
+NSString * const kGTLRConnectorsConditionParameterTypesClob    = @"CLOB";
+NSString * const kGTLRConnectorsConditionParameterTypesDatalink = @"DATALINK";
+NSString * const kGTLRConnectorsConditionParameterTypesDataTypeUnspecified = @"DATA_TYPE_UNSPECIFIED";
+NSString * const kGTLRConnectorsConditionParameterTypesDate    = @"DATE";
+NSString * const kGTLRConnectorsConditionParameterTypesDatetime = @"DATETIME";
+NSString * const kGTLRConnectorsConditionParameterTypesDecimal = @"DECIMAL";
+NSString * const kGTLRConnectorsConditionParameterTypesDistinct = @"DISTINCT";
+NSString * const kGTLRConnectorsConditionParameterTypesDouble  = @"DOUBLE";
+NSString * const kGTLRConnectorsConditionParameterTypesFloat   = @"FLOAT";
+NSString * const kGTLRConnectorsConditionParameterTypesInt     = @"INT";
+NSString * const kGTLRConnectorsConditionParameterTypesInteger = @"INTEGER";
+NSString * const kGTLRConnectorsConditionParameterTypesJavaObject = @"JAVA_OBJECT";
+NSString * const kGTLRConnectorsConditionParameterTypesLong    = @"LONG";
+NSString * const kGTLRConnectorsConditionParameterTypesLongnvarchar = @"LONGNVARCHAR";
+NSString * const kGTLRConnectorsConditionParameterTypesLongvarbinary = @"LONGVARBINARY";
+NSString * const kGTLRConnectorsConditionParameterTypesLongvarchar = @"LONGVARCHAR";
+NSString * const kGTLRConnectorsConditionParameterTypesNchar   = @"NCHAR";
+NSString * const kGTLRConnectorsConditionParameterTypesNclob   = @"NCLOB";
+NSString * const kGTLRConnectorsConditionParameterTypesNull    = @"NULL";
+NSString * const kGTLRConnectorsConditionParameterTypesNumeric = @"NUMERIC";
+NSString * const kGTLRConnectorsConditionParameterTypesNvarchar = @"NVARCHAR";
+NSString * const kGTLRConnectorsConditionParameterTypesOther   = @"OTHER";
+NSString * const kGTLRConnectorsConditionParameterTypesReal    = @"REAL";
+NSString * const kGTLRConnectorsConditionParameterTypesRef     = @"REF";
+NSString * const kGTLRConnectorsConditionParameterTypesRefCursor = @"REF_CURSOR";
+NSString * const kGTLRConnectorsConditionParameterTypesRowid   = @"ROWID";
+NSString * const kGTLRConnectorsConditionParameterTypesSmallint = @"SMALLINT";
+NSString * const kGTLRConnectorsConditionParameterTypesSqlxml  = @"SQLXML";
+NSString * const kGTLRConnectorsConditionParameterTypesString  = @"STRING";
+NSString * const kGTLRConnectorsConditionParameterTypesStruct  = @"STRUCT";
+NSString * const kGTLRConnectorsConditionParameterTypesTime    = @"TIME";
+NSString * const kGTLRConnectorsConditionParameterTypesTimestamp = @"TIMESTAMP";
+NSString * const kGTLRConnectorsConditionParameterTypesTimestampWithTimezone = @"TIMESTAMP_WITH_TIMEZONE";
+NSString * const kGTLRConnectorsConditionParameterTypesTimeWithTimezone = @"TIME_WITH_TIMEZONE";
+NSString * const kGTLRConnectorsConditionParameterTypesTinyint = @"TINYINT";
+NSString * const kGTLRConnectorsConditionParameterTypesUuid    = @"UUID";
+NSString * const kGTLRConnectorsConditionParameterTypesVarbinary = @"VARBINARY";
+NSString * const kGTLRConnectorsConditionParameterTypesVarchar = @"VARCHAR";
+
 // view
 NSString * const kGTLRConnectorsViewActionSchemaViewBasic      = @"ACTION_SCHEMA_VIEW_BASIC";
 NSString * const kGTLRConnectorsViewActionSchemaViewEnriched   = @"ACTION_SCHEMA_VIEW_ENRICHED";
@@ -209,10 +256,19 @@ NSString * const kGTLRConnectorsViewEntityTypeViewUnspecified  = @"ENTITY_TYPE_V
 
 @implementation GTLRConnectorsQuery_ProjectsLocationsConnectionsEntityTypesEntitiesDeleteEntitiesWithConditions
 
-@dynamic conditions, entityType, executionConfigHeaders;
+@dynamic conditionParameterTypes, conditionParameterValues, conditions,
+         entityType, executionConfigHeaders;
 
 + (NSDictionary<NSString *, NSString *> *)parameterNameMap {
   return @{ @"executionConfigHeaders" : @"executionConfig.headers" };
+}
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"conditionParameterTypes" : [NSString class],
+    @"conditionParameterValues" : [NSString class]
+  };
+  return map;
 }
 
 + (instancetype)queryWithEntityType:(NSString *)entityType {
@@ -255,8 +311,8 @@ NSString * const kGTLRConnectorsViewEntityTypeViewUnspecified  = @"ENTITY_TYPE_V
 
 @implementation GTLRConnectorsQuery_ProjectsLocationsConnectionsEntityTypesEntitiesList
 
-@dynamic conditions, executionConfigHeaders, pageSize, pageToken, parent,
-         sortBy, sortOrder;
+@dynamic conditionParameterTypes, conditionParameterValues, conditions,
+         executionConfigHeaders, pageSize, pageToken, parent, sortBy, sortOrder;
 
 + (NSDictionary<NSString *, NSString *> *)parameterNameMap {
   return @{ @"executionConfigHeaders" : @"executionConfig.headers" };
@@ -264,6 +320,8 @@ NSString * const kGTLRConnectorsViewEntityTypeViewUnspecified  = @"ENTITY_TYPE_V
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
+    @"conditionParameterTypes" : [NSString class],
+    @"conditionParameterValues" : [NSString class],
     @"sortBy" : [NSString class],
     @"sortOrder" : [NSString class]
   };
@@ -318,10 +376,19 @@ NSString * const kGTLRConnectorsViewEntityTypeViewUnspecified  = @"ENTITY_TYPE_V
 
 @implementation GTLRConnectorsQuery_ProjectsLocationsConnectionsEntityTypesEntitiesUpdateEntitiesWithConditions
 
-@dynamic conditions, entityType, executionConfigHeaders;
+@dynamic conditionParameterTypes, conditionParameterValues, conditions,
+         entityType, executionConfigHeaders;
 
 + (NSDictionary<NSString *, NSString *> *)parameterNameMap {
   return @{ @"executionConfigHeaders" : @"executionConfig.headers" };
+}
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"conditionParameterTypes" : [NSString class],
+    @"conditionParameterValues" : [NSString class]
+  };
+  return map;
 }
 
 + (instancetype)queryWithObject:(GTLRConnectors_Entity *)object

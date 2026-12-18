@@ -51,6 +51,7 @@
 @class GTLRCloudFilestore_MaintenancePolicy;
 @class GTLRCloudFilestore_MaintenancePolicy_Labels;
 @class GTLRCloudFilestore_MaintenanceWindow;
+@class GTLRCloudFilestore_MountPoint;
 @class GTLRCloudFilestore_NetworkConfig;
 @class GTLRCloudFilestore_NfsExportOptions;
 @class GTLRCloudFilestore_Operation;
@@ -69,6 +70,10 @@
 @class GTLRCloudFilestore_Status_Details_Item;
 @class GTLRCloudFilestore_TimeOfDay;
 @class GTLRCloudFilestore_UpdatePolicy;
+@class GTLRCloudFilestore_Volume;
+@class GTLRCloudFilestore_Volume_Labels;
+@class GTLRCloudFilestore_VolumePool;
+@class GTLRCloudFilestore_VolumePool_Labels;
 @class GTLRCloudFilestore_WeeklyCycle;
 
 // Generated comments include content from the discovery document; avoid them
@@ -805,6 +810,88 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudFilestore_UpdatePolicy_Channel_Week
  */
 FOUNDATION_EXTERN NSString * const kGTLRCloudFilestore_UpdatePolicy_Channel_Week5;
 
+// ----------------------------------------------------------------------------
+// GTLRCloudFilestore_Volume.state
+
+/**
+ *  The volume is cold and released from its physical share.
+ *
+ *  Value: "COLD"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudFilestore_Volume_State_Cold;
+/**
+ *  The volume is being created.
+ *
+ *  Value: "CREATING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudFilestore_Volume_State_Creating;
+/**
+ *  The volume is hot and bound to a physical share.
+ *
+ *  Value: "HOT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudFilestore_Volume_State_Hot;
+/**
+ *  The state of the volume is unknown.
+ *
+ *  Value: "STATE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudFilestore_Volume_State_StateUnspecified;
+/**
+ *  The volume is warm - volume is unmountable and doesn't count as an active
+ *  share, but is on hot storage.
+ *
+ *  Value: "WARM"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudFilestore_Volume_State_Warm;
+
+// ----------------------------------------------------------------------------
+// GTLRCloudFilestore_VolumePool.state
+
+/**
+ *  Volume pool is misconfigured and can't create the instances that back it.
+ *
+ *  Value: "BAD_CONFIG"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudFilestore_VolumePool_State_BadConfig;
+/**
+ *  Volume pool is being created and is not ready for use yet.
+ *
+ *  Value: "CREATING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudFilestore_VolumePool_State_Creating;
+/**
+ *  Volume pool is being deleted.
+ *
+ *  Value: "DELETING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudFilestore_VolumePool_State_Deleting;
+/**
+ *  Volume pool is in an invalid state.
+ *
+ *  Value: "INVALID"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudFilestore_VolumePool_State_Invalid;
+/**
+ *  Volume pool has low available capacity, so creating a volume may fail with
+ *  `RESOURCE_EXHAUSTED`.
+ *
+ *  Value: "LOW_AVAILABILITY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudFilestore_VolumePool_State_LowAvailability;
+/**
+ *  Volume pool is available for use.
+ *
+ *  Value: "READY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudFilestore_VolumePool_State_Ready;
+/**
+ *  State is not specified.
+ *
+ *  Value: "STATE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudFilestore_VolumePool_State_StateUnspecified;
+
 /**
  *  A Filestore backup.
  */
@@ -1005,6 +1092,47 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudFilestore_UpdatePolicy_Channel_Week
  *  The request message for Operations.CancelOperation.
  */
 @interface GTLRCloudFilestore_CancelOperationRequest : GTLRObject
+@end
+
+
+/**
+ *  Request for creating a volume from an existing data source (such as a
+ *  backup).
+ */
+@interface GTLRCloudFilestore_CreateFromSourceRequest : GTLRObject
+
+/**
+ *  The resource name of the backup to create from. Format:
+ *  projects/{project}/locations/{location}/backups/{backup}
+ */
+@property(nonatomic, copy, nullable) NSString *backup;
+
+/**
+ *  Optional. IP ACLs defining permissions/ACLs to apply to the newly created
+ *  volume.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRCloudFilestore_NfsExportOptions *> *ipAcls;
+
+/**
+ *  Optional. The limit for how much data can be written to this volume, in MiB.
+ *
+ *  Uses NSNumber of longLongValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *quota;
+
+/**
+ *  Optional. A unique ID used to identify the request, so retries are
+ *  idempotent. Must be a valid UUID4; the zero UUID
+ *  (`00000000-0000-0000-0000-000000000000`) is not supported.
+ */
+@property(nonatomic, copy, nullable) NSString *requestId;
+
+/**
+ *  Required. Unique identifier for the volume which also appears in the volumes
+ *  resource name.
+ */
+@property(nonatomic, copy, nullable) NSString *volumeId;
+
 @end
 
 
@@ -2138,6 +2266,68 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudFilestore_UpdatePolicy_Channel_Week
 
 
 /**
+ *  ListVolumePoolsResponse is the result of ListVolumePoolsRequest.
+ *
+ *  @note This class supports NSFastEnumeration and indexed subscripting over
+ *        its "volumePools" property. If returned as the result of a query, it
+ *        should support automatic pagination (when @c shouldFetchNextPages is
+ *        enabled).
+ */
+@interface GTLRCloudFilestore_ListVolumePoolsResponse : GTLRCollectionObject
+
+/**
+ *  Optional. The token you can use to retrieve the next page of results. Not
+ *  returned if there are no more results in the list.
+ */
+@property(nonatomic, copy, nullable) NSString *nextPageToken;
+
+/** Unordered list. Locations that could not be reached. */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *unreachable;
+
+/**
+ *  Unordered list. A list of volume pools in the project for the specified
+ *  location.
+ *
+ *  @note This property is used to support NSFastEnumeration and indexed
+ *        subscripting on this class.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRCloudFilestore_VolumePool *> *volumePools;
+
+@end
+
+
+/**
+ *  ListVolumesResponse is the result of ListVolumesRequest.
+ *
+ *  @note This class supports NSFastEnumeration and indexed subscripting over
+ *        its "volumes" property. If returned as the result of a query, it
+ *        should support automatic pagination (when @c shouldFetchNextPages is
+ *        enabled).
+ */
+@interface GTLRCloudFilestore_ListVolumesResponse : GTLRCollectionObject
+
+/**
+ *  Optional. The token you can use to retrieve the next page of results. Not
+ *  returned if there are no more results in the list.
+ */
+@property(nonatomic, copy, nullable) NSString *nextPageToken;
+
+/** Unordered list. Locations that could not be reached. */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *unreachable;
+
+/**
+ *  Unordered list. A list of volumes in the project for the specified volume
+ *  pool.
+ *
+ *  @note This property is used to support NSFastEnumeration and indexed
+ *        subscripting on this class.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRCloudFilestore_Volume *> *volumes;
+
+@end
+
+
+/**
  *  A resource that represents a Google Cloud location.
  */
 @interface GTLRCloudFilestore_Location : GTLRObject
@@ -2277,6 +2467,26 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudFilestore_UpdatePolicy_Channel_Week
 
 /** Weekly cycle. */
 @property(nonatomic, strong, nullable) GTLRCloudFilestore_WeeklyCycle *weeklyCycle;
+
+@end
+
+
+/**
+ *  Mount details for a volume.
+ */
+@interface GTLRCloudFilestore_MountPoint : GTLRObject
+
+/**
+ *  Output only. The IP address of the physical Filestore instance hosting the
+ *  volume.
+ */
+@property(nonatomic, copy, nullable) NSString *ipAddress;
+
+/**
+ *  Output only. The mount name of the volume. Must be 63 characters or less and
+ *  consist of uppercase or lowercase letters, numbers, and underscores.
+ */
+@property(nonatomic, copy, nullable) NSString *mountName;
 
 @end
 
@@ -3024,6 +3234,33 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudFilestore_UpdatePolicy_Channel_Week
 
 
 /**
+ *  Request for unfreezing a volume.
+ */
+@interface GTLRCloudFilestore_UnfreezeVolumeRequest : GTLRObject
+
+/**
+ *  Optional. IP ACLs defining permissions/ACLs to apply to the unfrozen volume
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRCloudFilestore_NfsExportOptions *> *ipAcls;
+
+/**
+ *  Optional. The limit for how much data can be written to this volume, in MiB.
+ *
+ *  Uses NSNumber of longLongValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *quota;
+
+/**
+ *  Optional. A unique ID used to identify the request, so retries are
+ *  idempotent. Must be a valid UUID4; the zero UUID
+ *  (`00000000-0000-0000-0000-000000000000`) is not supported.
+ */
+@property(nonatomic, copy, nullable) NSString *requestId;
+
+@end
+
+
+/**
  *  Maintenance policy applicable to instance updates.
  */
 @interface GTLRCloudFilestore_UpdatePolicy : GTLRObject
@@ -3070,6 +3307,182 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudFilestore_UpdatePolicy_Channel_Week
  */
 @property(nonatomic, strong, nullable) GTLRCloudFilestore_MaintenanceWindow *window;
 
+@end
+
+
+/**
+ *  Volume representation of a Cloud Filestore volume.
+ */
+@interface GTLRCloudFilestore_Volume : GTLRObject
+
+/** Output only. The time when the volume was created. */
+@property(nonatomic, strong, nullable) GTLRDateTime *createTime;
+
+/**
+ *  Optional. A description of the volume with 2048 characters or less. Requests
+ *  with longer descriptions will be rejected.
+ *
+ *  Remapped to 'descriptionProperty' to avoid NSObject's 'description'.
+ */
+@property(nonatomic, copy, nullable) NSString *descriptionProperty;
+
+/** Optional. User-defined permissions protecting mount points. */
+@property(nonatomic, strong, nullable) NSArray<GTLRCloudFilestore_NfsExportOptions *> *ipAcls;
+
+/** Optional. Resource labels to represent user provided metadata. */
+@property(nonatomic, strong, nullable) GTLRCloudFilestore_Volume_Labels *labels;
+
+/** Output only. The mount point of the volume. */
+@property(nonatomic, strong, nullable) GTLRCloudFilestore_MountPoint *mountPoint;
+
+/**
+ *  Identifier. The resource name of the volume, in the format
+ *  `projects/{project}/locations/{location}/volumePools/{volume_pool}/volumes/{volume}`.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Optional. The maximum size of the volume in mebibytes (MiB).
+ *
+ *  Uses NSNumber of longLongValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *quotaMib;
+
+/**
+ *  Optional. The state of the volume. This field is caller-settable via
+ *  `UpdateVolume` to transition a volume from `HOT` to `COLD` (freezing the
+ *  volume). In `CreateVolume`, this field is output-only: the volume is created
+ *  as `HOT` when `ip_acls` is non-empty. When `ip_acls` is empty, the volume
+ *  may be created `WARM` with no `mount_point` until `ip_acls` are set with
+ *  `UpdateVolume`.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRCloudFilestore_Volume_State_Cold The volume is cold and
+ *        released from its physical share. (Value: "COLD")
+ *    @arg @c kGTLRCloudFilestore_Volume_State_Creating The volume is being
+ *        created. (Value: "CREATING")
+ *    @arg @c kGTLRCloudFilestore_Volume_State_Hot The volume is hot and bound
+ *        to a physical share. (Value: "HOT")
+ *    @arg @c kGTLRCloudFilestore_Volume_State_StateUnspecified The state of the
+ *        volume is unknown. (Value: "STATE_UNSPECIFIED")
+ *    @arg @c kGTLRCloudFilestore_Volume_State_Warm The volume is warm - volume
+ *        is unmountable and doesn't count as an active share, but is on hot
+ *        storage. (Value: "WARM")
+ */
+@property(nonatomic, copy, nullable) NSString *state;
+
+@end
+
+
+/**
+ *  Optional. Resource labels to represent user provided metadata.
+ *
+ *  @note This class is documented as having more properties of NSString. Use @c
+ *        -additionalJSONKeys and @c -additionalPropertyForName: to get the list
+ *        of properties and then fetch them; or @c -additionalProperties to
+ *        fetch them all at once.
+ */
+@interface GTLRCloudFilestore_Volume_Labels : GTLRObject
+@end
+
+
+/**
+ *  VolumePool representation of a Cloud Filestore volume pool.
+ */
+@interface GTLRCloudFilestore_VolumePool : GTLRObject
+
+/**
+ *  Optional. The number of active volumes. Default: 100.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *activeVolumeCount;
+
+/**
+ *  Optional. The number of IOPs provisioned per active volume.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *activeVolumeIops;
+
+/**
+ *  Optional. How long a volume stays `WARM` after it is deactivated before it
+ *  is automatically frozen (moved to `COLD`). Must be positive if set. Default:
+ *  7 days.
+ */
+@property(nonatomic, strong, nullable) GTLRDuration *autoFreezeDelay;
+
+/** Output only. The time when the volume pool was created. */
+@property(nonatomic, strong, nullable) GTLRDateTime *createTime;
+
+/**
+ *  Optional. The default quota per volume in MiB. Must be between 100 MiB and
+ *  102400 MiB (100 GiB). Default: 1024 MiB.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *defaultVolumeQuotaMib;
+
+/**
+ *  Optional. A description of the volume pool with 2048 characters or less.
+ *
+ *  Remapped to 'descriptionProperty' to avoid NSObject's 'description'.
+ */
+@property(nonatomic, copy, nullable) NSString *descriptionProperty;
+
+/** Optional. Resource labels to represent user provided metadata. */
+@property(nonatomic, strong, nullable) GTLRCloudFilestore_VolumePool_Labels *labels;
+
+/**
+ *  Identifier. The resource name of the volume pool, in the format
+ *  `projects/{project}/locations/{location}/volumePools/{volume_pool}`.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Required. The VPC network to which the VolumePool should be attached. Only
+ *  Private Service Connect (PSC) is supported.
+ */
+@property(nonatomic, copy, nullable) NSString *network;
+
+/**
+ *  Output only. The state of the volume pool.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRCloudFilestore_VolumePool_State_BadConfig Volume pool is
+ *        misconfigured and can't create the instances that back it. (Value:
+ *        "BAD_CONFIG")
+ *    @arg @c kGTLRCloudFilestore_VolumePool_State_Creating Volume pool is being
+ *        created and is not ready for use yet. (Value: "CREATING")
+ *    @arg @c kGTLRCloudFilestore_VolumePool_State_Deleting Volume pool is being
+ *        deleted. (Value: "DELETING")
+ *    @arg @c kGTLRCloudFilestore_VolumePool_State_Invalid Volume pool is in an
+ *        invalid state. (Value: "INVALID")
+ *    @arg @c kGTLRCloudFilestore_VolumePool_State_LowAvailability Volume pool
+ *        has low available capacity, so creating a volume may fail with
+ *        `RESOURCE_EXHAUSTED`. (Value: "LOW_AVAILABILITY")
+ *    @arg @c kGTLRCloudFilestore_VolumePool_State_Ready Volume pool is
+ *        available for use. (Value: "READY")
+ *    @arg @c kGTLRCloudFilestore_VolumePool_State_StateUnspecified State is not
+ *        specified. (Value: "STATE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *state;
+
+/** Output only. System-assigned unique identifier for the volume pool. */
+@property(nonatomic, copy, nullable) NSString *uid;
+
+@end
+
+
+/**
+ *  Optional. Resource labels to represent user provided metadata.
+ *
+ *  @note This class is documented as having more properties of NSString. Use @c
+ *        -additionalJSONKeys and @c -additionalPropertyForName: to get the list
+ *        of properties and then fetch them; or @c -additionalProperties to
+ *        fetch them all at once.
+ */
+@interface GTLRCloudFilestore_VolumePool_Labels : GTLRObject
 @end
 
 

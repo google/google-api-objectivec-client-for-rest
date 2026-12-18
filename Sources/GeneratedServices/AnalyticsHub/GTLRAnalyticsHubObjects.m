@@ -301,7 +301,7 @@ NSString * const kGTLRAnalyticsHub_Subscription_State_StateUnspecified = @"STATE
 //
 
 @implementation GTLRAnalyticsHub_DcrExchangeConfig
-@dynamic singleLinkedDatasetPerCleanroom,
+@dynamic secureDcrEnabled, singleLinkedDatasetPerCleanroom,
          singleSelectedResourceSharingRestriction;
 @end
 

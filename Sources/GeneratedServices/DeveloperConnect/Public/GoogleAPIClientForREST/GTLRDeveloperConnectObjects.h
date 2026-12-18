@@ -143,6 +143,12 @@ FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnect_DeploymentEvent_State_S
 // GTLRDeveloperConnect_GitHubConfig.githubApp
 
 /**
+ *  The CX Agent Studio GitHub Application.
+ *
+ *  Value: "CX_AGENT_STUDIO"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnect_GitHubConfig_GithubApp_CxAgentStudio;
+/**
  *  The Dataform GitHub Application.
  *
  *  Value: "DATAFORM"
@@ -379,6 +385,28 @@ FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnect_PullRequest_Mergeabilit
  *  Value: "MERGEABLE"
  */
 FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnect_PullRequest_Mergeability_Mergeable;
+
+// ----------------------------------------------------------------------------
+// GTLRDeveloperConnect_PullRequest.sourceBranchDeletionPolicy
+
+/**
+ *  Delete the source branch when the pull request is merged.
+ *
+ *  Value: "DELETE_ON_MERGE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnect_PullRequest_SourceBranchDeletionPolicy_DeleteOnMerge;
+/**
+ *  Keep the source branch when the pull request is merged.
+ *
+ *  Value: "KEEP_ON_MERGE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnect_PullRequest_SourceBranchDeletionPolicy_KeepOnMerge;
+/**
+ *  Default value. Uses the upstream repository's default setting.
+ *
+ *  Value: "SOURCE_BRANCH_DELETION_POLICY_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnect_PullRequest_SourceBranchDeletionPolicy_SourceBranchDeletionPolicyUnspecified;
 
 // ----------------------------------------------------------------------------
 // GTLRDeveloperConnect_PullRequest.state
@@ -625,12 +653,16 @@ FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnect_StartOAuthResponse_Syst
  */
 @interface GTLRDeveloperConnect_AddGitRepositoryLinkPullRequestReviewCommentRequest : GTLRObject
 
-/** Required. The review comment to add. */
+/**
+ *  Required. The review comment to add. Input fields used: `body`, `path`,
+ *  `first_line`, `last_line`, `side`.
+ */
 @property(nonatomic, strong, nullable) GTLRDeveloperConnect_PullRequestReviewComment *comment;
 
 /**
- *  Optional. The commit SHA to comment on. If not specified, defaults to the
- *  HEAD commit of the Pull Request.
+ *  Optional. The SHA of a commit in the pull request to comment on. If not
+ *  specified, defaults to the HEAD commit of the pull request. Set this only to
+ *  comment on a specific, known commit in the pull request.
  */
 @property(nonatomic, copy, nullable) NSString *commitId;
 
@@ -1567,6 +1599,8 @@ FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnect_StartOAuthResponse_Syst
  *  user or organization.
  *
  *  Likely values:
+ *    @arg @c kGTLRDeveloperConnect_GitHubConfig_GithubApp_CxAgentStudio The CX
+ *        Agent Studio GitHub Application. (Value: "CX_AGENT_STUDIO")
  *    @arg @c kGTLRDeveloperConnect_GitHubConfig_GithubApp_Dataform The Dataform
  *        GitHub Application. (Value: "DATAFORM")
  *    @arg @c kGTLRDeveloperConnect_GitHubConfig_GithubApp_DeveloperConnect The
@@ -2538,7 +2572,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnect_StartOAuthResponse_Syst
 
 /**
  *  Required. The Pull Request details to open. Input fields used: title, body,
- *  head_ref, base_ref.
+ *  head_ref, base_ref, source_branch_deletion_policy.
  */
 @property(nonatomic, strong, nullable) GTLRDeveloperConnect_PullRequest *pullRequest;
 
@@ -2813,7 +2847,10 @@ FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnect_StartOAuthResponse_Syst
 /** Output only. The username of the author. */
 @property(nonatomic, copy, nullable) NSString *author;
 
-/** Required. The target commit SHA of the base branch. */
+/**
+ *  Required. The name of the target (base) branch that the changes are merged
+ *  into.
+ */
 @property(nonatomic, copy, nullable) NSString *baseRef;
 
 /** Optional. The body description of the PR. */
@@ -2833,14 +2870,17 @@ FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnect_StartOAuthResponse_Syst
  */
 @property(nonatomic, strong, nullable) GTLRDateTime *declineTime;
 
-/** Required. The source commit SHA of the head branch. */
+/**
+ *  Required. The name of the source (head) branch that contains the changes.
+ */
 @property(nonatomic, copy, nullable) NSString *headRef;
 
 /** Output only. The HTML URL of the pull request on the SCM provider. */
 @property(nonatomic, copy, nullable) NSString *htmlUrl;
 
 /**
- *  Required. The ID of the PR.
+ *  Optional. The ID of the PR, assigned by the SCM provider (for example,
+ *  "45"). Ignored by `OpenGitRepositoryLinkPullRequest`.
  *
  *  identifier property maps to 'id' in JSON (to avoid Objective C's 'id').
  */
@@ -2866,6 +2906,27 @@ FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnect_StartOAuthResponse_Syst
 
 /** Output only. When the PR was merged. */
 @property(nonatomic, strong, nullable) GTLRDateTime *mergeTime;
+
+/**
+ *  Optional. Policy for deleting the source branch when the Pull Request is
+ *  merged. Currently supported only for GitLab and GitLab Enterprise; ignored
+ *  when opening a Pull Request on other providers, and left
+ *  `SOURCE_BRANCH_DELETION_POLICY_UNSPECIFIED` in responses when not populated
+ *  by the provider. If `SOURCE_BRANCH_DELETION_POLICY_UNSPECIFIED` when opening
+ *  a Pull Request, the upstream repository's default setting is used.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRDeveloperConnect_PullRequest_SourceBranchDeletionPolicy_DeleteOnMerge
+ *        Delete the source branch when the pull request is merged. (Value:
+ *        "DELETE_ON_MERGE")
+ *    @arg @c kGTLRDeveloperConnect_PullRequest_SourceBranchDeletionPolicy_KeepOnMerge
+ *        Keep the source branch when the pull request is merged. (Value:
+ *        "KEEP_ON_MERGE")
+ *    @arg @c kGTLRDeveloperConnect_PullRequest_SourceBranchDeletionPolicy_SourceBranchDeletionPolicyUnspecified
+ *        Default value. Uses the upstream repository's default setting. (Value:
+ *        "SOURCE_BRANCH_DELETION_POLICY_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *sourceBranchDeletionPolicy;
 
 /**
  *  Output only. The current state of the PR.
@@ -2934,7 +2995,12 @@ FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnect_StartOAuthResponse_Syst
 /** Required. The body of the comment. */
 @property(nonatomic, copy, nullable) NSString *body;
 
-/** Output only. The commit SHA the comment was actually applied to. */
+/**
+ *  Output only. The commit SHA the comment was actually applied to. Ignored in
+ *  requests; to choose the commit to comment on, set
+ *  `AddGitRepositoryLinkPullRequestReviewCommentRequest.commit_id` or
+ *  `BatchAddGitRepositoryLinkPullRequestReviewCommentsRequest.commit_id`.
+ */
 @property(nonatomic, copy, nullable) NSString *commitId;
 
 /** Output only. When the comment was created. */
@@ -2956,14 +3022,18 @@ FOUNDATION_EXTERN NSString * const kGTLRDeveloperConnect_StartOAuthResponse_Syst
 @property(nonatomic, copy, nullable) NSString *identifier;
 
 /**
- *  Required. The last line of the comment range (inclusive). If `first_line` is
- *  not specified, the comment applies only to this line.
+ *  Optional. The last line of the comment range (inclusive). If `first_line` is
+ *  not specified, the comment applies only to this line. Required when adding a
+ *  new review comment on a diff.
  *
  *  Uses NSNumber of intValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *lastLine;
 
-/** Required. The file path to comment on. */
+/**
+ *  Optional. The file path to comment on. Required when adding a new review
+ *  comment on a diff.
+ */
 @property(nonatomic, copy, nullable) NSString *path;
 
 /**

@@ -11,12 +11,12 @@
 // ----------------------------------------------------------------------------
 // Constants
 
-// GTLRLooker_ComponentMetrics.componentType
-NSString * const kGTLRLooker_ComponentMetrics_ComponentType_All = @"ALL";
-NSString * const kGTLRLooker_ComponentMetrics_ComponentType_BqEsa = @"BQ_ESA";
-NSString * const kGTLRLooker_ComponentMetrics_ComponentType_Db = @"DB";
-NSString * const kGTLRLooker_ComponentMetrics_ComponentType_Fs = @"FS";
-NSString * const kGTLRLooker_ComponentMetrics_ComponentType_TypeUnspecified = @"TYPE_UNSPECIFIED";
+// GTLRLooker_ComponentMetrics.type
+NSString * const kGTLRLooker_ComponentMetrics_Type_All         = @"ALL";
+NSString * const kGTLRLooker_ComponentMetrics_Type_BqEsa       = @"BQ_ESA";
+NSString * const kGTLRLooker_ComponentMetrics_Type_Db          = @"DB";
+NSString * const kGTLRLooker_ComponentMetrics_Type_Fs          = @"FS";
+NSString * const kGTLRLooker_ComponentMetrics_Type_TypeUnspecified = @"TYPE_UNSPECIFIED";
 
 // GTLRLooker_CustomDomain.state
 NSString * const kGTLRLooker_CustomDomain_State_Available      = @"AVAILABLE";
@@ -148,7 +148,7 @@ NSString * const kGTLRLooker_ServiceAttachment_ConnectionStatus_Unknown = @"UNKN
 //
 
 @implementation GTLRLooker_ComponentMetrics
-@dynamic componentType, duration, endTime, retryCount, sizeGb, startTime;
+@dynamic duration, endTime, retryCount, sizeGb, startTime, type;
 @end
 
 
@@ -246,9 +246,10 @@ NSString * const kGTLRLooker_ServiceAttachment_ConnectionStatus_Unknown = @"UNKN
 //
 
 @implementation GTLRLooker_ExportMetadata
-@dynamic esaMigrationToken, esaSourceDatasetId, exportEncryptionKey,
-         exportMetrics, exportTime, filePaths, lookerEncryptionKey,
-         lookerInstance, lookerPlatformEdition, lookerVersion, source;
+@dynamic cloudSqlBackup, esaMigrationToken, esaSourceDatasetId,
+         exportEncryptionKey, exportMetrics, exportTime, filePaths,
+         lookerEncryptionKey, lookerInstance, lookerPlatformEdition,
+         lookerVersion, source;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{

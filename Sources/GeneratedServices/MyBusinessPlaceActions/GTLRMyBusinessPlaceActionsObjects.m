@@ -102,7 +102,7 @@ NSString * const kGTLRMyBusinessPlaceActions_PlaceActionTypeMetadata_PlaceAction
 //
 
 @implementation GTLRMyBusinessPlaceActions_PlaceActionLink
-@dynamic createTime, isEditable, isPreferred, name, placeActionType,
+@dynamic createTime, isDisabled, isEditable, isPreferred, name, placeActionType,
          providerType, updateTime, uri;
 @end
 
