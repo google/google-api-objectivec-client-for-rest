@@ -1455,6 +1455,16 @@ NSString * const kGTLRAgentRegistry_SkillRevision_State_StateUnspecified = @"STA
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAgentRegistry_SkillEncryptionSpec
+//
+
+@implementation GTLRAgentRegistry_SkillEncryptionSpec
+@dynamic createTime, cryptoKeyName, name, updateTime;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAgentRegistry_SkillRevision
 //
 

@@ -200,6 +200,33 @@
 
 @end
 
+@implementation GTLRCloudAuditManagerQuery_FoldersLocationsDownloadCertifications
+
+@dynamic name;
+
++ (instancetype)queryWithObject:(GTLRCloudAuditManager_DownloadCertificationsRequest *)object
+                           name:(NSString *)name {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}:downloadCertifications";
+  GTLRCloudAuditManagerQuery_FoldersLocationsDownloadCertifications *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"POST"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.name = name;
+  query.expectedObjectClass = [GTLRCloudAuditManager_DownloadCertificationsResponse class];
+  query.loggingName = @"auditmanager.folders.locations.downloadCertifications";
+  return query;
+}
+
+@end
+
 @implementation GTLRCloudAuditManagerQuery_FoldersLocationsEnrollResource
 
 @dynamic scope;
@@ -501,6 +528,33 @@
   query.scope = scope;
   query.expectedObjectClass = [GTLRCloudAuditManager_AuditScopeReport class];
   query.loggingName = @"auditmanager.organizations.locations.auditScopeReports.generate";
+  return query;
+}
+
+@end
+
+@implementation GTLRCloudAuditManagerQuery_OrganizationsLocationsDownloadCertifications
+
+@dynamic name;
+
++ (instancetype)queryWithObject:(GTLRCloudAuditManager_DownloadCertificationsRequest *)object
+                           name:(NSString *)name {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}:downloadCertifications";
+  GTLRCloudAuditManagerQuery_OrganizationsLocationsDownloadCertifications *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"POST"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.name = name;
+  query.expectedObjectClass = [GTLRCloudAuditManager_DownloadCertificationsResponse class];
+  query.loggingName = @"auditmanager.organizations.locations.downloadCertifications";
   return query;
 }
 
@@ -891,6 +945,33 @@
   query.scope = scope;
   query.expectedObjectClass = [GTLRCloudAuditManager_AuditScopeReport class];
   query.loggingName = @"auditmanager.projects.locations.auditScopeReports.generate";
+  return query;
+}
+
+@end
+
+@implementation GTLRCloudAuditManagerQuery_ProjectsLocationsDownloadCertifications
+
+@dynamic name;
+
++ (instancetype)queryWithObject:(GTLRCloudAuditManager_DownloadCertificationsRequest *)object
+                           name:(NSString *)name {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}:downloadCertifications";
+  GTLRCloudAuditManagerQuery_ProjectsLocationsDownloadCertifications *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"POST"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.name = name;
+  query.expectedObjectClass = [GTLRCloudAuditManager_DownloadCertificationsResponse class];
+  query.loggingName = @"auditmanager.projects.locations.downloadCertifications";
   return query;
 }
 

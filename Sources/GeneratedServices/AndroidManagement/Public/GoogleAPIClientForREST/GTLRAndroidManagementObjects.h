@@ -2625,7 +2625,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAndroidManagement_DeviceConnectivityMana
 FOUNDATION_EXTERN NSString * const kGTLRAndroidManagement_DeviceConnectivityManagement_TetheringSettings_AllowAllTethering;
 /**
  *  Disallows all forms of tethering. Supported on fully managed devices and
- *  work profile on company-owned devices, on all supported android versions.
+ *  work profile on company-owned devices, on all supported Android versions.
  *  The setting tetheringConfigDisabled is ignored.
  *
  *  Value: "DISALLOW_ALL_TETHERING"
@@ -2633,10 +2633,10 @@ FOUNDATION_EXTERN NSString * const kGTLRAndroidManagement_DeviceConnectivityMana
 FOUNDATION_EXTERN NSString * const kGTLRAndroidManagement_DeviceConnectivityManagement_TetheringSettings_DisallowAllTethering;
 /**
  *  Disallows the user from using Wi-Fi tethering. Supported on company owned
- *  devices running Android 13 and above. If the setting is not supported,
- *  ALLOW_ALL_TETHERING will be set. A NonComplianceDetail with API_LEVEL is
- *  reported if the Android version is less than 13. tetheringConfigDisabled is
- *  ignored.
+ *  devices running Android 13 (API level 33) and higher. If the setting is not
+ *  supported, ALLOW_ALL_TETHERING will be set. A NonComplianceDetail with
+ *  API_LEVEL is reported if the Android version is less than 13.
+ *  tetheringConfigDisabled is ignored.
  *
  *  Value: "DISALLOW_WIFI_TETHERING"
  */
@@ -3751,7 +3751,10 @@ FOUNDATION_EXTERN NSString * const kGTLRAndroidManagement_KioskCustomization_Sta
  */
 FOUNDATION_EXTERN NSString * const kGTLRAndroidManagement_KioskCustomization_StatusBar_NotificationsAndSystemInfoEnabled;
 /**
- *  Unspecified, defaults to INFO_AND_NOTIFICATIONS_DISABLED.
+ *  Unspecified. Defaults to NOTIFICATIONS_AND_SYSTEM_INFO_ENABLED if
+ *  kioskCustomLauncherEnabled is true and powerButtonActions and
+ *  systemNavigation are also unspecified. Otherwise, defaults to
+ *  NOTIFICATIONS_AND_SYSTEM_INFO_DISABLED.
  *
  *  Value: "STATUS_BAR_UNSPECIFIED"
  */
@@ -3810,7 +3813,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAndroidManagement_KioskCustomization_Sys
  */
 FOUNDATION_EXTERN NSString * const kGTLRAndroidManagement_KioskCustomization_SystemNavigation_NavigationEnabled;
 /**
- *  Unspecified, defaults to NAVIGATION_DISABLED.
+ *  Unspecified. Defaults to NAVIGATION_ENABLED if kioskCustomLauncherEnabled is
+ *  true and powerButtonActions and statusBar are also unspecified. Otherwise,
+ *  defaults to NAVIGATION_DISABLED.
  *
  *  Value: "SYSTEM_NAVIGATION_UNSPECIFIED"
  */
@@ -5010,7 +5015,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAndroidManagement_Policy_AssistContentPo
  */
 FOUNDATION_EXTERN NSString * const kGTLRAndroidManagement_Policy_AutoDateAndTimeZone_AutoDateAndTimeZoneEnforced;
 /**
- *  Unspecified. Defaults to AUTO_DATE_AND_TIME_ZONE_USER_CHOICE.
+ *  Unspecified. If autoTimeRequired is true, the user can't set the date and
+ *  time manually, as described in autoTimeRequired. Otherwise, defaults to
+ *  AUTO_DATE_AND_TIME_ZONE_USER_CHOICE.
  *
  *  Value: "AUTO_DATE_AND_TIME_ZONE_UNSPECIFIED"
  */
@@ -10061,15 +10068,16 @@ GTLR_DEPRECATED
  *        tetheringConfigDisabled is ignored. (Value: "ALLOW_ALL_TETHERING")
  *    @arg @c kGTLRAndroidManagement_DeviceConnectivityManagement_TetheringSettings_DisallowAllTethering
  *        Disallows all forms of tethering. Supported on fully managed devices
- *        and work profile on company-owned devices, on all supported android
+ *        and work profile on company-owned devices, on all supported Android
  *        versions. The setting tetheringConfigDisabled is ignored. (Value:
  *        "DISALLOW_ALL_TETHERING")
  *    @arg @c kGTLRAndroidManagement_DeviceConnectivityManagement_TetheringSettings_DisallowWifiTethering
  *        Disallows the user from using Wi-Fi tethering. Supported on company
- *        owned devices running Android 13 and above. If the setting is not
- *        supported, ALLOW_ALL_TETHERING will be set. A NonComplianceDetail with
- *        API_LEVEL is reported if the Android version is less than 13.
- *        tetheringConfigDisabled is ignored. (Value: "DISALLOW_WIFI_TETHERING")
+ *        owned devices running Android 13 (API level 33) and higher. If the
+ *        setting is not supported, ALLOW_ALL_TETHERING will be set. A
+ *        NonComplianceDetail with API_LEVEL is reported if the Android version
+ *        is less than 13. tetheringConfigDisabled is ignored. (Value:
+ *        "DISALLOW_WIFI_TETHERING")
  *    @arg @c kGTLRAndroidManagement_DeviceConnectivityManagement_TetheringSettings_TetheringSettingsUnspecified
  *        Unspecified. Defaults to ALLOW_ALL_TETHERING unless
  *        tetheringConfigDisabled is set to true. If tetheringConfigDisabled is
@@ -11857,7 +11865,10 @@ GTLR_DEPRECATED
  *        must be enabled using kioskCustomization.systemNavigation. (Value:
  *        "NOTIFICATIONS_AND_SYSTEM_INFO_ENABLED")
  *    @arg @c kGTLRAndroidManagement_KioskCustomization_StatusBar_StatusBarUnspecified
- *        Unspecified, defaults to INFO_AND_NOTIFICATIONS_DISABLED. (Value:
+ *        Unspecified. Defaults to NOTIFICATIONS_AND_SYSTEM_INFO_ENABLED if
+ *        kioskCustomLauncherEnabled is true and powerButtonActions and
+ *        systemNavigation are also unspecified. Otherwise, defaults to
+ *        NOTIFICATIONS_AND_SYSTEM_INFO_DISABLED. (Value:
  *        "STATUS_BAR_UNSPECIFIED")
  *    @arg @c kGTLRAndroidManagement_KioskCustomization_StatusBar_SystemInfoOnly
  *        Only system info is shown on the status bar. (Value:
@@ -11897,8 +11908,10 @@ GTLR_DEPRECATED
  *    @arg @c kGTLRAndroidManagement_KioskCustomization_SystemNavigation_NavigationEnabled
  *        Home and overview buttons are enabled. (Value: "NAVIGATION_ENABLED")
  *    @arg @c kGTLRAndroidManagement_KioskCustomization_SystemNavigation_SystemNavigationUnspecified
- *        Unspecified, defaults to NAVIGATION_DISABLED. (Value:
- *        "SYSTEM_NAVIGATION_UNSPECIFIED")
+ *        Unspecified. Defaults to NAVIGATION_ENABLED if
+ *        kioskCustomLauncherEnabled is true and powerButtonActions and
+ *        statusBar are also unspecified. Otherwise, defaults to
+ *        NAVIGATION_DISABLED. (Value: "SYSTEM_NAVIGATION_UNSPECIFIED")
  */
 @property(nonatomic, copy, nullable) NSString *systemNavigation;
 
@@ -12468,10 +12481,18 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) GTLRDuration *ttl;
 
 /**
- *  Required. Immutable. The user id of the Managed Google Play account on the
- *  device, as in the Play EMM API. This corresponds to the userId parameter in
- *  Play EMM API's Devices.get
+ *  Required. Immutable. The user ID of the account on the device, as in the
+ *  Play EMM API. This is either a managed Google Play Account
+ *  (https://developers.google.com/android/work/terminology#managed_google_play_account),
+ *  for devices belonging to a managed Google Play Accounts enterprise, or a
+ *  managed Google Account
+ *  (https://developers.google.com/android/work/terminology#managed_google_account),
+ *  for devices belonging to a managed Google domain. This corresponds to the
+ *  userId parameter in Play EMM API's Devices.get
  *  (https://developers.google.com/android/work/play/emm-api/v1/devices/get#parameters)
+ *  call. For a managed Google Account, the user ID can be looked up by email
+ *  address using Play EMM API's Users.list
+ *  (https://developers.google.com/android/work/play/emm-api/v1/users/list)
  *  call.
  */
 @property(nonatomic, copy, nullable) NSString *userId;
@@ -12513,7 +12534,13 @@ GTLR_DEPRECATED
  */
 @interface GTLRAndroidManagement_NetworkInfo : GTLRObject
 
-/** IMEI number of the GSM device. For example, A1000031212. */
+/**
+ *  IMEI number of the GSM device. For example, A1000031212. This value
+ *  corresponds to the result of
+ *  TelephonyManager.getImei()(https://developer.android.com/reference/android/telephony/TelephonyManager#getImei()).
+ *  On dual-SIM devices, reports the IMEI associated with the default active
+ *  subscription, such as the IMEI of the eSIM slot when only an eSIM is active.
+ */
 @property(nonatomic, copy, nullable) NSString *imei;
 
 /** MEID number of the CDMA device. For example, A00000292788E1. */
@@ -13696,7 +13723,9 @@ GTLR_DEPRECATED
  *        Enforce auto date, time, and time zone on the device. (Value:
  *        "AUTO_DATE_AND_TIME_ZONE_ENFORCED")
  *    @arg @c kGTLRAndroidManagement_Policy_AutoDateAndTimeZone_AutoDateAndTimeZoneUnspecified
- *        Unspecified. Defaults to AUTO_DATE_AND_TIME_ZONE_USER_CHOICE. (Value:
+ *        Unspecified. If autoTimeRequired is true, the user can't set the date
+ *        and time manually, as described in autoTimeRequired. Otherwise,
+ *        defaults to AUTO_DATE_AND_TIME_ZONE_USER_CHOICE. (Value:
  *        "AUTO_DATE_AND_TIME_ZONE_UNSPECIFIED")
  *    @arg @c kGTLRAndroidManagement_Policy_AutoDateAndTimeZone_AutoDateAndTimeZoneUserChoice
  *        Auto date, time, and time zone are left to user's choice. (Value:
@@ -16292,10 +16321,13 @@ GTLR_DEPRECATED
  *  refer to that target are evaluated in sequence. The first rule for which the
  *  predicate evaluates to true is considered, and its outcome is used. If no
  *  rule matches, the default update behavior applies. In other words, this
- *  behaves like a chained if-else statement.However, if an update has been
- *  available for more than a certain amount of time, any outcome of BLOCK is
- *  automatically changed to the default update behavior. At most 100 rules are
- *  allowed.
+ *  behaves like a chained if-else statement.However, each update can only be
+ *  deferred for a limited time. After an update has been available for longer
+ *  than its maximum deferral period, rules with an outcome of BLOCK or
+ *  USER_PROMPT no longer delay it. The update then follows a matching rule with
+ *  an outcome of FORCE or the default update behavior. The maximum deferral
+ *  period depends on the target type and, for OS updates, the management
+ *  mode.At most 100 rules are allowed.
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRAndroidManagement_Rule *> *rules;
 

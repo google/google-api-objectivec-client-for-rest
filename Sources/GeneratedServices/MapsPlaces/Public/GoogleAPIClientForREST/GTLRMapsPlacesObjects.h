@@ -2018,7 +2018,11 @@ FOUNDATION_EXTERN NSString * const kGTLRMapsPlaces_GoogleMapsPlacesV1TransitLine
  *  truncated. For example, if a place is open from 10pm yesterday to 6am today,
  *  the opening hours will be truncated to 12am today to 6am today. This field
  *  includes the special_days subfield of all hours, set for dates that have
- *  exceptional hours.
+ *  exceptional hours. If the place is closed for the entire seven-day window
+ *  (for example, due to special hours), `open_now` is `false`, `periods` is
+ *  empty, `weekday_descriptions` lists all seven days as closed, and
+ *  `next_open_time` is not set. If opening hours are unavailable for the place,
+ *  `current_opening_hours` is not set.
  */
 @property(nonatomic, strong, nullable) GTLRMapsPlaces_GoogleMapsPlacesV1PlaceOpeningHours *currentOpeningHours;
 
@@ -2030,9 +2034,17 @@ FOUNDATION_EXTERN NSString * const kGTLRMapsPlaces_GoogleMapsPlacesV1TransitLine
  *  type subfield, which draws from a predefined list of opening hours types
  *  (such as DRIVE_THROUGH, PICKUP, or TAKEOUT) based on the types of the place.
  *  This field includes the special_days subfield of all hours, set for dates
- *  that have exceptional hours.
+ *  that have exceptional hours. If a secondary hours schedule is closed for the
+ *  entire seven-day window (for example, due to special hours), `open_now` is
+ *  `false`, `periods` is empty, `weekday_descriptions` lists all seven days as
+ *  closed, and `next_open_time` is not set.
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRMapsPlaces_GoogleMapsPlacesV1PlaceOpeningHours *> *currentSecondaryOpeningHours;
+
+/**
+ *  Background color for icon_mask in dark mode in hex format, e.g. #F0B178.
+ */
+@property(nonatomic, copy, nullable) NSString *darkIconBackgroundColor;
 
 /**
  *  Specifies if the business supports delivery.
@@ -2061,7 +2073,12 @@ FOUNDATION_EXTERN NSString * const kGTLRMapsPlaces_GoogleMapsPlacesV1TransitLine
  */
 @property(nonatomic, strong, nullable) GTLRMapsPlaces_GoogleTypeLocalizedText *editorialSummary;
 
-/** Entrances for this destination. */
+/**
+ *  Entrances for this destination. Entrances are only populated for public
+ *  places, such as businesses, venues, or multi-unit complexes associated with
+ *  a point of interest. Entrances are not populated for private residences,
+ *  such as single-family homes.
+ */
 @property(nonatomic, strong, nullable) NSArray<GTLRMapsPlaces_GoogleMapsPlacesV1PlaceEntrance *> *entrances;
 
 /** The summary of amenities near the EV charging station. */
@@ -2297,7 +2314,9 @@ FOUNDATION_EXTERN NSString * const kGTLRMapsPlaces_GoogleMapsPlacesV1TransitLine
  *  [`hour`](https://developers.google.com/maps/documentation/places/web-service/reference/rest/v1/places#Point)
  *  with value `0`, and
  *  [`minute`](https://developers.google.com/maps/documentation/places/web-service/reference/rest/v1/places#Point)
- *  with value `0`.
+ *  with value `0`. Regular opening hours do not incorporate special opening
+ *  hours. Use `current_opening_hours` for the seven-day schedule incorporating
+ *  special opening hours.
  */
 @property(nonatomic, strong, nullable) GTLRMapsPlaces_GoogleMapsPlacesV1PlaceOpeningHours *regularOpeningHours;
 
@@ -2620,7 +2639,10 @@ FOUNDATION_EXTERN NSString * const kGTLRMapsPlaces_GoogleMapsPlacesV1TransitLine
 
 /**
  *  An entrance is a single latitude/longitude coordinate pair that defines the
- *  location of an entry and exit point for a place.
+ *  location of a building entry point for a place. Entrances are only populated
+ *  for public places, such as businesses, venues, or multi-unit complexes
+ *  associated with a point of interest. Entrances are not populated for private
+ *  residences, such as single-family homes.
  */
 @interface GTLRMapsPlaces_GoogleMapsPlacesV1PlaceEntrance : GTLRObject
 

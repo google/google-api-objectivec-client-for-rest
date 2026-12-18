@@ -187,6 +187,16 @@ NSString * const kGTLRDeepReview_RunConfig_Topology_TopologyUnspecified = @"TOPO
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRDeepReview_DurationRange
+//
+
+@implementation GTLRDeepReview_DurationRange
+@dynamic maxDuration, minDuration;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRDeepReview_Empty
 //
 
@@ -210,7 +220,9 @@ NSString * const kGTLRDeepReview_RunConfig_Topology_TopologyUnspecified = @"TOPO
 //
 
 @implementation GTLRDeepReview_EstimateReviewCostResponse
-@dynamic highCost, lowCost, medianCost, pastReviewCount;
+@dynamic documentTokenCount, estimatedModelCalls, explicitCachingSupported,
+         highCost, lowCost, medianCost, paidTier1EstimatedDuration,
+         paidTier2PlusEstimatedDuration, pastReviewCount;
 @end
 
 
@@ -462,6 +474,6 @@ NSString * const kGTLRDeepReview_RunConfig_Topology_TopologyUnspecified = @"TOPO
 //
 
 @implementation GTLRDeepReview_UserQuota
-@dynamic customLimitEnabled, maxReviewCountPerWeek, name, nextAvailableTime,
-         remainingReviewCount, usedReviewCount;
+@dynamic bonusReviewCount, customLimitEnabled, maxReviewCountPerWeek, name,
+         nextAvailableTime, remainingReviewCount, usedReviewCount;
 @end

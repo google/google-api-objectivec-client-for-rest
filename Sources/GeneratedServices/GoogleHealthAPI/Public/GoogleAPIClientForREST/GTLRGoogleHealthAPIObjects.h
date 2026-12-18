@@ -976,11 +976,47 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_EnergyQuantityRollup_Use
 // GTLRGoogleHealthAPI_Exercise.exerciseType
 
 /**
+ *  General physical activity type.
+ *
+ *  Value: "ACTIVITY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Activity;
+/**
+ *  Aerobatics type.
+ *
+ *  Value: "AEROBATICS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Aerobatics;
+/**
  *  Aerobic workout type.
  *
  *  Value: "AEROBIC_WORKOUT"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_AerobicWorkout;
+/**
+ *  Afrobeats type.
+ *
+ *  Value: "AFROBEATS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Afrobeats;
+/**
+ *  Aikido type.
+ *
+ *  Value: "AIKIDO"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Aikido;
+/**
+ *  Aqua cycling type.
+ *
+ *  Value: "AQUA_CYCLING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_AquaCycling;
+/**
+ *  Aquathlon type.
+ *
+ *  Value: "AQUATHLON"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Aquathlon;
 /**
  *  Archery type.
  *
@@ -993,6 +1029,36 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Ar
  *  Value: "ASSAULT_BIKE"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_AssaultBike;
+/**
+ *  ATV riding type.
+ *
+ *  Value: "ATV_RIDING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_AtvRiding;
+/**
+ *  Axe throwing type.
+ *
+ *  Value: "AXE_THROWING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_AxeThrowing;
+/**
+ *  Baby carrying type.
+ *
+ *  Value: "BABY_CARRYING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_BabyCarrying;
+/**
+ *  Bachata type.
+ *
+ *  Value: "BACHATA"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Bachata;
+/**
+ *  Backcountry skiing type.
+ *
+ *  Value: "BACKCOUNTRY_SKIING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_BackcountrySkiing;
 /**
  *  Backpacking type.
  *
@@ -1018,11 +1084,23 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Ba
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_BallroomDance;
 /**
+ *  Barre3 type.
+ *
+ *  Value: "BARRE3"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Barre3;
+/**
  *  Barre class type.
  *
  *  Value: "BARRE_CLASS"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_BarreClass;
+/**
+ *  Barry's type.
+ *
+ *  Value: "BARRYS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Barrys;
 /**
  *  Baseball type.
  *
@@ -1036,6 +1114,36 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Ba
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Basketball;
 /**
+ *  Battle ropes type.
+ *
+ *  Value: "BATTLE_ROPES"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_BattleRopes;
+/**
+ *  Belly dance type.
+ *
+ *  Value: "BELLY_DANCE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_BellyDance;
+/**
+ *  Bhangra type.
+ *
+ *  Value: "BHANGRA"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Bhangra;
+/**
+ *  Biathlon type.
+ *
+ *  Value: "BIATHLON"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Biathlon;
+/**
+ *  Bikepacking type.
+ *
+ *  Value: "BIKEPACKING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Bikepacking;
+/**
  *  Biking type.
  *
  *  Value: "BIKING"
@@ -1048,17 +1156,77 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Bi
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Billiards;
 /**
+ *  Blind football type.
+ *
+ *  Value: "BLIND_FOOTBALL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_BlindFootball;
+/**
+ *  BMX type.
+ *
+ *  Value: "BMX"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Bmx;
+/**
+ *  Bobsleigh type.
+ *
+ *  Value: "BOBSLEIGH"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Bobsleigh;
+/**
+ *  Bocce ball type.
+ *
+ *  Value: "BOCCE_BALL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_BocceBall;
+/**
+ *  Bodyboarding type.
+ *
+ *  Value: "BODYBOARDING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Bodyboarding;
+/**
+ *  Body Fit Training type.
+ *
+ *  Value: "BODY_FIT_TRAINING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_BodyFitTraining;
+/**
  *  Body weight type.
  *
  *  Value: "BODY_WEIGHT"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_BodyWeight;
 /**
+ *  Bollywood dance type.
+ *
+ *  Value: "BOLLYWOOD_DANCE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_BollywoodDance;
+/**
+ *  BollyX type.
+ *
+ *  Value: "BOLLYX"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Bollyx;
+/**
  *  Bootcamp type.
  *
  *  Value: "BOOTCAMP"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Bootcamp;
+/**
+ *  Bouldering type.
+ *
+ *  Value: "BOULDERING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Bouldering;
+/**
+ *  Boules type.
+ *
+ *  Value: "BOULES"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Boules;
 /**
  *  Bowling type.
  *
@@ -1084,11 +1252,47 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Br
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Calisthenics;
 /**
+ *  Camogie type.
+ *
+ *  Value: "CAMOGIE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Camogie;
+/**
+ *  Canicross type.
+ *
+ *  Value: "CANICROSS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Canicross;
+/**
  *  Canoeing type.
  *
  *  Value: "CANOEING"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Canoeing;
+/**
+ *  Canoe polo type.
+ *
+ *  Value: "CANOE_POLO"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_CanoePolo;
+/**
+ *  Canyoning type.
+ *
+ *  Value: "CANYONING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Canyoning;
+/**
+ *  Capoeira type.
+ *
+ *  Value: "CAPOEIRA"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Capoeira;
+/**
+ *  Cardio kickboxing type.
+ *
+ *  Value: "CARDIO_KICKBOXING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_CardioKickboxing;
 /**
  *  Cardio sculpt type.
  *
@@ -1108,11 +1312,29 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Ca
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Carpentry;
 /**
+ *  Catch wrestling type.
+ *
+ *  Value: "CATCH_WRESTLING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_CatchWrestling;
+/**
+ *  Caving type.
+ *
+ *  Value: "CAVING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Caving;
+/**
  *  Cheerleading type.
  *
  *  Value: "CHEERLEADING"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Cheerleading;
+/**
+ *  Childcare type.
+ *
+ *  Value: "CHILDCARE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Childcare;
 /**
  *  Circuit training type.
  *
@@ -1132,11 +1354,65 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Cl
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Climbing;
 /**
+ *  Clogging type.
+ *
+ *  Value: "CLOGGING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Clogging;
+/**
+ *  Club Pilates type.
+ *
+ *  Value: "CLUB_PILATES"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_ClubPilates;
+/**
+ *  Cold plunge type.
+ *
+ *  Value: "COLD_PLUNGE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_ColdPlunge;
+/**
+ *  Contemporary dance type.
+ *
+ *  Value: "CONTEMPORARY_DANCE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_ContemporaryDance;
+/**
+ *  Contrast therapy type.
+ *
+ *  Value: "CONTRAST_THERAPY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_ContrastTherapy;
+/**
+ *  Cooking type.
+ *
+ *  Value: "COOKING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Cooking;
+/**
+ *  CorePower Yoga type.
+ *
+ *  Value: "COREPOWER_YOGA"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_CorepowerYoga;
+/**
  *  Core training type.
  *
  *  Value: "CORE_TRAINING"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_CoreTraining;
+/**
+ *  Cornhole type.
+ *
+ *  Value: "CORNHOLE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Cornhole;
+/**
+ *  Country two-step type.
+ *
+ *  Value: "COUNTRY_TWO_STEP"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_CountryTwoStep;
 /**
  *  Cricket type.
  *
@@ -1174,17 +1450,101 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Cr
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Curling;
 /**
+ *  Cyclocross type.
+ *
+ *  Value: "CYCLOCROSS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Cyclocross;
+/**
+ *  Dance cardio fitness workout type.
+ *
+ *  Value: "DANCE_CARDIO"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_DanceCardio;
+/**
+ *  Dancehall dance type.
+ *
+ *  Value: "DANCEHALL_DANCE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_DancehallDance;
+/**
  *  Dancing type.
  *
  *  Value: "DANCING"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Dancing;
 /**
+ *  Darts type.
+ *
+ *  Value: "DARTS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Darts;
+/**
+ *  Deep water soloing type.
+ *
+ *  Value: "DEEP_WATER_SOLOING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_DeepWaterSoloing;
+/**
+ *  Disc golf type.
+ *
+ *  Value: "DISC_GOLF"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_DiscGolf;
+/**
  *  Diving type.
  *
  *  Value: "DIVING"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Diving;
+/**
+ *  Dodgeball type.
+ *
+ *  Value: "DODGEBALL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Dodgeball;
+/**
+ *  Dog walking type.
+ *
+ *  Value: "DOG_WALKING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_DogWalking;
+/**
+ *  Downhill or alpine skiing type.
+ *
+ *  Value: "DOWNHILL_SKI"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_DownhillSki;
+/**
+ *  Dragon boating type.
+ *
+ *  Value: "DRAGON_BOATING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_DragonBoating;
+/**
+ *  Driving type.
+ *
+ *  Value: "DRIVING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Driving;
+/**
+ *  Driving range type.
+ *
+ *  Value: "DRIVING_RANGE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_DrivingRange;
+/**
+ *  Dry tooling type.
+ *
+ *  Value: "DRY_TOOLING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_DryTooling;
+/**
+ *  Duathlon type.
+ *
+ *  Value: "DUATHLON"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Duathlon;
 /**
  *  Electric bike type.
  *
@@ -1210,6 +1570,12 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_El
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_EquestrianSports;
 /**
+ *  eSports type.
+ *
+ *  Value: "ESPORTS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Esports;
+/**
  *  Exercise class type.
  *
  *  Value: "EXERCISE_CLASS"
@@ -1221,6 +1587,12 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Ex
  *  Value: "EXERCISE_TYPE_UNSPECIFIED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_ExerciseTypeUnspecified;
+/**
+ *  F45 Training type.
+ *
+ *  Value: "F45_TRAINING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_F45Training;
 /**
  *  Fencing type.
  *
@@ -1234,6 +1606,12 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Fe
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_FieldHockey;
 /**
+ *  Figure skating type.
+ *
+ *  Value: "FIGURE_SKATING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_FigureSkating;
+/**
  *  Fishing type.
  *
  *  Value: "FISHING"
@@ -1245,6 +1623,30 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Fi
  *  Value: "FITNESS_GAMING"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_FitnessGaming;
+/**
+ *  Flag football type.
+ *
+ *  Value: "FLAG_FOOTBALL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_FlagFootball;
+/**
+ *  Flamenco type.
+ *
+ *  Value: "FLAMENCO"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Flamenco;
+/**
+ *  Floorball type.
+ *
+ *  Value: "FLOORBALL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Floorball;
+/**
+ *  Foam rolling type.
+ *
+ *  Value: "FOAM_ROLLING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_FoamRolling;
 /**
  *  Foiling type.
  *
@@ -1264,6 +1666,12 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Fo
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_FootballAustralian;
 /**
+ *  Freediving type.
+ *
+ *  Value: "FREEDIVING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Freediving;
+/**
  *  Free weights type.
  *
  *  Value: "FREE_WEIGHTS"
@@ -1276,11 +1684,29 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Fr
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_FrisbeePlayingGeneral;
 /**
+ *  Frontenis type.
+ *
+ *  Value: "FRONTENIS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Frontenis;
+/**
  *  Functional strength training type.
  *
  *  Value: "FUNCTIONAL_STRENGTH_TRAINING"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_FunctionalStrengthTraining;
+/**
+ *  Futsal type.
+ *
+ *  Value: "FUTSAL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Futsal;
+/**
+ *  Gaelic football type.
+ *
+ *  Value: "GAELIC_FOOTBALL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_GaelicFootball;
 /**
  *  Gardening type.
  *
@@ -1288,11 +1714,35 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Fu
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Gardening;
 /**
+ *  Goalball type.
+ *
+ *  Value: "GOALBALL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Goalball;
+/**
+ *  Go-karting type.
+ *
+ *  Value: "GO_KARTING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_GoKarting;
+/**
  *  Golf type.
  *
  *  Value: "GOLF"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Golf;
+/**
+ *  Gravel biking type.
+ *
+ *  Value: "GRAVEL_BIKING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_GravelBiking;
+/**
+ *  Grocery shopping type.
+ *
+ *  Value: "GROCERY_SHOPPING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_GroceryShopping;
 /**
  *  Gymnastics type.
  *
@@ -1311,6 +1761,18 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Ha
  *  Value: "HAND_CYCLING"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_HandCycling;
+/**
+ *  Heels dance type.
+ *
+ *  Value: "HEELS_DANCE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_HeelsDance;
+/**
+ *  HEMA type.
+ *
+ *  Value: "HEMA"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Hema;
 /**
  *  Hiit type.
  *
@@ -1342,17 +1804,65 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Ho
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Hoeing;
 /**
+ *  Home improvement type.
+ *
+ *  Value: "HOME_IMPROVEMENT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_HomeImprovement;
+/**
+ *  Horseback riding type.
+ *
+ *  Value: "HORSEBACK_RIDING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_HorsebackRiding;
+/**
+ *  Horseshoes type.
+ *
+ *  Value: "HORSESHOES"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Horseshoes;
+/**
+ *  House dance type.
+ *
+ *  Value: "HOUSE_DANCE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_HouseDance;
+/**
  *  Household chores type.
  *
  *  Value: "HOUSEHOLD_CHORES"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_HouseholdChores;
 /**
+ *  House moving type.
+ *
+ *  Value: "HOUSE_MOVING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_HouseMoving;
+/**
  *  Hunting type.
  *
  *  Value: "HUNTING"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Hunting;
+/**
+ *  Hurling type.
+ *
+ *  Value: "HURLING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Hurling;
+/**
+ *  HYROX type.
+ *
+ *  Value: "HYROX"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Hyrox;
+/**
+ *  Ice climbing type.
+ *
+ *  Value: "ICE_CLIMBING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_IceClimbing;
 /**
  *  Ice skating type.
  *
@@ -1384,11 +1894,23 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_In
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_IntervalWorkout;
 /**
+ *  Isometric training type.
+ *
+ *  Value: "ISOMETRIC_TRAINING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_IsometricTraining;
+/**
  *  Jazz dance type.
  *
  *  Value: "JAZZ_DANCE"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_JazzDance;
+/**
+ *  Jet skiing type.
+ *
+ *  Value: "JET_SKIING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_JetSkiing;
 /**
  *  Jiu jitsu type.
  *
@@ -1396,11 +1918,23 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Ja
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_JiuJitsu;
 /**
+ *  Judo type.
+ *
+ *  Value: "JUDO"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Judo;
+/**
  *  Jumping rope type.
  *
  *  Value: "JUMPING_ROPE"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_JumpingRope;
+/**
+ *  Kabaddi type.
+ *
+ *  Value: "KABADDI"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Kabaddi;
 /**
  *  Karate type.
  *
@@ -1414,6 +1948,12 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Ka
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Kayaking;
 /**
+ *  Kendo type.
+ *
+ *  Value: "KENDO"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Kendo;
+/**
  *  Kickboxing type.
  *
  *  Value: "KICKBOXING"
@@ -1426,11 +1966,101 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Ki
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Kitesurfing;
 /**
+ *  Kizomba type.
+ *
+ *  Value: "KIZOMBA"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Kizomba;
+/**
+ *  Kneeboarding type.
+ *
+ *  Value: "KNEEBOARDING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Kneeboarding;
+/**
+ *  Krav maga type.
+ *
+ *  Value: "KRAV_MAGA"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_KravMaga;
+/**
+ *  Krumping type.
+ *
+ *  Value: "KRUMPING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Krumping;
+/**
+ *  Kung fu type.
+ *
+ *  Value: "KUNG_FU"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_KungFu;
+/**
+ *  Kyudo type.
+ *
+ *  Value: "KYUDO"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Kyudo;
+/**
  *  Lacrosse type.
  *
  *  Value: "LACROSSE"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Lacrosse;
+/**
+ *  Latin ballroom type.
+ *
+ *  Value: "LATIN_BALLROOM"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_LatinBallroom;
+/**
+ *  Laundry type.
+ *
+ *  Value: "LAUNDRY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Laundry;
+/**
+ *  Lawn bowling type.
+ *
+ *  Value: "LAWN_BOWLING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_LawnBowling;
+/**
+ *  LES MILLS Body Combat type.
+ *
+ *  Value: "LES_MILLS_BODY_COMBAT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_LesMillsBodyCombat;
+/**
+ *  LES MILLS The Trip type.
+ *
+ *  Value: "LES_MILLS_THE_TRIP"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_LesMillsTheTrip;
+/**
+ *  Lethwei type.
+ *
+ *  Value: "LETHWEI"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Lethwei;
+/**
+ *  Line dancing type.
+ *
+ *  Value: "LINE_DANCING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_LineDancing;
+/**
+ *  Luge type.
+ *
+ *  Value: "LUGE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Luge;
+/**
+ *  Lyrical dance type.
+ *
+ *  Value: "LYRICAL_DANCE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_LyricalDance;
 /**
  *  Martial arts type.
  *
@@ -1438,11 +2068,35 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_La
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_MartialArts;
 /**
+ *  Mat pilates type.
+ *
+ *  Value: "MAT_PILATES"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_MatPilates;
+/**
  *  Meditate type.
  *
  *  Value: "MEDITATE"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Meditate;
+/**
+ *  Merengue type.
+ *
+ *  Value: "MERENGUE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Merengue;
+/**
+ *  Mixed martial arts type.
+ *
+ *  Value: "MIXED_MARTIAL_ARTS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_MixedMartialArts;
+/**
+ *  Mobility training type.
+ *
+ *  Value: "MOBILITY_TRAINING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_MobilityTraining;
 /**
  *  Modern dance type.
  *
@@ -1468,6 +2122,12 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Mo
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_MountainBike;
 /**
+ *  Mountaineering type.
+ *
+ *  Value: "MOUNTAINEERING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Mountaineering;
+/**
  *  Mowing lawn type.
  *
  *  Value: "MOWING_LAWN"
@@ -1492,11 +2152,47 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Mu
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_MusicalPerformance;
 /**
+ *  Musical theatre dance type.
+ *
+ *  Value: "MUSICAL_THEATRE_DANCE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_MusicalTheatreDance;
+/**
+ *  Netball type.
+ *
+ *  Value: "NETBALL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Netball;
+/**
  *  Nordic walking type.
  *
  *  Value: "NORDIC_WALKING"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_NordicWalking;
+/**
+ *  Obstacle course racing type.
+ *
+ *  Value: "OBSTACLE_COURSE_RACING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_ObstacleCourseRacing;
+/**
+ *  Olympic weightlifting type.
+ *
+ *  Value: "OLYMPIC_WEIGHTLIFTING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_OlympicWeightlifting;
+/**
+ *  1Rebel type.
+ *
+ *  Value: "ONE_REBEL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_OneRebel;
+/**
+ *  Orangetheory type.
+ *
+ *  Value: "ORANGETHEORY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Orangetheory;
 /**
  *  Orienteering type.
  *
@@ -1522,6 +2218,12 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Ou
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_OutdoorWorkout;
 /**
+ *  Outrigger canoeing type.
+ *
+ *  Value: "OUTRIGGER_CANOEING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_OutriggerCanoeing;
+/**
  *  Paddleboarding type.
  *
  *  Value: "PADDLEBOARDING"
@@ -1546,11 +2248,29 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Pa
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Paragliding;
 /**
+ *  Para ice hockey type.
+ *
+ *  Value: "PARA_ICE_HOCKEY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_ParaIceHockey;
+/**
  *  Parkour type.
  *
  *  Value: "PARKOUR"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Parkour;
+/**
+ *  Petanque type.
+ *
+ *  Value: "PETANQUE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Petanque;
+/**
+ *  Physical therapy type.
+ *
+ *  Value: "PHYSICAL_THERAPY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_PhysicalTherapy;
 /**
  *  Pickelball type.
  *
@@ -1564,11 +2284,41 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Pi
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Pilates;
 /**
+ *  Pilates reformer type.
+ *
+ *  Value: "PILATES_REFORMER"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_PilatesReformer;
+/**
+ *  Platform tennis type.
+ *
+ *  Value: "PLATFORM_TENNIS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_PlatformTennis;
+/**
+ *  Plyometrics type.
+ *
+ *  Value: "PLYOMETRICS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Plyometrics;
+/**
+ *  Pole fitness type.
+ *
+ *  Value: "POLE_FITNESS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_PoleFitness;
+/**
  *  Polo type.
  *
  *  Value: "POLO"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Polo;
+/**
+ *  Popping and locking type.
+ *
+ *  Value: "POPPING_AND_LOCKING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_PoppingAndLocking;
 /**
  *  Powerlifting type.
  *
@@ -1581,6 +2331,48 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Po
  *  Value: "POWER_WALKING"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_PowerWalking;
+/**
+ *  Pranayama type.
+ *
+ *  Value: "PRANAYAMA"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Pranayama;
+/**
+ *  Pure Barre type.
+ *
+ *  Value: "PURE_BARRE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_PureBarre;
+/**
+ *  Pvolve type.
+ *
+ *  Value: "PVOLVE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Pvolve;
+/**
+ *  Race car driving type.
+ *
+ *  Value: "RACE_CAR_DRIVING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_RaceCarDriving;
+/**
+ *  Race walking type.
+ *
+ *  Value: "RACE_WALKING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_RaceWalking;
+/**
+ *  Racing wheelchair type.
+ *
+ *  Value: "RACING_WHEELCHAIR"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_RacingWheelchair;
+/**
+ *  Racketlon type.
+ *
+ *  Value: "RACKETLON"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Racketlon;
 /**
  *  Racket sports type.
  *
@@ -1618,6 +2410,18 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Ro
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_RollerSkating;
 /**
+ *  Roller skiing type.
+ *
+ *  Value: "ROLLER_SKIING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_RollerSkiing;
+/**
+ *  Row House type.
+ *
+ *  Value: "ROW_HOUSE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_RowHouse;
+/**
  *  Rowing type.
  *
  *  Value: "ROWING"
@@ -1642,6 +2446,12 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Ru
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Rugby;
 /**
+ *  Rumble Boxing type.
+ *
+ *  Value: "RUMBLE_BOXING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_RumbleBoxing;
+/**
  *  Running type.
  *
  *  Value: "RUNNING"
@@ -1653,6 +2463,36 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Ru
  *  Value: "SAILING"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Sailing;
+/**
+ *  Salsa type.
+ *
+ *  Value: "SALSA"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Salsa;
+/**
+ *  Sambo type.
+ *
+ *  Value: "SAMBO"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Sambo;
+/**
+ *  Sandbag training type.
+ *
+ *  Value: "SANDBAG_TRAINING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_SandbagTraining;
+/**
+ *  Sauna type.
+ *
+ *  Value: "SAUNA"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Sauna;
+/**
+ *  Savate type.
+ *
+ *  Value: "SAVATE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Savate;
 /**
  *  Scootering type.
  *
@@ -1666,6 +2506,12 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Sc
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_ScubaDiving;
 /**
+ *  Sepak takraw type.
+ *
+ *  Value: "SEPAK_TAKRAW"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_SepakTakraw;
+/**
  *  Shooting type.
  *
  *  Value: "SHOOTING"
@@ -1677,6 +2523,18 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Sh
  *  Value: "SHOVELING"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Shoveling;
+/**
+ *  Showering type.
+ *
+ *  Value: "SHOWERING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Showering;
+/**
+ *  Shuffle dance type.
+ *
+ *  Value: "SHUFFLE_DANCE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_ShuffleDance;
 /**
  *  Skateboarding type.
  *
@@ -1690,17 +2548,65 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Sk
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Skating;
 /**
+ *  Skeleton type.
+ *
+ *  Value: "SKELETON"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Skeleton;
+/**
+ *  SkiErg type.
+ *
+ *  Value: "SKI_ERG"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_SkiErg;
+/**
  *  Skiing type.
  *
  *  Value: "SKIING"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Skiing;
 /**
+ *  Skijoring type.
+ *
+ *  Value: "SKIJORING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Skijoring;
+/**
+ *  Skimboarding type.
+ *
+ *  Value: "SKIMBOARDING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Skimboarding;
+/**
  *  Skydiving type.
  *
  *  Value: "SKYDIVING"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Skydiving;
+/**
+ *  Skyrunning type.
+ *
+ *  Value: "SKYRUNNING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Skyrunning;
+/**
+ *  Slacklining type.
+ *
+ *  Value: "SLACKLINING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Slacklining;
+/**
+ *  Sledding type.
+ *
+ *  Value: "SLEDDING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Sledding;
+/**
+ *  Sled push type.
+ *
+ *  Value: "SLED_PUSH"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_SledPush;
 /**
  *  Snorkeling type.
  *
@@ -1744,17 +2650,53 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_So
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Softball;
 /**
+ *  Solidcore type.
+ *
+ *  Value: "SOLIDCORE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Solidcore;
+/**
+ *  Somatic movement type.
+ *
+ *  Value: "SOMATIC_MOVEMENT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_SomaticMovement;
+/**
+ *  SoulCycle type.
+ *
+ *  Value: "SOULCYCLE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Soulcycle;
+/**
+ *  Spearfishing type.
+ *
+ *  Value: "SPEARFISHING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Spearfishing;
+/**
  *  Speed skating type.
  *
  *  Value: "SPEED_SKATING"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_SpeedSkating;
 /**
+ *  Spikeball type.
+ *
+ *  Value: "SPIKEBALL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Spikeball;
+/**
  *  Spinning type.
  *
  *  Value: "SPINNING"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Spinning;
+/**
+ *  Splitboarding type.
+ *
+ *  Value: "SPLITBOARDING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Splitboarding;
 /**
  *  Sport type.
  *
@@ -1780,6 +2722,18 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_St
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_StationaryBike;
 /**
+ *  Steam room type.
+ *
+ *  Value: "STEAM_ROOM"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_SteamRoom;
+/**
+ *  Step aerobics type.
+ *
+ *  Value: "STEP_AEROBICS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_StepAerobics;
+/**
  *  Step training type.
  *
  *  Value: "STEP_TRAINING"
@@ -1798,17 +2752,41 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_St
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Stretching;
 /**
+ *  Stroller-based fitness workout type.
+ *
+ *  Value: "STROLLER_FITNESS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_StrollerFitness;
+/**
+ *  Stroller run type.
+ *
+ *  Value: "STROLLER_RUN"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_StrollerRun;
+/**
  *  Stroller walk type.
  *
  *  Value: "STROLLER_WALK"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_StrollerWalk;
 /**
+ *  Sumo wrestling type.
+ *
+ *  Value: "SUMO_WRESTLING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_SumoWrestling;
+/**
  *  Surfing type.
  *
  *  Value: "SURFING"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Surfing;
+/**
+ *  Surfski type.
+ *
+ *  Value: "SURFSKI"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Surfski;
 /**
  *  Swimming type.
  *
@@ -1827,6 +2805,18 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Sw
  *  Value: "SWIMMING_POOL"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_SwimmingPool;
+/**
+ *  Swim run type.
+ *
+ *  Value: "SWIM_RUN"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_SwimRun;
+/**
+ *  Swing dance type.
+ *
+ *  Value: "SWING_DANCE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_SwingDance;
 /**
  *  Synchronized swimming type.
  *
@@ -1864,11 +2854,35 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Ta
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Tango;
 /**
+ *  Tap dance type.
+ *
+ *  Value: "TAP_DANCE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_TapDance;
+/**
+ *  Tchoukball type.
+ *
+ *  Value: "TCHOUKBALL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Tchoukball;
+/**
+ *  Technical diving type.
+ *
+ *  Value: "TECHNICAL_DIVING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_TechnicalDiving;
+/**
  *  Tennis type.
  *
  *  Value: "TENNIS"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Tennis;
+/**
+ *  TITLE Boxing Club type.
+ *
+ *  Value: "TITLE_BOXING_CLUB"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_TitleBoxingClub;
 /**
  *  Track and field type.
  *
@@ -1876,11 +2890,29 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Te
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_TrackAndField;
 /**
+ *  Track cycling type.
+ *
+ *  Value: "TRACK_CYCLING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_TrackCycling;
+/**
+ *  Track running type.
+ *
+ *  Value: "TRACK_RUN"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_TrackRun;
+/**
  *  Trail run type.
  *
  *  Value: "TRAIL_RUN"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_TrailRun;
+/**
+ *  Train travel type.
+ *
+ *  Value: "TRAIN_TRAVEL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_TrainTravel;
 /**
  *  Trampoline type.
  *
@@ -1900,6 +2932,12 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Tr
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_TreadmillWalk;
 /**
+ *  Triathlon type.
+ *
+ *  Value: "TRIATHLON"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Triathlon;
+/**
  *  Trx type.
  *
  *  Value: "TRX"
@@ -1912,11 +2950,29 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Tr
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_UltimateFrisbee;
 /**
+ *  Ultra running type.
+ *
+ *  Value: "ULTRA_RUNNING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_UltraRunning;
+/**
  *  Unicycling type.
  *
  *  Value: "UNICYCLING"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Unicycling;
+/**
+ *  Via ferrata type.
+ *
+ *  Value: "VIA_FERRATA"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_ViaFerrata;
+/**
+ *  Voguing type.
+ *
+ *  Value: "VOGUING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Voguing;
 /**
  *  Volleyball type.
  *
@@ -1930,11 +2986,23 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Vo
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_VolleyballBeach;
 /**
+ *  VR fitness type.
+ *
+ *  Value: "VR_FITNESS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_VrFitness;
+/**
  *  Wakeboarding type.
  *
  *  Value: "WAKEBOARDING"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Wakeboarding;
+/**
+ *  Wakesurfing type.
+ *
+ *  Value: "WAKESURFING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Wakesurfing;
 /**
  *  Walking type.
  *
@@ -1978,6 +3046,12 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Wa
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_WaterSport;
 /**
+ *  Water tubing type.
+ *
+ *  Value: "WATER_TUBING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_WaterTubing;
+/**
  *  Water volleyball type.
  *
  *  Value: "WATER_VOLLEYBALL"
@@ -2014,11 +3088,47 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_We
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Wheelchair;
 /**
+ *  Wheelchair basketball type.
+ *
+ *  Value: "WHEELCHAIR_BASKETBALL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_WheelchairBasketball;
+/**
+ *  Wheelchair racket sports type.
+ *
+ *  Value: "WHEELCHAIR_RACKET_SPORTS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_WheelchairRacketSports;
+/**
+ *  Wheelchair rugby type.
+ *
+ *  Value: "WHEELCHAIR_RUGBY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_WheelchairRugby;
+/**
+ *  Wheelchair tennis type.
+ *
+ *  Value: "WHEELCHAIR_TENNIS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_WheelchairTennis;
+/**
+ *  Whitewater rafting type.
+ *
+ *  Value: "WHITEWATER_RAFTING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_WhitewaterRafting;
+/**
  *  Windsurfing type.
  *
  *  Value: "WINDSURFING"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Windsurfing;
+/**
+ *  Wing chun type.
+ *
+ *  Value: "WING_CHUN"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_WingChun;
 /**
  *  Workout type.
  *
@@ -2032,11 +3142,41 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Wo
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Wrestling;
 /**
+ *  Y7 Studio type.
+ *
+ *  Value: "Y7_STUDIO"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Y7Studio;
+/**
+ *  General outdoor yard maintenance type.
+ *
+ *  Value: "YARD_WORK"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_YardWork;
+/**
  *  Yoga type.
  *
  *  Value: "YOGA"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Yoga;
+/**
+ *  Acro yoga type.
+ *
+ *  Value: "YOGA_ACRO"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_YogaAcro;
+/**
+ *  Aerial yoga type.
+ *
+ *  Value: "YOGA_AERIAL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_YogaAerial;
+/**
+ *  Ashtanga yoga type.
+ *
+ *  Value: "YOGA_ASHTANGA"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_YogaAshtanga;
 /**
  *  Yoga bikram type.
  *
@@ -2050,17 +3190,35 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_Yo
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_YogaHatha;
 /**
+ *  Kundalini yoga type.
+ *
+ *  Value: "YOGA_KUNDALINI"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_YogaKundalini;
+/**
  *  Yoga power type.
  *
  *  Value: "YOGA_POWER"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_YogaPower;
 /**
+ *  Restorative yoga type.
+ *
+ *  Value: "YOGA_RESTORATIVE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_YogaRestorative;
+/**
  *  Yoga vinyasa type.
  *
  *  Value: "YOGA_VINYASA"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_YogaVinyasa;
+/**
+ *  Yin yoga type.
+ *
+ *  Value: "YOGA_YIN"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Exercise_ExerciseType_YogaYin;
 /**
  *  Zumba type.
  *
@@ -3334,11 +4492,45 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_OvulationTest_Result_Neg
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_OvulationTest_Result_OvulationTestResultUnspecified;
 /**
+ *  Ovulation day the user identified by their own method, not a test kit.
+ *
+ *  Value: "OWN_METHOD"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_OvulationTest_Result_OwnMethod;
+/**
  *  Positive result.
  *
  *  Value: "POSITIVE"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_OvulationTest_Result_Positive;
+
+// ----------------------------------------------------------------------------
+// GTLRGoogleHealthAPI_OvulationTest.testType
+
+/**
+ *  Digital test.
+ *
+ *  Value: "DIGITAL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_OvulationTest_TestType_Digital;
+/**
+ *  The user's own method, not a test kit.
+ *
+ *  Value: "OWN_METHOD"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_OvulationTest_TestType_OwnMethod;
+/**
+ *  Test strip.
+ *
+ *  Value: "STRIP"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_OvulationTest_TestType_Strip;
+/**
+ *  Unspecified test type.
+ *
+ *  Value: "TEST_TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_OvulationTest_TestType_TestTypeUnspecified;
 
 // ----------------------------------------------------------------------------
 // GTLRGoogleHealthAPI_PairedDevice.deviceType
@@ -3378,7 +4570,7 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Settings_DistanceUnit_Di
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Settings_DistanceUnit_DistanceUnitMiles;
 /**
- *  Distance unit is not specified.
+ *  Distance unit is not specified. Not supported when updating settings.
  *
  *  Value: "DISTANCE_UNIT_UNSPECIFIED"
  */
@@ -3400,7 +4592,7 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Settings_GlucoseUnit_Glu
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Settings_GlucoseUnit_GlucoseUnitMmolL;
 /**
- *  Glucose unit is not specified.
+ *  Glucose unit is not specified. Not supported when updating settings.
  *
  *  Value: "GLUCOSE_UNIT_UNSPECIFIED"
  */
@@ -3422,7 +4614,7 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Settings_HeightUnit_Heig
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Settings_HeightUnit_HeightUnitInches;
 /**
- *  Height unit is not specified.
+ *  Height unit is not specified. Not supported when updating settings.
  *
  *  Value: "HEIGHT_UNIT_UNSPECIFIED"
  */
@@ -3494,7 +4686,7 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Settings_StrideLengthWal
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Settings_SwimUnit_SwimUnitMeters;
 /**
- *  Swim unit is not specified.
+ *  Swim unit is not specified. Not supported when updating settings.
  *
  *  Value: "SWIM_UNIT_UNSPECIFIED"
  */
@@ -3522,7 +4714,7 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Settings_TemperatureUnit
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Settings_TemperatureUnit_TemperatureUnitFahrenheit;
 /**
- *  Temperature unit is not specified.
+ *  Temperature unit is not specified. Not supported when updating settings.
  *
  *  Value: "TEMPERATURE_UNIT_UNSPECIFIED"
  */
@@ -3550,7 +4742,7 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Settings_WaterUnit_Water
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Settings_WaterUnit_WaterUnitMl;
 /**
- *  Water unit is not specified.
+ *  Water unit is not specified. Not supported when updating settings.
  *
  *  Value: "WATER_UNIT_UNSPECIFIED"
  */
@@ -3578,7 +4770,7 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Settings_WeightUnit_Weig
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Settings_WeightUnit_WeightUnitStone;
 /**
- *  Weight unit is not specified.
+ *  Weight unit is not specified. Not supported when updating settings.
  *
  *  Value: "WEIGHT_UNIT_UNSPECIFIED"
  */
@@ -4051,6 +5243,12 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Symptoms_Symptoms_DrySki
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Symptoms_Symptoms_Exhaustion;
 /**
+ *  Swelling of the face.
+ *
+ *  Value: "FACE_SWELLING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Symptoms_Symptoms_FaceSwelling;
+/**
  *  Fainting or loss of consciousness.
  *
  *  Value: "FAINTING"
@@ -4159,11 +5357,23 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Symptoms_Symptoms_JointP
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Symptoms_Symptoms_LegCramps;
 /**
+ *  Swelling of the arms or legs.
+ *
+ *  Value: "LIMBS_SWELLING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Symptoms_Symptoms_LimbsSwelling;
+/**
  *  Milky nipple discharge.
  *
  *  Value: "MILKY_NIPPLE_DISCHARGE"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Symptoms_Symptoms_MilkyNippleDischarge;
+/**
+ *  Nasal congestion.
+ *
+ *  Value: "NASAL_CONGESTION"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Symptoms_Symptoms_NasalCongestion;
 /**
  *  Nausea.
  *
@@ -4194,6 +5404,12 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Symptoms_Symptoms_Normal
  *  Value: "OTHER"
  */
 FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Symptoms_Symptoms_Other;
+/**
+ *  Pain during sex.
+ *
+ *  Value: "PAINFUL_SEX"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_Symptoms_Symptoms_PainfulSex;
 /**
  *  Perineum pain.
  *
@@ -6195,9 +7411,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_WeightQuantityRollup_Use
  *  numeric Health User ID, which can be retrieved by calling GetIdentity (see
  *  Identity.health_user_id). The `{data_type}` ID corresponds to the kebab-case
  *  version of the field names in the DataPoint data union field, e.g.
- *  `heart-rate` for the `heart_rate` field. The `{data_point}` ID can be
- *  client-provided or system-generated. If client-provided, it must be a string
- *  of 4-63 characters, containing only lowercase letters, numbers, and hyphens.
+ *  `heart-rate` for the `heart_rate` field. The `{data_point}` ID is
+ *  system-generated.
  */
 @property(nonatomic, copy, nullable) NSString *name;
 
@@ -6781,12 +7996,34 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_WeightQuantityRollup_Use
  *  Required. The type of activity performed during an exercise.
  *
  *  Likely values:
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Activity General
+ *        physical activity type. (Value: "ACTIVITY")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Aerobatics Aerobatics
+ *        type. (Value: "AEROBATICS")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_AerobicWorkout Aerobic
  *        workout type. (Value: "AEROBIC_WORKOUT")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Afrobeats Afrobeats
+ *        type. (Value: "AFROBEATS")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Aikido Aikido type.
+ *        (Value: "AIKIDO")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_AquaCycling Aqua
+ *        cycling type. (Value: "AQUA_CYCLING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Aquathlon Aquathlon
+ *        type. (Value: "AQUATHLON")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Archery Archery type.
  *        (Value: "ARCHERY")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_AssaultBike Assault
  *        bike type. (Value: "ASSAULT_BIKE")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_AtvRiding ATV riding
+ *        type. (Value: "ATV_RIDING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_AxeThrowing Axe
+ *        throwing type. (Value: "AXE_THROWING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_BabyCarrying Baby
+ *        carrying type. (Value: "BABY_CARRYING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Bachata Bachata type.
+ *        (Value: "BACHATA")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_BackcountrySkiing
+ *        Backcountry skiing type. (Value: "BACKCOUNTRY_SKIING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Backpacking Backpacking
  *        type. (Value: "BACKPACKING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Badminton Badminton
@@ -6795,20 +8032,54 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_WeightQuantityRollup_Use
  *        (Value: "BALLET")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_BallroomDance Ballroom
  *        dance type. (Value: "BALLROOM_DANCE")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Barre3 Barre3 type.
+ *        (Value: "BARRE3")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_BarreClass Barre class
  *        type. (Value: "BARRE_CLASS")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Barrys Barry's type.
+ *        (Value: "BARRYS")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Baseball Baseball type.
  *        (Value: "BASEBALL")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Basketball Basketball
  *        type. (Value: "BASKETBALL")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_BattleRopes Battle
+ *        ropes type. (Value: "BATTLE_ROPES")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_BellyDance Belly dance
+ *        type. (Value: "BELLY_DANCE")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Bhangra Bhangra type.
+ *        (Value: "BHANGRA")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Biathlon Biathlon type.
+ *        (Value: "BIATHLON")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Bikepacking Bikepacking
+ *        type. (Value: "BIKEPACKING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Biking Biking type.
  *        (Value: "BIKING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Billiards Billiards
  *        type. (Value: "BILLIARDS")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_BlindFootball Blind
+ *        football type. (Value: "BLIND_FOOTBALL")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Bmx BMX type. (Value:
+ *        "BMX")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Bobsleigh Bobsleigh
+ *        type. (Value: "BOBSLEIGH")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_BocceBall Bocce ball
+ *        type. (Value: "BOCCE_BALL")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Bodyboarding
+ *        Bodyboarding type. (Value: "BODYBOARDING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_BodyFitTraining Body
+ *        Fit Training type. (Value: "BODY_FIT_TRAINING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_BodyWeight Body weight
  *        type. (Value: "BODY_WEIGHT")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_BollywoodDance
+ *        Bollywood dance type. (Value: "BOLLYWOOD_DANCE")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Bollyx BollyX type.
+ *        (Value: "BOLLYX")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Bootcamp Bootcamp type.
  *        (Value: "BOOTCAMP")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Bouldering Bouldering
+ *        type. (Value: "BOULDERING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Boules Boules type.
+ *        (Value: "BOULES")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Bowling Bowling type.
  *        (Value: "BOWLING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Boxing Boxing type.
@@ -6817,24 +8088,60 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_WeightQuantityRollup_Use
  *        Breakdancing type. (Value: "BREAKDANCING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Calisthenics
  *        Calisthenics type. (Value: "CALISTHENICS")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Camogie Camogie type.
+ *        (Value: "CAMOGIE")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Canicross Canicross
+ *        type. (Value: "CANICROSS")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Canoeing Canoeing type.
  *        (Value: "CANOEING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_CanoePolo Canoe polo
+ *        type. (Value: "CANOE_POLO")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Canyoning Canyoning
+ *        type. (Value: "CANYONING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Capoeira Capoeira type.
+ *        (Value: "CAPOEIRA")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_CardioKickboxing Cardio
+ *        kickboxing type. (Value: "CARDIO_KICKBOXING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_CardioSculpt Cardio
  *        sculpt type. (Value: "CARDIO_SCULPT")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_CardioWorkout Cardio
  *        workout type. (Value: "CARDIO_WORKOUT")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Carpentry Carpentry
  *        type. (Value: "CARPENTRY")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_CatchWrestling Catch
+ *        wrestling type. (Value: "CATCH_WRESTLING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Caving Caving type.
+ *        (Value: "CAVING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Cheerleading
  *        Cheerleading type. (Value: "CHEERLEADING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Childcare Childcare
+ *        type. (Value: "CHILDCARE")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_CircuitTraining Circuit
  *        training type. (Value: "CIRCUIT_TRAINING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Cleaning Cleaning type.
  *        (Value: "CLEANING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Climbing Climbing type.
  *        (Value: "CLIMBING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Clogging Clogging type.
+ *        (Value: "CLOGGING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_ClubPilates Club
+ *        Pilates type. (Value: "CLUB_PILATES")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_ColdPlunge Cold plunge
+ *        type. (Value: "COLD_PLUNGE")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_ContemporaryDance
+ *        Contemporary dance type. (Value: "CONTEMPORARY_DANCE")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_ContrastTherapy
+ *        Contrast therapy type. (Value: "CONTRAST_THERAPY")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Cooking Cooking type.
+ *        (Value: "COOKING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_CorepowerYoga CorePower
+ *        Yoga type. (Value: "COREPOWER_YOGA")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_CoreTraining Core
  *        training type. (Value: "CORE_TRAINING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Cornhole Cornhole type.
+ *        (Value: "CORNHOLE")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_CountryTwoStep Country
+ *        two-step type. (Value: "COUNTRY_TWO_STEP")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Cricket Cricket type.
  *        (Value: "CRICKET")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Croquet Croquet type.
@@ -6847,10 +8154,38 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_WeightQuantityRollup_Use
  *        training type. (Value: "CROSS_TRAINING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Curling Curling type.
  *        (Value: "CURLING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Cyclocross Cyclocross
+ *        type. (Value: "CYCLOCROSS")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_DanceCardio Dance
+ *        cardio fitness workout type. (Value: "DANCE_CARDIO")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_DancehallDance
+ *        Dancehall dance type. (Value: "DANCEHALL_DANCE")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Dancing Dancing type.
  *        (Value: "DANCING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Darts Darts type.
+ *        (Value: "DARTS")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_DeepWaterSoloing Deep
+ *        water soloing type. (Value: "DEEP_WATER_SOLOING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_DiscGolf Disc golf
+ *        type. (Value: "DISC_GOLF")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Diving Diving type.
  *        (Value: "DIVING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Dodgeball Dodgeball
+ *        type. (Value: "DODGEBALL")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_DogWalking Dog walking
+ *        type. (Value: "DOG_WALKING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_DownhillSki Downhill or
+ *        alpine skiing type. (Value: "DOWNHILL_SKI")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_DragonBoating Dragon
+ *        boating type. (Value: "DRAGON_BOATING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Driving Driving type.
+ *        (Value: "DRIVING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_DrivingRange Driving
+ *        range type. (Value: "DRIVING_RANGE")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_DryTooling Dry tooling
+ *        type. (Value: "DRY_TOOLING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Duathlon Duathlon type.
+ *        (Value: "DUATHLON")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_ElectricBike Electric
  *        bike type. (Value: "ELECTRIC_BIKE")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_ElectricScooter
@@ -6859,41 +8194,75 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_WeightQuantityRollup_Use
  *        type. (Value: "ELLIPTICAL")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_EquestrianSports
  *        Equestrian sports type. (Value: "EQUESTRIAN_SPORTS")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Esports eSports type.
+ *        (Value: "ESPORTS")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_ExerciseClass Exercise
  *        class type. (Value: "EXERCISE_CLASS")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_ExerciseTypeUnspecified
  *        Exercise type is unspecified. (Value: "EXERCISE_TYPE_UNSPECIFIED")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_F45Training F45
+ *        Training type. (Value: "F45_TRAINING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Fencing Fencing type.
  *        (Value: "FENCING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_FieldHockey Field
  *        hockey type. (Value: "FIELD_HOCKEY")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_FigureSkating Figure
+ *        skating type. (Value: "FIGURE_SKATING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Fishing Fishing type.
  *        (Value: "FISHING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_FitnessGaming Fitness
  *        gaming type. (Value: "FITNESS_GAMING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_FlagFootball Flag
+ *        football type. (Value: "FLAG_FOOTBALL")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Flamenco Flamenco type.
+ *        (Value: "FLAMENCO")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Floorball Floorball
+ *        type. (Value: "FLOORBALL")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_FoamRolling Foam
+ *        rolling type. (Value: "FOAM_ROLLING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Foiling Foiling type.
  *        (Value: "FOILING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_FootballAmerican
  *        Football american type. (Value: "FOOTBALL_AMERICAN")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_FootballAustralian
  *        Football australian type. (Value: "FOOTBALL_AUSTRALIAN")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Freediving Freediving
+ *        type. (Value: "FREEDIVING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_FreeWeights Free
  *        weights type. (Value: "FREE_WEIGHTS")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_FrisbeePlayingGeneral
  *        Frisbee playing general type. (Value: "FRISBEE_PLAYING_GENERAL")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Frontenis Frontenis
+ *        type. (Value: "FRONTENIS")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_FunctionalStrengthTraining
  *        Functional strength training type. (Value:
  *        "FUNCTIONAL_STRENGTH_TRAINING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Futsal Futsal type.
+ *        (Value: "FUTSAL")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_GaelicFootball Gaelic
+ *        football type. (Value: "GAELIC_FOOTBALL")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Gardening Gardening
  *        type. (Value: "GARDENING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Goalball Goalball type.
+ *        (Value: "GOALBALL")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_GoKarting Go-karting
+ *        type. (Value: "GO_KARTING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Golf Golf type. (Value:
  *        "GOLF")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_GravelBiking Gravel
+ *        biking type. (Value: "GRAVEL_BIKING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_GroceryShopping Grocery
+ *        shopping type. (Value: "GROCERY_SHOPPING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Gymnastics Gymnastics
  *        type. (Value: "GYMNASTICS")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Handball Handball type.
  *        (Value: "HANDBALL")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_HandCycling Hand
  *        cycling type. (Value: "HAND_CYCLING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_HeelsDance Heels dance
+ *        type. (Value: "HEELS_DANCE")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Hema HEMA type. (Value:
+ *        "HEMA")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Hiit Hiit type. (Value:
  *        "HIIT")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Hiking Hiking type.
@@ -6904,10 +8273,26 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_WeightQuantityRollup_Use
  *        (Value: "HOCKEY")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Hoeing Hoeing type.
  *        (Value: "HOEING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_HomeImprovement Home
+ *        improvement type. (Value: "HOME_IMPROVEMENT")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_HorsebackRiding
+ *        Horseback riding type. (Value: "HORSEBACK_RIDING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Horseshoes Horseshoes
+ *        type. (Value: "HORSESHOES")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_HouseDance House dance
+ *        type. (Value: "HOUSE_DANCE")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_HouseholdChores
  *        Household chores type. (Value: "HOUSEHOLD_CHORES")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_HouseMoving House
+ *        moving type. (Value: "HOUSE_MOVING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Hunting Hunting type.
  *        (Value: "HUNTING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Hurling Hurling type.
+ *        (Value: "HURLING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Hyrox HYROX type.
+ *        (Value: "HYROX")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_IceClimbing Ice
+ *        climbing type. (Value: "ICE_CLIMBING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_IceSkating Ice skating
  *        type. (Value: "ICE_SKATING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_InclineRun Incline run
@@ -6918,26 +8303,74 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_WeightQuantityRollup_Use
  *        climbing type. (Value: "INDOOR_CLIMBING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_IntervalWorkout
  *        Interval workout type. (Value: "INTERVAL_WORKOUT")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_IsometricTraining
+ *        Isometric training type. (Value: "ISOMETRIC_TRAINING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_JazzDance Jazz dance
  *        type. (Value: "JAZZ_DANCE")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_JetSkiing Jet skiing
+ *        type. (Value: "JET_SKIING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_JiuJitsu Jiu jitsu
  *        type. (Value: "JIU_JITSU")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Judo Judo type. (Value:
+ *        "JUDO")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_JumpingRope Jumping
  *        rope type. (Value: "JUMPING_ROPE")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Kabaddi Kabaddi type.
+ *        (Value: "KABADDI")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Karate Karate type.
  *        (Value: "KARATE")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Kayaking Kayaking type.
  *        (Value: "KAYAKING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Kendo Kendo type.
+ *        (Value: "KENDO")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Kickboxing Kickboxing
  *        type. (Value: "KICKBOXING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Kitesurfing Kitesurfing
  *        type. (Value: "KITESURFING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Kizomba Kizomba type.
+ *        (Value: "KIZOMBA")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Kneeboarding
+ *        Kneeboarding type. (Value: "KNEEBOARDING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_KravMaga Krav maga
+ *        type. (Value: "KRAV_MAGA")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Krumping Krumping type.
+ *        (Value: "KRUMPING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_KungFu Kung fu type.
+ *        (Value: "KUNG_FU")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Kyudo Kyudo type.
+ *        (Value: "KYUDO")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Lacrosse Lacrosse type.
  *        (Value: "LACROSSE")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_LatinBallroom Latin
+ *        ballroom type. (Value: "LATIN_BALLROOM")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Laundry Laundry type.
+ *        (Value: "LAUNDRY")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_LawnBowling Lawn
+ *        bowling type. (Value: "LAWN_BOWLING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_LesMillsBodyCombat LES
+ *        MILLS Body Combat type. (Value: "LES_MILLS_BODY_COMBAT")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_LesMillsTheTrip LES
+ *        MILLS The Trip type. (Value: "LES_MILLS_THE_TRIP")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Lethwei Lethwei type.
+ *        (Value: "LETHWEI")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_LineDancing Line
+ *        dancing type. (Value: "LINE_DANCING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Luge Luge type. (Value:
+ *        "LUGE")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_LyricalDance Lyrical
+ *        dance type. (Value: "LYRICAL_DANCE")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_MartialArts Martial
  *        arts type. (Value: "MARTIAL_ARTS")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_MatPilates Mat pilates
+ *        type. (Value: "MAT_PILATES")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Meditate Meditate type.
  *        (Value: "MEDITATE")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Merengue Merengue type.
+ *        (Value: "MERENGUE")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_MixedMartialArts Mixed
+ *        martial arts type. (Value: "MIXED_MARTIAL_ARTS")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_MobilityTraining
+ *        Mobility training type. (Value: "MOBILITY_TRAINING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_ModernDance Modern
  *        dance type. (Value: "MODERN_DANCE")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Motocross Motocross
@@ -6946,6 +8379,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_WeightQuantityRollup_Use
  *        type. (Value: "MOTORCYCLE")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_MountainBike Mountain
  *        bike type. (Value: "MOUNTAIN_BIKE")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Mountaineering
+ *        Mountaineering type. (Value: "MOUNTAINEERING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_MowingLawn Mowing lawn
  *        type. (Value: "MOWING_LAWN")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_MuayThai Muay thai
@@ -6954,8 +8389,20 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_WeightQuantityRollup_Use
  *        type. (Value: "MULTISPORT")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_MusicalPerformance
  *        Musical performance type. (Value: "MUSICAL_PERFORMANCE")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_MusicalTheatreDance
+ *        Musical theatre dance type. (Value: "MUSICAL_THEATRE_DANCE")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Netball Netball type.
+ *        (Value: "NETBALL")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_NordicWalking Nordic
  *        walking type. (Value: "NORDIC_WALKING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_ObstacleCourseRacing
+ *        Obstacle course racing type. (Value: "OBSTACLE_COURSE_RACING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_OlympicWeightlifting
+ *        Olympic weightlifting type. (Value: "OLYMPIC_WEIGHTLIFTING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_OneRebel 1Rebel type.
+ *        (Value: "ONE_REBEL")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Orangetheory
+ *        Orangetheory type. (Value: "ORANGETHEORY")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Orienteering
  *        Orienteering type. (Value: "ORIENTEERING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Other Other type.
@@ -6964,6 +8411,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_WeightQuantityRollup_Use
  *        bike type. (Value: "OUTDOOR_BIKE")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_OutdoorWorkout Outdoor
  *        workout type. (Value: "OUTDOOR_WORKOUT")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_OutriggerCanoeing
+ *        Outrigger canoeing type. (Value: "OUTRIGGER_CANOEING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Paddleboarding
  *        Paddleboarding type. (Value: "PADDLEBOARDING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Padel Padel type.
@@ -6972,18 +8421,48 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_WeightQuantityRollup_Use
  *        (Value: "PAINTING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Paragliding Paragliding
  *        type. (Value: "PARAGLIDING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_ParaIceHockey Para ice
+ *        hockey type. (Value: "PARA_ICE_HOCKEY")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Parkour Parkour type.
  *        (Value: "PARKOUR")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Petanque Petanque type.
+ *        (Value: "PETANQUE")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_PhysicalTherapy
+ *        Physical therapy type. (Value: "PHYSICAL_THERAPY")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Pickelball Pickelball
  *        type. (Value: "PICKELBALL")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Pilates Pilates type.
  *        (Value: "PILATES")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_PilatesReformer Pilates
+ *        reformer type. (Value: "PILATES_REFORMER")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_PlatformTennis Platform
+ *        tennis type. (Value: "PLATFORM_TENNIS")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Plyometrics Plyometrics
+ *        type. (Value: "PLYOMETRICS")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_PoleFitness Pole
+ *        fitness type. (Value: "POLE_FITNESS")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Polo Polo type. (Value:
  *        "POLO")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_PoppingAndLocking
+ *        Popping and locking type. (Value: "POPPING_AND_LOCKING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Powerlifting
  *        Powerlifting type. (Value: "POWERLIFTING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_PowerWalking Power
  *        walking type. (Value: "POWER_WALKING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Pranayama Pranayama
+ *        type. (Value: "PRANAYAMA")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_PureBarre Pure Barre
+ *        type. (Value: "PURE_BARRE")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Pvolve Pvolve type.
+ *        (Value: "PVOLVE")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_RaceCarDriving Race car
+ *        driving type. (Value: "RACE_CAR_DRIVING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_RaceWalking Race
+ *        walking type. (Value: "RACE_WALKING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_RacingWheelchair Racing
+ *        wheelchair type. (Value: "RACING_WHEELCHAIR")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Racketlon Racketlon
+ *        type. (Value: "RACKETLON")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_RacketSports Racket
  *        sports type. (Value: "RACKET_SPORTS")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Racquetball Racquetball
@@ -6996,6 +8475,10 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_WeightQuantityRollup_Use
  *        Rollerblading type. (Value: "ROLLERBLADING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_RollerSkating Roller
  *        skating type. (Value: "ROLLER_SKATING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_RollerSkiing Roller
+ *        skiing type. (Value: "ROLLER_SKIING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_RowHouse Row House
+ *        type. (Value: "ROW_HOUSE")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Rowing Rowing type.
  *        (Value: "ROWING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_RowingMachine Rowing
@@ -7004,26 +8487,60 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_WeightQuantityRollup_Use
  *        (Value: "RUCKING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Rugby Rugby type.
  *        (Value: "RUGBY")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_RumbleBoxing Rumble
+ *        Boxing type. (Value: "RUMBLE_BOXING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Running Running type.
  *        (Value: "RUNNING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Sailing Sailing type.
  *        (Value: "SAILING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Salsa Salsa type.
+ *        (Value: "SALSA")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Sambo Sambo type.
+ *        (Value: "SAMBO")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_SandbagTraining Sandbag
+ *        training type. (Value: "SANDBAG_TRAINING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Sauna Sauna type.
+ *        (Value: "SAUNA")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Savate Savate type.
+ *        (Value: "SAVATE")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Scootering Scootering
  *        type. (Value: "SCOOTERING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_ScubaDiving Scuba
  *        diving type. (Value: "SCUBA_DIVING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_SepakTakraw Sepak
+ *        takraw type. (Value: "SEPAK_TAKRAW")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Shooting Shooting type.
  *        (Value: "SHOOTING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Shoveling Shoveling
  *        type. (Value: "SHOVELING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Showering Showering
+ *        type. (Value: "SHOWERING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_ShuffleDance Shuffle
+ *        dance type. (Value: "SHUFFLE_DANCE")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Skateboarding
  *        Skateboarding type. (Value: "SKATEBOARDING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Skating Skating type.
  *        (Value: "SKATING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Skeleton Skeleton type.
+ *        (Value: "SKELETON")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_SkiErg SkiErg type.
+ *        (Value: "SKI_ERG")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Skiing Skiing type.
  *        (Value: "SKIING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Skijoring Skijoring
+ *        type. (Value: "SKIJORING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Skimboarding
+ *        Skimboarding type. (Value: "SKIMBOARDING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Skydiving Skydiving
  *        type. (Value: "SKYDIVING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Skyrunning Skyrunning
+ *        type. (Value: "SKYRUNNING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Slacklining Slacklining
+ *        type. (Value: "SLACKLINING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Sledding Sledding type.
+ *        (Value: "SLEDDING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_SledPush Sled push
+ *        type. (Value: "SLED_PUSH")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Snorkeling Snorkeling
  *        type. (Value: "SNORKELING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Snowboarding
@@ -7038,10 +8555,22 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_WeightQuantityRollup_Use
  *        (Value: "SOCCER")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Softball Softball type.
  *        (Value: "SOFTBALL")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Solidcore Solidcore
+ *        type. (Value: "SOLIDCORE")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_SomaticMovement Somatic
+ *        movement type. (Value: "SOMATIC_MOVEMENT")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Soulcycle SoulCycle
+ *        type. (Value: "SOULCYCLE")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Spearfishing
+ *        Spearfishing type. (Value: "SPEARFISHING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_SpeedSkating Speed
  *        skating type. (Value: "SPEED_SKATING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Spikeball Spikeball
+ *        type. (Value: "SPIKEBALL")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Spinning Spinning type.
  *        (Value: "SPINNING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Splitboarding
+ *        Splitboarding type. (Value: "SPLITBOARDING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Sport Sport type.
  *        (Value: "SPORT")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Squash Squash type.
@@ -7050,22 +8579,38 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_WeightQuantityRollup_Use
  *        Stairclimber type. (Value: "STAIRCLIMBER")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_StationaryBike
  *        Stationary bike type. (Value: "STATIONARY_BIKE")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_SteamRoom Steam room
+ *        type. (Value: "STEAM_ROOM")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_StepAerobics Step
+ *        aerobics type. (Value: "STEP_AEROBICS")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_StepTraining Step
  *        training type. (Value: "STEP_TRAINING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_StrengthTraining
  *        Strength training type. (Value: "STRENGTH_TRAINING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Stretching Stretching
  *        type. (Value: "STRETCHING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_StrollerFitness
+ *        Stroller-based fitness workout type. (Value: "STROLLER_FITNESS")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_StrollerRun Stroller
+ *        run type. (Value: "STROLLER_RUN")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_StrollerWalk Stroller
  *        walk type. (Value: "STROLLER_WALK")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_SumoWrestling Sumo
+ *        wrestling type. (Value: "SUMO_WRESTLING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Surfing Surfing type.
  *        (Value: "SURFING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Surfski Surfski type.
+ *        (Value: "SURFSKI")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Swimming Swimming type.
  *        (Value: "SWIMMING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_SwimmingOpenWater
  *        Swimming open water type. (Value: "SWIMMING_OPEN_WATER")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_SwimmingPool Swimming
  *        pool type. (Value: "SWIMMING_POOL")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_SwimRun Swim run type.
+ *        (Value: "SWIM_RUN")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_SwingDance Swing dance
+ *        type. (Value: "SWING_DANCE")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_SynchronizedSwimming
  *        Synchronized swimming type. (Value: "SYNCHRONIZED_SWIMMING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_TabataWorkout Tabata
@@ -7078,30 +8623,56 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_WeightQuantityRollup_Use
  *        (Value: "TAI_CHI")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Tango Tango type.
  *        (Value: "TANGO")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_TapDance Tap dance
+ *        type. (Value: "TAP_DANCE")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Tchoukball Tchoukball
+ *        type. (Value: "TCHOUKBALL")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_TechnicalDiving
+ *        Technical diving type. (Value: "TECHNICAL_DIVING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Tennis Tennis type.
  *        (Value: "TENNIS")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_TitleBoxingClub TITLE
+ *        Boxing Club type. (Value: "TITLE_BOXING_CLUB")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_TrackAndField Track and
  *        field type. (Value: "TRACK_AND_FIELD")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_TrackCycling Track
+ *        cycling type. (Value: "TRACK_CYCLING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_TrackRun Track running
+ *        type. (Value: "TRACK_RUN")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_TrailRun Trail run
  *        type. (Value: "TRAIL_RUN")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_TrainTravel Train
+ *        travel type. (Value: "TRAIN_TRAVEL")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Trampoline Trampoline
  *        type. (Value: "TRAMPOLINE")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Treadmill Treadmill
  *        type. (Value: "TREADMILL")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_TreadmillWalk Treadmill
  *        walk type. (Value: "TREADMILL_WALK")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Triathlon Triathlon
+ *        type. (Value: "TRIATHLON")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Trx Trx type. (Value:
  *        "TRX")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_UltimateFrisbee
  *        Ultimate frisbee type. (Value: "ULTIMATE_FRISBEE")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_UltraRunning Ultra
+ *        running type. (Value: "ULTRA_RUNNING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Unicycling Unicycling
  *        type. (Value: "UNICYCLING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_ViaFerrata Via ferrata
+ *        type. (Value: "VIA_FERRATA")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Voguing Voguing type.
+ *        (Value: "VOGUING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Volleyball Volleyball
  *        type. (Value: "VOLLEYBALL")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_VolleyballBeach
  *        Volleyball beach type. (Value: "VOLLEYBALL_BEACH")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_VrFitness VR fitness
+ *        type. (Value: "VR_FITNESS")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Wakeboarding
  *        Wakeboarding type. (Value: "WAKEBOARDING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Wakesurfing Wakesurfing
+ *        type. (Value: "WAKESURFING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Walking Walking type.
  *        (Value: "WALKING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_WalkWithWeights Walk
@@ -7116,6 +8687,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_WeightQuantityRollup_Use
  *        skiing type. (Value: "WATER_SKIING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_WaterSport Water sport
  *        type. (Value: "WATER_SPORT")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_WaterTubing Water
+ *        tubing type. (Value: "WATER_TUBING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_WaterVolleyball Water
  *        volleyball type. (Value: "WATER_VOLLEYBALL")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Weeding Weeding type.
@@ -7128,22 +8701,50 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_WeightQuantityRollup_Use
  *        (Value: "WEIGHTS")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Wheelchair Wheelchair
  *        type. (Value: "WHEELCHAIR")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_WheelchairBasketball
+ *        Wheelchair basketball type. (Value: "WHEELCHAIR_BASKETBALL")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_WheelchairRacketSports
+ *        Wheelchair racket sports type. (Value: "WHEELCHAIR_RACKET_SPORTS")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_WheelchairRugby
+ *        Wheelchair rugby type. (Value: "WHEELCHAIR_RUGBY")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_WheelchairTennis
+ *        Wheelchair tennis type. (Value: "WHEELCHAIR_TENNIS")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_WhitewaterRafting
+ *        Whitewater rafting type. (Value: "WHITEWATER_RAFTING")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Windsurfing Windsurfing
  *        type. (Value: "WINDSURFING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_WingChun Wing chun
+ *        type. (Value: "WING_CHUN")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Workout Workout type.
  *        (Value: "WORKOUT")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Wrestling Wrestling
  *        type. (Value: "WRESTLING")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Y7Studio Y7 Studio
+ *        type. (Value: "Y7_STUDIO")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_YardWork General
+ *        outdoor yard maintenance type. (Value: "YARD_WORK")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Yoga Yoga type. (Value:
  *        "YOGA")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_YogaAcro Acro yoga
+ *        type. (Value: "YOGA_ACRO")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_YogaAerial Aerial yoga
+ *        type. (Value: "YOGA_AERIAL")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_YogaAshtanga Ashtanga
+ *        yoga type. (Value: "YOGA_ASHTANGA")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_YogaBikram Yoga bikram
  *        type. (Value: "YOGA_BIKRAM")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_YogaHatha Yoga hatha
  *        type. (Value: "YOGA_HATHA")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_YogaKundalini Kundalini
+ *        yoga type. (Value: "YOGA_KUNDALINI")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_YogaPower Yoga power
  *        type. (Value: "YOGA_POWER")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_YogaRestorative
+ *        Restorative yoga type. (Value: "YOGA_RESTORATIVE")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_YogaVinyasa Yoga
  *        vinyasa type. (Value: "YOGA_VINYASA")
+ *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_YogaYin Yin yoga type.
+ *        (Value: "YOGA_YIN")
  *    @arg @c kGTLRGoogleHealthAPI_Exercise_ExerciseType_Zumba Zumba type.
  *        (Value: "ZUMBA")
  */
@@ -8919,6 +10520,9 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_WeightQuantityRollup_Use
  *        result. (Value: "NEGATIVE")
  *    @arg @c kGTLRGoogleHealthAPI_OvulationTest_Result_OvulationTestResultUnspecified
  *        Unspecified result. (Value: "OVULATION_TEST_RESULT_UNSPECIFIED")
+ *    @arg @c kGTLRGoogleHealthAPI_OvulationTest_Result_OwnMethod Ovulation day
+ *        the user identified by their own method, not a test kit. (Value:
+ *        "OWN_METHOD")
  *    @arg @c kGTLRGoogleHealthAPI_OvulationTest_Result_Positive Positive
  *        result. (Value: "POSITIVE")
  */
@@ -8926,6 +10530,21 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_WeightQuantityRollup_Use
 
 /** Required. The time at which ovulation test was measured. */
 @property(nonatomic, strong, nullable) GTLRGoogleHealthAPI_ObservationSampleTime *sampleTime;
+
+/**
+ *  Optional. The type of ovulation test.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRGoogleHealthAPI_OvulationTest_TestType_Digital Digital test.
+ *        (Value: "DIGITAL")
+ *    @arg @c kGTLRGoogleHealthAPI_OvulationTest_TestType_OwnMethod The user's
+ *        own method, not a test kit. (Value: "OWN_METHOD")
+ *    @arg @c kGTLRGoogleHealthAPI_OvulationTest_TestType_Strip Test strip.
+ *        (Value: "STRIP")
+ *    @arg @c kGTLRGoogleHealthAPI_OvulationTest_TestType_TestTypeUnspecified
+ *        Unspecified test type. (Value: "TEST_TYPE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *testType;
 
 @end
 
@@ -9236,9 +10855,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_WeightQuantityRollup_Use
  *  numeric Health User ID, which can be retrieved by calling GetIdentity (see
  *  Identity.health_user_id). The `{data_type}` ID corresponds to the kebab-case
  *  version of the field names in the DataPoint data union field, e.g.
- *  `heart-rate` for the `heart_rate` field. The `{data_point}` ID can be
- *  client-provided or system-generated. If client-provided, it must be a string
- *  of 4-63 characters, containing only lowercase letters, numbers, and hyphens.
+ *  `heart-rate` for the `heart_rate` field. The `{data_point}` ID is
+ *  system-generated.
  */
 @property(nonatomic, copy, nullable) NSString *dataPointName;
 
@@ -9797,7 +11415,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_WeightQuantityRollup_Use
  *    @arg @c kGTLRGoogleHealthAPI_Settings_DistanceUnit_DistanceUnitMiles
  *        Distance unit is miles. (Value: "DISTANCE_UNIT_MILES")
  *    @arg @c kGTLRGoogleHealthAPI_Settings_DistanceUnit_DistanceUnitUnspecified
- *        Distance unit is not specified. (Value: "DISTANCE_UNIT_UNSPECIFIED")
+ *        Distance unit is not specified. Not supported when updating settings.
+ *        (Value: "DISTANCE_UNIT_UNSPECIFIED")
  */
 @property(nonatomic, copy, nullable) NSString *distanceUnit;
 
@@ -9819,7 +11438,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_WeightQuantityRollup_Use
  *    @arg @c kGTLRGoogleHealthAPI_Settings_GlucoseUnit_GlucoseUnitMmolL Glucose
  *        unit is mmol/l. (Value: "GLUCOSE_UNIT_MMOL_L")
  *    @arg @c kGTLRGoogleHealthAPI_Settings_GlucoseUnit_GlucoseUnitUnspecified
- *        Glucose unit is not specified. (Value: "GLUCOSE_UNIT_UNSPECIFIED")
+ *        Glucose unit is not specified. Not supported when updating settings.
+ *        (Value: "GLUCOSE_UNIT_UNSPECIFIED")
  */
 @property(nonatomic, copy, nullable) NSString *glucoseUnit;
 
@@ -9832,7 +11452,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_WeightQuantityRollup_Use
  *    @arg @c kGTLRGoogleHealthAPI_Settings_HeightUnit_HeightUnitInches Height
  *        unit is inches. (Value: "HEIGHT_UNIT_INCHES")
  *    @arg @c kGTLRGoogleHealthAPI_Settings_HeightUnit_HeightUnitUnspecified
- *        Height unit is not specified. (Value: "HEIGHT_UNIT_UNSPECIFIED")
+ *        Height unit is not specified. Not supported when updating settings.
+ *        (Value: "HEIGHT_UNIT_UNSPECIFIED")
  */
 @property(nonatomic, copy, nullable) NSString *heightUnit;
 
@@ -9899,7 +11520,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_WeightQuantityRollup_Use
  *    @arg @c kGTLRGoogleHealthAPI_Settings_SwimUnit_SwimUnitMeters Swim unit is
  *        meters. (Value: "SWIM_UNIT_METERS")
  *    @arg @c kGTLRGoogleHealthAPI_Settings_SwimUnit_SwimUnitUnspecified Swim
- *        unit is not specified. (Value: "SWIM_UNIT_UNSPECIFIED")
+ *        unit is not specified. Not supported when updating settings. (Value:
+ *        "SWIM_UNIT_UNSPECIFIED")
  *    @arg @c kGTLRGoogleHealthAPI_Settings_SwimUnit_SwimUnitYards Swim unit is
  *        yards. (Value: "SWIM_UNIT_YARDS")
  */
@@ -9914,8 +11536,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_WeightQuantityRollup_Use
  *    @arg @c kGTLRGoogleHealthAPI_Settings_TemperatureUnit_TemperatureUnitFahrenheit
  *        Temperature unit is Fahrenheit. (Value: "TEMPERATURE_UNIT_FAHRENHEIT")
  *    @arg @c kGTLRGoogleHealthAPI_Settings_TemperatureUnit_TemperatureUnitUnspecified
- *        Temperature unit is not specified. (Value:
- *        "TEMPERATURE_UNIT_UNSPECIFIED")
+ *        Temperature unit is not specified. Not supported when updating
+ *        settings. (Value: "TEMPERATURE_UNIT_UNSPECIFIED")
  */
 @property(nonatomic, copy, nullable) NSString *temperatureUnit;
 
@@ -9943,7 +11565,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_WeightQuantityRollup_Use
  *    @arg @c kGTLRGoogleHealthAPI_Settings_WaterUnit_WaterUnitMl Water unit is
  *        milliliters. (Value: "WATER_UNIT_ML")
  *    @arg @c kGTLRGoogleHealthAPI_Settings_WaterUnit_WaterUnitUnspecified Water
- *        unit is not specified. (Value: "WATER_UNIT_UNSPECIFIED")
+ *        unit is not specified. Not supported when updating settings. (Value:
+ *        "WATER_UNIT_UNSPECIFIED")
  */
 @property(nonatomic, copy, nullable) NSString *waterUnit;
 
@@ -9958,7 +11581,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGoogleHealthAPI_WeightQuantityRollup_Use
  *    @arg @c kGTLRGoogleHealthAPI_Settings_WeightUnit_WeightUnitStone Weight
  *        unit is stones. (Value: "WEIGHT_UNIT_STONE")
  *    @arg @c kGTLRGoogleHealthAPI_Settings_WeightUnit_WeightUnitUnspecified
- *        Weight unit is not specified. (Value: "WEIGHT_UNIT_UNSPECIFIED")
+ *        Weight unit is not specified. Not supported when updating settings.
+ *        (Value: "WEIGHT_UNIT_UNSPECIFIED")
  */
 @property(nonatomic, copy, nullable) NSString *weightUnit;
 

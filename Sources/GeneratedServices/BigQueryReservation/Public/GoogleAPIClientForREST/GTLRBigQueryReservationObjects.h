@@ -21,12 +21,14 @@
 @class GTLRBigQueryReservation_Binding;
 @class GTLRBigQueryReservation_CapacityCommitment;
 @class GTLRBigQueryReservation_Expr;
+@class GTLRBigQueryReservation_FailoverEvent;
 @class GTLRBigQueryReservation_Policy;
 @class GTLRBigQueryReservation_ReplicationStatus;
 @class GTLRBigQueryReservation_Reservation;
 @class GTLRBigQueryReservation_Reservation_Labels;
 @class GTLRBigQueryReservation_ReservationGroup;
 @class GTLRBigQueryReservation_SchedulingPolicy;
+@class GTLRBigQueryReservation_SoftFailoverStatus;
 @class GTLRBigQueryReservation_Status;
 @class GTLRBigQueryReservation_Status_Details_Item;
 @class GTLRBigQueryReservation_TableReference;
@@ -508,6 +510,53 @@ FOUNDATION_EXTERN NSString * const kGTLRBigQueryReservation_Reservation_ScalingM
  *  Value: "SCALING_MODE_UNSPECIFIED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRBigQueryReservation_Reservation_ScalingMode_ScalingModeUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRBigQueryReservation_SoftFailoverStatus.currentState
+
+/**
+ *  The current secondary reservation is being promoted to new primary.
+ *
+ *  Value: "ACTIVATING_RESERVATION"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigQueryReservation_SoftFailoverStatus_CurrentState_ActivatingReservation;
+/**
+ *  The failover completed successfully.
+ *
+ *  Value: "COMPLETED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigQueryReservation_SoftFailoverStatus_CurrentState_Completed;
+/**
+ *  The last stage of the soft failover process.
+ *
+ *  Value: "FINALIZING_FAILOVER"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigQueryReservation_SoftFailoverStatus_CurrentState_FinalizingFailover;
+/**
+ *  The failover has been initiated and is being processed.
+ *
+ *  Value: "INITIATING_FAILOVER"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigQueryReservation_SoftFailoverStatus_CurrentState_InitiatingFailover;
+/**
+ *  Datasets are being replicated to the new primary. This is typically the
+ *  longest stage; its duration depends on the volume of data.
+ *
+ *  Value: "REPLICATING_DATASET"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigQueryReservation_SoftFailoverStatus_CurrentState_ReplicatingDataset;
+/**
+ *  Default value. This value is unused.
+ *
+ *  Value: "STATE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigQueryReservation_SoftFailoverStatus_CurrentState_StateUnspecified;
+/**
+ *  Query routing is being switched to the new primary.
+ *
+ *  Value: "UPDATING_ROUTING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigQueryReservation_SoftFailoverStatus_CurrentState_UpdatingRouting;
 
 // ----------------------------------------------------------------------------
 // GTLRBigQueryReservation_UpgradeEditionRequest.targetEdition
@@ -1149,6 +1198,21 @@ FOUNDATION_EXTERN NSString * const kGTLRBigQueryReservation_UpgradeEditionReques
 
 
 /**
+ *  Describes the most recent failover operation on a reservation, including one
+ *  that is still in progress.
+ */
+@interface GTLRBigQueryReservation_FailoverEvent : GTLRObject
+
+/**
+ *  Output only. Status of the most recent soft failover. Retained after
+ *  completion until the next failover operation overwrites it.
+ */
+@property(nonatomic, strong, nullable) GTLRBigQueryReservation_SoftFailoverStatus *softFailoverStatus;
+
+@end
+
+
+/**
  *  The request for ReservationService.FailoverReservation.
  */
 @interface GTLRBigQueryReservation_FailoverReservationRequest : GTLRObject
@@ -1498,6 +1562,12 @@ FOUNDATION_EXTERN NSString * const kGTLRBigQueryReservation_UpgradeEditionReques
  *        edition. (Value: "STANDARD")
  */
 @property(nonatomic, copy, nullable) NSString *edition;
+
+/**
+ *  Output only. Information about the most recent failover operation on this
+ *  reservation.
+ */
+@property(nonatomic, strong, nullable) GTLRBigQueryReservation_FailoverEvent *failoverEvent;
 
 /**
  *  Optional. If false, any query or pipeline job using this reservation will
@@ -1863,6 +1933,46 @@ FOUNDATION_EXTERN NSString * const kGTLRBigQueryReservation_UpgradeEditionReques
  *  String format is a comma-separated list of fields.
  */
 @property(nonatomic, copy, nullable) NSString *updateMask;
+
+@end
+
+
+/**
+ *  Status of a soft failover operation on a reservation.
+ */
+@interface GTLRBigQueryReservation_SoftFailoverStatus : GTLRObject
+
+/**
+ *  Output only. The current stage of the soft failover.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRBigQueryReservation_SoftFailoverStatus_CurrentState_ActivatingReservation
+ *        The current secondary reservation is being promoted to new primary.
+ *        (Value: "ACTIVATING_RESERVATION")
+ *    @arg @c kGTLRBigQueryReservation_SoftFailoverStatus_CurrentState_Completed
+ *        The failover completed successfully. (Value: "COMPLETED")
+ *    @arg @c kGTLRBigQueryReservation_SoftFailoverStatus_CurrentState_FinalizingFailover
+ *        The last stage of the soft failover process. (Value:
+ *        "FINALIZING_FAILOVER")
+ *    @arg @c kGTLRBigQueryReservation_SoftFailoverStatus_CurrentState_InitiatingFailover
+ *        The failover has been initiated and is being processed. (Value:
+ *        "INITIATING_FAILOVER")
+ *    @arg @c kGTLRBigQueryReservation_SoftFailoverStatus_CurrentState_ReplicatingDataset
+ *        Datasets are being replicated to the new primary. This is typically
+ *        the longest stage; its duration depends on the volume of data. (Value:
+ *        "REPLICATING_DATASET")
+ *    @arg @c kGTLRBigQueryReservation_SoftFailoverStatus_CurrentState_StateUnspecified
+ *        Default value. This value is unused. (Value: "STATE_UNSPECIFIED")
+ *    @arg @c kGTLRBigQueryReservation_SoftFailoverStatus_CurrentState_UpdatingRouting
+ *        Query routing is being switched to the new primary. (Value:
+ *        "UPDATING_ROUTING")
+ */
+@property(nonatomic, copy, nullable) NSString *currentState;
+
+/**
+ *  Output only. The time at which the reservation entered the current stage.
+ */
+@property(nonatomic, strong, nullable) GTLRDateTime *lastStateChangeTime;
 
 @end
 

@@ -33,6 +33,7 @@
 @class GTLRFirebaseManagement_Status_Details_Item;
 @class GTLRFirebaseManagement_StreamMapping;
 @class GTLRFirebaseManagement_WebApp;
+@class GTLRFirebaseManagement_WebApp_Labels;
 
 // Generated comments include content from the discovery document; avoid them
 // causing warnings since clang's checks are some what arbitrary.
@@ -1865,6 +1866,23 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) GTLRDateTime *expireTime;
 
 /**
+ *  Optional. Set of labels assigned to the `WebApp`. Valid label keys have two
+ *  segments: an optional prefix and a name, separated by a slash (`/`).
+ *  `firebase.* /` prefixes are reserved for Firebase-service use, and
+ *  `express.cloud/` is reserved for Google Cloud Express. In update requests,
+ *  `labels` is only replaced when explicitly named in `update_mask` or
+ *  populated in the request. To change one label, name it in `update_mask` as
+ *  `labels.`, for example `labels.env`. If the request's `labels` doesn't have
+ *  that key, the label is removed. Write keys in lowercase. In REST requests,
+ *  `update_mask` uses the [JSON
+ *  encoding](https://protobuf.dev/programming-guides/json/), which converts
+ *  each path from lowerCamelCase to snake_case, keys included. So
+ *  `labels.myKey` becomes `labels.my_key`, and `labels.Env` becomes
+ *  `labels.env`.
+ */
+@property(nonatomic, strong, nullable) GTLRFirebaseManagement_WebApp_Labels *labels;
+
+/**
  *  The resource name of the WebApp, in the format: projects/PROJECT_IDENTIFIER
  *  /webApps/APP_ID * PROJECT_IDENTIFIER: the parent Project's
  *  [`ProjectNumber`](../projects#FirebaseProject.FIELDS.project_number)
@@ -1911,6 +1929,30 @@ GTLR_DEPRECATED
  */
 @property(nonatomic, copy, nullable) NSString *webId GTLR_DEPRECATED;
 
+@end
+
+
+/**
+ *  Optional. Set of labels assigned to the `WebApp`. Valid label keys have two
+ *  segments: an optional prefix and a name, separated by a slash (`/`).
+ *  `firebase.* /` prefixes are reserved for Firebase-service use, and
+ *  `express.cloud/` is reserved for Google Cloud Express. In update requests,
+ *  `labels` is only replaced when explicitly named in `update_mask` or
+ *  populated in the request. To change one label, name it in `update_mask` as
+ *  `labels.`, for example `labels.env`. If the request's `labels` doesn't have
+ *  that key, the label is removed. Write keys in lowercase. In REST requests,
+ *  `update_mask` uses the [JSON
+ *  encoding](https://protobuf.dev/programming-guides/json/), which converts
+ *  each path from lowerCamelCase to snake_case, keys included. So
+ *  `labels.myKey` becomes `labels.my_key`, and `labels.Env` becomes
+ *  `labels.env`.
+ *
+ *  @note This class is documented as having more properties of NSString. Use @c
+ *        -additionalJSONKeys and @c -additionalPropertyForName: to get the list
+ *        of properties and then fetch them; or @c -additionalProperties to
+ *        fetch them all at once.
+ */
+@interface GTLRFirebaseManagement_WebApp_Labels : GTLRObject
 @end
 
 

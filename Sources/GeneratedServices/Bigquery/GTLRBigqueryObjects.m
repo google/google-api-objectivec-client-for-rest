@@ -109,6 +109,11 @@ NSString * const kGTLRBigquery_BiEngineStatistics_BiEngineMode_Partial = @"PARTI
 NSString * const kGTLRBigquery_BigLakeConfiguration_FileFormat_FileFormatUnspecified = @"FILE_FORMAT_UNSPECIFIED";
 NSString * const kGTLRBigquery_BigLakeConfiguration_FileFormat_Parquet = @"PARQUET";
 
+// GTLRBigquery_BigLakeConfiguration.metadataExportMode
+NSString * const kGTLRBigquery_BigLakeConfiguration_MetadataExportMode_Async = @"ASYNC";
+NSString * const kGTLRBigquery_BigLakeConfiguration_MetadataExportMode_Manual = @"MANUAL";
+NSString * const kGTLRBigquery_BigLakeConfiguration_MetadataExportMode_MetadataExportModeUnspecified = @"METADATA_EXPORT_MODE_UNSPECIFIED";
+
 // GTLRBigquery_BigLakeConfiguration.tableFormat
 NSString * const kGTLRBigquery_BigLakeConfiguration_TableFormat_Iceberg = @"ICEBERG";
 NSString * const kGTLRBigquery_BigLakeConfiguration_TableFormat_TableFormatUnspecified = @"TABLE_FORMAT_UNSPECIFIED";
@@ -144,6 +149,11 @@ NSString * const kGTLRBigquery_DmlStatistics_FineGrainedDmlUnusedReason_DmlInMul
 NSString * const kGTLRBigquery_DmlStatistics_FineGrainedDmlUnusedReason_FineGrainedDmlUnusedReasonUnspecified = @"FINE_GRAINED_DML_UNUSED_REASON_UNSPECIFIED";
 NSString * const kGTLRBigquery_DmlStatistics_FineGrainedDmlUnusedReason_MaxPartitionSizeExceeded = @"MAX_PARTITION_SIZE_EXCEEDED";
 NSString * const kGTLRBigquery_DmlStatistics_FineGrainedDmlUnusedReason_TableNotEnrolled = @"TABLE_NOT_ENROLLED";
+
+// GTLRBigquery_EndpointGenAiStats.trafficType
+NSString * const kGTLRBigquery_EndpointGenAiStats_TrafficType_OnDemand = @"ON_DEMAND";
+NSString * const kGTLRBigquery_EndpointGenAiStats_TrafficType_ProvisionedThroughput = @"PROVISIONED_THROUGHPUT";
+NSString * const kGTLRBigquery_EndpointGenAiStats_TrafficType_TrafficTypeUnspecified = @"TRAFFIC_TYPE_UNSPECIFIED";
 
 // GTLRBigquery_ExplainQueryStage.computeMode
 NSString * const kGTLRBigquery_ExplainQueryStage_ComputeMode_BiEngine = @"BI_ENGINE";
@@ -325,6 +335,14 @@ NSString * const kGTLRBigquery_MlStatistics_TrainingType_HparamTuning = @"HPARAM
 NSString * const kGTLRBigquery_MlStatistics_TrainingType_SingleTraining = @"SINGLE_TRAINING";
 NSString * const kGTLRBigquery_MlStatistics_TrainingType_TrainingTypeUnspecified = @"TRAINING_TYPE_UNSPECIFIED";
 
+// GTLRBigquery_ModalityTokenCount.modality
+NSString * const kGTLRBigquery_ModalityTokenCount_Modality_Audio = @"AUDIO";
+NSString * const kGTLRBigquery_ModalityTokenCount_Modality_Document = @"DOCUMENT";
+NSString * const kGTLRBigquery_ModalityTokenCount_Modality_Image = @"IMAGE";
+NSString * const kGTLRBigquery_ModalityTokenCount_Modality_ModalityUnspecified = @"MODALITY_UNSPECIFIED";
+NSString * const kGTLRBigquery_ModalityTokenCount_Modality_Text = @"TEXT";
+NSString * const kGTLRBigquery_ModalityTokenCount_Modality_Video = @"VIDEO";
+
 // GTLRBigquery_Model.modelType
 NSString * const kGTLRBigquery_Model_ModelType_Arima           = @"ARIMA";
 NSString * const kGTLRBigquery_Model_ModelType_ArimaPlus       = @"ARIMA_PLUS";
@@ -379,6 +397,14 @@ NSString * const kGTLRBigquery_RemoteModelInfo_RemoteServiceType_CloudAiSpeechTo
 NSString * const kGTLRBigquery_RemoteModelInfo_RemoteServiceType_CloudAiTranslateV3 = @"CLOUD_AI_TRANSLATE_V3";
 NSString * const kGTLRBigquery_RemoteModelInfo_RemoteServiceType_CloudAiVisionV1 = @"CLOUD_AI_VISION_V1";
 NSString * const kGTLRBigquery_RemoteModelInfo_RemoteServiceType_RemoteServiceTypeUnspecified = @"REMOTE_SERVICE_TYPE_UNSPECIFIED";
+
+// GTLRBigquery_Replica.replicaState
+NSString * const kGTLRBigquery_Replica_ReplicaState_AssignedPrimary = @"ASSIGNED_PRIMARY";
+NSString * const kGTLRBigquery_Replica_ReplicaState_Backfilling = @"BACKFILLING";
+NSString * const kGTLRBigquery_Replica_ReplicaState_PreviouslyAssignedPrimary = @"PREVIOUSLY_ASSIGNED_PRIMARY";
+NSString * const kGTLRBigquery_Replica_ReplicaState_Primary    = @"PRIMARY";
+NSString * const kGTLRBigquery_Replica_ReplicaState_ReplicaStateUnspecified = @"REPLICA_STATE_UNSPECIFIED";
+NSString * const kGTLRBigquery_Replica_ReplicaState_Secondary  = @"SECONDARY";
 
 // GTLRBigquery_RestrictionConfig.type
 NSString * const kGTLRBigquery_RestrictionConfig_Type_RestrictedDataEgress = @"RESTRICTED_DATA_EGRESS";
@@ -1048,7 +1074,8 @@ NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsageMode_Unused = @"
 //
 
 @implementation GTLRBigquery_BigLakeConfiguration
-@dynamic connectionId, fileFormat, storageUri, tableFormat;
+@dynamic connectionId, fileFormat, metadataExportMode, storageUri, tableFormat,
+         tableFormatVersion;
 @end
 
 
@@ -1406,11 +1433,12 @@ NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsageMode_Unused = @"
          defaultCollation, defaultEncryptionConfiguration,
          defaultPartitionExpirationMs, defaultRoundingMode,
          defaultTableExpirationMs, descriptionProperty, ETag,
-         externalCatalogDatasetOptions, externalDatasetReference, friendlyName,
-         identifier, isCaseInsensitive, kind, labels, lastModifiedTime,
-         linkedDatasetMetadata, linkedDatasetSource, location,
-         maxTimeTravelHours, resourceTags, restrictions, satisfiesPzi,
-         satisfiesPzs, selfLink, storageBillingModel, tags, type;
+         externalCatalogDatasetOptions, externalDatasetReference,
+         failoverReservationId, friendlyName, identifier, isCaseInsensitive,
+         kind, labels, lastModifiedTime, linkedDatasetMetadata,
+         linkedDatasetSource, location, maxTimeTravelHours, replicas,
+         resourceTags, restrictions, satisfiesPzi, satisfiesPzs, selfLink,
+         storageBillingModel, tags, type;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   NSDictionary<NSString *, NSString *> *map = @{
@@ -1424,6 +1452,7 @@ NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsageMode_Unused = @"
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
     @"access" : [GTLRBigquery_Dataset_Access_Item class],
+    @"replicas" : [GTLRBigquery_Replica class],
     @"tags" : [GTLRBigquery_Dataset_Tags_Item class]
   };
   return map;
@@ -1689,6 +1718,27 @@ NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsageMode_Unused = @"
 
 @implementation GTLRBigquery_EncryptionConfiguration
 @dynamic kmsKeyName;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRBigquery_EndpointGenAiStats
+//
+
+@implementation GTLRBigquery_EndpointGenAiStats
+@dynamic cacheTokensDetails, candidatesTokensDetails, endpoint,
+         promptTokensDetails, thoughtsTokenCount, trafficType;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"cacheTokensDetails" : [GTLRBigquery_ModalityTokenCount class],
+    @"candidatesTokensDetails" : [GTLRBigquery_ModalityTokenCount class],
+    @"promptTokensDetails" : [GTLRBigquery_ModalityTokenCount class]
+  };
+  return map;
+}
+
 @end
 
 
@@ -2039,10 +2089,11 @@ NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsageMode_Unused = @"
 //
 
 @implementation GTLRBigquery_GenAiStats
-@dynamic errorStats, functionStats;
+@dynamic endpointStats, errorStats, functionStats;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
+    @"endpointStats" : [GTLRBigquery_EndpointGenAiStats class],
     @"functionStats" : [GTLRBigquery_GenAiFunctionStats class]
   };
   return map;
@@ -2248,6 +2299,16 @@ NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsageMode_Unused = @"
 
 @implementation GTLRBigquery_InputDataChange
 @dynamic recordsReadDiffPercentage;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRBigquery_InstalledPackage
+//
+
+@implementation GTLRBigquery_InstalledPackage
+@dynamic name, sourceRepository, version;
 @end
 
 
@@ -2515,7 +2576,8 @@ NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsageMode_Unused = @"
 @implementation GTLRBigquery_JobConfigurationTableCopy
 @dynamic createDisposition, destinationEncryptionConfiguration,
          destinationExpirationTime, destinationTable, operationType,
-         sourceTable, sourceTables, writeDisposition;
+         recoverFromFailsafeStorage, sourceTable, sourceTables,
+         writeDisposition;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
@@ -2663,11 +2725,12 @@ NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsageMode_Unused = @"
          modelTrainingExpectedTotalIteration, numDmlAffectedRows,
          objectStorageStats, performanceInsights, queryInfo, queryPlan,
          referencedLogicalViews, referencedPropertyGraphs, referencedRoutines,
-         referencedTables, reservationUsage, schema, searchStatistics,
-         sparkStatistics, statementType, timeline, totalBytesBilled,
-         totalBytesProcessed, totalBytesProcessedAccuracy,
+         referencedTables, reservationUsage, schema, searchIndexingStats,
+         searchStatistics, sparkStatistics, statementType, timeline,
+         totalBytesBilled, totalBytesProcessed, totalBytesProcessedAccuracy,
          totalPartitionsProcessed, totalServicesSkuSlotMs, totalSlotMs,
-         transferredBytes, undeclaredQueryParameters, vectorSearchStatistics;
+         transferredBytes, undeclaredQueryParameters, vectorSearchIndexingStats,
+         vectorSearchStatistics;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
@@ -3006,6 +3069,16 @@ NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsageMode_Unused = @"
   return map;
 }
 
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRBigquery_ModalityTokenCount
+//
+
+@implementation GTLRBigquery_ModalityTokenCount
+@dynamic modality, tokenCount;
 @end
 
 
@@ -3358,10 +3431,11 @@ NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsageMode_Unused = @"
 //
 
 @implementation GTLRBigquery_PythonOptions
-@dynamic entryPoint, packages;
+@dynamic buildConnection, entryPoint, extraPackageRepositories, packages;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
+    @"extraPackageRepositories" : [NSString class],
     @"packages" : [NSString class]
   };
   return map;
@@ -3631,6 +3705,43 @@ NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsageMode_Unused = @"
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRBigquery_Replica
+//
+
+@implementation GTLRBigquery_Replica
+@dynamic backfillCompletionTime, creationTime, failoverReservationUri,
+         identifier, location, primaryAssignmentCompletionTime,
+         primaryAssignmentTime, replicaOptions, replicaState;
+
++ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
+  return @{ @"identifier" : @"id" };
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRBigquery_ReplicaOptions
+//
+
+@implementation GTLRBigquery_ReplicaOptions
+@dynamic defaultKmsKeyName;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRBigquery_ResourcePolicyMember
+//
+
+@implementation GTLRBigquery_ResourcePolicyMember
+@dynamic iamPolicyNamePrincipal, iamPolicyUidPrincipal;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRBigquery_RestrictionConfig
 //
 
@@ -3677,7 +3788,15 @@ NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsageMode_Unused = @"
 
 @implementation GTLRBigquery_RoutineBuildStatus
 @dynamic buildDuration, buildState, buildStateUpdateTime, errorResult,
-         imageSizeBytes;
+         imageSizeBytes, installedPackages;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"installedPackages" : [GTLRBigquery_InstalledPackage class]
+  };
+  return map;
+}
+
 @end
 
 
@@ -3787,6 +3906,16 @@ NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsageMode_Unused = @"
   return map;
 }
 
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRBigquery_SearchIndexingStats
+//
+
+@implementation GTLRBigquery_SearchIndexingStats
+@dynamic baseTable, indexName;
 @end
 
 
@@ -4182,10 +4311,11 @@ NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsageMode_Unused = @"
          numCurrentPhysicalBytes, numLongTermBytes, numLongTermLogicalBytes,
          numLongTermPhysicalBytes, numPartitions, numPhysicalBytes, numRows,
          numTimeTravelPhysicalBytes, numTotalLogicalBytes,
-         numTotalPhysicalBytes, partitionDefinition, rangePartitioning,
-         replicas, requirePartitionFilter, resourceTags, restrictions, schema,
-         selfLink, snapshotDefinition, streamingBuffer, tableConstraints,
-         tableReference, tableReplicationInfo, timePartitioning, type, view;
+         numTotalPhysicalBytes, partitionDefinition, policyMember,
+         rangePartitioning, replicas, requirePartitionFilter, resourceTags,
+         restrictions, schema, selfLink, snapshotDefinition, streamingBuffer,
+         tableConstraints, tableReference, tableReplicationInfo,
+         timePartitioning, type, view;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   NSDictionary<NSString *, NSString *> *map = @{
@@ -4825,6 +4955,16 @@ NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsageMode_Unused = @"
 
 @implementation GTLRBigquery_UserDefinedFunctionResource
 @dynamic inlineCode, resourceUri;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRBigquery_VectorSearchIndexingStats
+//
+
+@implementation GTLRBigquery_VectorSearchIndexingStats
+@dynamic baseTable, indexName;
 @end
 
 

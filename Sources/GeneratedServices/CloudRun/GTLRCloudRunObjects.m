@@ -277,6 +277,11 @@ NSString * const kGTLRCloudRun_GoogleCloudRunV2WorkerPoolRevisionTemplate_Encryp
 NSString * const kGTLRCloudRun_GoogleCloudRunV2WorkerPoolRevisionTemplate_EncryptionKeyRevocationAction_PreventNew = @"PREVENT_NEW";
 NSString * const kGTLRCloudRun_GoogleCloudRunV2WorkerPoolRevisionTemplate_EncryptionKeyRevocationAction_Shutdown = @"SHUTDOWN";
 
+// GTLRCloudRun_GoogleCloudRunV2WorkerPoolScaling.scalingMode
+NSString * const kGTLRCloudRun_GoogleCloudRunV2WorkerPoolScaling_ScalingMode_Automatic = @"AUTOMATIC";
+NSString * const kGTLRCloudRun_GoogleCloudRunV2WorkerPoolScaling_ScalingMode_Manual = @"MANUAL";
+NSString * const kGTLRCloudRun_GoogleCloudRunV2WorkerPoolScaling_ScalingMode_ScalingModeUnspecified = @"SCALING_MODE_UNSPECIFIED";
+
 // GTLRCloudRun_GoogleCloudRunV2WorkloadIdentityConfig.identityType
 NSString * const kGTLRCloudRun_GoogleCloudRunV2WorkloadIdentityConfig_IdentityType_IdentityTypeAgentIdentity = @"IDENTITY_TYPE_AGENT_IDENTITY";
 NSString * const kGTLRCloudRun_GoogleCloudRunV2WorkloadIdentityConfig_IdentityType_IdentityTypeServiceAccount = @"IDENTITY_TYPE_SERVICE_ACCOUNT";
@@ -463,11 +468,12 @@ NSString * const kGTLRCloudRun_GoogleIamV1AuditLogConfig_LogType_LogTypeUnspecif
 //
 
 @implementation GTLRCloudRun_GoogleCloudRunV2BuildConfiguration
-@dynamic buildpacksBuild, dockerBuild, imageRepositoryUri, serviceAccount, tags,
-         workerConfiguration;
+@dynamic buildpacksBuild, dockerBuild, environmentVariables, imageRepositoryUri,
+         serviceAccount, tags, workerConfiguration;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
+    @"environmentVariables" : [GTLRCloudRun_GoogleCloudRunV2EnvVar class],
     @"tags" : [NSString class]
   };
   return map;
@@ -684,6 +690,16 @@ NSString * const kGTLRCloudRun_GoogleIamV1AuditLogConfig_LogType_LogTypeUnspecif
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRCloudRun_GoogleCloudRunV2CpuScaling
+//
+
+@implementation GTLRCloudRun_GoogleCloudRunV2CpuScaling
+@dynamic cpuUtilization;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRCloudRun_GoogleCloudRunV2DockerBuild
 //
 
@@ -869,16 +885,6 @@ NSString * const kGTLRCloudRun_GoogleIamV1AuditLogConfig_LogType_LogTypeUnspecif
   return map;
 }
 
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRCloudRun_GoogleCloudRunV2FilestoreVolumeSource
-//
-
-@implementation GTLRCloudRun_GoogleCloudRunV2FilestoreVolumeSource
-@dynamic volume;
 @end
 
 
@@ -1933,7 +1939,7 @@ NSString * const kGTLRCloudRun_GoogleIamV1AuditLogConfig_LogType_LogTypeUnspecif
 //
 
 @implementation GTLRCloudRun_GoogleCloudRunV2Volume
-@dynamic cloudSqlInstance, emptyDir, filestore, gcs, name, nfs, secret;
+@dynamic cloudSqlInstance, emptyDir, gcs, name, nfs, secret;
 @end
 
 
@@ -2095,7 +2101,8 @@ NSString * const kGTLRCloudRun_GoogleIamV1AuditLogConfig_LogType_LogTypeUnspecif
 //
 
 @implementation GTLRCloudRun_GoogleCloudRunV2WorkerPoolScaling
-@dynamic manualInstanceCount;
+@dynamic cpuScaling, manualInstanceCount, maxInstanceCount, minInstanceCount,
+         scalingMode;
 @end
 
 
@@ -2259,7 +2266,7 @@ NSString * const kGTLRCloudRun_GoogleIamV1AuditLogConfig_LogType_LogTypeUnspecif
 @implementation GTLRCloudRun_GoogleDevtoolsCloudbuildV1BuildOptions
 @dynamic automapSubstitutions, defaultLogsBucketBehavior, diskSizeGb,
          dynamicSubstitutions, enableStructuredLogging, env, logging,
-         logStreamingOption, machineType, pool, pubsubTopic,
+         logStreamingOption, machineType, metrics, pool, pubsubTopic,
          rankedMachineSeries, requestedVerifyOption, resolvedWorkerRelease,
          secretEnv, sourceProvenanceHash, substitutionOption, volumes,
          workerPool, workerRelease;
@@ -2533,6 +2540,16 @@ NSString * const kGTLRCloudRun_GoogleIamV1AuditLogConfig_LogType_LogTypeUnspecif
 
 @implementation GTLRCloudRun_GoogleDevtoolsCloudbuildV1MavenArtifact
 @dynamic artifactId, deployFolder, groupId, path, repository, version;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCloudRun_GoogleDevtoolsCloudbuildV1Metrics
+//
+
+@implementation GTLRCloudRun_GoogleDevtoolsCloudbuildV1Metrics
+@dynamic samplingInterval;
 @end
 
 

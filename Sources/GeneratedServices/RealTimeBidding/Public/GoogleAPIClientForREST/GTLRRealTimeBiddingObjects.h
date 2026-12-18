@@ -692,13 +692,21 @@ FOUNDATION_EXTERN NSString * const kGTLRRealTimeBidding_CreativeServingDecision_
  */
 FOUNDATION_EXTERN NSString * const kGTLRRealTimeBidding_CreativeServingDecision_DetectedCategoriesTaxonomy_GoogleAdCategoryTaxonomy;
 /**
- *  IAB Content Taxonomy 1.0. See
- *  https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/main/Content%20Taxonomies/Content%20Taxonomy%201.0.tsv
+ *  IAB Content Taxonomy 1.0. See [Content Taxonomy
+ *  1.0.tsv](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/main/Content%20Taxonomies/Content%20Taxonomy%201.0.tsv)
  *  for more details.
  *
  *  Value: "IAB_CONTENT_1_0"
  */
 FOUNDATION_EXTERN NSString * const kGTLRRealTimeBidding_CreativeServingDecision_DetectedCategoriesTaxonomy_IabContent10;
+/**
+ *  IAB Content Taxonomy 2.2. See [Content Taxonomy
+ *  2.2.tsv](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/main/Content%20Taxonomies/Content%20Taxonomy%202.2.tsv)
+ *  for more details.
+ *
+ *  Value: "IAB_CONTENT_2_2"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRRealTimeBidding_CreativeServingDecision_DetectedCategoriesTaxonomy_IabContent22;
 
 // ----------------------------------------------------------------------------
 // GTLRRealTimeBidding_DestinationNotCrawlableEvidence.reason
@@ -2117,9 +2125,13 @@ FOUNDATION_EXTERN NSString * const kGTLRRealTimeBidding_VideoMetadata_VastVersio
  *        https://developers.google.com/authorized-buyers/rtb/data#reference-data
  *        (Value: "GOOGLE_AD_CATEGORY_TAXONOMY")
  *    @arg @c kGTLRRealTimeBidding_CreativeServingDecision_DetectedCategoriesTaxonomy_IabContent10
- *        IAB Content Taxonomy 1.0. See
- *        https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/main/Content%20Taxonomies/Content%20Taxonomy%201.0.tsv
+ *        IAB Content Taxonomy 1.0. See [Content Taxonomy
+ *        1.0.tsv](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/main/Content%20Taxonomies/Content%20Taxonomy%201.0.tsv)
  *        for more details. (Value: "IAB_CONTENT_1_0")
+ *    @arg @c kGTLRRealTimeBidding_CreativeServingDecision_DetectedCategoriesTaxonomy_IabContent22
+ *        IAB Content Taxonomy 2.2. See [Content Taxonomy
+ *        2.2.tsv](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/main/Content%20Taxonomies/Content%20Taxonomy%202.2.tsv)
+ *        for more details. (Value: "IAB_CONTENT_2_2")
  */
 @property(nonatomic, copy, nullable) NSString *detectedCategoriesTaxonomy;
 

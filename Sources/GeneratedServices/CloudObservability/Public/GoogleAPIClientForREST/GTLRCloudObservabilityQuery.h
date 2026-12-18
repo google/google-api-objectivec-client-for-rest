@@ -1524,6 +1524,230 @@ NS_ASSUME_NONNULL_BEGIN
 @end
 
 /**
+ *  Create a Report.
+ *
+ *  Method: observability.projects.locations.reports.create
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeCloudObservabilityCloudPlatform
+ */
+@interface GTLRCloudObservabilityQuery_ProjectsLocationsReportsCreate : GTLRCloudObservabilityQuery
+
+/**
+ *  Required. The full resource name of the location where the report should be
+ *  created projects/[PROJECT_ID]/locations/[LOCATION_ID] For example:
+ *  projects/my-project/locations/global
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Required. A client-assigned identifier for the report. The maximum length is
+ *  63 characters. Valid characters are `a-zA-Z0-9-._~%!$&'()*+,;=\@`
+ */
+@property(nonatomic, copy, nullable) NSString *reportId;
+
+/**
+ *  Fetches a @c GTLRCloudObservability_Operation.
+ *
+ *  Create a Report.
+ *
+ *  @param object The @c GTLRCloudObservability_Report to include in the query.
+ *  @param parent Required. The full resource name of the location where the
+ *    report should be created projects/[PROJECT_ID]/locations/[LOCATION_ID] For
+ *    example: projects/my-project/locations/global
+ *
+ *  @return GTLRCloudObservabilityQuery_ProjectsLocationsReportsCreate
+ */
++ (instancetype)queryWithObject:(GTLRCloudObservability_Report *)object
+                         parent:(NSString *)parent;
+
+@end
+
+/**
+ *  Deletes a Report resource.
+ *
+ *  Method: observability.projects.locations.reports.delete
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeCloudObservabilityCloudPlatform
+ */
+@interface GTLRCloudObservabilityQuery_ProjectsLocationsReportsDelete : GTLRCloudObservabilityQuery
+
+/**
+ *  Required. The resource name of the report to delete. Format:
+ *  projects/{project}/locations/{location}/reports/{REPORT_ID}
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRCloudObservability_Operation.
+ *
+ *  Deletes a Report resource.
+ *
+ *  @param name Required. The resource name of the report to delete. Format:
+ *    projects/{project}/locations/{location}/reports/{REPORT_ID}
+ *
+ *  @return GTLRCloudObservabilityQuery_ProjectsLocationsReportsDelete
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Report Endpoints Gets a Report resource.
+ *
+ *  Method: observability.projects.locations.reports.get
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeCloudObservabilityCloudPlatform
+ */
+@interface GTLRCloudObservabilityQuery_ProjectsLocationsReportsGet : GTLRCloudObservabilityQuery
+
+/**
+ *  Required. The resource name of the report to retrieve. Format:
+ *  projects/{project}/locations/{location}/reports/{REPORT_ID}
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRCloudObservability_Report.
+ *
+ *  Report Endpoints Gets a Report resource.
+ *
+ *  @param name Required. The resource name of the report to retrieve. Format:
+ *    projects/{project}/locations/{location}/reports/{REPORT_ID}
+ *
+ *  @return GTLRCloudObservabilityQuery_ProjectsLocationsReportsGet
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Lists Report resources
+ *
+ *  Method: observability.projects.locations.reports.list
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeCloudObservabilityCloudPlatform
+ */
+@interface GTLRCloudObservabilityQuery_ProjectsLocationsReportsList : GTLRCloudObservabilityQuery
+
+/**
+ *  Optional. The maximum number of results to return from this request. Note
+ *  that the server may return fewer reports than requested. If unspecified, the
+ *  server will pick an appropriate default. The maximum value is 100; values
+ *  above 100 will be coerced to 100. If not provided, the default page size is
+ *  10.
+ */
+@property(nonatomic, assign) NSInteger pageSize;
+
+/**
+ *  Optional. A page token, received from a previous `ListReports` call. Provide
+ *  this to retrieve the subsequent page. When paginating, all other parameters
+ *  provided to `ListReports` must match the call that provided the page token
+ *  (except `page_size`, which may differ).
+ */
+@property(nonatomic, copy, nullable) NSString *pageToken;
+
+/**
+ *  Required. The scope of reports to list Format:
+ *  projects/{project}/locations/{location}
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c GTLRCloudObservability_ListReportsResponse.
+ *
+ *  Lists Report resources
+ *
+ *  @param parent Required. The scope of reports to list Format:
+ *    projects/{project}/locations/{location}
+ *
+ *  @return GTLRCloudObservabilityQuery_ProjectsLocationsReportsList
+ *
+ *  @note Automatic pagination will be done when @c shouldFetchNextPages is
+ *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
+ *        information.
+ */
++ (instancetype)queryWithParent:(NSString *)parent;
+
+@end
+
+/**
+ *  Updates a Report resource.
+ *
+ *  Method: observability.projects.locations.reports.patch
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeCloudObservabilityCloudPlatform
+ */
+@interface GTLRCloudObservabilityQuery_ProjectsLocationsReportsPatch : GTLRCloudObservabilityQuery
+
+/**
+ *  Identifier. The resource name of the report. Format:
+ *  projects/{project}/locations/{location}/reports/{report}
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Optional. The field mask specifying which fields of the report are to be
+ *  updated.
+ *
+ *  String format is a comma-separated list of fields.
+ */
+@property(nonatomic, copy, nullable) NSString *updateMask;
+
+/**
+ *  Fetches a @c GTLRCloudObservability_Operation.
+ *
+ *  Updates a Report resource.
+ *
+ *  @param object The @c GTLRCloudObservability_Report to include in the query.
+ *  @param name Identifier. The resource name of the report. Format:
+ *    projects/{project}/locations/{location}/reports/{report}
+ *
+ *  @return GTLRCloudObservabilityQuery_ProjectsLocationsReportsPatch
+ */
++ (instancetype)queryWithObject:(GTLRCloudObservability_Report *)object
+                           name:(NSString *)name;
+
+@end
+
+/**
+ *  Sends a Report resource via email.
+ *
+ *  Method: observability.projects.locations.reports.send
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeCloudObservabilityCloudPlatform
+ */
+@interface GTLRCloudObservabilityQuery_ProjectsLocationsReportsSend : GTLRCloudObservabilityQuery
+
+/**
+ *  Required. The resource name of the report to send. Format:
+ *  projects/{project}/locations/{location}/reports/{REPORT_ID}
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRCloudObservability_Operation.
+ *
+ *  Sends a Report resource via email.
+ *
+ *  @param object The @c GTLRCloudObservability_SendReportRequest to include in
+ *    the query.
+ *  @param name Required. The resource name of the report to send. Format:
+ *    projects/{project}/locations/{location}/reports/{REPORT_ID}
+ *
+ *  @return GTLRCloudObservabilityQuery_ProjectsLocationsReportsSend
+ */
++ (instancetype)queryWithObject:(GTLRCloudObservability_SendReportRequest *)object
+                           name:(NSString *)name;
+
+@end
+
+/**
  *  Gets details of a single Scope.
  *
  *  Method: observability.projects.locations.scopes.get

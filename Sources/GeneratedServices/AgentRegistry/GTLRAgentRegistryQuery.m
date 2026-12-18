@@ -549,6 +549,25 @@ NSString * const kGTLRAgentRegistrySearchTypeSemantic          = @"SEMANTIC";
 
 @end
 
+@implementation GTLRAgentRegistryQuery_ProjectsLocationsGetSkillEncryptionSpec
+
+@dynamic name;
+
++ (instancetype)queryWithName:(NSString *)name {
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}";
+  GTLRAgentRegistryQuery_ProjectsLocationsGetSkillEncryptionSpec *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:nil
+                       pathParameterNames:pathParams];
+  query.name = name;
+  query.expectedObjectClass = [GTLRAgentRegistry_SkillEncryptionSpec class];
+  query.loggingName = @"agentregistry.projects.locations.getSkillEncryptionSpec";
+  return query;
+}
+
+@end
+
 @implementation GTLRAgentRegistryQuery_ProjectsLocationsList
 
 @dynamic extraLocationTypes, filter, name, pageSize, pageToken;
@@ -1177,6 +1196,33 @@ NSString * const kGTLRAgentRegistrySearchTypeSemantic          = @"SEMANTIC";
   query.resource = resource;
   query.expectedObjectClass = [GTLRAgentRegistry_GoogleIamV1TestIamPermissionsResponse class];
   query.loggingName = @"agentregistry.projects.locations.skills.testIamPermissions";
+  return query;
+}
+
+@end
+
+@implementation GTLRAgentRegistryQuery_ProjectsLocationsUpdateSkillEncryptionSpec
+
+@dynamic name, updateMask;
+
++ (instancetype)queryWithObject:(GTLRAgentRegistry_SkillEncryptionSpec *)object
+                           name:(NSString *)name {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}";
+  GTLRAgentRegistryQuery_ProjectsLocationsUpdateSkillEncryptionSpec *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"PATCH"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.name = name;
+  query.expectedObjectClass = [GTLRAgentRegistry_Operation class];
+  query.loggingName = @"agentregistry.projects.locations.updateSkillEncryptionSpec";
   return query;
 }
 

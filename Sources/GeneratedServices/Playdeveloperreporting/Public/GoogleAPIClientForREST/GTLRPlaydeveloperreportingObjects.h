@@ -915,10 +915,10 @@ FOUNDATION_EXTERN NSString * const kGTLRPlaydeveloperreporting_GooglePlayDevelop
  */
 @interface GTLRPlaydeveloperreporting_GooglePlayDeveloperReportingV1beta1DeviceId : GTLRObject
 
-/** Value of Build.BRAND. */
+/** Output only. Value of Build.BRAND. */
 @property(nonatomic, copy, nullable) NSString *buildBrand;
 
-/** Value of Build.DEVICE. */
+/** Output only. Value of Build.DEVICE. */
 @property(nonatomic, copy, nullable) NSString *buildDevice;
 
 @end
@@ -929,13 +929,13 @@ FOUNDATION_EXTERN NSString * const kGTLRPlaydeveloperreporting_GooglePlayDevelop
  */
 @interface GTLRPlaydeveloperreporting_GooglePlayDeveloperReportingV1beta1DeviceModelSummary : GTLRObject
 
-/** Identifier of the device. */
+/** Output only. Identifier of the device. */
 @property(nonatomic, strong, nullable) GTLRPlaydeveloperreporting_GooglePlayDeveloperReportingV1beta1DeviceId *deviceId;
 
-/** Link to the device in Play Device Catalog. */
+/** Output only. Link to the device in Play Device Catalog. */
 @property(nonatomic, copy, nullable) NSString *deviceUri;
 
-/** Display name of the device. */
+/** Output only. Display name of the device. */
 @property(nonatomic, copy, nullable) NSString *marketingName;
 
 @end

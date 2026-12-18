@@ -17,6 +17,12 @@
 // ----------------------------------------------------------------------------
 // Constants
 
+// GTLRFirebaseDataConnect_AlloyDbInstance.edition
+NSString * const kGTLRFirebaseDataConnect_AlloyDbInstance_Edition_EditionDeveloper = @"EDITION_DEVELOPER";
+NSString * const kGTLRFirebaseDataConnect_AlloyDbInstance_Edition_EditionEnterprise = @"EDITION_ENTERPRISE";
+NSString * const kGTLRFirebaseDataConnect_AlloyDbInstance_Edition_EditionEnterprisePlus = @"EDITION_ENTERPRISE_PLUS";
+NSString * const kGTLRFirebaseDataConnect_AlloyDbInstance_Edition_EditionUnspecified = @"EDITION_UNSPECIFIED";
+
 // GTLRFirebaseDataConnect_CloudSqlInstance.edition
 NSString * const kGTLRFirebaseDataConnect_CloudSqlInstance_Edition_EditionDeveloper = @"EDITION_DEVELOPER";
 NSString * const kGTLRFirebaseDataConnect_CloudSqlInstance_Edition_EditionEnterprise = @"EDITION_ENTERPRISE";
@@ -70,6 +76,16 @@ NSString * const kGTLRFirebaseDataConnect_PostgreSql_SchemaValidation_Compatible
 NSString * const kGTLRFirebaseDataConnect_PostgreSql_SchemaValidation_None = @"NONE";
 NSString * const kGTLRFirebaseDataConnect_PostgreSql_SchemaValidation_SqlSchemaValidationUnspecified = @"SQL_SCHEMA_VALIDATION_UNSPECIFIED";
 NSString * const kGTLRFirebaseDataConnect_PostgreSql_SchemaValidation_Strict = @"STRICT";
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRFirebaseDataConnect_AlloyDbInstance
+//
+
+@implementation GTLRFirebaseDataConnect_AlloyDbInstance
+@dynamic edition, instance;
+@end
+
 
 // ----------------------------------------------------------------------------
 //
@@ -828,7 +844,7 @@ NSString * const kGTLRFirebaseDataConnect_PostgreSql_SchemaValidation_Strict = @
 //
 
 @implementation GTLRFirebaseDataConnect_PostgreSql
-@dynamic cloudSql, database, ephemeral, schema, schemaMigration,
+@dynamic alloydb, cloudSql, database, ephemeral, schema, schemaMigration,
          schemaValidation, unlinked;
 @end
 

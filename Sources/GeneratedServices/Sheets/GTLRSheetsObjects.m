@@ -370,6 +370,11 @@ NSString * const kGTLRSheets_DataSourceTable_ColumnSelectionType_DataSourceTable
 NSString * const kGTLRSheets_DataSourceTable_ColumnSelectionType_Selected = @"SELECTED";
 NSString * const kGTLRSheets_DataSourceTable_ColumnSelectionType_SyncAll = @"SYNC_ALL";
 
+// GTLRSheets_DataValidationRule.customUiMode
+NSString * const kGTLRSheets_DataValidationRule_CustomUiMode_Arrow = @"ARROW";
+NSString * const kGTLRSheets_DataValidationRule_CustomUiMode_Chip = @"CHIP";
+NSString * const kGTLRSheets_DataValidationRule_CustomUiMode_CustomUiModeUnspecified = @"CUSTOM_UI_MODE_UNSPECIFIED";
+
 // GTLRSheets_DateTimeRule.type
 NSString * const kGTLRSheets_DateTimeRule_Type_DateTimeRuleTypeUnspecified = @"DATE_TIME_RULE_TYPE_UNSPECIFIED";
 NSString * const kGTLRSheets_DateTimeRule_Type_DayMonth        = @"DAY_MONTH";
@@ -1407,7 +1412,7 @@ NSString * const kGTLRSheets_WaterfallChartSpec_StackedType_WaterfallStackedType
 //
 
 @implementation GTLRSheets_BooleanCondition
-@dynamic type, values;
+@dynamic allowMultipleSelections, type, values;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
@@ -1803,7 +1808,7 @@ NSString * const kGTLRSheets_WaterfallChartSpec_StackedType_WaterfallStackedType
 //
 
 @implementation GTLRSheets_ConditionValue
-@dynamic relativeDate, userEnteredValue;
+@dynamic dropdownStyle, relativeDate, userEnteredValue;
 @end
 
 
@@ -2140,7 +2145,7 @@ NSString * const kGTLRSheets_WaterfallChartSpec_StackedType_WaterfallStackedType
 //
 
 @implementation GTLRSheets_DataValidationRule
-@dynamic condition, inputMessage, showCustomUi, strict;
+@dynamic condition, customUiMode, inputMessage, showCustomUi, strict;
 @end
 
 
@@ -2450,6 +2455,26 @@ NSString * const kGTLRSheets_WaterfallChartSpec_StackedType_WaterfallStackedType
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRSheets_Drawing
+//
+
+@implementation GTLRSheets_Drawing
+@dynamic drawingId, position;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSheets_DropdownStyle
+//
+
+@implementation GTLRSheets_DropdownStyle
+@dynamic backgroundColorStyle, foregroundColorStyle;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRSheets_DuplicateFilterViewRequest
 //
 
@@ -2514,6 +2539,16 @@ NSString * const kGTLRSheets_WaterfallChartSpec_StackedType_WaterfallStackedType
 
 @implementation GTLRSheets_EmbeddedChart
 @dynamic border, chartId, position, spec;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSheets_EmbeddedImage
+//
+
+@implementation GTLRSheets_EmbeddedImage
+@dynamic embeddedImageId, position;
 @end
 
 
@@ -3463,8 +3498,9 @@ NSString * const kGTLRSheets_WaterfallChartSpec_StackedType_WaterfallStackedType
 
 @implementation GTLRSheets_Sheet
 @dynamic bandedRanges, basicFilter, charts, columnGroups, commentAnchors,
-         conditionalFormats, data, developerMetadata, filterViews, merges,
-         properties, protectedRanges, rowGroups, slicers, tables;
+         conditionalFormats, data, developerMetadata, drawings, embeddedImages,
+         filterViews, merges, properties, protectedRanges, rowGroups, slicers,
+         tables;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
@@ -3475,6 +3511,8 @@ NSString * const kGTLRSheets_WaterfallChartSpec_StackedType_WaterfallStackedType
     @"conditionalFormats" : [GTLRSheets_ConditionalFormatRule class],
     @"data" : [GTLRSheets_GridData class],
     @"developerMetadata" : [GTLRSheets_DeveloperMetadata class],
+    @"drawings" : [GTLRSheets_Drawing class],
+    @"embeddedImages" : [GTLRSheets_EmbeddedImage class],
     @"filterViews" : [GTLRSheets_FilterView class],
     @"merges" : [GTLRSheets_GridRange class],
     @"protectedRanges" : [GTLRSheets_ProtectedRange class],

@@ -26,6 +26,11 @@
 @class GTLRDLP_GooglePrivacyDlpV2AllOtherBigQueryTables;
 @class GTLRDLP_GooglePrivacyDlpV2AllOtherDatabaseResources;
 @class GTLRDLP_GooglePrivacyDlpV2AllOtherResources;
+@class GTLRDLP_GooglePrivacyDlpV2AlloyDBDatabaseResourceReference;
+@class GTLRDLP_GooglePrivacyDlpV2AlloyDBDiscoveryTarget;
+@class GTLRDLP_GooglePrivacyDlpV2AlloyDBIamCredential;
+@class GTLRDLP_GooglePrivacyDlpV2AlloyDBProperties;
+@class GTLRDLP_GooglePrivacyDlpV2AlloyDBSchemaModifiedCadence;
 @class GTLRDLP_GooglePrivacyDlpV2AllText;
 @class GTLRDLP_GooglePrivacyDlpV2AmazonS3Bucket;
 @class GTLRDLP_GooglePrivacyDlpV2AmazonS3BucketConditions;
@@ -112,6 +117,9 @@
 @class GTLRDLP_GooglePrivacyDlpV2DetectionRule;
 @class GTLRDLP_GooglePrivacyDlpV2Dictionary;
 @class GTLRDLP_GooglePrivacyDlpV2Disabled;
+@class GTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBConditions;
+@class GTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBFilter;
+@class GTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBGenerationCadence;
 @class GTLRDLP_GooglePrivacyDlpV2DiscoveryBigQueryConditions;
 @class GTLRDLP_GooglePrivacyDlpV2DiscoveryBigQueryFilter;
 @class GTLRDLP_GooglePrivacyDlpV2DiscoveryCloudSqlConditions;
@@ -496,6 +504,56 @@ FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2AdjustByMatchingIn
  *  Value: "VERY_UNLIKELY"
  */
 FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2AdjustByMatchingInfoTypes_MinLikelihood_VeryUnlikely;
+
+// ----------------------------------------------------------------------------
+// GTLRDLP_GooglePrivacyDlpV2AlloyDBSchemaModifiedCadence.frequency
+
+/**
+ *  The data profile can be updated up to once every 24 hours.
+ *
+ *  Value: "UPDATE_FREQUENCY_DAILY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2AlloyDBSchemaModifiedCadence_Frequency_UpdateFrequencyDaily;
+/**
+ *  The data profile can be updated up to once every 30 days. Default.
+ *
+ *  Value: "UPDATE_FREQUENCY_MONTHLY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2AlloyDBSchemaModifiedCadence_Frequency_UpdateFrequencyMonthly;
+/**
+ *  After the data profile is created, it will never be updated.
+ *
+ *  Value: "UPDATE_FREQUENCY_NEVER"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2AlloyDBSchemaModifiedCadence_Frequency_UpdateFrequencyNever;
+/**
+ *  Unspecified.
+ *
+ *  Value: "UPDATE_FREQUENCY_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2AlloyDBSchemaModifiedCadence_Frequency_UpdateFrequencyUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRDLP_GooglePrivacyDlpV2AlloyDBSchemaModifiedCadence.types
+
+/**
+ *  New columns have appeared.
+ *
+ *  Value: "NEW_COLUMNS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2AlloyDBSchemaModifiedCadence_Types_NewColumns;
+/**
+ *  Columns have been removed from the table.
+ *
+ *  Value: "REMOVED_COLUMNS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2AlloyDBSchemaModifiedCadence_Types_RemovedColumns;
+/**
+ *  Unused.
+ *
+ *  Value: "SQL_SCHEMA_MODIFICATION_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2AlloyDBSchemaModifiedCadence_Types_SqlSchemaModificationUnspecified;
 
 // ----------------------------------------------------------------------------
 // GTLRDLP_GooglePrivacyDlpV2AmazonS3BucketConditions.bucketTypes
@@ -1581,6 +1639,56 @@ FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2Deidentify_FileTyp
 FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2Deidentify_FileTypesToTransform_Word;
 
 // ----------------------------------------------------------------------------
+// GTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBConditions.types
+
+/**
+ *  Includes database resource types that become supported at a later time.
+ *
+ *  Value: "DATABASE_RESOURCE_TYPE_ALL_SUPPORTED_TYPES"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBConditions_Types_DatabaseResourceTypeAllSupportedTypes;
+/**
+ *  Tables.
+ *
+ *  Value: "DATABASE_RESOURCE_TYPE_TABLE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBConditions_Types_DatabaseResourceTypeTable;
+/**
+ *  Unused.
+ *
+ *  Value: "DATABASE_RESOURCE_TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBConditions_Types_DatabaseResourceTypeUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBGenerationCadence.refreshFrequency
+
+/**
+ *  The data profile can be updated up to once every 24 hours.
+ *
+ *  Value: "UPDATE_FREQUENCY_DAILY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBGenerationCadence_RefreshFrequency_UpdateFrequencyDaily;
+/**
+ *  The data profile can be updated up to once every 30 days. Default.
+ *
+ *  Value: "UPDATE_FREQUENCY_MONTHLY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBGenerationCadence_RefreshFrequency_UpdateFrequencyMonthly;
+/**
+ *  After the data profile is created, it will never be updated.
+ *
+ *  Value: "UPDATE_FREQUENCY_NEVER"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBGenerationCadence_RefreshFrequency_UpdateFrequencyNever;
+/**
+ *  Unspecified.
+ *
+ *  Value: "UPDATE_FREQUENCY_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBGenerationCadence_RefreshFrequency_UpdateFrequencyUnspecified;
+
+// ----------------------------------------------------------------------------
 // GTLRDLP_GooglePrivacyDlpV2DiscoveryBigQueryConditions.typeCollection
 
 /**
@@ -2152,8 +2260,8 @@ FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2Domain_Signals_Emb
  */
 FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2Domain_Signals_Model;
 /**
- *  If the service determines the category type. For example, Vertex AI assets
- *  would always have a `Category` of `AI`.
+ *  If the service determines the category type. For example, Gemini platform
+ *  assets would always have a `Category` of `AI`.
  *
  *  Value: "SERVICE"
  */
@@ -4079,6 +4187,139 @@ FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2Value_DayOfWeekVal
 
 
 /**
+ *  Identifies a single database resource within AlloyDB.
+ */
+@interface GTLRDLP_GooglePrivacyDlpV2AlloyDBDatabaseResourceReference : GTLRObject
+
+/** Required. The cluster where this resource is located. */
+@property(nonatomic, copy, nullable) NSString *cluster;
+
+/** Required. The location of the cluster, for example, "us-central1". */
+@property(nonatomic, copy, nullable) NSString *clusterLocation;
+
+/** Required. Name of a database within the cluster. */
+@property(nonatomic, copy, nullable) NSString *database;
+
+/**
+ *  Required. Name of a database resource, for example, a table within the
+ *  database, in the format `.`.
+ */
+@property(nonatomic, copy, nullable) NSString *databaseResource;
+
+/**
+ *  Required. If within a project-level config, then this must match the
+ *  config's project ID.
+ */
+@property(nonatomic, copy, nullable) NSString *projectId;
+
+@end
+
+
+/**
+ *  Target used to match against for discovery with AlloyDB tables.
+ */
+@interface GTLRDLP_GooglePrivacyDlpV2AlloyDBDiscoveryTarget : GTLRObject
+
+/**
+ *  In addition to matching the filter, these conditions must be true before a
+ *  profile is generated.
+ */
+@property(nonatomic, strong, nullable) GTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBConditions *conditions;
+
+/** Disable profiling for database resources that match this filter. */
+@property(nonatomic, strong, nullable) GTLRDLP_GooglePrivacyDlpV2Disabled *disabled;
+
+/**
+ *  Required. The tables the discovery cadence applies to. The first target with
+ *  a matching filter will be the one to apply to a table.
+ */
+@property(nonatomic, strong, nullable) GTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBFilter *filter;
+
+/**
+ *  How often and when to update profiles. New tables that match both the filter
+ *  and conditions are scanned as quickly as possible depending on system
+ *  capacity.
+ */
+@property(nonatomic, strong, nullable) GTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBGenerationCadence *generationCadence;
+
+@end
+
+
+/**
+ *  Use IAM authentication to connect. This requires the AlloyDB IAM feature to
+ *  be enabled on the instance, which is not the default for AlloyDB. See
+ *  https://docs.cloud.google.com/alloydb/docs/database-users/about and
+ *  https://docs.cloud.google.com/alloydb/docs/manage-iam-authn.
+ */
+@interface GTLRDLP_GooglePrivacyDlpV2AlloyDBIamCredential : GTLRObject
+@end
+
+
+/**
+ *  AlloyDB connection properties.
+ */
+@interface GTLRDLP_GooglePrivacyDlpV2AlloyDBProperties : GTLRObject
+
+/** Built-in IAM authentication (must be configured in AlloyDB). */
+@property(nonatomic, strong, nullable) GTLRDLP_GooglePrivacyDlpV2AlloyDBIamCredential *alloydbIam;
+
+/**
+ *  Optional. Immutable. The AlloyDB cluster for which the connection is
+ *  defined. Only one connection per cluster is allowed. This can only be set at
+ *  creation time, and cannot be updated. The primary instance of the cluster
+ *  will be connected to unless a preferred instance is specified. It is an
+ *  error to use a cluster_name from a different project or region than the one
+ *  that holds the connection. For example, a Connection resource for AlloyDB
+ *  cluster_name `projects/project-id/locations/us-central1/clusters/cluster-id`
+ *  must be created under the parent `projects/project-id/locations/us-central1`
+ */
+@property(nonatomic, copy, nullable) NSString *clusterName;
+
+/**
+ *  Optional. The preferred instance to connect to. If not specified, the
+ *  primary instance of the cluster is used. For an instance
+ *  "projects/project-id/locations/us-central1/clusters/cluster-id/instances/instance-id",
+ *  this field is "instance-id".
+ */
+@property(nonatomic, copy, nullable) NSString *preferredInstance;
+
+/** A username and password stored in Secret Manager. */
+@property(nonatomic, strong, nullable) GTLRDLP_GooglePrivacyDlpV2SecretManagerCredential *usernamePassword;
+
+@end
+
+
+/**
+ *  How frequently to modify the profile when the table's schema is modified.
+ */
+@interface GTLRDLP_GooglePrivacyDlpV2AlloyDBSchemaModifiedCadence : GTLRObject
+
+/**
+ *  Frequency to regenerate data profiles when the schema is modified. Defaults
+ *  to monthly.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRDLP_GooglePrivacyDlpV2AlloyDBSchemaModifiedCadence_Frequency_UpdateFrequencyDaily
+ *        The data profile can be updated up to once every 24 hours. (Value:
+ *        "UPDATE_FREQUENCY_DAILY")
+ *    @arg @c kGTLRDLP_GooglePrivacyDlpV2AlloyDBSchemaModifiedCadence_Frequency_UpdateFrequencyMonthly
+ *        The data profile can be updated up to once every 30 days. Default.
+ *        (Value: "UPDATE_FREQUENCY_MONTHLY")
+ *    @arg @c kGTLRDLP_GooglePrivacyDlpV2AlloyDBSchemaModifiedCadence_Frequency_UpdateFrequencyNever
+ *        After the data profile is created, it will never be updated. (Value:
+ *        "UPDATE_FREQUENCY_NEVER")
+ *    @arg @c kGTLRDLP_GooglePrivacyDlpV2AlloyDBSchemaModifiedCadence_Frequency_UpdateFrequencyUnspecified
+ *        Unspecified. (Value: "UPDATE_FREQUENCY_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *frequency;
+
+/** The types of schema modifications to consider. Defaults to NEW_COLUMNS. */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *types;
+
+@end
+
+
+/**
  *  Apply to all text.
  */
 @interface GTLRDLP_GooglePrivacyDlpV2AllText : GTLRObject
@@ -5383,6 +5624,9 @@ FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2Value_DayOfWeekVal
  */
 @interface GTLRDLP_GooglePrivacyDlpV2Connection : GTLRObject
 
+/** Connect to an AlloyDB cluster. */
+@property(nonatomic, strong, nullable) GTLRDLP_GooglePrivacyDlpV2AlloyDBProperties *alloydb;
+
 /** Connect to a Cloud SQL instance. */
 @property(nonatomic, strong, nullable) GTLRDLP_GooglePrivacyDlpV2CloudSqlProperties *cloudSql;
 
@@ -6221,6 +6465,12 @@ FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2Value_DayOfWeekVal
  */
 @interface GTLRDLP_GooglePrivacyDlpV2DatabaseResourceRegex : GTLRObject
 
+/**
+ *  Regular expression to test the cluster name against. If empty, all clusters
+ *  match.
+ */
+@property(nonatomic, copy, nullable) NSString *clusterRegex;
+
 /** Regex to test the database name against. If empty, all databases match. */
 @property(nonatomic, copy, nullable) NSString *databaseRegex;
 
@@ -6607,7 +6857,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2Value_DayOfWeekVal
 /**
  *  A string that identifies the type of resource being profiled. Current
  *  values: * google/bigquery/table * google/project * google/sql/table *
- *  google/gcs/bucket
+ *  google/alloydb/table * google/gcs/bucket
  */
 @property(nonatomic, copy, nullable) NSString *dataSource;
 
@@ -7154,6 +7404,88 @@ FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2Value_DayOfWeekVal
 
 
 /**
+ *  Requirements that must be true before a table is profiled for the first
+ *  time.
+ */
+@interface GTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBConditions : GTLRObject
+
+/**
+ *  Data profiles will only be generated for the database resource types
+ *  specified in this field. If not specified, defaults to
+ *  [DATABASE_RESOURCE_TYPE_ALL_SUPPORTED_TYPES].
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *types;
+
+@end
+
+
+/**
+ *  Determines what tables will have profiles generated within an organization
+ *  or project. Includes the ability to filter by regular expression patterns on
+ *  project ID, cluster, database, and database resource name.
+ */
+@interface GTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBFilter : GTLRObject
+
+/** A specific set of database resources for this filter to apply to. */
+@property(nonatomic, strong, nullable) GTLRDLP_GooglePrivacyDlpV2DatabaseResourceCollection *collection;
+
+/**
+ *  The database resource to scan. Targets including this can only include one
+ *  target (the target with this database resource reference).
+ */
+@property(nonatomic, strong, nullable) GTLRDLP_GooglePrivacyDlpV2AlloyDBDatabaseResourceReference *databaseResourceReference;
+
+/**
+ *  Catch-all. This should always be the last target in the list because
+ *  anything above it will apply first. Should only appear once in a
+ *  configuration. If none is specified, a default one will be added
+ *  automatically.
+ */
+@property(nonatomic, strong, nullable) GTLRDLP_GooglePrivacyDlpV2AllOtherDatabaseResources *others;
+
+@end
+
+
+/**
+ *  How often existing tables should have their profiles refreshed. New tables
+ *  are scanned as quickly as possible depending on system capacity.
+ */
+@interface GTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBGenerationCadence : GTLRObject
+
+/**
+ *  Governs when to update data profiles when the inspection rules defined by
+ *  the `InspectTemplate` change. If not set, changing the template will not
+ *  cause a data profile to update.
+ */
+@property(nonatomic, strong, nullable) GTLRDLP_GooglePrivacyDlpV2DiscoveryInspectTemplateModifiedCadence *inspectTemplateModifiedCadence;
+
+/**
+ *  Data changes (non-schema changes) in AlloyDB tables can't trigger
+ *  reprofiling. If you set this field, profiles are refreshed at this frequency
+ *  regardless of whether the underlying tables have changed. Defaults to never.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBGenerationCadence_RefreshFrequency_UpdateFrequencyDaily
+ *        The data profile can be updated up to once every 24 hours. (Value:
+ *        "UPDATE_FREQUENCY_DAILY")
+ *    @arg @c kGTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBGenerationCadence_RefreshFrequency_UpdateFrequencyMonthly
+ *        The data profile can be updated up to once every 30 days. Default.
+ *        (Value: "UPDATE_FREQUENCY_MONTHLY")
+ *    @arg @c kGTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBGenerationCadence_RefreshFrequency_UpdateFrequencyNever
+ *        After the data profile is created, it will never be updated. (Value:
+ *        "UPDATE_FREQUENCY_NEVER")
+ *    @arg @c kGTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBGenerationCadence_RefreshFrequency_UpdateFrequencyUnspecified
+ *        Unspecified. (Value: "UPDATE_FREQUENCY_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *refreshFrequency;
+
+/** When to reprofile if the schema has changed. */
+@property(nonatomic, strong, nullable) GTLRDLP_GooglePrivacyDlpV2AlloyDBSchemaModifiedCadence *schemaModifiedCadence;
+
+@end
+
+
+/**
  *  Requirements that must be true before a table is scanned in discovery for
  *  the first time. There is an AND relationship between the top-level
  *  attributes. Additionally, minimum conditions with an OR relationship that
@@ -7464,9 +7796,9 @@ FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2Value_DayOfWeekVal
 @property(nonatomic, strong, nullable) GTLRDLP_GooglePrivacyDlpV2OtherCloudDiscoveryStartingLocation *otherCloudStartingLocation;
 
 /**
- *  Optional. Processing location configuration. Vertex AI dataset scanning will
- *  set processing_location.image_fallback_type to MultiRegionProcessing by
- *  default.
+ *  Optional. Processing location configuration. Scanning managed datasets in
+ *  Gemini will set processing_location.image_fallback_type to
+ *  MultiRegionProcessing by default.
  */
 @property(nonatomic, strong, nullable) GTLRDLP_GooglePrivacyDlpV2ProcessingLocation *processingLocation;
 
@@ -7763,6 +8095,12 @@ FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2Value_DayOfWeekVal
 @interface GTLRDLP_GooglePrivacyDlpV2DiscoveryTarget : GTLRObject
 
 /**
+ *  AlloyDB target for Discovery. The first target to match a table will be the
+ *  one applied.
+ */
+@property(nonatomic, strong, nullable) GTLRDLP_GooglePrivacyDlpV2AlloyDBDiscoveryTarget *alloydbTarget;
+
+/**
  *  BigQuery target for Discovery. The first target to match a table will be the
  *  one applied.
  */
@@ -7794,12 +8132,14 @@ FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2Value_DayOfWeekVal
 @property(nonatomic, strong, nullable) GTLRDLP_GooglePrivacyDlpV2SecretsDiscoveryTarget *secretsTarget;
 
 /**
- *  Vertex AI dataset target for Discovery. The first target to match a dataset
- *  will be the one applied. Note that discovery for Vertex AI can incur Cloud
- *  Storage Class B operation charges for storage.objects.get operations and
- *  retrieval fees. For more information, see [Cloud Storage
- *  pricing](https://cloud.google.com/storage/pricing#price-tables). Note that
- *  discovery for Vertex AI dataset will not be able to scan images unless
+ *  Discovery target for [managed datasets in
+ *  Gemini](https://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/datasets/overview)
+ *  (also called _managed datasets_). The first target to match a dataset is the
+ *  one applied. Discovery for managed datasets can incur Cloud Storage Class B
+ *  operation charges for storage.objects.get operations and retrieval fees. For
+ *  more information, see [Cloud Storage
+ *  pricing](https://cloud.google.com/storage/pricing#price-tables). Discovery
+ *  for managed datasets can't scan images unless
  *  DiscoveryConfig.processing_location.image_fallback_location has
  *  multi_region_processing or global_processing configured.
  */
@@ -7815,14 +8155,14 @@ FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2Value_DayOfWeekVal
 @interface GTLRDLP_GooglePrivacyDlpV2DiscoveryVertexDatasetConditions : GTLRObject
 
 /**
- *  Vertex AI dataset must have been created after this date. Used to avoid
+ *  The managed dataset must have been created after this date. Used to avoid
  *  backfilling.
  */
 @property(nonatomic, strong, nullable) GTLRDateTime *createdAfter;
 
 /**
- *  Minimum age a Vertex AI dataset must have. If set, the value must be 1 hour
- *  or greater.
+ *  Minimum age a managed dataset must have. If set, the value must be 1 hour or
+ *  greater.
  */
 @property(nonatomic, strong, nullable) GTLRDuration *minAge;
 
@@ -7836,7 +8176,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2Value_DayOfWeekVal
  */
 @interface GTLRDLP_GooglePrivacyDlpV2DiscoveryVertexDatasetFilter : GTLRObject
 
-/** A specific set of Vertex AI datasets for this filter to apply to. */
+/** A specific set of managed datasets for this filter to apply to. */
 @property(nonatomic, strong, nullable) GTLRDLP_GooglePrivacyDlpV2VertexDatasetCollection *collection;
 
 /**
@@ -8573,7 +8913,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2Value_DayOfWeekVal
 
 /**
  *  The file store path. * Cloud Storage: `gs://{bucket}` * Amazon S3:
- *  `s3://{bucket}` * Vertex AI dataset:
+ *  `s3://{bucket}` * Managed dataset in Gemini:
  *  `projects/{project_number}/locations/{location}/datasets/{dataset_id}`
  */
 @property(nonatomic, copy, nullable) NSString *fileStorePath;
@@ -12363,8 +12703,8 @@ FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2Value_DayOfWeekVal
 
 
 /**
- *  A related resource. Examples: * The source BigQuery table for a Vertex AI
- *  dataset. * The source Cloud Storage bucket for a Vertex AI dataset.
+ *  A related resource. Examples: * The source BigQuery table for a managed
+ *  dataset. * The source Cloud Storage bucket for a managed dataset.
  */
 @interface GTLRDLP_GooglePrivacyDlpV2RelatedResource : GTLRObject
 
@@ -13016,11 +13356,26 @@ FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2Value_DayOfWeekVal
  */
 @interface GTLRDLP_GooglePrivacyDlpV2TableDataProfile : GTLRObject
 
+/**
+ *  The name of the cluster containing the table, if the resource profiled is
+ *  contained within a cluster. For example, if an AlloyDB table was profiled,
+ *  the value of this field is the name of the [AlloyDB
+ *  cluster](https://docs.cloud.google.com/alloydb/docs/overview#clusters) that
+ *  contains the table.
+ */
+@property(nonatomic, copy, nullable) NSString *cluster;
+
 /** The snapshot of the configurations used to generate the profile. */
 @property(nonatomic, strong, nullable) GTLRDLP_GooglePrivacyDlpV2DataProfileConfigSnapshot *configSnapshot;
 
 /** The time at which the table was created. */
 @property(nonatomic, strong, nullable) GTLRDateTime *createTime;
+
+/**
+ *  The name of the database containing the table, if the resource profiled is
+ *  contained within a database.
+ */
+@property(nonatomic, copy, nullable) NSString *databaseId;
 
 /** The data risk level of this table. */
 @property(nonatomic, strong, nullable) GTLRDLP_GooglePrivacyDlpV2DataRiskLevel *dataRiskLevel;
@@ -13040,6 +13395,12 @@ FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2Value_DayOfWeekVal
 
 /** The resource type that was profiled. */
 @property(nonatomic, strong, nullable) GTLRDLP_GooglePrivacyDlpV2DataSourceType *dataSourceType;
+
+/**
+ *  For resources that have multiple storage locations, these are those regions.
+ *  This will always include the processing location.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *dataStorageLocations;
 
 /** Domains associated with the profile. */
 @property(nonatomic, strong, nullable) NSArray<GTLRDLP_GooglePrivacyDlpV2Domain *> *domains;
@@ -13144,6 +13505,12 @@ FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2Value_DayOfWeekVal
  */
 @property(nonatomic, strong, nullable) NSNumber *scannedColumnCount;
 
+/**
+ *  The name of the schema containing the table, if the resource profiled is
+ *  contained within a schema, as, for example, with Cloud SQL.
+ */
+@property(nonatomic, copy, nullable) NSString *schemaId;
+
 /** The sensitivity score of this table. */
 @property(nonatomic, strong, nullable) GTLRDLP_GooglePrivacyDlpV2SensitivityScore *sensitivityScore;
 
@@ -13175,8 +13542,9 @@ FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2Value_DayOfWeekVal
 
 /**
  *  The tags attached to the table, including any tags attached during
- *  profiling. Because tags are attached to Cloud SQL instances rather than
- *  Cloud SQL tables, this field is empty for Cloud SQL table profiles.
+ *  profiling. Because tags are attached to Cloud SQL instances and AlloyDB
+ *  clusters rather than individual tables, this field is empty for Cloud SQL
+ *  and AlloyDB table profiles.
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRDLP_GooglePrivacyDlpV2Tag *> *tags;
 
@@ -14154,7 +14522,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2Value_DayOfWeekVal
 
 
 /**
- *  Target used to match against for discovery with Vertex AI datasets.
+ *  Target used to match against for discovery for managed datasets in Gemini.
  */
 @interface GTLRDLP_GooglePrivacyDlpV2VertexDatasetDiscoveryTarget : GTLRObject
 
@@ -14214,14 +14582,15 @@ FOUNDATION_EXTERN NSString * const kGTLRDLP_GooglePrivacyDlpV2Value_DayOfWeekVal
 
 
 /**
- *  Identifies a single Vertex AI resource. Only datasets are supported.
+ *  Identifies a single Gemini platform resource. Only datasets are supported.
  */
 @interface GTLRDLP_GooglePrivacyDlpV2VertexDatasetResourceReference : GTLRObject
 
 /**
- *  Required. The name of the Vertex AI resource. If set within a project-level
- *  configuration, the specified resource must be within the project. Examples:
- *  * `projects/{project}/locations/{location}/datasets/{dataset}`
+ *  Required. The name of the Gemini platform resource. If set within a
+ *  project-level configuration, the specified resource must be within the
+ *  project. Examples: *
+ *  `projects/{project}/locations/{location}/datasets/{dataset}`
  */
 @property(nonatomic, copy, nullable) NSString *datasetResourceName;
 

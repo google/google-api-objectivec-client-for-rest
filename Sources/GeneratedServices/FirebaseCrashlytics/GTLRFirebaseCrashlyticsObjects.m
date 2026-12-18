@@ -4,8 +4,11 @@
 // API:
 //   Firebase Crashlytics API (firebasecrashlytics/v1alpha)
 // Description:
-//   This service provides an API for mobile app developers to request deletion
-//   of user's crash reports.
+//   Provides programmatic access to Firebase Crashlytics reports, issues,
+//   retained events, notes, alert policies, and user crash report deletion.
+//   Mirrors Firebase console operational views (up to 90 days of retention);
+//   for complete event-level exports and reconciliation, use the Crashlytics
+//   BigQuery export.
 // Documentation:
 //   https://firebase.google.com/docs/crashlytics
 
@@ -30,6 +33,11 @@ NSString * const kGTLRFirebaseCrashlytics_FirebaseSessionEvent_EventType_Session
 NSString * const kGTLRFirebaseCrashlytics_GenerateAlertPolicyRequest_AlertType_AlertTypeNewIssue = @"ALERT_TYPE_NEW_ISSUE";
 NSString * const kGTLRFirebaseCrashlytics_GenerateAlertPolicyRequest_AlertType_AlertTypeRegressedIssue = @"ALERT_TYPE_REGRESSED_ISSUE";
 NSString * const kGTLRFirebaseCrashlytics_GenerateAlertPolicyRequest_AlertType_AlertTypeUnspecified = @"ALERT_TYPE_UNSPECIFIED";
+
+// GTLRFirebaseCrashlytics_GenerateAlertPolicyRequest.channelFormat
+NSString * const kGTLRFirebaseCrashlytics_GenerateAlertPolicyRequest_ChannelFormat_ChannelFormatUnspecified = @"CHANNEL_FORMAT_UNSPECIFIED";
+NSString * const kGTLRFirebaseCrashlytics_GenerateAlertPolicyRequest_ChannelFormat_Email = @"EMAIL";
+NSString * const kGTLRFirebaseCrashlytics_GenerateAlertPolicyRequest_ChannelFormat_Integration = @"INTEGRATION";
 
 // GTLRFirebaseCrashlytics_GenerateAlertPolicyRequest.language
 NSString * const kGTLRFirebaseCrashlytics_GenerateAlertPolicyRequest_Language_EnUs = @"EN_US";
@@ -226,11 +234,12 @@ NSString * const kGTLRFirebaseCrashlytics_Thread_ThreadState_ThreadStateWaiting 
 
 @implementation GTLRFirebaseCrashlytics_Event
 @dynamic appOrientation, blameFrame, breadcrumbs, browser, buildStamp,
-         bundleOrPackage, crashlyticsSdkVersion, customKeys, device,
-         deviceOrientation, errors, eventId, eventTime, exceptions,
-         installationUuid, issue, issueSubtitle, issueTitle, issueVariant, logs,
-         memory, name, operatingSystem, platform, processState, receivedTime,
-         routePath, sessionId, storage, threads, user, version;
+         bundleOrPackage, crashlyticsSdkVersion, crashlyticsSessionId,
+         customKeys, device, deviceOrientation, errors, eventId, eventTime,
+         exceptions, installationUuid, issue, issueSubtitle, issueTitle,
+         issueVariant, logs, memory, name, operatingSystem, platform,
+         processState, receivedTime, routePath, sessionId, storage, threads,
+         user, version;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
@@ -305,7 +314,7 @@ NSString * const kGTLRFirebaseCrashlytics_Thread_ThreadState_ThreadStateWaiting 
 //
 
 @implementation GTLRFirebaseCrashlytics_GenerateAlertPolicyRequest
-@dynamic alertType, language;
+@dynamic alertType, channelFormat, language;
 @end
 
 

@@ -95,6 +95,29 @@ FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuiteSourcesSimulator;
 FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuiteSourcesSourceUnspecified;
 
 // ----------------------------------------------------------------------------
+// view
+
+/**
+ *  Excludes large fields (original_resource, new_resource,
+ *  dependent_resources).
+ *
+ *  Value: "BASIC"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuiteViewBasic;
+/**
+ *  Includes all fields.
+ *
+ *  Value: "FULL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuiteViewFull;
+/**
+ *  Not specified. Treated as BASIC.
+ *
+ *  Value: "VIEW_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuiteViewViewUnspecified;
+
+// ----------------------------------------------------------------------------
 // Query Classes
 //
 
@@ -458,6 +481,21 @@ FOUNDATION_EXTERN NSString * const kGTLRCustomerEngagementSuiteSourcesSourceUnsp
 
 /** Required. The resource name of the app to list changelogs from. */
 @property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Optional. Specifies whether response should include all fields or just the
+ *  metadata.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRCustomerEngagementSuiteViewViewUnspecified Not specified.
+ *        Treated as BASIC. (Value: "VIEW_UNSPECIFIED")
+ *    @arg @c kGTLRCustomerEngagementSuiteViewBasic Excludes large fields
+ *        (original_resource, new_resource, dependent_resources). (Value:
+ *        "BASIC")
+ *    @arg @c kGTLRCustomerEngagementSuiteViewFull Includes all fields. (Value:
+ *        "FULL")
+ */
+@property(nonatomic, copy, nullable) NSString *view;
 
 /**
  *  Fetches a @c GTLRCustomerEngagementSuite_ListChangelogsResponse.

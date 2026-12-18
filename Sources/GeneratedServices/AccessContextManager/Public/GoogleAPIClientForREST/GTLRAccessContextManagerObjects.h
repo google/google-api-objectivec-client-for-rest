@@ -1888,7 +1888,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAccessContextManager_VpcAccessibleServic
 
 
 /**
- *  A configured service perimeter returned by Access Context Manager.
+ *  A configured ServicePerimeter returned by Access Context Manager.
  */
 @interface GTLRAccessContextManager_LookupConfiguredServicePerimeterResponse : GTLRObject
 
@@ -1905,16 +1905,16 @@ FOUNDATION_EXTERN NSString * const kGTLRAccessContextManager_VpcAccessibleServic
 @property(nonatomic, copy, nullable) NSString *restrictedResourceDryRun;
 
 /**
- *  Fully qualified name of the configured enforced perimeter. Format:
- *  `accessPolicies/{policy_id}/servicePerimeters/{perimeter_name}` This field
- *  is empty if no enforced perimeter applies.
+ *  Fully qualified name of the configured enforced perimeter. This field is
+ *  empty if no enforced perimeter applies. Format:
+ *  `accessPolicies/{policy_id}/servicePerimeters/{perimeter_name}`
  */
 @property(nonatomic, copy, nullable) NSString *servicePerimeter;
 
 /**
- *  Fully qualified name of the configured dry-run perimeter. Format:
- *  `accessPolicies/{policy_id}/servicePerimeters/{perimeter_name}` This field
- *  is empty if no dry-run perimeter configuration applies.
+ *  Fully qualified name of the configured dry-run perimeter. This field is
+ *  empty if no dry-run perimeter configuration applies. Format:
+ *  `accessPolicies/{policy_id}/servicePerimeters/{perimeter_name}`
  */
 @property(nonatomic, copy, nullable) NSString *servicePerimeterDryRun;
 
@@ -2197,8 +2197,13 @@ FOUNDATION_EXTERN NSString * const kGTLRAccessContextManager_VpcAccessibleServic
  *  *` * All Workforce Pools in a Google Cloud organization:
  *  `principalSet://cloudresourcemanager.googleapis.com/organizations/{organization_id}/type/WorkforcePool`
  *  Bindings created for all Workforce Pools in a Google Cloud organization
- *  support only `scoped_access_settings` with the `restricted_project` client
- *  scope and active `session_settings`. No other configurations are allowed.
+ *  support only `scoped_access_settings` with the `restricted_project` or
+ *  `restricted_client_application` client scope and active `session_settings`.
+ *  A `restricted_project` scope applies to all OAuth apps owned by the
+ *  specified project. For `restricted_client_application`, only supported
+ *  Google Cloud applications are allowed, and each application must be
+ *  identified by `name` (for example, `Gemini Enterprise Desktop`); `client_id`
+ *  isn't supported. No other configurations are allowed.
  */
 @property(nonatomic, copy, nullable) NSString *federatedPrincipal;
 

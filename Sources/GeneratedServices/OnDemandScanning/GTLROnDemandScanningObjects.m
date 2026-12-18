@@ -1597,7 +1597,7 @@ NSString * const kGTLROnDemandScanning_WorkspacePolicyResult_Verdict_VerdictUnsp
 @dynamic architecture, binarySourceInfo, binaryVersion, cpeUri, dependencyChain,
          fileLocation, hashDigest, ingestionSources, layerDetails, licenses,
          maintainer, os, osVersion, package, packageType, patchedCve,
-         sourceVersion, unused, version;
+         sourceVersion, unused, vendor, version;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{

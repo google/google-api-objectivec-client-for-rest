@@ -2265,6 +2265,15 @@ NS_ASSUME_NONNULL_BEGIN
 @property(nonatomic, copy, nullable) NSString *parent;
 
 /**
+ *  Optional. Setting this field to `true` will opt the request into returning
+ *  the resources that are reachable, and into including the names of those that
+ *  were unreachable in the [ListAuthorizationPoliciesResponse.unreachable]
+ *  field. This can only be `true` when reading across collections e.g. when
+ *  `parent` is set to `"projects/example/locations/-"`.
+ */
+@property(nonatomic, assign) BOOL returnPartialSuccess;
+
+/**
  *  Fetches a @c GTLRNetworkSecurity_ListAuthorizationPoliciesResponse.
  *
  *  Lists AuthorizationPolicies in a given project and location.
@@ -7932,8 +7941,8 @@ NS_ASSUME_NONNULL_BEGIN
 /**
  *  Required. Name of the resource. Name is of the form
  *  projects/{project}/locations/{location}/tlsInspectionPolicies/{tls_inspection_policy}
- *  tls_inspection_policy should match the
- *  pattern:(^[a-z]([a-z0-9-]{0,61}[a-z0-9])?$).
+ *  tls_inspection_policy should match the pattern:
+ *  `(^[a-z]([a-z0-9-]{0,61}[a-z0-9])?$)`.
  */
 @property(nonatomic, copy, nullable) NSString *name;
 
@@ -7957,8 +7966,8 @@ NS_ASSUME_NONNULL_BEGIN
  *    the query.
  *  @param name Required. Name of the resource. Name is of the form
  *    projects/{project}/locations/{location}/tlsInspectionPolicies/{tls_inspection_policy}
- *    tls_inspection_policy should match the
- *    pattern:(^[a-z]([a-z0-9-]{0,61}[a-z0-9])?$).
+ *    tls_inspection_policy should match the pattern:
+ *    `(^[a-z]([a-z0-9-]{0,61}[a-z0-9])?$)`.
  *
  *  @return GTLRNetworkSecurityQuery_ProjectsLocationsTlsInspectionPoliciesPatch
  */

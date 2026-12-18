@@ -477,7 +477,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDataprocTaskStatusTaskStatusUnspecified;
 @interface GTLRDataprocQuery_ProjectsLocationsAutoscalingPoliciesUpdate : GTLRDataprocQuery
 
 /**
- *  Output only. The "resource name" of the autoscaling policy, as described in
+ *  Identifier. The "resource name" of the autoscaling policy, as described in
  *  https://cloud.google.com/apis/design/resource_names. For
  *  projects.regions.autoscalingPolicies, the resource name of the policy has
  *  the following format:
@@ -495,7 +495,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDataprocTaskStatusTaskStatusUnspecified;
  *  because all updates will be full replacements.
  *
  *  @param object The @c GTLRDataproc_AutoscalingPolicy to include in the query.
- *  @param name Output only. The "resource name" of the autoscaling policy, as
+ *  @param name Identifier. The "resource name" of the autoscaling policy, as
  *    described in https://cloud.google.com/apis/design/resource_names. For
  *    projects.regions.autoscalingPolicies, the resource name of the policy has
  *    the following format:
@@ -4199,7 +4199,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDataprocTaskStatusTaskStatusUnspecified;
 @interface GTLRDataprocQuery_ProjectsLocationsWorkflowTemplatesUpdate : GTLRDataprocQuery
 
 /**
- *  Output only. The resource name of the workflow template, as described in
+ *  Identifier. The resource name of the workflow template, as described in
  *  https://cloud.google.com/apis/design/resource_names. For
  *  projects.regions.workflowTemplates, the resource name of the template has
  *  the following format:
@@ -4217,7 +4217,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDataprocTaskStatusTaskStatusUnspecified;
  *  version that matches the current server version.
  *
  *  @param object The @c GTLRDataproc_WorkflowTemplate to include in the query.
- *  @param name Output only. The resource name of the workflow template, as
+ *  @param name Identifier. The resource name of the workflow template, as
  *    described in https://cloud.google.com/apis/design/resource_names. For
  *    projects.regions.workflowTemplates, the resource name of the template has
  *    the following format:
@@ -4559,7 +4559,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDataprocTaskStatusTaskStatusUnspecified;
 @interface GTLRDataprocQuery_ProjectsRegionsAutoscalingPoliciesUpdate : GTLRDataprocQuery
 
 /**
- *  Output only. The "resource name" of the autoscaling policy, as described in
+ *  Identifier. The "resource name" of the autoscaling policy, as described in
  *  https://cloud.google.com/apis/design/resource_names. For
  *  projects.regions.autoscalingPolicies, the resource name of the policy has
  *  the following format:
@@ -4577,7 +4577,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDataprocTaskStatusTaskStatusUnspecified;
  *  because all updates will be full replacements.
  *
  *  @param object The @c GTLRDataproc_AutoscalingPolicy to include in the query.
- *  @param name Output only. The "resource name" of the autoscaling policy, as
+ *  @param name Identifier. The "resource name" of the autoscaling policy, as
  *    described in https://cloud.google.com/apis/design/resource_names. For
  *    projects.regions.autoscalingPolicies, the resource name of the policy has
  *    the following format:
@@ -5220,12 +5220,12 @@ FOUNDATION_EXTERN NSString * const kGTLRDataprocTaskStatusTaskStatusUnspecified;
  *  5, the update_mask parameter would be
  *  config.secondary_worker_config.num_instances, and the PATCH request body
  *  would be set as follows: { "config":{ "secondaryWorkerConfig":{
- *  "numInstances":"5" } } } *Note:* Currently, only the following fields can be
- *  updated: *Mask* *Purpose* *labels* Update labels
- *  *config.worker_config.num_instances* Resize primary worker group
- *  *config.secondary_worker_config.num_instances* Resize secondary worker group
- *  config.autoscaling_config.policy_uri Use, stop using, or change autoscaling
- *  policies
+ *  "numInstances":"5" } } } Wildcard * is not supported. Currently, only the
+ *  following fields can be updated: labels: Updates labels
+ *  config.worker_config.num_instances: Resizes primary worker group
+ *  config.secondary_worker_config.num_instances: Resizes secondary worker group
+ *  config.autoscaling_config.policy_uri: Uses, stops using, or changes
+ *  autoscaling policies
  *
  *  String format is a comma-separated list of fields.
  */
@@ -6710,7 +6710,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDataprocTaskStatusTaskStatusUnspecified;
 @interface GTLRDataprocQuery_ProjectsRegionsWorkflowTemplatesUpdate : GTLRDataprocQuery
 
 /**
- *  Output only. The resource name of the workflow template, as described in
+ *  Identifier. The resource name of the workflow template, as described in
  *  https://cloud.google.com/apis/design/resource_names. For
  *  projects.regions.workflowTemplates, the resource name of the template has
  *  the following format:
@@ -6728,7 +6728,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDataprocTaskStatusTaskStatusUnspecified;
  *  version that matches the current server version.
  *
  *  @param object The @c GTLRDataproc_WorkflowTemplate to include in the query.
- *  @param name Output only. The resource name of the workflow template, as
+ *  @param name Identifier. The resource name of the workflow template, as
  *    described in https://cloud.google.com/apis/design/resource_names. For
  *    projects.regions.workflowTemplates, the resource name of the template has
  *    the following format:

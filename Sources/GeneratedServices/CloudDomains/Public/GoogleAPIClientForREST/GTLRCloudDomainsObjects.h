@@ -1715,8 +1715,11 @@ GTLR_DEPRECATED
 /**
  *  Configures a `RRSetRoutingPolicy` that routes based on the geo location of
  *  the querying user.
+ *
+ *  @note This class supports NSFastEnumeration and indexed subscripting over
+ *        its "items" property.
  */
-@interface GTLRCloudDomains_GeoPolicy : GTLRObject
+@interface GTLRCloudDomains_GeoPolicy : GTLRCollectionObject
 
 /**
  *  Without fencing, if health check fails for all configured items in the
@@ -1734,8 +1737,13 @@ GTLR_DEPRECATED
 /**
  *  The primary geo routing configuration. If there are multiple items with the
  *  same location, an error is returned instead.
+ *
+ *  @note This property is used to support NSFastEnumeration and indexed
+ *        subscripting on this class.
  */
-@property(nonatomic, strong, nullable) NSArray<GTLRCloudDomains_GeoPolicyItem *> *item;
+@property(nonatomic, strong, nullable) NSArray<GTLRCloudDomains_GeoPolicyItem *> *items;
+
+@property(nonatomic, copy, nullable) NSString *kind;
 
 @end
 
@@ -1752,6 +1760,8 @@ GTLR_DEPRECATED
  */
 @property(nonatomic, strong, nullable) GTLRCloudDomains_HealthCheckTargets *healthCheckedTargets;
 
+@property(nonatomic, copy, nullable) NSString *kind;
+
 /**
  *  The geo-location granularity is a GCP region. This location string should
  *  correspond to a GCP region. e.g. "us-east1", "southamerica-east1",
@@ -1759,14 +1769,14 @@ GTLR_DEPRECATED
  */
 @property(nonatomic, copy, nullable) NSString *location;
 
-@property(nonatomic, strong, nullable) NSArray<NSString *> *rrdata;
+@property(nonatomic, strong, nullable) NSArray<NSString *> *rrdatas;
 
 /**
  *  DNSSEC generated signatures for all the `rrdata` within this item. When
  *  using health-checked targets for DNSSEC-enabled zones, you can only use at
  *  most one health-checked IP address per item.
  */
-@property(nonatomic, strong, nullable) NSArray<NSString *> *signatureRrdata;
+@property(nonatomic, strong, nullable) NSArray<NSString *> *signatureRrdatas;
 
 @end
 
@@ -1864,7 +1874,7 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) NSArray<NSString *> *externalEndpoints;
 
 /** Configuration for internal load balancers to be health checked. */
-@property(nonatomic, strong, nullable) NSArray<GTLRCloudDomains_LoadBalancerTarget *> *internalLoadBalancer;
+@property(nonatomic, strong, nullable) NSArray<GTLRCloudDomains_LoadBalancerTarget *> *internalLoadBalancers;
 
 @end
 
@@ -2026,6 +2036,8 @@ GTLR_DEPRECATED
  *        "UNDEFINED"
  */
 @property(nonatomic, copy, nullable) NSString *ipProtocol;
+
+@property(nonatomic, copy, nullable) NSString *kind;
 
 /**
  *  The type of load balancer specified by this target. This value must match
@@ -2593,6 +2605,8 @@ GTLR_DEPRECATED
  */
 @property(nonatomic, strong, nullable) GTLRCloudDomains_GeoPolicy *backupGeoTargets;
 
+@property(nonatomic, copy, nullable) NSString *kind;
+
 /**
  *  Endpoints that are health checked before making the routing decision.
  *  Unhealthy endpoints are omitted from the results. If all endpoints are
@@ -2943,6 +2957,8 @@ GTLR_DEPRECATED
  */
 @interface GTLRCloudDomains_ResourceRecordSet : GTLRObject
 
+@property(nonatomic, copy, nullable) NSString *kind;
+
 /** For example, www.example.com. */
 @property(nonatomic, copy, nullable) NSString *name;
 
@@ -2958,10 +2974,9 @@ GTLR_DEPRECATED
  *  As defined in RFC 1035 (section 5) and RFC 1034 (section 3.6.1) -- see
  *  examples.
  */
-@property(nonatomic, strong, nullable) NSArray<NSString *> *rrdata;
+@property(nonatomic, strong, nullable) NSArray<NSString *> *rrdatas;
 
-/** As defined in RFC 4034 (section 3.2). */
-@property(nonatomic, strong, nullable) NSArray<NSString *> *signatureRrdata;
+@property(nonatomic, strong, nullable) NSArray<NSString *> *signatureRrdatas;
 
 /**
  *  Number of seconds that this `ResourceRecordSet` can be cached by resolvers.
@@ -3101,6 +3116,7 @@ GTLR_DEPRECATED
  */
 @property(nonatomic, copy, nullable) NSString *healthCheck;
 
+@property(nonatomic, copy, nullable) NSString *kind;
 @property(nonatomic, strong, nullable) GTLRCloudDomains_PrimaryBackupPolicy *primaryBackup;
 @property(nonatomic, strong, nullable) GTLRCloudDomains_WrrPolicy *wrr;
 @property(nonatomic, strong, nullable) GTLRCloudDomains_WrrPolicy *wrrPolicy GTLR_DEPRECATED;
@@ -3311,10 +3327,21 @@ GTLR_DEPRECATED
 /**
  *  Configures a RRSetRoutingPolicy that routes in a weighted round robin
  *  fashion.
+ *
+ *  @note This class supports NSFastEnumeration and indexed subscripting over
+ *        its "items" property.
  */
-@interface GTLRCloudDomains_WrrPolicy : GTLRObject
+@interface GTLRCloudDomains_WrrPolicy : GTLRCollectionObject
 
-@property(nonatomic, strong, nullable) NSArray<GTLRCloudDomains_WrrPolicyItem *> *item;
+/**
+ *  items
+ *
+ *  @note This property is used to support NSFastEnumeration and indexed
+ *        subscripting on this class.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRCloudDomains_WrrPolicyItem *> *items;
+
+@property(nonatomic, copy, nullable) NSString *kind;
 
 @end
 
@@ -3333,14 +3360,15 @@ GTLR_DEPRECATED
  */
 @property(nonatomic, strong, nullable) GTLRCloudDomains_HealthCheckTargets *healthCheckedTargets;
 
-@property(nonatomic, strong, nullable) NSArray<NSString *> *rrdata;
+@property(nonatomic, copy, nullable) NSString *kind;
+@property(nonatomic, strong, nullable) NSArray<NSString *> *rrdatas;
 
 /**
  *  DNSSEC generated signatures for all the `rrdata` within this item. When
  *  using health-checked targets for DNSSEC-enabled zones, you can only use at
  *  most one health-checked IP address per item.
  */
-@property(nonatomic, strong, nullable) NSArray<NSString *> *signatureRrdata;
+@property(nonatomic, strong, nullable) NSArray<NSString *> *signatureRrdatas;
 
 /**
  *  The weight corresponding to this `WrrPolicyItem` object. When multiple

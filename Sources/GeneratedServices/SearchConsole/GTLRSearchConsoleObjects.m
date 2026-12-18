@@ -59,6 +59,7 @@ NSString * const kGTLRSearchConsole_AmpIssue_Severity_SeverityUnspecified = @"SE
 NSString * const kGTLRSearchConsole_AmpIssue_Severity_Warning  = @"WARNING";
 
 // GTLRSearchConsole_ApiDimensionFilter.dimension
+NSString * const kGTLRSearchConsole_ApiDimensionFilter_Dimension_BrandedClassification = @"BRANDED_CLASSIFICATION";
 NSString * const kGTLRSearchConsole_ApiDimensionFilter_Dimension_Country = @"COUNTRY";
 NSString * const kGTLRSearchConsole_ApiDimensionFilter_Dimension_Device = @"DEVICE";
 NSString * const kGTLRSearchConsole_ApiDimensionFilter_Dimension_Page = @"PAGE";
@@ -75,6 +76,14 @@ NSString * const kGTLRSearchConsole_ApiDimensionFilter_OperatorProperty_NotEqual
 
 // GTLRSearchConsole_ApiDimensionFilterGroup.groupType
 NSString * const kGTLRSearchConsole_ApiDimensionFilterGroup_GroupType_And = @"AND";
+
+// GTLRSearchConsole_ApiDimensionFilterList.dimension
+NSString * const kGTLRSearchConsole_ApiDimensionFilterList_Dimension_BrandedClassification = @"BRANDED_CLASSIFICATION";
+NSString * const kGTLRSearchConsole_ApiDimensionFilterList_Dimension_Country = @"COUNTRY";
+NSString * const kGTLRSearchConsole_ApiDimensionFilterList_Dimension_Device = @"DEVICE";
+NSString * const kGTLRSearchConsole_ApiDimensionFilterList_Dimension_Page = @"PAGE";
+NSString * const kGTLRSearchConsole_ApiDimensionFilterList_Dimension_Query = @"QUERY";
+NSString * const kGTLRSearchConsole_ApiDimensionFilterList_Dimension_SearchAppearance = @"SEARCH_APPEARANCE";
 
 // GTLRSearchConsole_IndexStatusInspectionResult.crawledAs
 NSString * const kGTLRSearchConsole_IndexStatusInspectionResult_CrawledAs_CrawlingUserAgentUnspecified = @"CRAWLING_USER_AGENT_UNSPECIFIED";
@@ -161,6 +170,13 @@ NSString * const kGTLRSearchConsole_RunMobileFriendlyTestResponse_MobileFriendli
 NSString * const kGTLRSearchConsole_RunMobileFriendlyTestResponse_MobileFriendliness_MobileFriendlyTestResultUnspecified = @"MOBILE_FRIENDLY_TEST_RESULT_UNSPECIFIED";
 NSString * const kGTLRSearchConsole_RunMobileFriendlyTestResponse_MobileFriendliness_NotMobileFriendly = @"NOT_MOBILE_FRIENDLY";
 
+// GTLRSearchConsole_ScPlatformProperty.platform
+NSString * const kGTLRSearchConsole_ScPlatformProperty_Platform_Instagram = @"INSTAGRAM";
+NSString * const kGTLRSearchConsole_ScPlatformProperty_Platform_PlatformUnspecified = @"PLATFORM_UNSPECIFIED";
+NSString * const kGTLRSearchConsole_ScPlatformProperty_Platform_Tiktok = @"TIKTOK";
+NSString * const kGTLRSearchConsole_ScPlatformProperty_Platform_X = @"X";
+NSString * const kGTLRSearchConsole_ScPlatformProperty_Platform_Youtube = @"YOUTUBE";
+
 // GTLRSearchConsole_SearchAnalyticsQueryRequest.aggregationType
 NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_AggregationType_Auto = @"AUTO";
 NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_AggregationType_ByNewsShowcasePanel = @"BY_NEWS_SHOWCASE_PANEL";
@@ -174,6 +190,7 @@ NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_DataState_Final 
 NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_DataState_HourlyAll = @"HOURLY_ALL";
 
 // GTLRSearchConsole_SearchAnalyticsQueryRequest.dimensions
+NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_Dimensions_BrandedClassification = @"BRANDED_CLASSIFICATION";
 NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_Dimensions_Country = @"COUNTRY";
 NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_Dimensions_Date = @"DATE";
 NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_Dimensions_Device = @"DEVICE";
@@ -182,6 +199,11 @@ NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_Dimensions_Page 
 NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_Dimensions_Query = @"QUERY";
 NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_Dimensions_SearchAppearance = @"SEARCH_APPEARANCE";
 
+// GTLRSearchConsole_SearchAnalyticsQueryRequest.scope
+NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_Scope_GenerativeAi = @"GENERATIVE_AI";
+NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_Scope_Overall = @"OVERALL";
+NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_Scope_ScopeUnspecified = @"SCOPE_UNSPECIFIED";
+
 // GTLRSearchConsole_SearchAnalyticsQueryRequest.searchType
 NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_SearchType_Discover = @"DISCOVER";
 NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_SearchType_GoogleNews = @"GOOGLE_NEWS";
@@ -189,6 +211,7 @@ NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_SearchType_Image
 NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_SearchType_News = @"NEWS";
 NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_SearchType_Video = @"VIDEO";
 NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_SearchType_Web = @"WEB";
+NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_SearchType_WebMultimodal = @"WEB_MULTIMODAL";
 
 // GTLRSearchConsole_SearchAnalyticsQueryRequest.type
 NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_Type_Discover = @"DISCOVER";
@@ -197,6 +220,7 @@ NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_Type_Image = @"I
 NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_Type_News = @"NEWS";
 NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_Type_Video = @"VIDEO";
 NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_Type_Web = @"WEB";
+NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_Type_WebMultimodal = @"WEB_MULTIMODAL";
 
 // GTLRSearchConsole_SearchAnalyticsQueryResponse.responseAggregationType
 NSString * const kGTLRSearchConsole_SearchAnalyticsQueryResponse_ResponseAggregationType_Auto = @"AUTO";
@@ -305,11 +329,30 @@ NSString * const kGTLRSearchConsole_WmxSitemapContent_Type_Web = @"WEB";
 //
 
 @implementation GTLRSearchConsole_ApiDimensionFilterGroup
-@dynamic filters, groupType;
+@dynamic filterLists, filters, groupType;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
+    @"filterLists" : [GTLRSearchConsole_ApiDimensionFilterList class],
     @"filters" : [GTLRSearchConsole_ApiDimensionFilter class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSearchConsole_ApiDimensionFilterList
+//
+
+@implementation GTLRSearchConsole_ApiDimensionFilterList
+@dynamic dimension, expressions;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"expressions" : [NSString class]
   };
   return map;
 }
@@ -532,12 +575,22 @@ NSString * const kGTLRSearchConsole_WmxSitemapContent_Type_Web = @"WEB";
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRSearchConsole_ScPlatformProperty
+//
+
+@implementation GTLRSearchConsole_ScPlatformProperty
+@dynamic handle, platform;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRSearchConsole_SearchAnalyticsQueryRequest
 //
 
 @implementation GTLRSearchConsole_SearchAnalyticsQueryRequest
 @dynamic aggregationType, dataState, dimensionFilterGroups, dimensions, endDate,
-         rowLimit, searchType, startDate, startRow, type;
+         rowLimit, scope, searchType, startDate, startRow, type;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
@@ -631,7 +684,7 @@ NSString * const kGTLRSearchConsole_WmxSitemapContent_Type_Web = @"WEB";
 //
 
 @implementation GTLRSearchConsole_WmxSite
-@dynamic permissionLevel, siteUrl;
+@dynamic permissionLevel, platformProperty, siteUrl;
 @end
 
 

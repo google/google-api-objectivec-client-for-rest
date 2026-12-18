@@ -40,7 +40,6 @@ NS_ASSUME_NONNULL_BEGIN
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeColab
- *    @c kGTLRAuthScopeColabReadonly
  */
 @interface GTLRColabQuery_OperationsGet : GTLRColabQuery
 
@@ -70,7 +69,6 @@ NS_ASSUME_NONNULL_BEGIN
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeColab
- *    @c kGTLRAuthScopeColabReadonly
  */
 @interface GTLRColabQuery_OperationsList : GTLRColabQuery
 
@@ -111,7 +109,6 @@ NS_ASSUME_NONNULL_BEGIN
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeColab
- *    @c kGTLRAuthScopeColabReadonly
  */
 @interface GTLRColabQuery_OperationsWait : GTLRColabQuery
 

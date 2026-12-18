@@ -2309,6 +2309,45 @@ FOUNDATION_EXTERN NSString * const kGTLRDataformViewDirectoryContentsViewUnspeci
 @end
 
 /**
+ *  Creates a new Workspace in a given Repository asynchronously.
+ *
+ *  Method: dataform.projects.locations.repositories.workspaces.createLongRunning
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeDataformBigquery
+ *    @c kGTLRAuthScopeDataformCloudPlatform
+ */
+@interface GTLRDataformQuery_ProjectsLocationsRepositoriesWorkspacesCreateLongRunning : GTLRDataformQuery
+
+/**
+ *  Required. The repository in which to create the workspace. Must be in the
+ *  format `projects/ * /locations/ * /repositories/ *`.
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Required. The ID to use for the workspace, which will become the final
+ *  component of the workspace's resource name.
+ */
+@property(nonatomic, copy, nullable) NSString *workspaceId;
+
+/**
+ *  Fetches a @c GTLRDataform_Operation.
+ *
+ *  Creates a new Workspace in a given Repository asynchronously.
+ *
+ *  @param object The @c GTLRDataform_Workspace to include in the query.
+ *  @param parent Required. The repository in which to create the workspace.
+ *    Must be in the format `projects/ * /locations/ * /repositories/ *`.
+ *
+ *  @return GTLRDataformQuery_ProjectsLocationsRepositoriesWorkspacesCreateLongRunning
+ */
++ (instancetype)queryWithObject:(GTLRDataform_Workspace *)object
+                         parent:(NSString *)parent;
+
+@end
+
+/**
  *  Deletes a single Workspace.
  *
  *  Method: dataform.projects.locations.repositories.workspaces.delete

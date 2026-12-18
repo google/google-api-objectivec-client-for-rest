@@ -959,7 +959,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDatastream_ValidationMessage_Level_Warni
 /** Profile for connecting to an Oracle source. */
 @property(nonatomic, strong, nullable) GTLRDatastream_OracleProfile *oracleProfile;
 
-/** Profile for connecting to a PostgreSQL source. */
+/** Profile for connecting to a PostgreSQL source or destination. */
 @property(nonatomic, strong, nullable) GTLRDatastream_PostgresqlProfile *postgresqlProfile;
 
 /** Private connectivity. */
@@ -2265,6 +2265,15 @@ FOUNDATION_EXTERN NSString * const kGTLRDatastream_ValidationMessage_Level_Warni
  */
 @property(nonatomic, copy, nullable) NSString *secretManagerStoredClientKey;
 
+/**
+ *  Optional. The hostname mentioned in the Subject or SAN extension of the
+ *  server certificate. If not provided, the server certificate is verified
+ *  against the configured host address. For multi-host or SRV clusters, this
+ *  single value applies to all discovered members, which must present a shared
+ *  or wildcard SAN.
+ */
+@property(nonatomic, copy, nullable) NSString *serverCertificateHostname;
+
 @end
 
 
@@ -3127,7 +3136,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDatastream_ValidationMessage_Level_Warni
 
 
 /**
- *  Profile for connecting to a PostgreSQL source.
+ *  Profile for connecting to a PostgreSQL source or destination.
  */
 @interface GTLRDatastream_PostgresqlProfile : GTLRObject
 

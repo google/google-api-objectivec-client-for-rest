@@ -788,6 +788,25 @@ NSString * const kGTLRChromeManagementMetricUrlVisitsMetricUnspecified = @"URL_V
 
 @end
 
+@implementation GTLRChromeManagementQuery_CustomersGetSubscriptionInfo
+
+@dynamic name;
+
++ (instancetype)queryWithName:(NSString *)name {
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}";
+  GTLRChromeManagementQuery_CustomersGetSubscriptionInfo *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:nil
+                       pathParameterNames:pathParams];
+  query.name = name;
+  query.expectedObjectClass = [GTLRChromeManagement_GoogleChromeManagementVersionsV1SubscriptionInfo class];
+  query.loggingName = @"chromemanagement.customers.getSubscriptionInfo";
+  return query;
+}
+
+@end
+
 @implementation GTLRChromeManagementQuery_CustomersProfilesCommandsCreate
 
 @dynamic parent;

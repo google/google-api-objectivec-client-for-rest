@@ -869,12 +869,31 @@ NSString * const kGTLRHypercomputeCluster_OperationStep_State_Waiting = @"WAITIN
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRHypercomputeCluster_ServiceAccount
+//
+
+@implementation GTLRHypercomputeCluster_ServiceAccount
+@dynamic email, scopes;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"scopes" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRHypercomputeCluster_SlurmLoginNodes
 //
 
 @implementation GTLRHypercomputeCluster_SlurmLoginNodes
 @dynamic bootDisk, count, enableOsLogin, enablePublicIps, instances, labels,
-         machineType, startupScript, storageConfigs, zoneProperty;
+         machineType, serviceAccount, startupScript, storageConfigs,
+         zoneProperty;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"zoneProperty" : @"zone" };
@@ -912,7 +931,7 @@ NSString * const kGTLRHypercomputeCluster_OperationStep_State_Waiting = @"WAITIN
 
 @implementation GTLRHypercomputeCluster_SlurmNodeSet
 @dynamic computeId, computeInstance, identifier, maxDynamicNodeCount,
-         staticNodeCount, storageConfigs;
+         serviceAccount, staticNodeCount, storageConfigs;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"identifier" : @"id" };

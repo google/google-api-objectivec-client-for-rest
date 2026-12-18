@@ -2652,7 +2652,8 @@ FOUNDATION_EXTERN NSString * const kGTLRToolResults_TestIssue_Type_UsedRoboIgnor
 
 /**
  *  URI of the Xunit XML files to publish. The maximum size of the file this
- *  reference is pointing to is 50MB. Required.
+ *  reference is pointing to is 50MB. The maximum number of files per request is
+ *  20. Required.
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRToolResults_FileReference *> *xunitXmlFiles;
 

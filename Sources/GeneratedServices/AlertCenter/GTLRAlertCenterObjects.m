@@ -351,6 +351,16 @@ NSString * const kGTLRAlertCenter_VoiceMisconfiguration_EntityType_RingGroup = @
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAlertCenter_AdminPasswordResetEvent
+//
+
+@implementation GTLRAlertCenter_AdminPasswordResetEvent
+@dynamic userEmail;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAlertCenter_Alert
 //
 
@@ -1107,8 +1117,9 @@ NSString * const kGTLRAlertCenter_VoiceMisconfiguration_EntityType_RingGroup = @
 //
 
 @implementation GTLRAlertCenter_SensitiveAdminAction
-@dynamic actorEmail, eventTime, primaryAdminChangedEvent,
-         ssoProfileCreatedEvent, ssoProfileDeletedEvent, ssoProfileUpdatedEvent,
+@dynamic actorEmail, adminPasswordResetEvent, eventTime,
+         primaryAdminChangedEvent, ssoProfileCreatedEvent,
+         ssoProfileDeletedEvent, ssoProfileUpdatedEvent,
          superAdminPasswordResetEvent;
 @end
 

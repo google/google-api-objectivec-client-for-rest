@@ -57,14 +57,15 @@ NSString * const kGTLRManufacturerCenter_Issue_Severity_Warning = @"WARNING";
 
 @implementation GTLRManufacturerCenter_Attributes
 @dynamic additionalImageLink, ageGroup, brand, capacity, certification, color,
-         count, descriptionProperty, disclosureDate, excludedDestination,
-         featureDescription, flavor, format, gender, grocery, gtin, imageLink,
-         includedDestination, intendedCountry, itemGroupId, material, mpn,
-         nutrition, pattern, productDetail, productHighlight, productLine,
-         productName, productPageUrl, productType, releaseDate,
-         richProductContent, scent, size, sizeSystem, sizeType,
-         suggestedRetailPrice, targetClientId, theme, title, videoLink,
-         virtualModelLink;
+         count, descriptionProperty, disclosureDate, documentLink,
+         excludedDestination, featureDescription, flavor, format, gender,
+         grocery, gtin, imageLink, includedDestination, intendedCountry,
+         itemGroupId, itemGroupTitle, material, mpn, nutrition, pattern,
+         popularityRank, productDetail, productHighlight, productLine,
+         productName, productPageUrl, productType, questionAndAnswer,
+         relatedProduct, releaseDate, richProductContent, scent, size,
+         sizeSystem, sizeType, suggestedRetailPrice, targetClientId, theme,
+         title, variantOption, videoLink, virtualModelLink;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"descriptionProperty" : @"description" };
@@ -74,6 +75,7 @@ NSString * const kGTLRManufacturerCenter_Issue_Severity_Warning = @"WARNING";
   NSDictionary<NSString *, Class> *map = @{
     @"additionalImageLink" : [GTLRManufacturerCenter_Image class],
     @"certification" : [GTLRManufacturerCenter_GoogleShoppingManufacturersV1ProductCertification class],
+    @"documentLink" : [NSString class],
     @"excludedDestination" : [NSString class],
     @"featureDescription" : [GTLRManufacturerCenter_FeatureDescription class],
     @"gtin" : [NSString class],
@@ -82,8 +84,11 @@ NSString * const kGTLRManufacturerCenter_Issue_Severity_Warning = @"WARNING";
     @"productDetail" : [GTLRManufacturerCenter_ProductDetail class],
     @"productHighlight" : [NSString class],
     @"productType" : [NSString class],
+    @"questionAndAnswer" : [GTLRManufacturerCenter_QuestionAndAnswer class],
+    @"relatedProduct" : [GTLRManufacturerCenter_RelatedProduct class],
     @"richProductContent" : [NSString class],
     @"sizeType" : [NSString class],
+    @"variantOption" : [GTLRManufacturerCenter_VariantOption class],
     @"videoLink" : [NSString class]
   };
   return map;
@@ -108,7 +113,8 @@ NSString * const kGTLRManufacturerCenter_Issue_Severity_Warning = @"WARNING";
 //
 
 @implementation GTLRManufacturerCenter_Certification
-@dynamic authority, code, link, logo, name, validUntil, value;
+@dynamic authority, code, documentLink, labelLink, link, logo, name, validUntil,
+         value;
 @end
 
 
@@ -178,7 +184,8 @@ NSString * const kGTLRManufacturerCenter_Issue_Severity_Warning = @"WARNING";
 //
 
 @implementation GTLRManufacturerCenter_GoogleShoppingManufacturersV1ProductCertification
-@dynamic authority, code, link, logo, name, validUntil, value;
+@dynamic authority, code, documentLink, labelLink, link, logo, name, validUntil,
+         value;
 @end
 
 
@@ -373,6 +380,41 @@ NSString * const kGTLRManufacturerCenter_Issue_Severity_Warning = @"WARNING";
 
 @implementation GTLRManufacturerCenter_ProductDetail
 @dynamic attributeName, attributeValue, sectionName;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRManufacturerCenter_QuestionAndAnswer
+//
+
+@implementation GTLRManufacturerCenter_QuestionAndAnswer
+@dynamic answer, question;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRManufacturerCenter_RelatedProduct
+//
+
+@implementation GTLRManufacturerCenter_RelatedProduct
+@dynamic identifierProperty, identifierType, relationshipType;
+
++ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
+  return @{ @"identifierProperty" : @"identifier" };
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRManufacturerCenter_VariantOption
+//
+
+@implementation GTLRManufacturerCenter_VariantOption
+@dynamic name, value;
 @end
 
 

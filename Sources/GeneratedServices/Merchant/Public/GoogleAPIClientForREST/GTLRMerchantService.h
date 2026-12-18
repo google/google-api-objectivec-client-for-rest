@@ -2,9 +2,12 @@
 
 // ----------------------------------------------------------------------------
 // API:
-//   Merchant API (merchantapi/reviews_v1beta)
+//   Merchant API (merchantapi/reports_v1)
 // Description:
-//   Programmatically manage your Merchant Center Accounts.
+//   Merchant API is the primary way merchants and partners send product,
+//   inventory, and pricing updates to Merchant Center. Its suite of specialized
+//   sub-APIs helps merchants grow across Google with promotions, loyalty, order
+//   tracking, issue resolution, and competitive insights.
 // Documentation:
 //   https://developers.google.com/merchant/api
 
@@ -39,7 +42,10 @@ FOUNDATION_EXTERN NSString * const kGTLRAuthScopeMerchantContent;
 /**
  *  Service for executing Merchant API queries.
  *
- *  Programmatically manage your Merchant Center Accounts.
+ *  Merchant API is the primary way merchants and partners send product,
+ *  inventory, and pricing updates to Merchant Center. Its suite of specialized
+ *  sub-APIs helps merchants grow across Google with promotions, loyalty, order
+ *  tracking, issue resolution, and competitive insights.
  */
 @interface GTLRMerchantService : GTLRService
 

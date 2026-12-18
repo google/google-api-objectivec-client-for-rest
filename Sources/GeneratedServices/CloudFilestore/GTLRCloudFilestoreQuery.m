@@ -613,3 +613,279 @@
 }
 
 @end
+
+@implementation GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsCreate
+
+@dynamic parent, volumePoolId;
+
++ (instancetype)queryWithObject:(GTLRCloudFilestore_VolumePool *)object
+                         parent:(NSString *)parent {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[ @"parent" ];
+  NSString *pathURITemplate = @"v1/{+parent}/volumePools";
+  GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsCreate *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"POST"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.parent = parent;
+  query.expectedObjectClass = [GTLRCloudFilestore_Operation class];
+  query.loggingName = @"file.projects.locations.volumePools.create";
+  return query;
+}
+
+@end
+
+@implementation GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsDelete
+
+@dynamic force, name;
+
++ (instancetype)queryWithName:(NSString *)name {
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}";
+  GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsDelete *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"DELETE"
+                       pathParameterNames:pathParams];
+  query.name = name;
+  query.expectedObjectClass = [GTLRCloudFilestore_Operation class];
+  query.loggingName = @"file.projects.locations.volumePools.delete";
+  return query;
+}
+
+@end
+
+@implementation GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsGet
+
+@dynamic name;
+
++ (instancetype)queryWithName:(NSString *)name {
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}";
+  GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsGet *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:nil
+                       pathParameterNames:pathParams];
+  query.name = name;
+  query.expectedObjectClass = [GTLRCloudFilestore_VolumePool class];
+  query.loggingName = @"file.projects.locations.volumePools.get";
+  return query;
+}
+
+@end
+
+@implementation GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsList
+
+@dynamic filter, orderBy, pageSize, pageToken, parent;
+
++ (instancetype)queryWithParent:(NSString *)parent {
+  NSArray *pathParams = @[ @"parent" ];
+  NSString *pathURITemplate = @"v1/{+parent}/volumePools";
+  GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsList *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:nil
+                       pathParameterNames:pathParams];
+  query.parent = parent;
+  query.expectedObjectClass = [GTLRCloudFilestore_ListVolumePoolsResponse class];
+  query.loggingName = @"file.projects.locations.volumePools.list";
+  return query;
+}
+
+@end
+
+@implementation GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsPatch
+
+@dynamic name, updateMask;
+
++ (instancetype)queryWithObject:(GTLRCloudFilestore_VolumePool *)object
+                           name:(NSString *)name {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}";
+  GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsPatch *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"PATCH"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.name = name;
+  query.expectedObjectClass = [GTLRCloudFilestore_Operation class];
+  query.loggingName = @"file.projects.locations.volumePools.patch";
+  return query;
+}
+
+@end
+
+@implementation GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsVolumesCreate
+
+@dynamic parent, volumeId;
+
++ (instancetype)queryWithObject:(GTLRCloudFilestore_Volume *)object
+                         parent:(NSString *)parent {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[ @"parent" ];
+  NSString *pathURITemplate = @"v1/{+parent}/volumes";
+  GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsVolumesCreate *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"POST"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.parent = parent;
+  query.expectedObjectClass = [GTLRCloudFilestore_Volume class];
+  query.loggingName = @"file.projects.locations.volumePools.volumes.create";
+  return query;
+}
+
+@end
+
+@implementation GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsVolumesCreateFromSource
+
+@dynamic parent;
+
++ (instancetype)queryWithObject:(GTLRCloudFilestore_CreateFromSourceRequest *)object
+                         parent:(NSString *)parent {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[ @"parent" ];
+  NSString *pathURITemplate = @"v1/{+parent}/volumes:createFromSource";
+  GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsVolumesCreateFromSource *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"POST"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.parent = parent;
+  query.expectedObjectClass = [GTLRCloudFilestore_Operation class];
+  query.loggingName = @"file.projects.locations.volumePools.volumes.createFromSource";
+  return query;
+}
+
+@end
+
+@implementation GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsVolumesDelete
+
+@dynamic name;
+
++ (instancetype)queryWithName:(NSString *)name {
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}";
+  GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsVolumesDelete *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"DELETE"
+                       pathParameterNames:pathParams];
+  query.name = name;
+  query.expectedObjectClass = [GTLRCloudFilestore_Empty class];
+  query.loggingName = @"file.projects.locations.volumePools.volumes.delete";
+  return query;
+}
+
+@end
+
+@implementation GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsVolumesGet
+
+@dynamic name;
+
++ (instancetype)queryWithName:(NSString *)name {
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}";
+  GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsVolumesGet *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:nil
+                       pathParameterNames:pathParams];
+  query.name = name;
+  query.expectedObjectClass = [GTLRCloudFilestore_Volume class];
+  query.loggingName = @"file.projects.locations.volumePools.volumes.get";
+  return query;
+}
+
+@end
+
+@implementation GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsVolumesList
+
+@dynamic filter, orderBy, pageSize, pageToken, parent;
+
++ (instancetype)queryWithParent:(NSString *)parent {
+  NSArray *pathParams = @[ @"parent" ];
+  NSString *pathURITemplate = @"v1/{+parent}/volumes";
+  GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsVolumesList *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:nil
+                       pathParameterNames:pathParams];
+  query.parent = parent;
+  query.expectedObjectClass = [GTLRCloudFilestore_ListVolumesResponse class];
+  query.loggingName = @"file.projects.locations.volumePools.volumes.list";
+  return query;
+}
+
+@end
+
+@implementation GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsVolumesPatch
+
+@dynamic name, updateMask;
+
++ (instancetype)queryWithObject:(GTLRCloudFilestore_Volume *)object
+                           name:(NSString *)name {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}";
+  GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsVolumesPatch *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"PATCH"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.name = name;
+  query.expectedObjectClass = [GTLRCloudFilestore_Volume class];
+  query.loggingName = @"file.projects.locations.volumePools.volumes.patch";
+  return query;
+}
+
+@end
+
+@implementation GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsVolumesUnfreeze
+
+@dynamic name;
+
++ (instancetype)queryWithObject:(GTLRCloudFilestore_UnfreezeVolumeRequest *)object
+                           name:(NSString *)name {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}:unfreeze";
+  GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsVolumesUnfreeze *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"POST"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.name = name;
+  query.expectedObjectClass = [GTLRCloudFilestore_Operation class];
+  query.loggingName = @"file.projects.locations.volumePools.volumes.unfreeze";
+  return query;
+}
+
+@end

@@ -8341,8 +8341,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudRedis_ZoneDistributionConfig_Mode_Z
 @property(nonatomic, strong, nullable) NSNumber *baselineSlots;
 
 /**
- *  The number of CPUs. Deprecated. Use vcpu_count instead. TODO(b/342344482)
- *  add proto validations again after bug fix.
+ *  The number of CPUs. Deprecated. Use vcpu_count instead.
  *
  *  Uses NSNumber of intValue.
  */
@@ -8357,8 +8356,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudRedis_ZoneDistributionConfig_Mode_Z
 @property(nonatomic, strong, nullable) NSNumber *maxReservationSlots;
 
 /**
- *  Memory size in bytes. TODO(b/342344482) add proto validations again after
- *  bug fix.
+ *  Memory size in bytes.
  *
  *  Uses NSNumber of longLongValue.
  */
@@ -8372,8 +8370,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudRedis_ZoneDistributionConfig_Mode_Z
 @property(nonatomic, strong, nullable) NSNumber *shardCount;
 
 /**
- *  Optional. The number of vCPUs. TODO(b/342344482) add proto validations again
- *  after bug fix.
+ *  Optional. The number of vCPUs.
  *
  *  Uses NSNumber of doubleValue.
  */

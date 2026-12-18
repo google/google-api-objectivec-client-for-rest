@@ -1974,7 +1974,7 @@ FOUNDATION_EXTERN NSString * const kGTLRSaaSServiceManagement_UnitVariable_Type_
 @property(nonatomic, strong, nullable) GTLRDateTime *createTime;
 
 /**
- *  Output only. If the state is FAILED, the corresponding error code and
+ *  Output only. If the state is `FAILED`, the corresponding error code and
  *  message. Defaults to code=OK for all other states.
  */
 @property(nonatomic, strong, nullable) GTLRSaaSServiceManagement_Status *error;
@@ -2824,8 +2824,7 @@ FOUNDATION_EXTERN NSString * const kGTLRSaaSServiceManagement_UnitVariable_Type_
  *  will be allowed to execute at a time (that can change in the future for
  *  non-mutating operations). UnitOperations allow different actors interacting
  *  with the same unit to focus only on the change they have requested. This is
- *  a base object that contains the common fields in all unit operations. Next:
- *  22
+ *  a base object that contains the common fields in all unit operations.
  */
 @interface GTLRSaaSServiceManagement_UnitOperation : GTLRObject
 

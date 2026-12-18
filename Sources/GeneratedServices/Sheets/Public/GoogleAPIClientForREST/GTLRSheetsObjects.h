@@ -137,12 +137,15 @@
 @class GTLRSheets_DimensionGroup;
 @class GTLRSheets_DimensionProperties;
 @class GTLRSheets_DimensionRange;
+@class GTLRSheets_Drawing;
+@class GTLRSheets_DropdownStyle;
 @class GTLRSheets_DuplicateFilterViewRequest;
 @class GTLRSheets_DuplicateFilterViewResponse;
 @class GTLRSheets_DuplicateSheetRequest;
 @class GTLRSheets_DuplicateSheetResponse;
 @class GTLRSheets_Editors;
 @class GTLRSheets_EmbeddedChart;
+@class GTLRSheets_EmbeddedImage;
 @class GTLRSheets_EmbeddedObjectBorder;
 @class GTLRSheets_EmbeddedObjectPosition;
 @class GTLRSheets_ErrorValue;
@@ -2228,6 +2231,28 @@ FOUNDATION_EXTERN NSString * const kGTLRSheets_DataSourceTable_ColumnSelectionTy
  *  Value: "SYNC_ALL"
  */
 FOUNDATION_EXTERN NSString * const kGTLRSheets_DataSourceTable_ColumnSelectionType_SyncAll;
+
+// ----------------------------------------------------------------------------
+// GTLRSheets_DataValidationRule.customUiMode
+
+/**
+ *  Arrow dropdown.
+ *
+ *  Value: "ARROW"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSheets_DataValidationRule_CustomUiMode_Arrow;
+/**
+ *  Chip dropdown.
+ *
+ *  Value: "CHIP"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSheets_DataValidationRule_CustomUiMode_Chip;
+/**
+ *  By default will render as dropdown arrows.
+ *
+ *  Value: "CUSTOM_UI_MODE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSheets_DataValidationRule_CustomUiMode_CustomUiModeUnspecified;
 
 // ----------------------------------------------------------------------------
 // GTLRSheets_DateTimeRule.type
@@ -4578,8 +4603,8 @@ FOUNDATION_EXTERN NSString * const kGTLRSheets_WaterfallChartSpec_StackedType_Wa
 
 /**
  *  The line style of this series. Valid only if the chartType is AREA, LINE, or
- *  SCATTER. COMBO charts are also supported if the series chart type is AREA or
- *  LINE.
+ *  SCATTER. COMBO charts are also supported if the series chart type is AREA,
+ *  STEPPED_AREA, or LINE.
  */
 @property(nonatomic, strong, nullable) GTLRSheets_LineStyle *lineStyle;
 
@@ -4624,8 +4649,8 @@ FOUNDATION_EXTERN NSString * const kGTLRSheets_WaterfallChartSpec_StackedType_Wa
 
 /**
  *  The type of this series. Valid only if the chartType is COMBO. Different
- *  types will change the way the series is visualized. Only LINE, AREA, and
- *  COLUMN are supported.
+ *  types will change the way the series is visualized. Only LINE, AREA,
+ *  STEPPED_AREA, and COLUMN are supported.
  *
  *  Likely values:
  *    @arg @c kGTLRSheets_BasicChartSeries_Type_Area An area chart. (Value:
@@ -4741,7 +4766,7 @@ FOUNDATION_EXTERN NSString * const kGTLRSheets_WaterfallChartSpec_StackedType_Wa
 
 /**
  *  Gets whether all lines should be rendered smooth or straight by default.
- *  Applies to Line charts.
+ *  Applies to Line and Combo charts.
  *
  *  Uses NSNumber of boolValue.
  */
@@ -5506,6 +5531,14 @@ GTLR_DEPRECATED
  *  by conditional formatting, data validation, and the criteria in filters.
  */
 @interface GTLRSheets_BooleanCondition : GTLRObject
+
+/**
+ *  Optional. Whether multiple selections are allowed. Supported for data
+ *  validation ONE_OF_LIST and ONE_OF_RANGE conditions with chip custom UI mode.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *allowMultipleSelections;
 
 /**
  *  The type of condition.
@@ -6884,6 +6917,12 @@ GTLR_DEPRECATED
 @interface GTLRSheets_ConditionValue : GTLRObject
 
 /**
+ *  Optional. The dropdown styling to use for the value. Supported for data
+ *  validation ONE_OF_LIST condition.
+ */
+@property(nonatomic, strong, nullable) GTLRSheets_DropdownStyle *dropdownStyle;
+
+/**
  *  A relative date (based on the current date). Valid only if the type is
  *  DATE_BEFORE, DATE_AFTER, DATE_ON_OR_BEFORE or DATE_ON_OR_AFTER. Relative
  *  dates are not supported in data validation. They are supported only in
@@ -7636,6 +7675,21 @@ GTLR_DEPRECATED
 /** The condition that data in the cell must match. */
 @property(nonatomic, strong, nullable) GTLRSheets_BooleanCondition *condition;
 
+/**
+ *  Optional. The custom UI mode to use for dropdowns. Will only be used if
+ *  show_custom_ui is true.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRSheets_DataValidationRule_CustomUiMode_Arrow Arrow dropdown.
+ *        (Value: "ARROW")
+ *    @arg @c kGTLRSheets_DataValidationRule_CustomUiMode_Chip Chip dropdown.
+ *        (Value: "CHIP")
+ *    @arg @c kGTLRSheets_DataValidationRule_CustomUiMode_CustomUiModeUnspecified
+ *        By default will render as dropdown arrows. (Value:
+ *        "CUSTOM_UI_MODE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *customUiMode;
+
 /** A message to show the user when adding data to the cell. */
 @property(nonatomic, copy, nullable) NSString *inputMessage;
 
@@ -8352,6 +8406,42 @@ GTLR_DEPRECATED
 
 
 /**
+ *  A drawing in a sheet.
+ */
+@interface GTLRSheets_Drawing : GTLRObject
+
+/**
+ *  The ID of the drawing.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *drawingId;
+
+/**
+ *  The position of the drawing. Note that drawing can be positioned only on
+ *  existing sheet. Also, width and height of drawing can be automatically
+ *  adjusted to keep it within permitted limits.
+ */
+@property(nonatomic, strong, nullable) GTLRSheets_EmbeddedObjectPosition *position;
+
+@end
+
+
+/**
+ *  Styling for dropdowns.
+ */
+@interface GTLRSheets_DropdownStyle : GTLRObject
+
+/** Optional. Background color of the dropdown. */
+@property(nonatomic, strong, nullable) GTLRSheets_ColorStyle *backgroundColorStyle;
+
+/** Optional. Text color of the dropdown. */
+@property(nonatomic, strong, nullable) GTLRSheets_ColorStyle *foregroundColorStyle;
+
+@end
+
+
+/**
  *  Duplicates a particular filter view.
  */
 @interface GTLRSheets_DuplicateFilterViewRequest : GTLRObject
@@ -8468,6 +8558,24 @@ GTLR_DEPRECATED
 
 /** The specification of the chart. */
 @property(nonatomic, strong, nullable) GTLRSheets_ChartSpec *spec;
+
+@end
+
+
+/**
+ *  An image embedded in a sheet. Embedded images appear over the sheet's grid.
+ */
+@interface GTLRSheets_EmbeddedImage : GTLRObject
+
+/**
+ *  The ID of the embedded image.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *embeddedImageId;
+
+/** The position of the embedded image. */
+@property(nonatomic, strong, nullable) GTLRSheets_EmbeddedObjectPosition *position;
 
 @end
 
@@ -8618,7 +8726,8 @@ GTLR_DEPRECATED
  *  The background fill color to filter by; only cells with this fill color are
  *  shown. This field is mutually exclusive with visible_foreground_color, and
  *  must be set to an RGB-type color. If visible_background_color is also set,
- *  this field takes precedence.
+ *  this field takes precedence. Theme colors can be used by converting them to
+ *  RGB colors before setting based on SpreadsheetTheme.
  */
 @property(nonatomic, strong, nullable) GTLRSheets_ColorStyle *visibleBackgroundColorStyle;
 
@@ -8633,7 +8742,8 @@ GTLR_DEPRECATED
  *  The foreground color to filter by; only cells with this foreground color are
  *  shown. This field is mutually exclusive with visible_background_color, and
  *  must be set to an RGB-type color. If visible_foreground_color is also set,
- *  this field takes precedence.
+ *  this field takes precedence. Theme colors can be used by converting them to
+ *  RGB colors before setting based on SpreadsheetTheme.
  */
 @property(nonatomic, strong, nullable) GTLRSheets_ColorStyle *visibleForegroundColorStyle;
 
@@ -11340,6 +11450,12 @@ GTLR_DEPRECATED
 /** The developer metadata associated with a sheet. */
 @property(nonatomic, strong, nullable) NSArray<GTLRSheets_DeveloperMetadata *> *developerMetadata;
 
+/** The drawings on this sheet. This field is read-only. */
+@property(nonatomic, strong, nullable) NSArray<GTLRSheets_Drawing *> *drawings;
+
+/** The embedded images on this sheet. This field is read-only. */
+@property(nonatomic, strong, nullable) NSArray<GTLRSheets_EmbeddedImage *> *embeddedImages;
+
 /** The filter views in this sheet. */
 @property(nonatomic, strong, nullable) NSArray<GTLRSheets_FilterView *> *filterViews;
 
@@ -11579,7 +11695,8 @@ GTLR_DEPRECATED
  *  The background fill color to sort by; cells with this fill color are sorted
  *  to the top. Mutually exclusive with foreground_color, and must be an
  *  RGB-type color. If background_color is also set, this field takes
- *  precedence.
+ *  precedence. Theme colors can be used by converting them to RGB colors before
+ *  setting based on SpreadsheetTheme.
  */
 @property(nonatomic, strong, nullable) GTLRSheets_ColorStyle *backgroundColorStyle;
 
@@ -11604,7 +11721,8 @@ GTLR_DEPRECATED
  *  The foreground color to sort by; cells with this foreground color are sorted
  *  to the top. Mutually exclusive with background_color, and must be an
  *  RGB-type color. If foreground_color is also set, this field takes
- *  precedence.
+ *  precedence. Theme colors can be used by converting them to RGB colors before
+ *  setting based on SpreadsheetTheme.
  */
 @property(nonatomic, strong, nullable) GTLRSheets_ColorStyle *foregroundColorStyle;
 

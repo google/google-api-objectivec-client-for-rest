@@ -32,6 +32,7 @@
 @class GTLRCCAIPlatform_Operation;
 @class GTLRCCAIPlatform_Operation_Metadata;
 @class GTLRCCAIPlatform_Operation_Response;
+@class GTLRCCAIPlatform_PhoneNumber;
 @class GTLRCCAIPlatform_PlanningHorizon;
 @class GTLRCCAIPlatform_PrivateAccess;
 @class GTLRCCAIPlatform_PscSetting;
@@ -247,6 +248,176 @@ FOUNDATION_EXTERN NSString * const kGTLRCCAIPlatform_InstanceConfig_InstanceSize
  *  Value: "TRIAL_SMALL"
  */
 FOUNDATION_EXTERN NSString * const kGTLRCCAIPlatform_InstanceConfig_InstanceSize_TrialSmall;
+
+// ----------------------------------------------------------------------------
+// GTLRCCAIPlatform_PhoneNumber.assignmentState
+
+/**
+ *  Actively assigned to the tenant.
+ *
+ *  Value: "ASSIGNMENT_STATE_ASSIGNED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCCAIPlatform_PhoneNumber_AssignmentState_AssignmentStateAssigned;
+/**
+ *  Soft-deleted / in cooling-off period (still billed).
+ *
+ *  Value: "ASSIGNMENT_STATE_COOLING_OFF"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCCAIPlatform_PhoneNumber_AssignmentState_AssignmentStateCoolingOff;
+/**
+ *  Port-in in progress.
+ *
+ *  Value: "ASSIGNMENT_STATE_PORTING_IN"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCCAIPlatform_PhoneNumber_AssignmentState_AssignmentStatePortingIn;
+/**
+ *  Permanently released from active use.
+ *
+ *  Value: "ASSIGNMENT_STATE_RELEASED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCCAIPlatform_PhoneNumber_AssignmentState_AssignmentStateReleased;
+/**
+ *  Unassigned / in inventory pool.
+ *
+ *  Value: "ASSIGNMENT_STATE_UNASSIGNED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCCAIPlatform_PhoneNumber_AssignmentState_AssignmentStateUnassigned;
+/**
+ *  Unspecified assignment state.
+ *
+ *  Value: "ASSIGNMENT_STATE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCCAIPlatform_PhoneNumber_AssignmentState_AssignmentStateUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRCCAIPlatform_PhoneNumber.carrier
+
+/**
+ *  Google Telephony Platform (GTP) carrier.
+ *
+ *  Value: "CARRIER_GTP"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCCAIPlatform_PhoneNumber_Carrier_CarrierGtp;
+/**
+ *  Telnyx carrier.
+ *
+ *  Value: "CARRIER_TELNYX"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCCAIPlatform_PhoneNumber_Carrier_CarrierTelnyx;
+/**
+ *  Twilio carrier.
+ *
+ *  Value: "CARRIER_TWILIO"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCCAIPlatform_PhoneNumber_Carrier_CarrierTwilio;
+/**
+ *  Unspecified carrier.
+ *
+ *  Value: "CARRIER_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCCAIPlatform_PhoneNumber_Carrier_CarrierUnspecified;
+/**
+ *  Vonage (Nexmo) carrier.
+ *
+ *  Value: "CARRIER_VONAGE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCCAIPlatform_PhoneNumber_Carrier_CarrierVonage;
+
+// ----------------------------------------------------------------------------
+// GTLRCCAIPlatform_PhoneNumber.complianceState
+
+/**
+ *  Pre-existing phone number exempt from document backfill.
+ *
+ *  Value: "COMPLIANCE_STATE_LEGACY_VERIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCCAIPlatform_PhoneNumber_ComplianceState_ComplianceStateLegacyVerified;
+/**
+ *  Regulatory bundle pending review.
+ *
+ *  Value: "COMPLIANCE_STATE_PENDING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCCAIPlatform_PhoneNumber_ComplianceState_ComplianceStatePending;
+/**
+ *  Regulatory bundle rejected.
+ *
+ *  Value: "COMPLIANCE_STATE_REJECTED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCCAIPlatform_PhoneNumber_ComplianceState_ComplianceStateRejected;
+/**
+ *  Unspecified compliance state.
+ *
+ *  Value: "COMPLIANCE_STATE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCCAIPlatform_PhoneNumber_ComplianceState_ComplianceStateUnspecified;
+/**
+ *  Regulatory bundle verified and approved.
+ *
+ *  Value: "COMPLIANCE_STATE_VERIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCCAIPlatform_PhoneNumber_ComplianceState_ComplianceStateVerified;
+
+// ----------------------------------------------------------------------------
+// GTLRCCAIPlatform_PhoneNumber.numberType
+
+/**
+ *  Local / geographic number.
+ *
+ *  Value: "NUMBER_TYPE_LOCAL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCCAIPlatform_PhoneNumber_NumberType_NumberTypeLocal;
+/**
+ *  Mobile number.
+ *
+ *  Value: "NUMBER_TYPE_MOBILE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCCAIPlatform_PhoneNumber_NumberType_NumberTypeMobile;
+/**
+ *  National non-geographic number.
+ *
+ *  Value: "NUMBER_TYPE_NATIONAL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCCAIPlatform_PhoneNumber_NumberType_NumberTypeNational;
+/**
+ *  Toll-free number.
+ *
+ *  Value: "NUMBER_TYPE_TOLL_FREE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCCAIPlatform_PhoneNumber_NumberType_NumberTypeTollFree;
+/**
+ *  Unspecified number type.
+ *
+ *  Value: "NUMBER_TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCCAIPlatform_PhoneNumber_NumberType_NumberTypeUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRCCAIPlatform_PhoneNumber.smsState
+
+/**
+ *  SMS is disabled.
+ *
+ *  Value: "SMS_STATE_DISABLED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCCAIPlatform_PhoneNumber_SmsState_SmsStateDisabled;
+/**
+ *  SMS is enabled and active.
+ *
+ *  Value: "SMS_STATE_ENABLED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCCAIPlatform_PhoneNumber_SmsState_SmsStateEnabled;
+/**
+ *  SMS is pending campaign registration.
+ *
+ *  Value: "SMS_STATE_PENDING_REGISTRATION"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCCAIPlatform_PhoneNumber_SmsState_SmsStatePendingRegistration;
+/**
+ *  Unspecified SMS state.
+ *
+ *  Value: "SMS_STATE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCCAIPlatform_PhoneNumber_SmsState_SmsStateUnspecified;
 
 // ----------------------------------------------------------------------------
 // GTLRCCAIPlatform_Quota.contactCenterInstanceSize
@@ -1333,6 +1504,30 @@ FOUNDATION_EXTERN NSString * const kGTLRCCAIPlatform_WeeklySchedule_Days_Wednesd
 
 
 /**
+ *  Response message for ListPhoneNumbers.
+ *
+ *  @note This class supports NSFastEnumeration and indexed subscripting over
+ *        its "phoneNumbers" property. If returned as the result of a query, it
+ *        should support automatic pagination (when @c shouldFetchNextPages is
+ *        enabled).
+ */
+@interface GTLRCCAIPlatform_ListPhoneNumbersResponse : GTLRCollectionObject
+
+/** Token identifying the next page of results. */
+@property(nonatomic, copy, nullable) NSString *nextPageToken;
+
+/**
+ *  The list of phone numbers allocated to the ContactCenter.
+ *
+ *  @note This property is used to support NSFastEnumeration and indexed
+ *        subscripting on this class.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRCCAIPlatform_PhoneNumber *> *phoneNumbers;
+
+@end
+
+
+/**
  *  A resource that represents a Google Cloud location.
  */
 @interface GTLRCCAIPlatform_Location : GTLRObject
@@ -1518,6 +1713,129 @@ FOUNDATION_EXTERN NSString * const kGTLRCCAIPlatform_WeeklySchedule_Days_Wednesd
 
 /** Output only. Name of the verb executed by the operation. */
 @property(nonatomic, copy, nullable) NSString *verb;
+
+@end
+
+
+/**
+ *  Message describing a phone number allocated to a ContactCenter tenant.
+ */
+@interface GTLRCCAIPlatform_PhoneNumber : GTLRObject
+
+/**
+ *  Output only. Current assignment and lifecycle state.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRCCAIPlatform_PhoneNumber_AssignmentState_AssignmentStateAssigned
+ *        Actively assigned to the tenant. (Value: "ASSIGNMENT_STATE_ASSIGNED")
+ *    @arg @c kGTLRCCAIPlatform_PhoneNumber_AssignmentState_AssignmentStateCoolingOff
+ *        Soft-deleted / in cooling-off period (still billed). (Value:
+ *        "ASSIGNMENT_STATE_COOLING_OFF")
+ *    @arg @c kGTLRCCAIPlatform_PhoneNumber_AssignmentState_AssignmentStatePortingIn
+ *        Port-in in progress. (Value: "ASSIGNMENT_STATE_PORTING_IN")
+ *    @arg @c kGTLRCCAIPlatform_PhoneNumber_AssignmentState_AssignmentStateReleased
+ *        Permanently released from active use. (Value:
+ *        "ASSIGNMENT_STATE_RELEASED")
+ *    @arg @c kGTLRCCAIPlatform_PhoneNumber_AssignmentState_AssignmentStateUnassigned
+ *        Unassigned / in inventory pool. (Value: "ASSIGNMENT_STATE_UNASSIGNED")
+ *    @arg @c kGTLRCCAIPlatform_PhoneNumber_AssignmentState_AssignmentStateUnspecified
+ *        Unspecified assignment state. (Value: "ASSIGNMENT_STATE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *assignmentState;
+
+/**
+ *  Output only. Underlying carrier hosting the number.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRCCAIPlatform_PhoneNumber_Carrier_CarrierGtp Google Telephony
+ *        Platform (GTP) carrier. (Value: "CARRIER_GTP")
+ *    @arg @c kGTLRCCAIPlatform_PhoneNumber_Carrier_CarrierTelnyx Telnyx
+ *        carrier. (Value: "CARRIER_TELNYX")
+ *    @arg @c kGTLRCCAIPlatform_PhoneNumber_Carrier_CarrierTwilio Twilio
+ *        carrier. (Value: "CARRIER_TWILIO")
+ *    @arg @c kGTLRCCAIPlatform_PhoneNumber_Carrier_CarrierUnspecified
+ *        Unspecified carrier. (Value: "CARRIER_UNSPECIFIED")
+ *    @arg @c kGTLRCCAIPlatform_PhoneNumber_Carrier_CarrierVonage Vonage (Nexmo)
+ *        carrier. (Value: "CARRIER_VONAGE")
+ */
+@property(nonatomic, copy, nullable) NSString *carrier;
+
+/**
+ *  Output only. Regulatory compliance state.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRCCAIPlatform_PhoneNumber_ComplianceState_ComplianceStateLegacyVerified
+ *        Pre-existing phone number exempt from document backfill. (Value:
+ *        "COMPLIANCE_STATE_LEGACY_VERIFIED")
+ *    @arg @c kGTLRCCAIPlatform_PhoneNumber_ComplianceState_ComplianceStatePending
+ *        Regulatory bundle pending review. (Value: "COMPLIANCE_STATE_PENDING")
+ *    @arg @c kGTLRCCAIPlatform_PhoneNumber_ComplianceState_ComplianceStateRejected
+ *        Regulatory bundle rejected. (Value: "COMPLIANCE_STATE_REJECTED")
+ *    @arg @c kGTLRCCAIPlatform_PhoneNumber_ComplianceState_ComplianceStateUnspecified
+ *        Unspecified compliance state. (Value: "COMPLIANCE_STATE_UNSPECIFIED")
+ *    @arg @c kGTLRCCAIPlatform_PhoneNumber_ComplianceState_ComplianceStateVerified
+ *        Regulatory bundle verified and approved. (Value:
+ *        "COMPLIANCE_STATE_VERIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *complianceState;
+
+/** Output only. ISO 3166-1 alpha-2 country code (e.g., "US", "GB", "IT"). */
+@property(nonatomic, copy, nullable) NSString *countryCode;
+
+/** Output only. Timestamp when the phone number was added to the tenant. */
+@property(nonatomic, strong, nullable) GTLRDateTime *createTime;
+
+/**
+ *  Output only. Tariff and routing classification.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRCCAIPlatform_PhoneNumber_NumberType_NumberTypeLocal Local /
+ *        geographic number. (Value: "NUMBER_TYPE_LOCAL")
+ *    @arg @c kGTLRCCAIPlatform_PhoneNumber_NumberType_NumberTypeMobile Mobile
+ *        number. (Value: "NUMBER_TYPE_MOBILE")
+ *    @arg @c kGTLRCCAIPlatform_PhoneNumber_NumberType_NumberTypeNational
+ *        National non-geographic number. (Value: "NUMBER_TYPE_NATIONAL")
+ *    @arg @c kGTLRCCAIPlatform_PhoneNumber_NumberType_NumberTypeTollFree
+ *        Toll-free number. (Value: "NUMBER_TYPE_TOLL_FREE")
+ *    @arg @c kGTLRCCAIPlatform_PhoneNumber_NumberType_NumberTypeUnspecified
+ *        Unspecified number type. (Value: "NUMBER_TYPE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *numberType;
+
+/** Output only. E.164 formatted phone number (e.g., "+16502530000"). */
+@property(nonatomic, copy, nullable) NSString *phoneNumber;
+
+/**
+ *  Output only. Reference ID for the country-specific regulatory bundle, or
+ *  "LEGACY_VERIFIED".
+ */
+@property(nonatomic, copy, nullable) NSString *regulatoryBundleId;
+
+/**
+ *  Output only. SMS capability state.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRCCAIPlatform_PhoneNumber_SmsState_SmsStateDisabled SMS is
+ *        disabled. (Value: "SMS_STATE_DISABLED")
+ *    @arg @c kGTLRCCAIPlatform_PhoneNumber_SmsState_SmsStateEnabled SMS is
+ *        enabled and active. (Value: "SMS_STATE_ENABLED")
+ *    @arg @c kGTLRCCAIPlatform_PhoneNumber_SmsState_SmsStatePendingRegistration
+ *        SMS is pending campaign registration. (Value:
+ *        "SMS_STATE_PENDING_REGISTRATION")
+ *    @arg @c kGTLRCCAIPlatform_PhoneNumber_SmsState_SmsStateUnspecified
+ *        Unspecified SMS state. (Value: "SMS_STATE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *smsState;
+
+/** Output only. Timestamp when the phone number record was last modified. */
+@property(nonatomic, strong, nullable) GTLRDateTime *updateTime;
+
+/**
+ *  Output only. Whether voice capabilities are enabled for this phone number.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *voiceEnabled;
 
 @end
 

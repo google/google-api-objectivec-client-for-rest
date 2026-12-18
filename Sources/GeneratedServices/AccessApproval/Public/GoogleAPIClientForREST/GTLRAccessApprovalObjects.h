@@ -20,6 +20,7 @@
 @class GTLRAccessApproval_ApproveDecision;
 @class GTLRAccessApproval_AugmentedInfo;
 @class GTLRAccessApproval_CustomerApprovalApprovalPolicy;
+@class GTLRAccessApproval_DataAccessPermissionRules;
 @class GTLRAccessApproval_DismissDecision;
 @class GTLRAccessApproval_EnrolledService;
 @class GTLRAccessApproval_ResourceProperties;
@@ -94,6 +95,135 @@ FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_AccessReason_Type_ThirdPa
 FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_AccessReason_Type_TypeUnspecified;
 
 // ----------------------------------------------------------------------------
+// GTLRAccessApproval_ApprovalRequest.requestedPrincipalType
+
+/**
+ *  Autonomous AI agent operating without direct human delegation.
+ *
+ *  Value: "PRINCIPAL_TYPE_AGENT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_ApprovalRequest_RequestedPrincipalType_PrincipalTypeAgent;
+/**
+ *  Direct access by a human employee.
+ *
+ *  Value: "PRINCIPAL_TYPE_EMPLOYEE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_ApprovalRequest_RequestedPrincipalType_PrincipalTypeEmployee;
+/**
+ *  AI agent acting with delegation on behalf of an employee.
+ *
+ *  Value: "PRINCIPAL_TYPE_EMPLOYEE_AGENT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_ApprovalRequest_RequestedPrincipalType_PrincipalTypeEmployeeAgent;
+/**
+ *  Default value, do not use.
+ *
+ *  Value: "PRINCIPAL_TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_ApprovalRequest_RequestedPrincipalType_PrincipalTypeUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRAccessApproval_CustomerApprovalApprovalPolicy.configAndMetadataPermissionRule
+
+/**
+ *  Defer configuration to parent settings. This value is used if the rule is
+ *  not set and the parent has a value set to inherit.
+ *
+ *  Value: "CONFIG_AND_METADATA_PERMISSION_RULE_INHERITED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_CustomerApprovalApprovalPolicy_ConfigAndMetadataPermissionRule_ConfigAndMetadataPermissionRuleInherited;
+/**
+ *  Both read and write accesses to config and metadata are eligible for policy
+ *  auto-approval. This value is used if the rule is not set and there is no
+ *  parent value to inherit.
+ *
+ *  Value: "CONFIG_AND_METADATA_PERMISSION_RULE_READ_AND_WRITE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_CustomerApprovalApprovalPolicy_ConfigAndMetadataPermissionRule_ConfigAndMetadataPermissionRuleReadAndWrite;
+/**
+ *  Only read accesses to config and metadata are eligible for policy
+ *  auto-approval. Write accesses require customer approval.
+ *
+ *  Value: "CONFIG_AND_METADATA_PERMISSION_RULE_READ_ONLY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_CustomerApprovalApprovalPolicy_ConfigAndMetadataPermissionRule_ConfigAndMetadataPermissionRuleReadOnly;
+/**
+ *  Default value, defaults to
+ *  CONFIG_AND_METADATA_PERMISSION_RULE_READ_AND_WRITE if not set. This value is
+ *  not able to be configured by the user, do not use.
+ *
+ *  Value: "CONFIG_AND_METADATA_PERMISSION_RULE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_CustomerApprovalApprovalPolicy_ConfigAndMetadataPermissionRule_ConfigAndMetadataPermissionRuleUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRAccessApproval_CustomerApprovalApprovalPolicy.customerDataLogsPermissionRule
+
+/**
+ *  Accesses to customer data logs are governed by the Customer Data rule
+ *  (CustomerDataPermissionRule). In hierarchy evaluation, this is stricter than
+ *  the Metadata rule.
+ *
+ *  Value: "CUSTOMER_DATA_LOGS_PERMISSION_RULE_CUSTOMER_DATA"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_CustomerApprovalApprovalPolicy_CustomerDataLogsPermissionRule_CustomerDataLogsPermissionRuleCustomerData;
+/**
+ *  Accesses to customer data logs are governed by the Config and Metadata rule
+ *  (ConfigAndMetadataPermissionRule). This value is used if the rule is not set
+ *  and there is no parent value to inherit.
+ *
+ *  Value: "CUSTOMER_DATA_LOGS_PERMISSION_RULE_METADATA"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_CustomerApprovalApprovalPolicy_CustomerDataLogsPermissionRule_CustomerDataLogsPermissionRuleMetadata;
+/**
+ *  Default value, defaults to CUSTOMER_DATA_LOGS_PERMISSION_RULE_METADATA if
+ *  not set. This value is not able to be configured by the user, do not use.
+ *
+ *  Value: "CUSTOMER_DATA_LOGS_PERMISSION_RULE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_CustomerApprovalApprovalPolicy_CustomerDataLogsPermissionRule_CustomerDataLogsPermissionRuleUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRAccessApproval_CustomerApprovalApprovalPolicy.customerDataPermissionRule
+
+/**
+ *  Defer configuration to parent settings. This value is used if the rule is
+ *  not set and the parent has a value set to inherit.
+ *
+ *  Value: "CUSTOMER_DATA_PERMISSION_RULE_INHERITED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_CustomerApprovalApprovalPolicy_CustomerDataPermissionRule_CustomerDataPermissionRuleInherited;
+/**
+ *  Accesses to customer data are not eligible for policy auto-approval. All
+ *  customer data accesses require customer approval.
+ *
+ *  Value: "CUSTOMER_DATA_PERMISSION_RULE_NO_ACCESS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_CustomerApprovalApprovalPolicy_CustomerDataPermissionRule_CustomerDataPermissionRuleNoAccess;
+/**
+ *  Both read and write accesses to customer data are eligible for policy
+ *  auto-approval. This value is used if the rule is not set and there is no
+ *  parent value to inherit.
+ *
+ *  Value: "CUSTOMER_DATA_PERMISSION_RULE_READ_AND_WRITE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_CustomerApprovalApprovalPolicy_CustomerDataPermissionRule_CustomerDataPermissionRuleReadAndWrite;
+/**
+ *  Only read accesses to customer data are eligible for policy auto-approval.
+ *  Write accesses require customer approval.
+ *
+ *  Value: "CUSTOMER_DATA_PERMISSION_RULE_READ_ONLY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_CustomerApprovalApprovalPolicy_CustomerDataPermissionRule_CustomerDataPermissionRuleReadOnly;
+/**
+ *  Default value, defaults to CUSTOMER_DATA_PERMISSION_RULE_READ_AND_WRITE if
+ *  not set. This value is not able to be configured by the user, do not use.
+ *
+ *  Value: "CUSTOMER_DATA_PERMISSION_RULE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_CustomerApprovalApprovalPolicy_CustomerDataPermissionRule_CustomerDataPermissionRuleUnspecified;
+
+// ----------------------------------------------------------------------------
 // GTLRAccessApproval_CustomerApprovalApprovalPolicy.justificationBasedApprovalPolicy
 
 /**
@@ -130,6 +260,89 @@ FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_CustomerApprovalApprovalP
  *  Value: "JUSTIFICATION_BASED_APPROVAL_POLICY_UNSPECIFIED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_CustomerApprovalApprovalPolicy_JustificationBasedApprovalPolicy_JustificationBasedApprovalPolicyUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRAccessApproval_DataAccessPermissionRules.customerDataLogsPermissionRule
+
+/**
+ *  Accesses to customer data logs are governed by the Customer Data rule
+ *  (CustomerDataPermissionRule). In hierarchy evaluation, this is stricter than
+ *  the Metadata rule.
+ *
+ *  Value: "CUSTOMER_DATA_LOGS_PERMISSION_RULE_CUSTOMER_DATA"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_DataAccessPermissionRules_CustomerDataLogsPermissionRule_CustomerDataLogsPermissionRuleCustomerData;
+/**
+ *  Accesses to customer data logs are governed by the Config and Metadata rule
+ *  (ConfigAndMetadataPermissionRule). This value is used if the rule is not set
+ *  and there is no parent value to inherit.
+ *
+ *  Value: "CUSTOMER_DATA_LOGS_PERMISSION_RULE_METADATA"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_DataAccessPermissionRules_CustomerDataLogsPermissionRule_CustomerDataLogsPermissionRuleMetadata;
+/**
+ *  Default value, defaults to CUSTOMER_DATA_LOGS_PERMISSION_RULE_METADATA if
+ *  not set. This value is not able to be configured by the user, do not use.
+ *
+ *  Value: "CUSTOMER_DATA_LOGS_PERMISSION_RULE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_DataAccessPermissionRules_CustomerDataLogsPermissionRule_CustomerDataLogsPermissionRuleUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRAccessApproval_DataAccessPermissionRules.customerDataRule
+
+/**
+ *  No access to customer data.
+ *
+ *  Value: "CUSTOMER_DATA_RULE_NONE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_DataAccessPermissionRules_CustomerDataRule_CustomerDataRuleNone;
+/**
+ *  Read-only access to customer data.
+ *
+ *  Value: "CUSTOMER_DATA_RULE_READ"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_DataAccessPermissionRules_CustomerDataRule_CustomerDataRuleRead;
+/**
+ *  Default value, do not use.
+ *
+ *  Value: "CUSTOMER_DATA_RULE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_DataAccessPermissionRules_CustomerDataRule_CustomerDataRuleUnspecified;
+/**
+ *  Write (and read) access to customer data.
+ *
+ *  Value: "CUSTOMER_DATA_RULE_WRITE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_DataAccessPermissionRules_CustomerDataRule_CustomerDataRuleWrite;
+
+// ----------------------------------------------------------------------------
+// GTLRAccessApproval_DataAccessPermissionRules.metadataRule
+
+/**
+ *  No access to config and metadata.
+ *
+ *  Value: "METADATA_RULE_NONE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_DataAccessPermissionRules_MetadataRule_MetadataRuleNone;
+/**
+ *  Read-only access to config and metadata.
+ *
+ *  Value: "METADATA_RULE_READ"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_DataAccessPermissionRules_MetadataRule_MetadataRuleRead;
+/**
+ *  Default value, do not use.
+ *
+ *  Value: "METADATA_RULE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_DataAccessPermissionRules_MetadataRule_MetadataRuleUnspecified;
+/**
+ *  Write (and read) access to config and metadata.
+ *
+ *  Value: "METADATA_RULE_WRITE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_DataAccessPermissionRules_MetadataRule_MetadataRuleWrite;
 
 // ----------------------------------------------------------------------------
 // GTLRAccessApproval_EnrolledService.enrollmentLevel
@@ -617,6 +830,29 @@ FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_SignatureInfo_GoogleKeyAl
 /** The locations for which approval is being requested. */
 @property(nonatomic, strong, nullable) GTLRAccessApproval_AccessLocations *requestedLocations;
 
+/**
+ *  The set of data access permission rules (e.g., metadata/customer data
+ *  read/write) that apply to the approval request.
+ */
+@property(nonatomic, strong, nullable) GTLRAccessApproval_DataAccessPermissionRules *requestedPermissionRules;
+
+/**
+ *  The type of principal initiating access.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAccessApproval_ApprovalRequest_RequestedPrincipalType_PrincipalTypeAgent
+ *        Autonomous AI agent operating without direct human delegation. (Value:
+ *        "PRINCIPAL_TYPE_AGENT")
+ *    @arg @c kGTLRAccessApproval_ApprovalRequest_RequestedPrincipalType_PrincipalTypeEmployee
+ *        Direct access by a human employee. (Value: "PRINCIPAL_TYPE_EMPLOYEE")
+ *    @arg @c kGTLRAccessApproval_ApprovalRequest_RequestedPrincipalType_PrincipalTypeEmployeeAgent
+ *        AI agent acting with delegation on behalf of an employee. (Value:
+ *        "PRINCIPAL_TYPE_EMPLOYEE_AGENT")
+ *    @arg @c kGTLRAccessApproval_ApprovalRequest_RequestedPrincipalType_PrincipalTypeUnspecified
+ *        Default value, do not use. (Value: "PRINCIPAL_TYPE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *requestedPrincipalType;
+
 /** The access reason for which approval is being requested. */
 @property(nonatomic, strong, nullable) GTLRAccessApproval_AccessReason *requestedReason;
 
@@ -650,6 +886,12 @@ FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_SignatureInfo_GoogleKeyAl
 /** The expiration time of this approval. */
 @property(nonatomic, strong, nullable) GTLRDateTime *expireTime;
 
+/**
+ *  Optional. The set of data access permission rules (e.g., metadata/customer
+ *  data read/write) to apply to the approval.
+ */
+@property(nonatomic, strong, nullable) GTLRAccessApproval_DataAccessPermissionRules *permissionRules;
+
 @end
 
 
@@ -673,6 +915,12 @@ FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_SignatureInfo_GoogleKeyAl
 
 /** If set, denotes the timestamp at which the approval is invalidated. */
 @property(nonatomic, strong, nullable) GTLRDateTime *invalidateTime;
+
+/**
+ *  The set of data access permission rules (e.g., metadata/customer data
+ *  read/write) that were approved.
+ */
+@property(nonatomic, strong, nullable) GTLRAccessApproval_DataAccessPermissionRules *permissionRules;
 
 /**
  *  True when the request has been approved by the customer's defined policy.
@@ -708,6 +956,83 @@ FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_SignatureInfo_GoogleKeyAl
 @interface GTLRAccessApproval_CustomerApprovalApprovalPolicy : GTLRObject
 
 /**
+ *  Optional. Permission Rule tiers governing Config and Metadata access
+ *  requests.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAccessApproval_CustomerApprovalApprovalPolicy_ConfigAndMetadataPermissionRule_ConfigAndMetadataPermissionRuleInherited
+ *        Defer configuration to parent settings. This value is used if the rule
+ *        is not set and the parent has a value set to inherit. (Value:
+ *        "CONFIG_AND_METADATA_PERMISSION_RULE_INHERITED")
+ *    @arg @c kGTLRAccessApproval_CustomerApprovalApprovalPolicy_ConfigAndMetadataPermissionRule_ConfigAndMetadataPermissionRuleReadAndWrite
+ *        Both read and write accesses to config and metadata are eligible for
+ *        policy auto-approval. This value is used if the rule is not set and
+ *        there is no parent value to inherit. (Value:
+ *        "CONFIG_AND_METADATA_PERMISSION_RULE_READ_AND_WRITE")
+ *    @arg @c kGTLRAccessApproval_CustomerApprovalApprovalPolicy_ConfigAndMetadataPermissionRule_ConfigAndMetadataPermissionRuleReadOnly
+ *        Only read accesses to config and metadata are eligible for policy
+ *        auto-approval. Write accesses require customer approval. (Value:
+ *        "CONFIG_AND_METADATA_PERMISSION_RULE_READ_ONLY")
+ *    @arg @c kGTLRAccessApproval_CustomerApprovalApprovalPolicy_ConfigAndMetadataPermissionRule_ConfigAndMetadataPermissionRuleUnspecified
+ *        Default value, defaults to
+ *        CONFIG_AND_METADATA_PERMISSION_RULE_READ_AND_WRITE if not set. This
+ *        value is not able to be configured by the user, do not use. (Value:
+ *        "CONFIG_AND_METADATA_PERMISSION_RULE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *configAndMetadataPermissionRule;
+
+/**
+ *  Optional. Controls whether Customer Data logs are governed by Metadata rules
+ *  or Customer Data rules.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAccessApproval_CustomerApprovalApprovalPolicy_CustomerDataLogsPermissionRule_CustomerDataLogsPermissionRuleCustomerData
+ *        Accesses to customer data logs are governed by the Customer Data rule
+ *        (CustomerDataPermissionRule). In hierarchy evaluation, this is
+ *        stricter than the Metadata rule. (Value:
+ *        "CUSTOMER_DATA_LOGS_PERMISSION_RULE_CUSTOMER_DATA")
+ *    @arg @c kGTLRAccessApproval_CustomerApprovalApprovalPolicy_CustomerDataLogsPermissionRule_CustomerDataLogsPermissionRuleMetadata
+ *        Accesses to customer data logs are governed by the Config and Metadata
+ *        rule (ConfigAndMetadataPermissionRule). This value is used if the rule
+ *        is not set and there is no parent value to inherit. (Value:
+ *        "CUSTOMER_DATA_LOGS_PERMISSION_RULE_METADATA")
+ *    @arg @c kGTLRAccessApproval_CustomerApprovalApprovalPolicy_CustomerDataLogsPermissionRule_CustomerDataLogsPermissionRuleUnspecified
+ *        Default value, defaults to CUSTOMER_DATA_LOGS_PERMISSION_RULE_METADATA
+ *        if not set. This value is not able to be configured by the user, do
+ *        not use. (Value: "CUSTOMER_DATA_LOGS_PERMISSION_RULE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *customerDataLogsPermissionRule;
+
+/**
+ *  Optional. Permission Rule tiers governing Customer Data access requests.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAccessApproval_CustomerApprovalApprovalPolicy_CustomerDataPermissionRule_CustomerDataPermissionRuleInherited
+ *        Defer configuration to parent settings. This value is used if the rule
+ *        is not set and the parent has a value set to inherit. (Value:
+ *        "CUSTOMER_DATA_PERMISSION_RULE_INHERITED")
+ *    @arg @c kGTLRAccessApproval_CustomerApprovalApprovalPolicy_CustomerDataPermissionRule_CustomerDataPermissionRuleNoAccess
+ *        Accesses to customer data are not eligible for policy auto-approval.
+ *        All customer data accesses require customer approval. (Value:
+ *        "CUSTOMER_DATA_PERMISSION_RULE_NO_ACCESS")
+ *    @arg @c kGTLRAccessApproval_CustomerApprovalApprovalPolicy_CustomerDataPermissionRule_CustomerDataPermissionRuleReadAndWrite
+ *        Both read and write accesses to customer data are eligible for policy
+ *        auto-approval. This value is used if the rule is not set and there is
+ *        no parent value to inherit. (Value:
+ *        "CUSTOMER_DATA_PERMISSION_RULE_READ_AND_WRITE")
+ *    @arg @c kGTLRAccessApproval_CustomerApprovalApprovalPolicy_CustomerDataPermissionRule_CustomerDataPermissionRuleReadOnly
+ *        Only read accesses to customer data are eligible for policy
+ *        auto-approval. Write accesses require customer approval. (Value:
+ *        "CUSTOMER_DATA_PERMISSION_RULE_READ_ONLY")
+ *    @arg @c kGTLRAccessApproval_CustomerApprovalApprovalPolicy_CustomerDataPermissionRule_CustomerDataPermissionRuleUnspecified
+ *        Default value, defaults to
+ *        CUSTOMER_DATA_PERMISSION_RULE_READ_AND_WRITE if not set. This value is
+ *        not able to be configured by the user, do not use. (Value:
+ *        "CUSTOMER_DATA_PERMISSION_RULE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *customerDataPermissionRule;
+
+/**
  *  Optional. Policy for approval based on the justification given.
  *
  *  Likely values:
@@ -732,6 +1057,69 @@ FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_SignatureInfo_GoogleKeyAl
  *        use. (Value: "JUSTIFICATION_BASED_APPROVAL_POLICY_UNSPECIFIED")
  */
 @property(nonatomic, copy, nullable) NSString *justificationBasedApprovalPolicy;
+
+@end
+
+
+/**
+ *  Rules defining data access permissions for an access ticket or request.
+ */
+@interface GTLRAccessApproval_DataAccessPermissionRules : GTLRObject
+
+/**
+ *  Optional. Permission rule governing Customer Data Logs access requests.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAccessApproval_DataAccessPermissionRules_CustomerDataLogsPermissionRule_CustomerDataLogsPermissionRuleCustomerData
+ *        Accesses to customer data logs are governed by the Customer Data rule
+ *        (CustomerDataPermissionRule). In hierarchy evaluation, this is
+ *        stricter than the Metadata rule. (Value:
+ *        "CUSTOMER_DATA_LOGS_PERMISSION_RULE_CUSTOMER_DATA")
+ *    @arg @c kGTLRAccessApproval_DataAccessPermissionRules_CustomerDataLogsPermissionRule_CustomerDataLogsPermissionRuleMetadata
+ *        Accesses to customer data logs are governed by the Config and Metadata
+ *        rule (ConfigAndMetadataPermissionRule). This value is used if the rule
+ *        is not set and there is no parent value to inherit. (Value:
+ *        "CUSTOMER_DATA_LOGS_PERMISSION_RULE_METADATA")
+ *    @arg @c kGTLRAccessApproval_DataAccessPermissionRules_CustomerDataLogsPermissionRule_CustomerDataLogsPermissionRuleUnspecified
+ *        Default value, defaults to CUSTOMER_DATA_LOGS_PERMISSION_RULE_METADATA
+ *        if not set. This value is not able to be configured by the user, do
+ *        not use. (Value: "CUSTOMER_DATA_LOGS_PERMISSION_RULE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *customerDataLogsPermissionRule;
+
+/**
+ *  Optional. Permission rule for accessing customer data on an access ticket or
+ *  request.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAccessApproval_DataAccessPermissionRules_CustomerDataRule_CustomerDataRuleNone
+ *        No access to customer data. (Value: "CUSTOMER_DATA_RULE_NONE")
+ *    @arg @c kGTLRAccessApproval_DataAccessPermissionRules_CustomerDataRule_CustomerDataRuleRead
+ *        Read-only access to customer data. (Value: "CUSTOMER_DATA_RULE_READ")
+ *    @arg @c kGTLRAccessApproval_DataAccessPermissionRules_CustomerDataRule_CustomerDataRuleUnspecified
+ *        Default value, do not use. (Value: "CUSTOMER_DATA_RULE_UNSPECIFIED")
+ *    @arg @c kGTLRAccessApproval_DataAccessPermissionRules_CustomerDataRule_CustomerDataRuleWrite
+ *        Write (and read) access to customer data. (Value:
+ *        "CUSTOMER_DATA_RULE_WRITE")
+ */
+@property(nonatomic, copy, nullable) NSString *customerDataRule;
+
+/**
+ *  Optional. Permission rule for accessing config and metadata on an access
+ *  ticket or request.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAccessApproval_DataAccessPermissionRules_MetadataRule_MetadataRuleNone
+ *        No access to config and metadata. (Value: "METADATA_RULE_NONE")
+ *    @arg @c kGTLRAccessApproval_DataAccessPermissionRules_MetadataRule_MetadataRuleRead
+ *        Read-only access to config and metadata. (Value: "METADATA_RULE_READ")
+ *    @arg @c kGTLRAccessApproval_DataAccessPermissionRules_MetadataRule_MetadataRuleUnspecified
+ *        Default value, do not use. (Value: "METADATA_RULE_UNSPECIFIED")
+ *    @arg @c kGTLRAccessApproval_DataAccessPermissionRules_MetadataRule_MetadataRuleWrite
+ *        Write (and read) access to config and metadata. (Value:
+ *        "METADATA_RULE_WRITE")
+ */
+@property(nonatomic, copy, nullable) NSString *metadataRule;
 
 @end
 
@@ -927,6 +1315,14 @@ FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_SignatureInfo_GoogleKeyAl
 @property(nonatomic, copy, nullable) NSString *activeKeyVersion;
 
 /**
+ *  Optional. Optional policy configuration governing automated agent accesses.
+ *  If no agent_approval_policy is configured anywhere in the resource
+ *  hierarchy, effective_approval_policy is applied to automated agent accesses
+ *  instead.
+ */
+@property(nonatomic, strong, nullable) GTLRAccessApproval_CustomerApprovalApprovalPolicy *agentApprovalPolicy;
+
+/**
  *  Output only. This field is read only (not settable via
  *  UpdateAccessApprovalSettings method). If the field is true, that indicates
  *  that an ancestor of this Project or Folder has set active_key_version (this
@@ -949,6 +1345,13 @@ FOUNDATION_EXTERN NSString * const kGTLRAccessApproval_SignatureInfo_GoogleKeyAl
  *  Approval Required.
  */
 @property(nonatomic, strong, nullable) GTLRAccessApproval_CustomerApprovalApprovalPolicy *approvalPolicy;
+
+/**
+ *  Output only. Effective policy applied for automated agent accesses,
+ *  inclusive of inheritance. If no agent_approval_policy is configured anywhere
+ *  in the resource hierarchy, this defaults to effective_approval_policy.
+ */
+@property(nonatomic, strong, nullable) GTLRAccessApproval_CustomerApprovalApprovalPolicy *effectiveAgentApprovalPolicy;
 
 /**
  *  Output only. Effective policy applied for Access Approval, inclusive of

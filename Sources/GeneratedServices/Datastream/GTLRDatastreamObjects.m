@@ -1032,7 +1032,7 @@ NSString * const kGTLRDatastream_ValidationMessage_Level_Warning = @"WARNING";
 @implementation GTLRDatastream_MongodbSslConfig
 @dynamic caCertificate, caCertificateSet, clientCertificate,
          clientCertificateSet, clientKey, clientKeySet,
-         secretManagerStoredClientKey;
+         secretManagerStoredClientKey, serverCertificateHostname;
 @end
 
 

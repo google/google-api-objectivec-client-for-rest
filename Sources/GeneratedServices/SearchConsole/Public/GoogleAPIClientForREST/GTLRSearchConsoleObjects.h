@@ -20,6 +20,7 @@
 @class GTLRSearchConsole_ApiDataRow;
 @class GTLRSearchConsole_ApiDimensionFilter;
 @class GTLRSearchConsole_ApiDimensionFilterGroup;
+@class GTLRSearchConsole_ApiDimensionFilterList;
 @class GTLRSearchConsole_BlockedResource;
 @class GTLRSearchConsole_DetectedItems;
 @class GTLRSearchConsole_Image;
@@ -32,6 +33,7 @@
 @class GTLRSearchConsole_ResourceIssue;
 @class GTLRSearchConsole_RichResultsInspectionResult;
 @class GTLRSearchConsole_RichResultsIssue;
+@class GTLRSearchConsole_ScPlatformProperty;
 @class GTLRSearchConsole_TestStatus;
 @class GTLRSearchConsole_UrlInspectionResult;
 @class GTLRSearchConsole_WmxSite;
@@ -268,6 +270,12 @@ FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_AmpIssue_Severity_Warning;
 // ----------------------------------------------------------------------------
 // GTLRSearchConsole_ApiDimensionFilter.dimension
 
+/**
+ *  Filters by branded query classification (`BRANDED` or `NON_BRANDED`).
+ *
+ *  Value: "BRANDED_CLASSIFICATION"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_ApiDimensionFilter_Dimension_BrandedClassification;
 /** Value: "COUNTRY" */
 FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_ApiDimensionFilter_Dimension_Country;
 /** Value: "DEVICE" */
@@ -300,6 +308,26 @@ FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_ApiDimensionFilter_Operato
 
 /** Value: "AND" */
 FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_ApiDimensionFilterGroup_GroupType_And;
+
+// ----------------------------------------------------------------------------
+// GTLRSearchConsole_ApiDimensionFilterList.dimension
+
+/**
+ *  Filters by branded query classification (`BRANDED` or `NON_BRANDED`).
+ *
+ *  Value: "BRANDED_CLASSIFICATION"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_ApiDimensionFilterList_Dimension_BrandedClassification;
+/** Value: "COUNTRY" */
+FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_ApiDimensionFilterList_Dimension_Country;
+/** Value: "DEVICE" */
+FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_ApiDimensionFilterList_Dimension_Device;
+/** Value: "PAGE" */
+FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_ApiDimensionFilterList_Dimension_Page;
+/** Value: "QUERY" */
+FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_ApiDimensionFilterList_Dimension_Query;
+/** Value: "SEARCH_APPEARANCE" */
+FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_ApiDimensionFilterList_Dimension_SearchAppearance;
 
 // ----------------------------------------------------------------------------
 // GTLRSearchConsole_IndexStatusInspectionResult.crawledAs
@@ -731,6 +759,40 @@ FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_RunMobileFriendlyTestRespo
 FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_RunMobileFriendlyTestResponse_MobileFriendliness_NotMobileFriendly;
 
 // ----------------------------------------------------------------------------
+// GTLRSearchConsole_ScPlatformProperty.platform
+
+/**
+ *  Instagram.
+ *
+ *  Value: "INSTAGRAM"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_ScPlatformProperty_Platform_Instagram;
+/**
+ *  The platform is unknown.
+ *
+ *  Value: "PLATFORM_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_ScPlatformProperty_Platform_PlatformUnspecified;
+/**
+ *  TikTok.
+ *
+ *  Value: "TIKTOK"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_ScPlatformProperty_Platform_Tiktok;
+/**
+ *  X (formerly Twitter).
+ *
+ *  Value: "X"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_ScPlatformProperty_Platform_X;
+/**
+ *  YouTube.
+ *
+ *  Value: "YOUTUBE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_ScPlatformProperty_Platform_Youtube;
+
+// ----------------------------------------------------------------------------
 // GTLRSearchConsole_SearchAnalyticsQueryRequest.aggregationType
 
 /** Value: "AUTO" */
@@ -773,6 +835,12 @@ FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_SearchAnalyticsQueryReques
 // ----------------------------------------------------------------------------
 // GTLRSearchConsole_SearchAnalyticsQueryRequest.dimensions
 
+/**
+ *  Group by branded query classification (`BRANDED` and `NON_BRANDED`).
+ *
+ *  Value: "BRANDED_CLASSIFICATION"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_Dimensions_BrandedClassification;
 /**
  *  Group by country, specified by 3-letter country code ([ISO 3166-1
  *  alpha-3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3)).
@@ -822,6 +890,28 @@ FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_SearchAnalyticsQueryReques
 FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_Dimensions_SearchAppearance;
 
 // ----------------------------------------------------------------------------
+// GTLRSearchConsole_SearchAnalyticsQueryRequest.scope
+
+/**
+ *  Performance in generative AI features only.
+ *
+ *  Value: "GENERATIVE_AI"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_Scope_GenerativeAi;
+/**
+ *  Overall performance, including generative AI.
+ *
+ *  Value: "OVERALL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_Scope_Overall;
+/**
+ *  Default value, should not be used.
+ *
+ *  Value: "SCOPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_Scope_ScopeUnspecified;
+
+// ----------------------------------------------------------------------------
 // GTLRSearchConsole_SearchAnalyticsQueryRequest.searchType
 
 /**
@@ -848,6 +938,12 @@ FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_SearchAnalyticsQueryReques
 FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_SearchType_Video;
 /** Value: "WEB" */
 FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_SearchType_Web;
+/**
+ *  Web multimodal search.
+ *
+ *  Value: "WEB_MULTIMODAL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_SearchType_WebMultimodal;
 
 // ----------------------------------------------------------------------------
 // GTLRSearchConsole_SearchAnalyticsQueryRequest.type
@@ -876,6 +972,12 @@ FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_SearchAnalyticsQueryReques
 FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_Type_Video;
 /** Value: "WEB" */
 FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_Type_Web;
+/**
+ *  Web multimodal search.
+ *
+ *  Value: "WEB_MULTIMODAL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_SearchAnalyticsQueryRequest_Type_WebMultimodal;
 
 // ----------------------------------------------------------------------------
 // GTLRSearchConsole_SearchAnalyticsQueryResponse.responseAggregationType
@@ -1204,6 +1306,9 @@ FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_WmxSitemapContent_Type_Web
  *  dimension
  *
  *  Likely values:
+ *    @arg @c kGTLRSearchConsole_ApiDimensionFilter_Dimension_BrandedClassification
+ *        Filters by branded query classification (`BRANDED` or `NON_BRANDED`).
+ *        (Value: "BRANDED_CLASSIFICATION")
  *    @arg @c kGTLRSearchConsole_ApiDimensionFilter_Dimension_Country Value
  *        "COUNTRY"
  *    @arg @c kGTLRSearchConsole_ApiDimensionFilter_Dimension_Device Value
@@ -1250,7 +1355,21 @@ FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_WmxSitemapContent_Type_Web
  */
 @interface GTLRSearchConsole_ApiDimensionFilterGroup : GTLRObject
 
-/** Optional. A list of single-value filters in this group. */
+/**
+ *  Optional. Unlike the `filters` field which only supports a single value per
+ *  entry, `filter_lists` allows matching against a list of values for a single
+ *  dimension in one filter. `filter_lists` supports `COUNTRY` and `DEVICE`
+ *  dimensions only. The maximum number of `expressions` allowed in a single
+ *  filter list is 1000.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRSearchConsole_ApiDimensionFilterList *> *filterLists;
+
+/**
+ *  Optional. A list of single-value filters in this group. A list of
+ *  multi-value dimension filters. A row matches if its value for the specified
+ *  dimension matches any of the values in the filter list (implicit OR logic,
+ *  e.g., `COUNTRY` is `'usa'` OR `'can'`).
+ */
 @property(nonatomic, strong, nullable) NSArray<GTLRSearchConsole_ApiDimensionFilter *> *filters;
 
 /**
@@ -1261,6 +1380,45 @@ FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_WmxSitemapContent_Type_Web
  *        "AND"
  */
 @property(nonatomic, copy, nullable) NSString *groupType;
+
+@end
+
+
+/**
+ *  A filter that allows specifying multiple values for a single dimension. The
+ *  matching logic is an implicit OR of equality matches (e.g., `COUNTRY` is
+ *  `'usa'` OR `'can'`). Only supported for `COUNTRY` and `DEVICE`.
+ */
+@interface GTLRSearchConsole_ApiDimensionFilterList : GTLRObject
+
+/**
+ *  Required. The dimension to filter by. Only supported for `COUNTRY` and
+ *  `DEVICE`.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRSearchConsole_ApiDimensionFilterList_Dimension_BrandedClassification
+ *        Filters by branded query classification (`BRANDED` or `NON_BRANDED`).
+ *        (Value: "BRANDED_CLASSIFICATION")
+ *    @arg @c kGTLRSearchConsole_ApiDimensionFilterList_Dimension_Country Value
+ *        "COUNTRY"
+ *    @arg @c kGTLRSearchConsole_ApiDimensionFilterList_Dimension_Device Value
+ *        "DEVICE"
+ *    @arg @c kGTLRSearchConsole_ApiDimensionFilterList_Dimension_Page Value
+ *        "PAGE"
+ *    @arg @c kGTLRSearchConsole_ApiDimensionFilterList_Dimension_Query Value
+ *        "QUERY"
+ *    @arg @c kGTLRSearchConsole_ApiDimensionFilterList_Dimension_SearchAppearance
+ *        Value "SEARCH_APPEARANCE"
+ */
+@property(nonatomic, copy, nullable) NSString *dimension;
+
+/**
+ *  Required. The values to filter against. A row matches if its value for the
+ *  specified `dimension` equals any of these `expressions` (implicit OR logic
+ *  between the `expressions`). The maximum number of `expressions` allowed is
+ *  1000.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *expressions;
 
 @end
 
@@ -1815,6 +1973,34 @@ FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_WmxSitemapContent_Type_Web
 
 
 /**
+ *  Information about a platform property.
+ */
+@interface GTLRSearchConsole_ScPlatformProperty : GTLRObject
+
+/** The profile handle. May be unset. */
+@property(nonatomic, copy, nullable) NSString *handle;
+
+/**
+ *  The content platform.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRSearchConsole_ScPlatformProperty_Platform_Instagram
+ *        Instagram. (Value: "INSTAGRAM")
+ *    @arg @c kGTLRSearchConsole_ScPlatformProperty_Platform_PlatformUnspecified
+ *        The platform is unknown. (Value: "PLATFORM_UNSPECIFIED")
+ *    @arg @c kGTLRSearchConsole_ScPlatformProperty_Platform_Tiktok TikTok.
+ *        (Value: "TIKTOK")
+ *    @arg @c kGTLRSearchConsole_ScPlatformProperty_Platform_X X (formerly
+ *        Twitter). (Value: "X")
+ *    @arg @c kGTLRSearchConsole_ScPlatformProperty_Platform_Youtube YouTube.
+ *        (Value: "YOUTUBE")
+ */
+@property(nonatomic, copy, nullable) NSString *platform;
+
+@end
+
+
+/**
  *  GTLRSearchConsole_SearchAnalyticsQueryRequest
  */
 @interface GTLRSearchConsole_SearchAnalyticsQueryRequest : GTLRObject
@@ -1893,6 +2079,21 @@ FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_WmxSitemapContent_Type_Web
 @property(nonatomic, strong, nullable) NSNumber *rowLimit;
 
 /**
+ *  Optional. [Optional] The performance scope within the requested `type`:
+ *  overall performance (default), or performance in generative AI features
+ *  only.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRSearchConsole_SearchAnalyticsQueryRequest_Scope_GenerativeAi
+ *        Performance in generative AI features only. (Value: "GENERATIVE_AI")
+ *    @arg @c kGTLRSearchConsole_SearchAnalyticsQueryRequest_Scope_Overall
+ *        Overall performance, including generative AI. (Value: "OVERALL")
+ *    @arg @c kGTLRSearchConsole_SearchAnalyticsQueryRequest_Scope_ScopeUnspecified
+ *        Default value, should not be used. (Value: "SCOPE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *scope;
+
+/**
  *  [Optional; Default is \\"web\\"] The search type to filter for.
  *
  *  Likely values:
@@ -1908,6 +2109,8 @@ FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_WmxSitemapContent_Type_Web
  *        Value "VIDEO"
  *    @arg @c kGTLRSearchConsole_SearchAnalyticsQueryRequest_SearchType_Web
  *        Value "WEB"
+ *    @arg @c kGTLRSearchConsole_SearchAnalyticsQueryRequest_SearchType_WebMultimodal
+ *        Web multimodal search. (Value: "WEB_MULTIMODAL")
  */
 @property(nonatomic, copy, nullable) NSString *searchType;
 
@@ -1943,6 +2146,8 @@ FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_WmxSitemapContent_Type_Web
  *        "VIDEO"
  *    @arg @c kGTLRSearchConsole_SearchAnalyticsQueryRequest_Type_Web Value
  *        "WEB"
+ *    @arg @c kGTLRSearchConsole_SearchAnalyticsQueryRequest_Type_WebMultimodal
+ *        Web multimodal search. (Value: "WEB_MULTIMODAL")
  */
 @property(nonatomic, copy, nullable) NSString *type;
 
@@ -2098,6 +2303,11 @@ FOUNDATION_EXTERN NSString * const kGTLRSearchConsole_WmxSitemapContent_Type_Web
  *        "SITE_UNVERIFIED_USER")
  */
 @property(nonatomic, copy, nullable) NSString *permissionLevel;
+
+/**
+ *  Set for platform properties (site URLs starting with `sc-creator-profile:`).
+ */
+@property(nonatomic, strong, nullable) GTLRSearchConsole_ScPlatformProperty *platformProperty;
 
 /** The URL of the site. */
 @property(nonatomic, copy, nullable) NSString *siteUrl;

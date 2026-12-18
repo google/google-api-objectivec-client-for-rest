@@ -13,12 +13,21 @@
 // ----------------------------------------------------------------------------
 // Constants
 
+// GTLRCloudAuditManager_AuditReport.reportExportFormats
+NSString * const kGTLRCloudAuditManager_AuditReport_ReportExportFormats_ReportExportFormatPdf = @"REPORT_EXPORT_FORMAT_PDF";
+NSString * const kGTLRCloudAuditManager_AuditReport_ReportExportFormats_ReportExportFormatUnspecified = @"REPORT_EXPORT_FORMAT_UNSPECIFIED";
+
 // GTLRCloudAuditManager_AuditReport.reportGenerationState
 NSString * const kGTLRCloudAuditManager_AuditReport_ReportGenerationState_Completed = @"COMPLETED";
+NSString * const kGTLRCloudAuditManager_AuditReport_ReportGenerationState_DoneWithErrors = @"DONE_WITH_ERRORS";
 NSString * const kGTLRCloudAuditManager_AuditReport_ReportGenerationState_Failed = @"FAILED";
 NSString * const kGTLRCloudAuditManager_AuditReport_ReportGenerationState_InProgress = @"IN_PROGRESS";
 NSString * const kGTLRCloudAuditManager_AuditReport_ReportGenerationState_ReportGenerationStateUnspecified = @"REPORT_GENERATION_STATE_UNSPECIFIED";
 NSString * const kGTLRCloudAuditManager_AuditReport_ReportGenerationState_SummaryUnknown = @"SUMMARY_UNKNOWN";
+
+// GTLRCloudAuditManager_AuditSchedule.reportExportFormats
+NSString * const kGTLRCloudAuditManager_AuditSchedule_ReportExportFormats_ReportExportFormatPdf = @"REPORT_EXPORT_FORMAT_PDF";
+NSString * const kGTLRCloudAuditManager_AuditSchedule_ReportExportFormats_ReportExportFormatUnspecified = @"REPORT_EXPORT_FORMAT_UNSPECIFIED";
 
 // GTLRCloudAuditManager_AuditSchedule.reportFormat
 NSString * const kGTLRCloudAuditManager_AuditSchedule_ReportFormat_AuditReportFormatOdf = @"AUDIT_REPORT_FORMAT_ODF";
@@ -62,6 +71,10 @@ NSString * const kGTLRCloudAuditManager_ControlDetails_ComplianceState_Error = @
 NSString * const kGTLRCloudAuditManager_ControlDetails_ComplianceState_ManualReviewNeeded = @"MANUAL_REVIEW_NEEDED";
 NSString * const kGTLRCloudAuditManager_ControlDetails_ComplianceState_Violation = @"VIOLATION";
 
+// GTLRCloudAuditManager_GenerateAuditReportRequest.reportExportFormats
+NSString * const kGTLRCloudAuditManager_GenerateAuditReportRequest_ReportExportFormats_ReportExportFormatPdf = @"REPORT_EXPORT_FORMAT_PDF";
+NSString * const kGTLRCloudAuditManager_GenerateAuditReportRequest_ReportExportFormats_ReportExportFormatUnspecified = @"REPORT_EXPORT_FORMAT_UNSPECIFIED";
+
 // GTLRCloudAuditManager_GenerateAuditReportRequest.reportFormat
 NSString * const kGTLRCloudAuditManager_GenerateAuditReportRequest_ReportFormat_AuditReportFormatOdf = @"AUDIT_REPORT_FORMAT_ODF";
 NSString * const kGTLRCloudAuditManager_GenerateAuditReportRequest_ReportFormat_AuditReportFormatUnspecified = @"AUDIT_REPORT_FORMAT_UNSPECIFIED";
@@ -103,11 +116,13 @@ NSString * const kGTLRCloudAuditManager_ScheduleConfig_Frequency_Weekly = @"WEEK
 @implementation GTLRCloudAuditManager_AuditReport
 @dynamic cloudControlParameterStates, complianceFramework, complianceStandard,
          controlDetails, createTime, destinationDetails, name, operationId,
-         reportGenerationState, reportSummary, scope, scopeId;
+         reportExportFormats, reportGenerationState, reportSummary, scope,
+         scopeId;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
-    @"controlDetails" : [GTLRCloudAuditManager_ControlDetails class]
+    @"controlDetails" : [GTLRCloudAuditManager_ControlDetails class],
+    @"reportExportFormats" : [NSString class]
   };
   return map;
 }
@@ -136,8 +151,16 @@ NSString * const kGTLRCloudAuditManager_ScheduleConfig_Frequency_Weekly = @"WEEK
 
 @implementation GTLRCloudAuditManager_AuditSchedule
 @dynamic complianceFramework, createTime, displayName, errorMessage, gcsUri,
-         lastTriggerTime, name, nextRunTime, parameterOverrides, reportFormat,
-         scheduleConfig, state, updateTime;
+         lastTriggerTime, name, nextRunTime, parameterOverrides,
+         reportExportFormats, reportFormat, scheduleConfig, state, updateTime;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"reportExportFormats" : [NSString class]
+  };
+  return map;
+}
+
 @end
 
 
@@ -246,6 +269,26 @@ NSString * const kGTLRCloudAuditManager_ScheduleConfig_Frequency_Weekly = @"WEEK
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRCloudAuditManager_DownloadCertificationsRequest
+//
+
+@implementation GTLRCloudAuditManager_DownloadCertificationsRequest
+@dynamic certificationFramework;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCloudAuditManager_DownloadCertificationsResponse
+//
+
+@implementation GTLRCloudAuditManager_DownloadCertificationsResponse
+@dynamic signedUrl;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRCloudAuditManager_EligibleDestination
 //
 
@@ -306,7 +349,15 @@ NSString * const kGTLRCloudAuditManager_ScheduleConfig_Frequency_Weekly = @"WEEK
 
 @implementation GTLRCloudAuditManager_GenerateAuditReportRequest
 @dynamic complianceFramework, complianceStandard, gcsUri, parameterOverrides,
-         reportFormat, validateOnly;
+         reportExportFormats, reportFormat, validateOnly;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"reportExportFormats" : [NSString class]
+  };
+  return map;
+}
+
 @end
 
 

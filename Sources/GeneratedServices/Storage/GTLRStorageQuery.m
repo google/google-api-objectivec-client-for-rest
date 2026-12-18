@@ -144,29 +144,6 @@ NSString * const kGTLRStorageProjectionNoAcl = @"noAcl";
 
 @end
 
-@implementation GTLRStorageQuery_AnywhereCachesPause
-
-@dynamic anywhereCacheId, bucket;
-
-+ (instancetype)queryWithBucket:(NSString *)bucket
-                anywhereCacheId:(NSString *)anywhereCacheId {
-  NSArray *pathParams = @[
-    @"anywhereCacheId", @"bucket"
-  ];
-  NSString *pathURITemplate = @"b/{bucket}/anywhereCaches/{anywhereCacheId}/pause";
-  GTLRStorageQuery_AnywhereCachesPause *query =
-    [[self alloc] initWithPathURITemplate:pathURITemplate
-                               HTTPMethod:@"POST"
-                       pathParameterNames:pathParams];
-  query.bucket = bucket;
-  query.anywhereCacheId = anywhereCacheId;
-  query.expectedObjectClass = [GTLRStorage_AnywhereCache class];
-  query.loggingName = @"storage.anywhereCaches.pause";
-  return query;
-}
-
-@end
-
 @implementation GTLRStorageQuery_AnywhereCachesResume
 
 @dynamic anywhereCacheId, bucket;

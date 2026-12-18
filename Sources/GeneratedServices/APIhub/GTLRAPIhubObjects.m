@@ -234,6 +234,11 @@ NSString * const kGTLRAPIhub_GoogleCloudApihubV1ManagePluginInstanceSourceDataRe
 NSString * const kGTLRAPIhub_GoogleCloudApihubV1ManagePluginInstanceSourceDataRequest_DataType_ProxyDeploymentManifest = @"PROXY_DEPLOYMENT_MANIFEST";
 NSString * const kGTLRAPIhub_GoogleCloudApihubV1ManagePluginInstanceSourceDataRequest_DataType_SharedFlowBundle = @"SHARED_FLOW_BUNDLE";
 
+// GTLRAPIhub_GoogleCloudApihubV1McpIcon.theme
+NSString * const kGTLRAPIhub_GoogleCloudApihubV1McpIcon_Theme_Dark = @"DARK";
+NSString * const kGTLRAPIhub_GoogleCloudApihubV1McpIcon_Theme_Light = @"LIGHT";
+NSString * const kGTLRAPIhub_GoogleCloudApihubV1McpIcon_Theme_ThemeUnspecified = @"THEME_UNSPECIFIED";
+
 // GTLRAPIhub_GoogleCloudApihubV1OpenApiSpecDetails.format
 NSString * const kGTLRAPIhub_GoogleCloudApihubV1OpenApiSpecDetails_Format_FormatUnspecified = @"FORMAT_UNSPECIFIED";
 NSString * const kGTLRAPIhub_GoogleCloudApihubV1OpenApiSpecDetails_Format_OpenApiSpec20 = @"OPEN_API_SPEC_2_0";
@@ -338,6 +343,61 @@ NSString * const kGTLRAPIhub_GoogleCloudApihubV1SummaryEntry_Severity_SeverityWa
 //
 
 @implementation GTLRAPIhub_Empty
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAPIhub_GoogleCloudApihubV1A2AAgentSkill
+//
+
+@implementation GTLRAPIhub_GoogleCloudApihubV1A2AAgentSkill
+@dynamic descriptionProperty, examples, identifier, inputModes, name,
+         outputModes, securityRequirements, tags;
+
++ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
+  NSDictionary<NSString *, NSString *> *map = @{
+    @"descriptionProperty" : @"description",
+    @"identifier" : @"id"
+  };
+  return map;
+}
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"examples" : [NSString class],
+    @"inputModes" : [NSString class],
+    @"outputModes" : [NSString class],
+    @"securityRequirements" : [GTLRAPIhub_GoogleCloudApihubV1A2ASecurityRequirement class],
+    @"tags" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAPIhub_GoogleCloudApihubV1A2ASecurityRequirement
+//
+
+@implementation GTLRAPIhub_GoogleCloudApihubV1A2ASecurityRequirement
+@dynamic schemes;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAPIhub_GoogleCloudApihubV1A2ASecurityRequirement_Schemes
+//
+
+@implementation GTLRAPIhub_GoogleCloudApihubV1A2ASecurityRequirement_Schemes
+
++ (Class)classForAdditionalProperties {
+  return [GTLRAPIhub_GoogleCloudApihubV1StringList class];
+}
+
 @end
 
 
@@ -527,7 +587,8 @@ NSString * const kGTLRAPIhub_GoogleCloudApihubV1SummaryEntry_Severity_SeverityWa
 //
 
 @implementation GTLRAPIhub_GoogleCloudApihubV1ApigeeXTargetDetails
-@dynamic deployedRevision, environment, metadata, proxy, targetProject;
+@dynamic deployedRevision, environment, metadata, proxy, proxyBasePath,
+         targetProject;
 @end
 
 
@@ -1950,6 +2011,24 @@ NSString * const kGTLRAPIhub_GoogleCloudApihubV1SummaryEntry_Severity_SeverityWa
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAPIhub_GoogleCloudApihubV1McpIcon
+//
+
+@implementation GTLRAPIhub_GoogleCloudApihubV1McpIcon
+@dynamic mimeType, sizes, theme, uri;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"sizes" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAPIhub_GoogleCloudApihubV1McpServerConfig
 //
 
@@ -1972,11 +2051,32 @@ NSString * const kGTLRAPIhub_GoogleCloudApihubV1SummaryEntry_Severity_SeverityWa
 //
 
 @implementation GTLRAPIhub_GoogleCloudApihubV1McpTool
-@dynamic annotations, descriptionProperty, inputSchema, name, outputSchema,
-         title;
+@dynamic annotations, descriptionProperty, icons, inputSchema, meta, name,
+         outputSchema, title;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"descriptionProperty" : @"description" };
+}
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"icons" : [GTLRAPIhub_GoogleCloudApihubV1McpIcon class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAPIhub_GoogleCloudApihubV1McpTool_Meta
+//
+
+@implementation GTLRAPIhub_GoogleCloudApihubV1McpTool_Meta
+
++ (Class)classForAdditionalProperties {
+  return [NSObject class];
 }
 
 @end
@@ -1988,7 +2088,7 @@ NSString * const kGTLRAPIhub_GoogleCloudApihubV1SummaryEntry_Severity_SeverityWa
 //
 
 @implementation GTLRAPIhub_GoogleCloudApihubV1McpToolConfig
-@dynamic descriptionProperty, operation, toolId;
+@dynamic basePath, descriptionProperty, operation, toolId;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"descriptionProperty" : @"description" };
@@ -2102,7 +2202,8 @@ NSString * const kGTLRAPIhub_GoogleCloudApihubV1SummaryEntry_Severity_SeverityWa
 //
 
 @implementation GTLRAPIhub_GoogleCloudApihubV1OperationDetails
-@dynamic deprecated, descriptionProperty, documentation, httpOperation, mcpTool;
+@dynamic a2aAgentSkill, deprecated, descriptionProperty, documentation,
+         httpOperation, mcpTool;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"descriptionProperty" : @"description" };
@@ -2544,6 +2645,24 @@ NSString * const kGTLRAPIhub_GoogleCloudApihubV1SummaryEntry_Severity_SeverityWa
 //
 
 @implementation GTLRAPIhub_GoogleCloudApihubV1StringAttributeValues
+@dynamic values;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"values" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAPIhub_GoogleCloudApihubV1StringList
+//
+
+@implementation GTLRAPIhub_GoogleCloudApihubV1StringList
 @dynamic values;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {

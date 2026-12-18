@@ -16,6 +16,9 @@
 NSString * const kGTLRAuthScopeAiplatform                      = @"https://www.googleapis.com/auth/aiplatform";
 NSString * const kGTLRAuthScopeAiplatformCloudPlatform         = @"https://www.googleapis.com/auth/cloud-platform";
 NSString * const kGTLRAuthScopeAiplatformCloudPlatformReadOnly = @"https://www.googleapis.com/auth/cloud-platform.read-only";
+NSString * const kGTLRAuthScopeAiplatformDiscoveryengineAssistReadwrite = @"https://www.googleapis.com/auth/discoveryengine.assist.readwrite";
+NSString * const kGTLRAuthScopeAiplatformDiscoveryengineReadwrite = @"https://www.googleapis.com/auth/discoveryengine.readwrite";
+NSString * const kGTLRAuthScopeAiplatformDiscoveryengineServingReadwrite = @"https://www.googleapis.com/auth/discoveryengine.serving.readwrite";
 
 // ----------------------------------------------------------------------------
 //   GTLRAiplatformService

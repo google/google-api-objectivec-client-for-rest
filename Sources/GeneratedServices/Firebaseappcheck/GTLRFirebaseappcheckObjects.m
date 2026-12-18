@@ -42,7 +42,12 @@ NSString * const kGTLRFirebaseappcheck_GoogleFirebaseAppcheckV1Service_ReplayPro
 //
 
 @implementation GTLRFirebaseappcheck_GoogleFirebaseAppcheckV1AppAttestConfig
-@dynamic name, tokenTtl;
+@dynamic ETag, name, tokenTtl, updateTime;
+
++ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
+  return @{ @"ETag" : @"etag" };
+}
+
 @end
 
 

@@ -3032,8 +3032,7 @@ FOUNDATION_EXTERN NSString * const kGTLRLogging_VirtualField_VirtualFieldType_Vi
 
 /**
  *  Optional. Whether the bucket is locked.The retention period on a locked
- *  bucket cannot be changed. Locked buckets may only be deleted if they are
- *  empty.
+ *  bucket cannot be changed. Locked buckets cannot be deleted.
  *
  *  Uses NSNumber of boolValue.
  */
@@ -3759,8 +3758,8 @@ FOUNDATION_EXTERN NSString * const kGTLRLogging_VirtualField_VirtualFieldType_Vi
 @property(nonatomic, copy, nullable) NSString *descriptionProperty;
 
 /**
- *  Output only. The resource name of the log scope.Log scopes are only
- *  available in the global location. For
+ *  Identifier. The resource name of the log scope.Log scopes are only available
+ *  in the global location. For
  *  example:projects/my-project/locations/global/logScopes/my-log-scope
  */
 @property(nonatomic, copy, nullable) NSString *name;
@@ -3995,7 +3994,7 @@ FOUNDATION_EXTERN NSString * const kGTLRLogging_VirtualField_VirtualFieldType_Vi
 @property(nonatomic, copy, nullable) NSString *filter;
 
 /**
- *  Output only. The resource name of the view.For
+ *  Identifier. The resource name of the view.For
  *  example:projects/my-project/locations/global/buckets/my-bucket/views/my-view
  */
 @property(nonatomic, copy, nullable) NSString *name;

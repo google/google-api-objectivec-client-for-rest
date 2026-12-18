@@ -25,6 +25,11 @@ NSString * const kGTLRCustomerEngagementSuiteSourcesLive       = @"LIVE";
 NSString * const kGTLRCustomerEngagementSuiteSourcesSimulator  = @"SIMULATOR";
 NSString * const kGTLRCustomerEngagementSuiteSourcesSourceUnspecified = @"SOURCE_UNSPECIFIED";
 
+// view
+NSString * const kGTLRCustomerEngagementSuiteViewBasic         = @"BASIC";
+NSString * const kGTLRCustomerEngagementSuiteViewFull          = @"FULL";
+NSString * const kGTLRCustomerEngagementSuiteViewViewUnspecified = @"VIEW_UNSPECIFIED";
+
 // ----------------------------------------------------------------------------
 // Query Classes
 //
@@ -225,7 +230,7 @@ NSString * const kGTLRCustomerEngagementSuiteSourcesSourceUnspecified = @"SOURCE
 
 @implementation GTLRCustomerEngagementSuiteQuery_ProjectsLocationsAppsChangelogsList
 
-@dynamic filter, orderBy, pageSize, pageToken, parent;
+@dynamic filter, orderBy, pageSize, pageToken, parent, view;
 
 + (instancetype)queryWithParent:(NSString *)parent {
   NSArray *pathParams = @[ @"parent" ];

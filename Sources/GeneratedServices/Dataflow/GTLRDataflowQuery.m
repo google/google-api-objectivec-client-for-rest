@@ -287,9 +287,10 @@ NSString * const kGTLRDataflowViewMetadataOnly       = @"METADATA_ONLY";
 
 @implementation GTLRDataflowQuery_ProjectsJobsAggregated
 
-@dynamic createTimeRangeEndTime, createTimeRangeStartTime, filter, location,
-         name, pageSize, pageToken, projectId, regionalFanoutRequested,
-         terminationTimeRangeEndTime, terminationTimeRangeStartTime, view;
+@dynamic createTimeRangeEndTime, createTimeRangeStartTime, filter,
+         filterExpression, location, name, pageSize, pageToken, projectId,
+         regionalFanoutRequested, terminationTimeRangeEndTime,
+         terminationTimeRangeStartTime, view;
 
 + (NSDictionary<NSString *, NSString *> *)parameterNameMap {
   NSDictionary<NSString *, NSString *> *map = @{
@@ -453,9 +454,10 @@ NSString * const kGTLRDataflowViewMetadataOnly       = @"METADATA_ONLY";
 
 @implementation GTLRDataflowQuery_ProjectsJobsList
 
-@dynamic createTimeRangeEndTime, createTimeRangeStartTime, filter, location,
-         name, pageSize, pageToken, projectId, regionalFanoutRequested,
-         terminationTimeRangeEndTime, terminationTimeRangeStartTime, view;
+@dynamic createTimeRangeEndTime, createTimeRangeStartTime, filter,
+         filterExpression, location, name, pageSize, pageToken, projectId,
+         regionalFanoutRequested, terminationTimeRangeEndTime,
+         terminationTimeRangeStartTime, view;
 
 + (NSDictionary<NSString *, NSString *> *)parameterNameMap {
   NSDictionary<NSString *, NSString *> *map = @{
@@ -979,9 +981,10 @@ NSString * const kGTLRDataflowViewMetadataOnly       = @"METADATA_ONLY";
 
 @implementation GTLRDataflowQuery_ProjectsLocationsJobsList
 
-@dynamic createTimeRangeEndTime, createTimeRangeStartTime, filter, location,
-         name, pageSize, pageToken, projectId, regionalFanoutRequested,
-         terminationTimeRangeEndTime, terminationTimeRangeStartTime, view;
+@dynamic createTimeRangeEndTime, createTimeRangeStartTime, filter,
+         filterExpression, location, name, pageSize, pageToken, projectId,
+         regionalFanoutRequested, terminationTimeRangeEndTime,
+         terminationTimeRangeStartTime, view;
 
 + (NSDictionary<NSString *, NSString *> *)parameterNameMap {
   NSDictionary<NSString *, NSString *> *map = @{

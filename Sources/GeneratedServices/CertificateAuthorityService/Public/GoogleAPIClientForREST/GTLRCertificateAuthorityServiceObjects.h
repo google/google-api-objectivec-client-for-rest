@@ -214,7 +214,10 @@ FOUNDATION_EXTERN NSString * const kGTLRCertificateAuthorityService_Certificate_
  *  SubjectAltNames are specified in the certificate request. When parsing a PEM
  *  CSR this mode will maintain the sequence of RDNs found in the CSR's subject
  *  field in the issued Certificate. This mode requires the caller to have the
- *  `privateca.certificates.create` permission.
+ *  `privateca.certificates.create` permission. Note: `RDN_SEQUENCE` is not
+ *  supported with CEL expressions in CertificateIdentityConstraints or
+ *  conditional IAM policies that inspect the certificate subject; requests that
+ *  combine them will be rejected.
  *
  *  Value: "RDN_SEQUENCE"
  */
@@ -502,6 +505,40 @@ FOUNDATION_EXTERN NSString * const kGTLRCertificateAuthorityService_KeyVersionSp
  *  Value: "SIGN_HASH_ALGORITHM_UNSPECIFIED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRCertificateAuthorityService_KeyVersionSpec_Algorithm_SignHashAlgorithmUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRCertificateAuthorityService_KeyVersionSpec.protectionLevel
+
+/**
+ *  Crypto operations are performed by an external key manager.
+ *
+ *  Value: "EXTERNAL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCertificateAuthorityService_KeyVersionSpec_ProtectionLevel_External;
+/**
+ *  Crypto operations are performed in an EKM-over-VPC backend.
+ *
+ *  Value: "EXTERNAL_VPC"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCertificateAuthorityService_KeyVersionSpec_ProtectionLevel_ExternalVpc;
+/**
+ *  Crypto operations are performed in a Hardware Security Module.
+ *
+ *  Value: "HSM"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCertificateAuthorityService_KeyVersionSpec_ProtectionLevel_Hsm;
+/**
+ *  Not specified.
+ *
+ *  Value: "PROTECTION_LEVEL_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCertificateAuthorityService_KeyVersionSpec_ProtectionLevel_ProtectionLevelUnspecified;
+/**
+ *  Crypto operations are performed in software.
+ *
+ *  Value: "SOFTWARE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCertificateAuthorityService_KeyVersionSpec_ProtectionLevel_Software;
 
 // ----------------------------------------------------------------------------
 // GTLRCertificateAuthorityService_PublicKey.format
@@ -1210,8 +1247,11 @@ FOUNDATION_EXTERN NSString * const kGTLRCertificateAuthorityService_RevokedCerti
  *        SubjectAltNames are specified in the certificate request. When parsing
  *        a PEM CSR this mode will maintain the sequence of RDNs found in the
  *        CSR's subject field in the issued Certificate. This mode requires the
- *        caller to have the `privateca.certificates.create` permission. (Value:
- *        "RDN_SEQUENCE")
+ *        caller to have the `privateca.certificates.create` permission. Note:
+ *        `RDN_SEQUENCE` is not supported with CEL expressions in
+ *        CertificateIdentityConstraints or conditional IAM policies that
+ *        inspect the certificate subject; requests that combine them will be
+ *        rejected. (Value: "RDN_SEQUENCE")
  *    @arg @c kGTLRCertificateAuthorityService_Certificate_SubjectMode_ReflectedSpiffe
  *        A mode reserved for special cases. Indicates that the certificate
  *        should have one SPIFFE SubjectAltNames set by the service based on the
@@ -2291,6 +2331,26 @@ FOUNDATION_EXTERN NSString * const kGTLRCertificateAuthorityService_RevokedCerti
  */
 @property(nonatomic, copy, nullable) NSString *cloudKmsKeyVersion;
 
+/**
+ *  Output only. The protection level of the CA's KMS key.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRCertificateAuthorityService_KeyVersionSpec_ProtectionLevel_External
+ *        Crypto operations are performed by an external key manager. (Value:
+ *        "EXTERNAL")
+ *    @arg @c kGTLRCertificateAuthorityService_KeyVersionSpec_ProtectionLevel_ExternalVpc
+ *        Crypto operations are performed in an EKM-over-VPC backend. (Value:
+ *        "EXTERNAL_VPC")
+ *    @arg @c kGTLRCertificateAuthorityService_KeyVersionSpec_ProtectionLevel_Hsm
+ *        Crypto operations are performed in a Hardware Security Module. (Value:
+ *        "HSM")
+ *    @arg @c kGTLRCertificateAuthorityService_KeyVersionSpec_ProtectionLevel_ProtectionLevelUnspecified
+ *        Not specified. (Value: "PROTECTION_LEVEL_UNSPECIFIED")
+ *    @arg @c kGTLRCertificateAuthorityService_KeyVersionSpec_ProtectionLevel_Software
+ *        Crypto operations are performed in software. (Value: "SOFTWARE")
+ */
+@property(nonatomic, copy, nullable) NSString *protectionLevel;
+
 @end
 
 
@@ -3252,7 +3312,12 @@ FOUNDATION_EXTERN NSString * const kGTLRCertificateAuthorityService_RevokedCerti
 /** The province, territory, or regional state of the subject. */
 @property(nonatomic, copy, nullable) NSString *province;
 
-/** This field can be used in place of the named subject fields. */
+/**
+ *  This field can be used in place of the named subject fields. Note:
+ *  `rdn_sequence` is not supported with CEL expressions in
+ *  CertificateIdentityConstraints or conditional IAM policies that inspect the
+ *  certificate subject; requests that combine them will be rejected.
+ */
 @property(nonatomic, strong, nullable) NSArray<GTLRCertificateAuthorityService_RelativeDistinguishedName *> *rdnSequence;
 
 /** The street address of the subject. */

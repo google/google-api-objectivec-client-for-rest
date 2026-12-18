@@ -22,6 +22,7 @@
 @class GTLRDeepReview_Document;
 @class GTLRDeepReview_DocumentLocation;
 @class GTLRDeepReview_DriveSource;
+@class GTLRDeepReview_DurationRange;
 @class GTLRDeepReview_FieldComparison;
 @class GTLRDeepReview_GroundingUrl;
 @class GTLRDeepReview_Money;
@@ -737,6 +738,20 @@ FOUNDATION_EXTERN NSString * const kGTLRDeepReview_RunConfig_Topology_TopologyUn
 
 
 /**
+ *  Estimated wall-clock duration range for a review run.
+ */
+@interface GTLRDeepReview_DurationRange : GTLRObject
+
+/** Output only. Upper bound of the estimated review duration. */
+@property(nonatomic, strong, nullable) GTLRDuration *maxDuration;
+
+/** Output only. Lower bound of the estimated review duration. */
+@property(nonatomic, strong, nullable) GTLRDuration *minDuration;
+
+@end
+
+
+/**
  *  A generic empty message that you can re-use to avoid defining duplicated
  *  empty messages in your APIs. A typical example is to use it as the request
  *  or the response type of an API method. For instance: service Foo { rpc
@@ -761,12 +776,45 @@ FOUNDATION_EXTERN NSString * const kGTLRDeepReview_RunConfig_Topology_TopologyUn
 
 
 /**
- *  Response message for estimating what a review would cost. When the cost
- *  can't be estimated, for example because too few past reviews used the same
- *  model, depth, and thinking level, the costs are unset and
+ *  Response message for estimating what a review would cost and how long it
+ *  will take on the caller's Gemini API key. Structural guidance fields
+ *  (`document_token_count`, `estimated_model_calls`,
+ *  `paid_tier1_estimated_duration`, `paid_tier2_plus_estimated_duration`, and
+ *  `explicit_caching_supported`) are populated whenever the document can be
+ *  measured and PAT is configured, even when too few past reviews exist (or the
+ *  model has no listed price) to compute USD cost percentiles. When USD cost
+ *  can't be estimated, `low_cost`, `median_cost`, and `high_cost` are unset and
  *  `past_review_count` is 0.
  */
 @interface GTLRDeepReview_EstimateReviewCostResponse : GTLRObject
+
+/**
+ *  Output only. Estimated size of the document in tokens (matching the stored
+ *  `Document.estimated_tokens` used by submission gates when available).
+ *
+ *  Uses NSNumber of longLongValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *documentTokenCount;
+
+/**
+ *  Output only. Planned PAT workflow topology model call budget for the
+ *  configured depth and enabled modules (including dynamic prompt-writer calls
+ *  when enabled and 3 progress slots for citation checking; actual citation
+ *  verification runs additional per-reference lookups).
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *estimatedModelCalls;
+
+/**
+ *  Output only. Whether explicit context caching applies on Paid Tier Gemini
+ *  API keys for the configured model and document size, and is reflected in the
+ *  cost estimate (false when post-launch BYOK analytics show explicit caching
+ *  is falling back inline; Free-Tier keys do not create explicit caches).
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *explicitCachingSupported;
 
 /**
  *  The 95th percentile of what comparable past reviews would cost for this
@@ -784,6 +832,20 @@ FOUNDATION_EXTERN NSString * const kGTLRDeepReview_RunConfig_Topology_TopologyUn
  *  The median of what comparable past reviews would cost for this document.
  */
 @property(nonatomic, strong, nullable) GTLRDeepReview_Money *medianCost;
+
+/**
+ *  Output only. Estimated wall-clock turnaround range on a Paid Tier 1 Gemini
+ *  API key (bounded by Paid Tier 1's 1M-2M tokens/min ceilings and retry/spend
+ *  throttle backoff; single-attempt worker runs cap at 55 minutes until
+ *  multi-slice continuations are enabled).
+ */
+@property(nonatomic, strong, nullable) GTLRDeepReview_DurationRange *paidTier1EstimatedDuration;
+
+/**
+ *  Output only. Estimated wall-clock turnaround range on a Paid Tier 2 or Paid
+ *  Tier 3 Gemini API key (unconstrained up to worker concurrency).
+ */
+@property(nonatomic, strong, nullable) GTLRDeepReview_DurationRange *paidTier2PlusEstimatedDuration;
 
 /**
  *  Number of past reviews the estimate is based on.
@@ -1363,9 +1425,18 @@ FOUNDATION_EXTERN NSString * const kGTLRDeepReview_RunConfig_Topology_TopologyUn
 
 /**
  *  Singleton resource representing the authenticated caller's review quota
- *  limits and sliding-window usage.
+ *  limits, sliding-window usage, and non-expiring bonus credits.
  */
 @interface GTLRDeepReview_UserQuota : GTLRObject
+
+/**
+ *  Output only. Remaining non-expiring bonus free-tier review credits. Bonus
+ *  credits are consumed only after the rolling 7-day weekly allowance is
+ *  exhausted and are included in `remaining_review_count`.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *bonusReviewCount;
 
 /**
  *  Output only. Whether a custom per-user quota override is active for this
@@ -1392,8 +1463,10 @@ FOUNDATION_EXTERN NSString * const kGTLRDeepReview_RunConfig_Topology_TopologyUn
 @property(nonatomic, strong, nullable) GTLRDateTime *nextAvailableTime;
 
 /**
- *  Output only. Remaining free-tier reviews available in the current rolling
- *  7-day window (`max(0, max_review_count_per_week - used_review_count)`).
+ *  Output only. Total remaining free-tier reviews currently available,
+ *  combining the remaining rolling 7-day weekly allowance and any non-expiring
+ *  bonus credits (`max(0, max_review_count_per_week - used_review_count) +
+ *  bonus_review_count`).
  *
  *  Uses NSNumber of intValue.
  */

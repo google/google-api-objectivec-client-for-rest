@@ -2151,9 +2151,12 @@ FOUNDATION_EXTERN NSString * const kGTLRServiceUsage_Type_Syntax_SyntaxProto3;
 @interface GTLRServiceUsage_CommonLanguageSettings : GTLRObject
 
 /**
- *  The destination where API teams want this client library to be published.
+ *  Deprecated: Client libraries are published for all supported languages by
+ *  default when a `library_settings` entry is present with a `version` and
+ *  `launch_stage`. The destination where API teams want this client library to
+ *  be published.
  */
-@property(nonatomic, strong, nullable) NSArray<NSString *> *destinations;
+@property(nonatomic, strong, nullable) NSArray<NSString *> *destinations GTLR_DEPRECATED;
 
 /**
  *  Link to automatically generated reference documentation. Example:
@@ -3522,9 +3525,9 @@ FOUNDATION_EXTERN NSString * const kGTLRServiceUsage_Type_Syntax_SyntaxProto3;
 @property(nonatomic, strong, nullable) GTLRDateTime *createTime;
 
 /**
- *  Enable rules define usable services, groups, and categories. There can
- *  currently be at most one `EnableRule`. This restriction will be lifted in
- *  later releases.
+ *  Enable rules define usable services, groups, categories, and catalogs. There
+ *  can currently be at most one `EnableRule`. This restriction will be lifted
+ *  in later releases.
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRServiceUsage_GoogleApiServiceusageV2alphaEnableRule *> *enableRules;
 
@@ -3564,10 +3567,16 @@ FOUNDATION_EXTERN NSString * const kGTLRServiceUsage_Type_Syntax_SyntaxProto3;
 
 
 /**
- *  The consumer policy rule that defines enabled services, groups, and
- *  categories.
+ *  The consumer policy rule that defines enabled services, groups, categories,
+ *  and catalogs.
  */
 @interface GTLRServiceUsage_GoogleApiServiceusageV2alphaEnableRule : GTLRObject
+
+/**
+ *  The names of the catalogs that are enabled. Example:
+ *  `catalogs/default-cloud-services`.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *catalogs;
 
 /**
  *  The names of the services that are enabled. Example:

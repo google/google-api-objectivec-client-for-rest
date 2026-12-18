@@ -18,6 +18,7 @@
 @class GTLRSpanner_Ack;
 @class GTLRSpanner_AdaptMessageRequest_Attachments;
 @class GTLRSpanner_AdaptMessageResponse_StateUpdates;
+@class GTLRSpanner_AllowedProcessingUnits;
 @class GTLRSpanner_AsymmetricAutoscalingOption;
 @class GTLRSpanner_AutoscalingConfig;
 @class GTLRSpanner_AutoscalingConfigOverrides;
@@ -478,6 +479,67 @@ FOUNDATION_EXTERN NSString * const kGTLRSpanner_Database_DatabaseDialect_GoogleS
  *  Value: "POSTGRESQL"
  */
 FOUNDATION_EXTERN NSString * const kGTLRSpanner_Database_DatabaseDialect_Postgresql;
+
+// ----------------------------------------------------------------------------
+// GTLRSpanner_Database.defaultReadLockMode
+
+/**
+ *  Optimistic lock mode. Locks for reads within the transaction are not
+ *  acquired on read. Instead the locks are acquired on a commit to validate
+ *  that read/queried data has not changed since the transaction started.
+ *
+ *  Value: "OPTIMISTIC"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSpanner_Database_DefaultReadLockMode_Optimistic;
+/**
+ *  Pessimistic lock mode. Read locks are acquired immediately on read.
+ *
+ *  Value: "PESSIMISTIC"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSpanner_Database_DefaultReadLockMode_Pessimistic;
+/**
+ *  If `READ_LOCK_MODE_UNSPECIFIED` is used, the default behavior described in
+ *  `ReadLockMode` applies.
+ *
+ *  Value: "READ_LOCK_MODE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSpanner_Database_DefaultReadLockMode_ReadLockModeUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRSpanner_Database.defaultTransactionIsolation
+
+/**
+ *  Default value. If the value is not specified, the `SERIALIZABLE` isolation
+ *  level is used.
+ *
+ *  Value: "ISOLATION_LEVEL_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSpanner_Database_DefaultTransactionIsolation_IsolationLevelUnspecified;
+/**
+ *  All reads performed during the transaction observe a consistent snapshot of
+ *  the database, and the transaction is only successfully committed in the
+ *  absence of conflicts between its updates and any concurrent updates that
+ *  have occurred since that snapshot. Consequently, in contrast to
+ *  `SERIALIZABLE` transactions, only write-write conflicts are detected in
+ *  snapshot transactions. This isolation level does not support read-only and
+ *  partitioned DML transactions. When `REPEATABLE_READ` is specified on a
+ *  read-write transaction, the locking semantics default to `OPTIMISTIC`.
+ *
+ *  Value: "REPEATABLE_READ"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSpanner_Database_DefaultTransactionIsolation_RepeatableRead;
+/**
+ *  All transactions appear as if they executed in a serial order, even if some
+ *  of the reads, writes, and other operations of distinct transactions actually
+ *  occurred in parallel. Spanner assigns commit timestamps that reflect the
+ *  order of committed transactions to implement this property. Spanner offers a
+ *  stronger guarantee than serializability called external consistency. For
+ *  more information, see [TrueTime and external
+ *  consistency](https://cloud.google.com/spanner/docs/true-time-external-consistency#serializability).
+ *
+ *  Value: "SERIALIZABLE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSpanner_Database_DefaultTransactionIsolation_Serializable;
 
 // ----------------------------------------------------------------------------
 // GTLRSpanner_Database.state
@@ -944,6 +1006,42 @@ FOUNDATION_EXTERN NSString * const kGTLRSpanner_InstancePartition_State_Ready;
  *  Value: "STATE_UNSPECIFIED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRSpanner_InstancePartition_State_StateUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRSpanner_InstanceReplicaSelection.replicaType
+
+/**
+ *  Read-only replicas only support reads (not writes). Read-only replicas: *
+ *  Maintain a full copy of your data. * Serve reads. * Do not participate in
+ *  voting to commit writes. * Are not eligible to become a leader.
+ *
+ *  Value: "READ_ONLY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSpanner_InstanceReplicaSelection_ReplicaType_ReadOnly;
+/**
+ *  Read-write replicas support both reads and writes. These replicas: *
+ *  Maintain a full copy of your data. * Serve reads. * Can vote whether to
+ *  commit a write. * Participate in leadership election. * Are eligible to
+ *  become a leader.
+ *
+ *  Value: "READ_WRITE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSpanner_InstanceReplicaSelection_ReplicaType_ReadWrite;
+/**
+ *  Not specified.
+ *
+ *  Value: "REPLICA_TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSpanner_InstanceReplicaSelection_ReplicaType_ReplicaTypeUnspecified;
+/**
+ *  Witness replicas don't support reads but do participate in voting to commit
+ *  writes. Witness replicas: * Do not maintain a full copy of data. * Do not
+ *  serve reads. * Vote whether to commit writes. * Participate in leader
+ *  election but are not eligible to become leader.
+ *
+ *  Value: "WITNESS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSpanner_InstanceReplicaSelection_ReplicaType_Witness;
 
 // ----------------------------------------------------------------------------
 // GTLRSpanner_Metric.aggregation
@@ -1659,6 +1757,38 @@ FOUNDATION_EXTERN NSString * const kGTLRSpanner_VisualizationData_KeyUnit_KeyUni
 
 
 /**
+ *  Defines a range of processing units supported by an instance configuration.
+ */
+@interface GTLRSpanner_AllowedProcessingUnits : GTLRObject
+
+/**
+ *  The maximum value of processing units applicable to this interval,
+ *  inclusive. If unset, there is no predefined limit to the supported number of
+ *  processing units, although project quota limits still apply.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *maxProcessingUnits;
+
+/**
+ *  The minimum value of processing units applicable to this interval,
+ *  inclusive.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *minProcessingUnits;
+
+/**
+ *  Allowed increments of processing units between “min” and “max”.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *processingUnitIncrement;
+
+@end
+
+
+/**
  *  AsymmetricAutoscalingOption specifies the scaling of replicas identified by
  *  the given selection.
  */
@@ -2210,9 +2340,16 @@ FOUNDATION_EXTERN NSString * const kGTLRSpanner_VisualizationData_KeyUnit_KeyUni
 @interface GTLRSpanner_BatchWriteRequest : GTLRObject
 
 /**
- *  Optional. If you don't set the `exclude_txn_from_change_streams` option or
- *  if it's set to `false`, then any change streams monitoring columns modified
- *  by transactions will capture the updates made within that transaction.
+ *  Optional. For change streams monitoring columns modified by transactions,
+ *  when `exclude_txn_from_change_streams` is set to `true`, two scenarios are
+ *  possible: * If the DDL option `allow_txn_exclusion` is set to `true`, then
+ *  the updates made within all transactions in this batch write aren't recorded
+ *  in the change stream. * If you don't set the DDL option
+ *  `allow_txn_exclusion` or if it's set to `false`, then the updates made
+ *  within this transaction are recorded in the change stream. If you don't set
+ *  the `exclude_txn_from_change_streams` option or if it's set to `false`, then
+ *  any change streams monitoring columns modified by transactions will capture
+ *  the updates made within that transaction.
  *
  *  Uses NSNumber of boolValue.
  */
@@ -3318,6 +3455,62 @@ FOUNDATION_EXTERN NSString * const kGTLRSpanner_VisualizationData_KeyUnit_KeyUni
  *  If not explicitly set, this is empty.
  */
 @property(nonatomic, copy, nullable) NSString *defaultLeader;
+
+/**
+ *  Output only. The default read lock mode for transactions. If not configured
+ *  via DDL, `READ_LOCK_MODE_UNSPECIFIED` will be returned. For transactions, if
+ *  lock mode is unspecified, it defaults to `PESSIMISTIC` for `SERIALIZABLE`
+ *  isolation and `OPTIMISTIC` for `REPEATABLE_READ` isolation.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRSpanner_Database_DefaultReadLockMode_Optimistic Optimistic
+ *        lock mode. Locks for reads within the transaction are not acquired on
+ *        read. Instead the locks are acquired on a commit to validate that
+ *        read/queried data has not changed since the transaction started.
+ *        (Value: "OPTIMISTIC")
+ *    @arg @c kGTLRSpanner_Database_DefaultReadLockMode_Pessimistic Pessimistic
+ *        lock mode. Read locks are acquired immediately on read. (Value:
+ *        "PESSIMISTIC")
+ *    @arg @c kGTLRSpanner_Database_DefaultReadLockMode_ReadLockModeUnspecified
+ *        If `READ_LOCK_MODE_UNSPECIFIED` is used, the default behavior
+ *        described in `ReadLockMode` applies. (Value:
+ *        "READ_LOCK_MODE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *defaultReadLockMode;
+
+/**
+ *  Output only. The default isolation level for transactions in this database.
+ *  If not configured via DDL, `ISOLATION_LEVEL_UNSPECIFIED` will be returned.
+ *  For transactions, if isolation level is unspecified, it defaults to
+ *  `SERIALIZABLE`.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRSpanner_Database_DefaultTransactionIsolation_IsolationLevelUnspecified
+ *        Default value. If the value is not specified, the `SERIALIZABLE`
+ *        isolation level is used. (Value: "ISOLATION_LEVEL_UNSPECIFIED")
+ *    @arg @c kGTLRSpanner_Database_DefaultTransactionIsolation_RepeatableRead
+ *        All reads performed during the transaction observe a consistent
+ *        snapshot of the database, and the transaction is only successfully
+ *        committed in the absence of conflicts between its updates and any
+ *        concurrent updates that have occurred since that snapshot.
+ *        Consequently, in contrast to `SERIALIZABLE` transactions, only
+ *        write-write conflicts are detected in snapshot transactions. This
+ *        isolation level does not support read-only and partitioned DML
+ *        transactions. When `REPEATABLE_READ` is specified on a read-write
+ *        transaction, the locking semantics default to `OPTIMISTIC`. (Value:
+ *        "REPEATABLE_READ")
+ *    @arg @c kGTLRSpanner_Database_DefaultTransactionIsolation_Serializable All
+ *        transactions appear as if they executed in a serial order, even if
+ *        some of the reads, writes, and other operations of distinct
+ *        transactions actually occurred in parallel. Spanner assigns commit
+ *        timestamps that reflect the order of committed transactions to
+ *        implement this property. Spanner offers a stronger guarantee than
+ *        serializability called external consistency. For more information, see
+ *        [TrueTime and external
+ *        consistency](https://cloud.google.com/spanner/docs/true-time-external-consistency#serializability).
+ *        (Value: "SERIALIZABLE")
+ */
+@property(nonatomic, copy, nullable) NSString *defaultTransactionIsolation;
 
 /**
  *  Output only. Earliest timestamp at which older versions of the data can be
@@ -4656,6 +4849,21 @@ FOUNDATION_EXTERN NSString * const kGTLRSpanner_VisualizationData_KeyUnit_KeyUni
 @interface GTLRSpanner_InstanceConfig : GTLRObject
 
 /**
+ *  Output only. Defines the ranges of allowed processing units supported by
+ *  this instance configuration. If multiple ranges are specified, an instance
+ *  using this configuration may use a valid increment in any of the given
+ *  ranges. For example, an allowed_processing_units specification of
+ *  `[{min_processing_units:100, max_processing_units:900,
+ *  processing_unit_increment:100}, {min_processing_units:1000,
+ *  processing_unit_increment:1000}]` specifies that the instance configuration
+ *  supports instances with quantities of processing units in multiples of 100
+ *  processing units (100, 200, 300 and so on) up to and including 900
+ *  processing units and quantities that are at least 1000 processing units and
+ *  multiples of 1000 processing units (1000, 2000, 3000 and so on).
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRSpanner_AllowedProcessingUnits *> *allowedProcessingUnits;
+
+/**
  *  Base configuration name, e.g. projects//instanceConfigs/nam3, based on which
  *  this configuration is created. Only set for user-managed configurations.
  *  `base_config` must refer to a configuration of type `GOOGLE_MANAGED` in the
@@ -5037,6 +5245,31 @@ FOUNDATION_EXTERN NSString * const kGTLRSpanner_VisualizationData_KeyUnit_KeyUni
  *  Required. Name of the location of the replicas (for example, "us-central1").
  */
 @property(nonatomic, copy, nullable) NSString *location;
+
+/**
+ *  Optional. The type of replica.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRSpanner_InstanceReplicaSelection_ReplicaType_ReadOnly
+ *        Read-only replicas only support reads (not writes). Read-only
+ *        replicas: * Maintain a full copy of your data. * Serve reads. * Do not
+ *        participate in voting to commit writes. * Are not eligible to become a
+ *        leader. (Value: "READ_ONLY")
+ *    @arg @c kGTLRSpanner_InstanceReplicaSelection_ReplicaType_ReadWrite
+ *        Read-write replicas support both reads and writes. These replicas: *
+ *        Maintain a full copy of your data. * Serve reads. * Can vote whether
+ *        to commit a write. * Participate in leadership election. * Are
+ *        eligible to become a leader. (Value: "READ_WRITE")
+ *    @arg @c kGTLRSpanner_InstanceReplicaSelection_ReplicaType_ReplicaTypeUnspecified
+ *        Not specified. (Value: "REPLICA_TYPE_UNSPECIFIED")
+ *    @arg @c kGTLRSpanner_InstanceReplicaSelection_ReplicaType_Witness Witness
+ *        replicas don't support reads but do participate in voting to commit
+ *        writes. Witness replicas: * Do not maintain a full copy of data. * Do
+ *        not serve reads. * Vote whether to commit writes. * Participate in
+ *        leader election but are not eligible to become leader. (Value:
+ *        "WITNESS")
+ */
+@property(nonatomic, copy, nullable) NSString *replicaType;
 
 @end
 
@@ -5627,6 +5860,12 @@ FOUNDATION_EXTERN NSString * const kGTLRSpanner_VisualizationData_KeyUnit_KeyUni
  *        subscripting on this class.
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRSpanner_Scan *> *scans;
+
+/**
+ *  Unordered list. Locations that could not be reached. Populated when the
+ *  request sets `return_partial_success` to true.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *unreachable;
 
 @end
 

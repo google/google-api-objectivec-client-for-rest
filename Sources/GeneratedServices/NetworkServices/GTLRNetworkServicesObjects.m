@@ -197,6 +197,18 @@ NSString * const kGTLRNetworkServices_ProducerExtension_Phase_Authz = @"AUTHZ";
 NSString * const kGTLRNetworkServices_ProducerExtension_Phase_PhaseUnspecified = @"PHASE_UNSPECIFIED";
 NSString * const kGTLRNetworkServices_ProducerExtension_Phase_Traffic = @"TRAFFIC";
 
+// GTLRNetworkServices_ProducerExtensionExtensionBehavior.requestBodyAction
+NSString * const kGTLRNetworkServices_ProducerExtensionExtensionBehavior_RequestBodyAction_ActionUnspecified = @"ACTION_UNSPECIFIED";
+NSString * const kGTLRNetworkServices_ProducerExtensionExtensionBehavior_RequestBodyAction_Mutator = @"MUTATOR";
+NSString * const kGTLRNetworkServices_ProducerExtensionExtensionBehavior_RequestBodyAction_Observer = @"OBSERVER";
+NSString * const kGTLRNetworkServices_ProducerExtensionExtensionBehavior_RequestBodyAction_Readonly = @"READONLY";
+
+// GTLRNetworkServices_ProducerExtensionExtensionBehavior.responseBodyAction
+NSString * const kGTLRNetworkServices_ProducerExtensionExtensionBehavior_ResponseBodyAction_ActionUnspecified = @"ACTION_UNSPECIFIED";
+NSString * const kGTLRNetworkServices_ProducerExtensionExtensionBehavior_ResponseBodyAction_Mutator = @"MUTATOR";
+NSString * const kGTLRNetworkServices_ProducerExtensionExtensionBehavior_ResponseBodyAction_Observer = @"OBSERVER";
+NSString * const kGTLRNetworkServices_ProducerExtensionExtensionBehavior_ResponseBodyAction_Readonly = @"READONLY";
+
 // GTLRNetworkServices_ProducerExtensionExtensionSettings.supportedEvents
 NSString * const kGTLRNetworkServices_ProducerExtensionExtensionSettings_SupportedEvents_EventTypeUnspecified = @"EVENT_TYPE_UNSPECIFIED";
 NSString * const kGTLRNetworkServices_ProducerExtensionExtensionSettings_SupportedEvents_RequestBody = @"REQUEST_BODY";
@@ -513,6 +525,61 @@ NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinLogLevel_Warn = @"W
 //
 
 @implementation GTLRNetworkServices_CancelOperationRequest
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRNetworkServices_CdnEdgeExtension
+//
+
+@implementation GTLRNetworkServices_CdnEdgeExtension
+@dynamic createTime, descriptionProperty, extensionChains, labels, name, target,
+         updateTime;
+
++ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
+  return @{ @"descriptionProperty" : @"description" };
+}
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"extensionChains" : [GTLRNetworkServices_ExtensionChain class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRNetworkServices_CdnEdgeExtension_Labels
+//
+
+@implementation GTLRNetworkServices_CdnEdgeExtension_Labels
+
++ (Class)classForAdditionalProperties {
+  return [NSString class];
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRNetworkServices_CdnEdgeExtensionTarget
+//
+
+@implementation GTLRNetworkServices_CdnEdgeExtensionTarget
+@dynamic resources;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"resources" : [NSString class]
+  };
+  return map;
+}
+
 @end
 
 
@@ -1636,6 +1703,29 @@ NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinLogLevel_Warn = @"W
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRNetworkServices_ListCdnEdgeExtensionsResponse
+//
+
+@implementation GTLRNetworkServices_ListCdnEdgeExtensionsResponse
+@dynamic cdnEdgeExtensions, nextPageToken, unreachable;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"cdnEdgeExtensions" : [GTLRNetworkServices_CdnEdgeExtension class],
+    @"unreachable" : [NSString class]
+  };
+  return map;
+}
+
++ (NSString *)collectionItemsKey {
+  return @"cdnEdgeExtensions";
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRNetworkServices_ListEndpointPoliciesResponse
 //
 
@@ -2072,6 +2162,29 @@ NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinLogLevel_Warn = @"W
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRNetworkServices_ListTelemetryPoliciesResponse
+//
+
+@implementation GTLRNetworkServices_ListTelemetryPoliciesResponse
+@dynamic nextPageToken, telemetryPolicies, unreachable;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"telemetryPolicies" : [GTLRNetworkServices_TelemetryPolicy class],
+    @"unreachable" : [NSString class]
+  };
+  return map;
+}
+
++ (NSString *)collectionItemsKey {
+  return @"telemetryPolicies";
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRNetworkServices_ListTlsRoutesResponse
 //
 
@@ -2265,9 +2378,8 @@ NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinLogLevel_Warn = @"W
 
 @implementation GTLRNetworkServices_MulticastGroupConsumerActivation
 @dynamic createTime, descriptionProperty, labels, logConfig,
-         multicastConsumerAssociation, multicastGroup,
-         multicastGroupRangeActivation, name, resourceState, state, uniqueId,
-         updateTime;
+         multicastConsumerAssociation, multicastGroupRangeActivation, name,
+         resourceState, state, uniqueId, updateTime;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"descriptionProperty" : @"description" };
@@ -2418,11 +2530,22 @@ NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinLogLevel_Warn = @"W
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRNetworkServices_ProducerExtensionExtensionBehavior
+//
+
+@implementation GTLRNetworkServices_ProducerExtensionExtensionBehavior
+@dynamic requestBodyAction, responseBodyAction;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRNetworkServices_ProducerExtensionExtensionSettings
 //
 
 @implementation GTLRNetworkServices_ProducerExtensionExtensionSettings
-@dynamic authority, observabilityMode, service, supportedEvents;
+@dynamic authority, extensionBehavior, observabilityMode, service,
+         supportedEvents;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
@@ -2673,6 +2796,68 @@ NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinLogLevel_Warn = @"W
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRNetworkServices_TelemetryPolicy
+//
+
+@implementation GTLRNetworkServices_TelemetryPolicy
+@dynamic annotations, createTime, deleteTime, displayName, ETag, labels, name,
+         reconciling, telemetryTarget, tracingConfiguration, uid, updateTime;
+
++ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
+  return @{ @"ETag" : @"etag" };
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRNetworkServices_TelemetryPolicy_Annotations
+//
+
+@implementation GTLRNetworkServices_TelemetryPolicy_Annotations
+
++ (Class)classForAdditionalProperties {
+  return [NSString class];
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRNetworkServices_TelemetryPolicy_Labels
+//
+
+@implementation GTLRNetworkServices_TelemetryPolicy_Labels
+
++ (Class)classForAdditionalProperties {
+  return [NSString class];
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRNetworkServices_TelemetryTarget
+//
+
+@implementation GTLRNetworkServices_TelemetryTarget
+@dynamic resources;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"resources" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRNetworkServices_TestIamPermissionsRequest
 //
 
@@ -2814,6 +2999,44 @@ NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinLogLevel_Warn = @"W
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRNetworkServices_TracingConfiguration
+//
+
+@implementation GTLRNetworkServices_TracingConfiguration
+@dynamic customSpanAttributes, parentBasedSampling, samplingRate;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"customSpanAttributes" : [GTLRNetworkServices_TracingConfigurationCustomSpanAttribute class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRNetworkServices_TracingConfigurationCustomSpanAttribute
+//
+
+@implementation GTLRNetworkServices_TracingConfigurationCustomSpanAttribute
+@dynamic attributeName, fromHeaderValue, literalValue;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRNetworkServices_TracingConfigurationParentBasedSampling
+//
+
+@implementation GTLRNetworkServices_TracingConfigurationParentBasedSampling
+@dynamic enabled, samplingRate;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRNetworkServices_TrafficPortSelector
 //
 
@@ -2836,8 +3059,8 @@ NSString * const kGTLRNetworkServices_WasmPluginLogConfig_MinLogLevel_Warn = @"W
 //
 
 @implementation GTLRNetworkServices_WasmPlugin
-@dynamic createTime, descriptionProperty, labels, logConfig, mainVersionId,
-         name, updateTime, usedBy, versions;
+@dynamic createTime, descriptionProperty, kmsKeyName, kmsKeyVersion, labels,
+         logConfig, mainVersionId, name, updateTime, usedBy, versions;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"descriptionProperty" : @"description" };

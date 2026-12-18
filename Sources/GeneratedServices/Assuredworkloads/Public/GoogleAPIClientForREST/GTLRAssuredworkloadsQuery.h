@@ -28,25 +28,6 @@ NS_ASSUME_NONNULL_BEGIN
 // view
 
 /**
- *  Includes basic compliance metadata, but omits trend data.
- *
- *  Value: "FRAMEWORK_COMPLIANCE_SUMMARY_VIEW_BASIC"
- */
-FOUNDATION_EXTERN NSString * const kGTLRAssuredworkloadsViewFrameworkComplianceSummaryViewBasic;
-/**
- *  Includes all information, including finding_count and
- *  controls_passing_trend. Trend data is provided for the last 30 days.
- *
- *  Value: "FRAMEWORK_COMPLIANCE_SUMMARY_VIEW_FULL"
- */
-FOUNDATION_EXTERN NSString * const kGTLRAssuredworkloadsViewFrameworkComplianceSummaryViewFull;
-/**
- *  The default / unset value. The API will default to the BASIC view.
- *
- *  Value: "FRAMEWORK_COMPLIANCE_SUMMARY_VIEW_UNSPECIFIED"
- */
-FOUNDATION_EXTERN NSString * const kGTLRAssuredworkloadsViewFrameworkComplianceSummaryViewUnspecified;
-/**
  *  Includes the basic metadata about the violation.
  *
  *  Value: "VIOLATION_VIEW_ASSURED_WORKLOADS"
@@ -81,674 +62,6 @@ FOUNDATION_EXTERN NSString * const kGTLRAssuredworkloadsViewViolationViewUnspeci
 @end
 
 /**
- *  Lists summaries of the active findings in a Data Boundary scope (an
- *  organization, folder, or project), with one summary for each finding
- *  category.
- *
- *  Method: assuredworkloads.folders.locations.dbFindingSummaries.list
- *
- *  Authorization scope(s):
- *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
- */
-@interface GTLRAssuredworkloadsQuery_FoldersLocationsDbFindingSummariesList : GTLRAssuredworkloadsQuery
-
-/**
- *  Optional. A filter expression that restricts the framework deployments whose
- *  findings are summarized. The syntax follows
- *  [AIP-160](https://google.aip.dev/160). Supported fields are
- *  `framework_deployment`, `framework_name`, and `framework_revision` (the
- *  major revision ID of the framework).
- */
-@property(nonatomic, copy, nullable) NSString *filter;
-
-/**
- *  Optional. The requested page size. The server might return fewer items than
- *  requested. If unspecified, the server picks an appropriate default.
- */
-@property(nonatomic, assign) NSInteger pageSize;
-
-/**
- *  Optional. A token that identifies the page of results that the server should
- *  return. Pass the `next_page_token` value from a previous result.
- */
-@property(nonatomic, copy, nullable) NSString *pageToken;
-
-/**
- *  Required. The parent scope to list finding summaries for. Formats: *
- *  `organizations/{organization}/locations/{location}` *
- *  `folders/{folder}/locations/{location}` *
- *  `projects/{project}/locations/{location}`
- */
-@property(nonatomic, copy, nullable) NSString *parent;
-
-/**
- *  Fetches a @c
- *  GTLRAssuredworkloads_GoogleCloudAssuredworkloadsV1ListDbFindingSummariesResponse.
- *
- *  Lists summaries of the active findings in a Data Boundary scope (an
- *  organization, folder, or project), with one summary for each finding
- *  category.
- *
- *  @param parent Required. The parent scope to list finding summaries for.
- *    Formats: * `organizations/{organization}/locations/{location}` *
- *    `folders/{folder}/locations/{location}` *
- *    `projects/{project}/locations/{location}`
- *
- *  @return GTLRAssuredworkloadsQuery_FoldersLocationsDbFindingSummariesList
- *
- *  @note Automatic pagination will be done when @c shouldFetchNextPages is
- *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
- *        information.
- */
-+ (instancetype)queryWithParent:(NSString *)parent;
-
-@end
-
-/**
- *  Gets daily compliance reports over a time range for a framework that's
- *  deployed in a Data Boundary scope.
- *
- *  Method: assuredworkloads.folders.locations.dbFrameworkComplianceReports.aggregate
- *
- *  Authorization scope(s):
- *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
- */
-@interface GTLRAssuredworkloadsQuery_FoldersLocationsDbFrameworkComplianceReportsAggregate : GTLRAssuredworkloadsQuery
-
-/**
- *  Optional. A filter expression that restricts the framework deployments that
- *  are included in the report. The syntax follows
- *  [AIP-160](https://google.aip.dev/160). Supported fields are
- *  `framework_deployment`, `framework_name`, and `framework_revision` (the
- *  major revision ID of the framework).
- */
-@property(nonatomic, copy, nullable) NSString *filter;
-
-/**
- *  Optional. Exclusive end of the interval. If specified, a Timestamp matching
- *  this interval will have to be before the end.
- */
-@property(nonatomic, strong, nullable) GTLRDateTime *intervalEndTime;
-
-/**
- *  Optional. Inclusive start of the interval. If specified, a Timestamp
- *  matching this interval will have to be the same or after the start.
- */
-@property(nonatomic, strong, nullable) GTLRDateTime *intervalStartTime;
-
-/**
- *  Required. The name of the framework compliance report to aggregate over
- *  time. The report ID is the ID of the compliance framework, for example
- *  `builtin-fedramp-high`. Format:
- *  `organizations/{organization_id}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- */
-@property(nonatomic, copy, nullable) NSString *name;
-
-/**
- *  Fetches a @c
- *  GTLRAssuredworkloads_GoogleCloudAssuredworkloadsV1AggregateDbFrameworkComplianceReportResponse.
- *
- *  Gets daily compliance reports over a time range for a framework that's
- *  deployed in a Data Boundary scope.
- *
- *  @param name Required. The name of the framework compliance report to
- *    aggregate over time. The report ID is the ID of the compliance framework,
- *    for example `builtin-fedramp-high`. Format:
- *    `organizations/{organization_id}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *
- *  @return GTLRAssuredworkloadsQuery_FoldersLocationsDbFrameworkComplianceReportsAggregate
- */
-+ (instancetype)queryWithName:(NSString *)name;
-
-@end
-
-/**
- *  Lists the compliance summaries of the controls in a framework compliance
- *  report.
- *
- *  Method: assuredworkloads.folders.locations.dbFrameworkComplianceReports.dbControlComplianceSummaries.list
- *
- *  Authorization scope(s):
- *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
- */
-@interface GTLRAssuredworkloadsQuery_FoldersLocationsDbFrameworkComplianceReportsDbControlComplianceSummariesList : GTLRAssuredworkloadsQuery
-
-/**
- *  Optional. A filter expression that restricts the results. The syntax follows
- *  [AIP-160](https://google.aip.dev/160). Supported fields are
- *  `framework_deployment`, `framework_name`, `framework_revision` (the major
- *  revision ID of the framework), and `end_time`. The `end_time` field accepts
- *  a single equality comparison with an [RFC
- *  3339](https://www.ietf.org/rfc/rfc3339.txt) timestamp, for example `end_time
- *  = "2026-01-01T00:00:00Z"`. Only findings that were updated at or after this
- *  time are counted.
- */
-@property(nonatomic, copy, nullable) NSString *filter;
-
-/**
- *  Optional. The requested page size. The server might return fewer items than
- *  requested. If unspecified, the default page size is 50. The maximum value is
- *  1000.
- */
-@property(nonatomic, assign) NSInteger pageSize;
-
-/**
- *  Optional. A token that identifies the page of results that the server should
- *  return. Pass the `next_page_token` value from a previous result.
- */
-@property(nonatomic, copy, nullable) NSString *pageToken;
-
-/**
- *  Required. The framework compliance report to list control compliance
- *  summaries for. Formats: *
- *  `organizations/{organization}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *  *
- *  `folders/{folder}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *  *
- *  `projects/{project}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- */
-@property(nonatomic, copy, nullable) NSString *parent;
-
-/**
- *  Fetches a @c
- *  GTLRAssuredworkloads_GoogleCloudAssuredworkloadsV1ListDbControlComplianceSummariesResponse.
- *
- *  Lists the compliance summaries of the controls in a framework compliance
- *  report.
- *
- *  @param parent Required. The framework compliance report to list control
- *    compliance summaries for. Formats: *
- *    `organizations/{organization}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *    *
- *    `folders/{folder}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *    *
- *    `projects/{project}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *
- *  @return GTLRAssuredworkloadsQuery_FoldersLocationsDbFrameworkComplianceReportsDbControlComplianceSummariesList
- *
- *  @note Automatic pagination will be done when @c shouldFetchNextPages is
- *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
- *        information.
- */
-+ (instancetype)queryWithParent:(NSString *)parent;
-
-@end
-
-/**
- *  Fetches the current compliance report for a framework that's deployed in a
- *  Data Boundary scope (an organization, folder, or project). The report
- *  includes the number of passing, failing, and not assessed controls in the
- *  framework.
- *
- *  Method: assuredworkloads.folders.locations.dbFrameworkComplianceReports.fetch
- *
- *  Authorization scope(s):
- *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
- */
-@interface GTLRAssuredworkloadsQuery_FoldersLocationsDbFrameworkComplianceReportsFetch : GTLRAssuredworkloadsQuery
-
-/**
- *  Optional. The end time of the report. Reserved for future use. Currently,
- *  the report always reflects the current compliance state.
- */
-@property(nonatomic, strong, nullable) GTLRDateTime *endTime;
-
-/**
- *  Optional. A filter expression that restricts the results. Reserved for
- *  future use.
- */
-@property(nonatomic, copy, nullable) NSString *filter;
-
-/**
- *  Required. The name of the framework compliance report to retrieve. The
- *  report ID is the ID of the compliance framework, for example
- *  `builtin-fedramp-high`. Formats: *
- *  `organizations/{organization}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *  *
- *  `folders/{folder}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *  *
- *  `projects/{project}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- */
-@property(nonatomic, copy, nullable) NSString *name;
-
-/**
- *  Fetches a @c
- *  GTLRAssuredworkloads_GoogleCloudAssuredworkloadsV1FetchDbFrameworkComplianceReportResponse.
- *
- *  Fetches the current compliance report for a framework that's deployed in a
- *  Data Boundary scope (an organization, folder, or project). The report
- *  includes the number of passing, failing, and not assessed controls in the
- *  framework.
- *
- *  @param name Required. The name of the framework compliance report to
- *    retrieve. The report ID is the ID of the compliance framework, for example
- *    `builtin-fedramp-high`. Formats: *
- *    `organizations/{organization}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *    *
- *    `folders/{folder}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *    *
- *    `projects/{project}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *
- *  @return GTLRAssuredworkloadsQuery_FoldersLocationsDbFrameworkComplianceReportsFetch
- */
-+ (instancetype)queryWithName:(NSString *)name;
-
-@end
-
-/**
- *  Lists the compliance summaries of the frameworks that are deployed in a Data
- *  Boundary scope (an organization, folder, or project).
- *
- *  Method: assuredworkloads.folders.locations.dbFrameworkComplianceSummaries.list
- *
- *  Authorization scope(s):
- *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
- */
-@interface GTLRAssuredworkloadsQuery_FoldersLocationsDbFrameworkComplianceSummariesList : GTLRAssuredworkloadsQuery
-
-/**
- *  Optional. A filter expression that restricts the results. Reserved for
- *  future use.
- */
-@property(nonatomic, copy, nullable) NSString *filter;
-
-/**
- *  Optional. The requested page size. The server might return fewer items than
- *  requested. If unspecified, the default page size is 50. The maximum value is
- *  1000.
- */
-@property(nonatomic, assign) NSInteger pageSize;
-
-/**
- *  Optional. A token that identifies the page of results that the server should
- *  return. Pass the `next_page_token` value from a previous result.
- */
-@property(nonatomic, copy, nullable) NSString *pageToken;
-
-/**
- *  Required. The parent scope to list framework compliance summaries for.
- *  Formats: * `organizations/{organization}/locations/{location}` *
- *  `folders/{folder}/locations/{location}` *
- *  `projects/{project}/locations/{location}`
- */
-@property(nonatomic, copy, nullable) NSString *parent;
-
-/**
- *  Optional. The level of detail to return for each summary. If not specified,
- *  `FRAMEWORK_COMPLIANCE_SUMMARY_VIEW_BASIC` is used.
- *
- *  Likely values:
- *    @arg @c kGTLRAssuredworkloadsViewFrameworkComplianceSummaryViewUnspecified
- *        The default / unset value. The API will default to the BASIC view.
- *        (Value: "FRAMEWORK_COMPLIANCE_SUMMARY_VIEW_UNSPECIFIED")
- *    @arg @c kGTLRAssuredworkloadsViewFrameworkComplianceSummaryViewBasic
- *        Includes basic compliance metadata, but omits trend data. (Value:
- *        "FRAMEWORK_COMPLIANCE_SUMMARY_VIEW_BASIC")
- *    @arg @c kGTLRAssuredworkloadsViewFrameworkComplianceSummaryViewFull
- *        Includes all information, including finding_count and
- *        controls_passing_trend. Trend data is provided for the last 30 days.
- *        (Value: "FRAMEWORK_COMPLIANCE_SUMMARY_VIEW_FULL")
- */
-@property(nonatomic, copy, nullable) NSString *view;
-
-/**
- *  Fetches a @c
- *  GTLRAssuredworkloads_GoogleCloudAssuredworkloadsV1ListDbFrameworkComplianceSummariesResponse.
- *
- *  Lists the compliance summaries of the frameworks that are deployed in a Data
- *  Boundary scope (an organization, folder, or project).
- *
- *  @param parent Required. The parent scope to list framework compliance
- *    summaries for. Formats: *
- *    `organizations/{organization}/locations/{location}` *
- *    `folders/{folder}/locations/{location}` *
- *    `projects/{project}/locations/{location}`
- *
- *  @return GTLRAssuredworkloadsQuery_FoldersLocationsDbFrameworkComplianceSummariesList
- *
- *  @note Automatic pagination will be done when @c shouldFetchNextPages is
- *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
- *        information.
- */
-+ (instancetype)queryWithParent:(NSString *)parent;
-
-@end
-
-/**
- *  Lists summaries of the active findings in a Data Boundary scope (an
- *  organization, folder, or project), with one summary for each finding
- *  category.
- *
- *  Method: assuredworkloads.organizations.locations.dbFindingSummaries.list
- *
- *  Authorization scope(s):
- *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
- */
-@interface GTLRAssuredworkloadsQuery_OrganizationsLocationsDbFindingSummariesList : GTLRAssuredworkloadsQuery
-
-/**
- *  Optional. A filter expression that restricts the framework deployments whose
- *  findings are summarized. The syntax follows
- *  [AIP-160](https://google.aip.dev/160). Supported fields are
- *  `framework_deployment`, `framework_name`, and `framework_revision` (the
- *  major revision ID of the framework).
- */
-@property(nonatomic, copy, nullable) NSString *filter;
-
-/**
- *  Optional. The requested page size. The server might return fewer items than
- *  requested. If unspecified, the server picks an appropriate default.
- */
-@property(nonatomic, assign) NSInteger pageSize;
-
-/**
- *  Optional. A token that identifies the page of results that the server should
- *  return. Pass the `next_page_token` value from a previous result.
- */
-@property(nonatomic, copy, nullable) NSString *pageToken;
-
-/**
- *  Required. The parent scope to list finding summaries for. Formats: *
- *  `organizations/{organization}/locations/{location}` *
- *  `folders/{folder}/locations/{location}` *
- *  `projects/{project}/locations/{location}`
- */
-@property(nonatomic, copy, nullable) NSString *parent;
-
-/**
- *  Fetches a @c
- *  GTLRAssuredworkloads_GoogleCloudAssuredworkloadsV1ListDbFindingSummariesResponse.
- *
- *  Lists summaries of the active findings in a Data Boundary scope (an
- *  organization, folder, or project), with one summary for each finding
- *  category.
- *
- *  @param parent Required. The parent scope to list finding summaries for.
- *    Formats: * `organizations/{organization}/locations/{location}` *
- *    `folders/{folder}/locations/{location}` *
- *    `projects/{project}/locations/{location}`
- *
- *  @return GTLRAssuredworkloadsQuery_OrganizationsLocationsDbFindingSummariesList
- *
- *  @note Automatic pagination will be done when @c shouldFetchNextPages is
- *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
- *        information.
- */
-+ (instancetype)queryWithParent:(NSString *)parent;
-
-@end
-
-/**
- *  Gets daily compliance reports over a time range for a framework that's
- *  deployed in a Data Boundary scope.
- *
- *  Method: assuredworkloads.organizations.locations.dbFrameworkComplianceReports.aggregate
- *
- *  Authorization scope(s):
- *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
- */
-@interface GTLRAssuredworkloadsQuery_OrganizationsLocationsDbFrameworkComplianceReportsAggregate : GTLRAssuredworkloadsQuery
-
-/**
- *  Optional. A filter expression that restricts the framework deployments that
- *  are included in the report. The syntax follows
- *  [AIP-160](https://google.aip.dev/160). Supported fields are
- *  `framework_deployment`, `framework_name`, and `framework_revision` (the
- *  major revision ID of the framework).
- */
-@property(nonatomic, copy, nullable) NSString *filter;
-
-/**
- *  Optional. Exclusive end of the interval. If specified, a Timestamp matching
- *  this interval will have to be before the end.
- */
-@property(nonatomic, strong, nullable) GTLRDateTime *intervalEndTime;
-
-/**
- *  Optional. Inclusive start of the interval. If specified, a Timestamp
- *  matching this interval will have to be the same or after the start.
- */
-@property(nonatomic, strong, nullable) GTLRDateTime *intervalStartTime;
-
-/**
- *  Required. The name of the framework compliance report to aggregate over
- *  time. The report ID is the ID of the compliance framework, for example
- *  `builtin-fedramp-high`. Format:
- *  `organizations/{organization_id}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- */
-@property(nonatomic, copy, nullable) NSString *name;
-
-/**
- *  Fetches a @c
- *  GTLRAssuredworkloads_GoogleCloudAssuredworkloadsV1AggregateDbFrameworkComplianceReportResponse.
- *
- *  Gets daily compliance reports over a time range for a framework that's
- *  deployed in a Data Boundary scope.
- *
- *  @param name Required. The name of the framework compliance report to
- *    aggregate over time. The report ID is the ID of the compliance framework,
- *    for example `builtin-fedramp-high`. Format:
- *    `organizations/{organization_id}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *
- *  @return GTLRAssuredworkloadsQuery_OrganizationsLocationsDbFrameworkComplianceReportsAggregate
- */
-+ (instancetype)queryWithName:(NSString *)name;
-
-@end
-
-/**
- *  Lists the compliance summaries of the controls in a framework compliance
- *  report.
- *
- *  Method: assuredworkloads.organizations.locations.dbFrameworkComplianceReports.dbControlComplianceSummaries.list
- *
- *  Authorization scope(s):
- *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
- */
-@interface GTLRAssuredworkloadsQuery_OrganizationsLocationsDbFrameworkComplianceReportsDbControlComplianceSummariesList : GTLRAssuredworkloadsQuery
-
-/**
- *  Optional. A filter expression that restricts the results. The syntax follows
- *  [AIP-160](https://google.aip.dev/160). Supported fields are
- *  `framework_deployment`, `framework_name`, `framework_revision` (the major
- *  revision ID of the framework), and `end_time`. The `end_time` field accepts
- *  a single equality comparison with an [RFC
- *  3339](https://www.ietf.org/rfc/rfc3339.txt) timestamp, for example `end_time
- *  = "2026-01-01T00:00:00Z"`. Only findings that were updated at or after this
- *  time are counted.
- */
-@property(nonatomic, copy, nullable) NSString *filter;
-
-/**
- *  Optional. The requested page size. The server might return fewer items than
- *  requested. If unspecified, the default page size is 50. The maximum value is
- *  1000.
- */
-@property(nonatomic, assign) NSInteger pageSize;
-
-/**
- *  Optional. A token that identifies the page of results that the server should
- *  return. Pass the `next_page_token` value from a previous result.
- */
-@property(nonatomic, copy, nullable) NSString *pageToken;
-
-/**
- *  Required. The framework compliance report to list control compliance
- *  summaries for. Formats: *
- *  `organizations/{organization}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *  *
- *  `folders/{folder}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *  *
- *  `projects/{project}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- */
-@property(nonatomic, copy, nullable) NSString *parent;
-
-/**
- *  Fetches a @c
- *  GTLRAssuredworkloads_GoogleCloudAssuredworkloadsV1ListDbControlComplianceSummariesResponse.
- *
- *  Lists the compliance summaries of the controls in a framework compliance
- *  report.
- *
- *  @param parent Required. The framework compliance report to list control
- *    compliance summaries for. Formats: *
- *    `organizations/{organization}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *    *
- *    `folders/{folder}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *    *
- *    `projects/{project}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *
- *  @return GTLRAssuredworkloadsQuery_OrganizationsLocationsDbFrameworkComplianceReportsDbControlComplianceSummariesList
- *
- *  @note Automatic pagination will be done when @c shouldFetchNextPages is
- *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
- *        information.
- */
-+ (instancetype)queryWithParent:(NSString *)parent;
-
-@end
-
-/**
- *  Fetches the current compliance report for a framework that's deployed in a
- *  Data Boundary scope (an organization, folder, or project). The report
- *  includes the number of passing, failing, and not assessed controls in the
- *  framework.
- *
- *  Method: assuredworkloads.organizations.locations.dbFrameworkComplianceReports.fetch
- *
- *  Authorization scope(s):
- *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
- */
-@interface GTLRAssuredworkloadsQuery_OrganizationsLocationsDbFrameworkComplianceReportsFetch : GTLRAssuredworkloadsQuery
-
-/**
- *  Optional. The end time of the report. Reserved for future use. Currently,
- *  the report always reflects the current compliance state.
- */
-@property(nonatomic, strong, nullable) GTLRDateTime *endTime;
-
-/**
- *  Optional. A filter expression that restricts the results. Reserved for
- *  future use.
- */
-@property(nonatomic, copy, nullable) NSString *filter;
-
-/**
- *  Required. The name of the framework compliance report to retrieve. The
- *  report ID is the ID of the compliance framework, for example
- *  `builtin-fedramp-high`. Formats: *
- *  `organizations/{organization}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *  *
- *  `folders/{folder}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *  *
- *  `projects/{project}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- */
-@property(nonatomic, copy, nullable) NSString *name;
-
-/**
- *  Fetches a @c
- *  GTLRAssuredworkloads_GoogleCloudAssuredworkloadsV1FetchDbFrameworkComplianceReportResponse.
- *
- *  Fetches the current compliance report for a framework that's deployed in a
- *  Data Boundary scope (an organization, folder, or project). The report
- *  includes the number of passing, failing, and not assessed controls in the
- *  framework.
- *
- *  @param name Required. The name of the framework compliance report to
- *    retrieve. The report ID is the ID of the compliance framework, for example
- *    `builtin-fedramp-high`. Formats: *
- *    `organizations/{organization}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *    *
- *    `folders/{folder}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *    *
- *    `projects/{project}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *
- *  @return GTLRAssuredworkloadsQuery_OrganizationsLocationsDbFrameworkComplianceReportsFetch
- */
-+ (instancetype)queryWithName:(NSString *)name;
-
-@end
-
-/**
- *  Lists the compliance summaries of the frameworks that are deployed in a Data
- *  Boundary scope (an organization, folder, or project).
- *
- *  Method: assuredworkloads.organizations.locations.dbFrameworkComplianceSummaries.list
- *
- *  Authorization scope(s):
- *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
- */
-@interface GTLRAssuredworkloadsQuery_OrganizationsLocationsDbFrameworkComplianceSummariesList : GTLRAssuredworkloadsQuery
-
-/**
- *  Optional. A filter expression that restricts the results. Reserved for
- *  future use.
- */
-@property(nonatomic, copy, nullable) NSString *filter;
-
-/**
- *  Optional. The requested page size. The server might return fewer items than
- *  requested. If unspecified, the default page size is 50. The maximum value is
- *  1000.
- */
-@property(nonatomic, assign) NSInteger pageSize;
-
-/**
- *  Optional. A token that identifies the page of results that the server should
- *  return. Pass the `next_page_token` value from a previous result.
- */
-@property(nonatomic, copy, nullable) NSString *pageToken;
-
-/**
- *  Required. The parent scope to list framework compliance summaries for.
- *  Formats: * `organizations/{organization}/locations/{location}` *
- *  `folders/{folder}/locations/{location}` *
- *  `projects/{project}/locations/{location}`
- */
-@property(nonatomic, copy, nullable) NSString *parent;
-
-/**
- *  Optional. The level of detail to return for each summary. If not specified,
- *  `FRAMEWORK_COMPLIANCE_SUMMARY_VIEW_BASIC` is used.
- *
- *  Likely values:
- *    @arg @c kGTLRAssuredworkloadsViewFrameworkComplianceSummaryViewUnspecified
- *        The default / unset value. The API will default to the BASIC view.
- *        (Value: "FRAMEWORK_COMPLIANCE_SUMMARY_VIEW_UNSPECIFIED")
- *    @arg @c kGTLRAssuredworkloadsViewFrameworkComplianceSummaryViewBasic
- *        Includes basic compliance metadata, but omits trend data. (Value:
- *        "FRAMEWORK_COMPLIANCE_SUMMARY_VIEW_BASIC")
- *    @arg @c kGTLRAssuredworkloadsViewFrameworkComplianceSummaryViewFull
- *        Includes all information, including finding_count and
- *        controls_passing_trend. Trend data is provided for the last 30 days.
- *        (Value: "FRAMEWORK_COMPLIANCE_SUMMARY_VIEW_FULL")
- */
-@property(nonatomic, copy, nullable) NSString *view;
-
-/**
- *  Fetches a @c
- *  GTLRAssuredworkloads_GoogleCloudAssuredworkloadsV1ListDbFrameworkComplianceSummariesResponse.
- *
- *  Lists the compliance summaries of the frameworks that are deployed in a Data
- *  Boundary scope (an organization, folder, or project).
- *
- *  @param parent Required. The parent scope to list framework compliance
- *    summaries for. Formats: *
- *    `organizations/{organization}/locations/{location}` *
- *    `folders/{folder}/locations/{location}` *
- *    `projects/{project}/locations/{location}`
- *
- *  @return GTLRAssuredworkloadsQuery_OrganizationsLocationsDbFrameworkComplianceSummariesList
- *
- *  @note Automatic pagination will be done when @c shouldFetchNextPages is
- *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
- *        information.
- */
-+ (instancetype)queryWithParent:(NSString *)parent;
-
-@end
-
-/**
  *  Gets the latest state of a long-running operation. Clients can use this
  *  method to poll the operation result at intervals as recommended by the API
  *  service.
@@ -756,7 +69,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAssuredworkloadsViewViolationViewUnspeci
  *  Method: assuredworkloads.organizations.locations.operations.get
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAssuredworkloads
  *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
+ *    @c kGTLRAuthScopeAssuredworkloadsReadonly
  */
 @interface GTLRAssuredworkloadsQuery_OrganizationsLocationsOperationsGet : GTLRAssuredworkloadsQuery
 
@@ -785,7 +100,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAssuredworkloadsViewViolationViewUnspeci
  *  Method: assuredworkloads.organizations.locations.operations.list
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAssuredworkloads
  *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
+ *    @c kGTLRAuthScopeAssuredworkloadsReadonly
  */
 @interface GTLRAssuredworkloadsQuery_OrganizationsLocationsOperationsList : GTLRAssuredworkloadsQuery
 
@@ -838,7 +155,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAssuredworkloadsViewViolationViewUnspeci
  *  Method: assuredworkloads.organizations.locations.workloads.analyzeWorkloadMove
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAssuredworkloads
  *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
+ *    @c kGTLRAuthScopeAssuredworkloadsReadonly
  */
 @interface GTLRAssuredworkloadsQuery_OrganizationsLocationsWorkloadsAnalyzeWorkloadMove : GTLRAssuredworkloadsQuery
 
@@ -872,7 +191,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAssuredworkloadsViewViolationViewUnspeci
 @property(nonatomic, copy, nullable) NSString *project;
 
 /**
- *  Required. The resource ID of the folder-based destination workload. This
+ *  Required. The resource name of the folder-based destination workload. This
  *  workload is where the source resource will hypothetically be moved to.
  *  Specify the workload's relative resource name, formatted as:
  *  "organizations/{ORGANIZATION_ID}/locations/{LOCATION_ID}/workloads/{WORKLOAD_ID}"
@@ -889,7 +208,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAssuredworkloadsViewViolationViewUnspeci
  *  surface compliance risks. The analysis is best effort and is not guaranteed
  *  to be exhaustive.
  *
- *  @param target Required. The resource ID of the folder-based destination
+ *  @param target Required. The resource name of the folder-based destination
  *    workload. This workload is where the source resource will hypothetically
  *    be moved to. Specify the workload's relative resource name, formatted as:
  *    "organizations/{ORGANIZATION_ID}/locations/{LOCATION_ID}/workloads/{WORKLOAD_ID}"
@@ -912,6 +231,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAssuredworkloadsViewViolationViewUnspeci
  *  Method: assuredworkloads.organizations.locations.workloads.create
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAssuredworkloads
  *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
  */
 @interface GTLRAssuredworkloadsQuery_OrganizationsLocationsWorkloadsCreate : GTLRAssuredworkloadsQuery
@@ -958,6 +278,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAssuredworkloadsViewViolationViewUnspeci
  *  Method: assuredworkloads.organizations.locations.workloads.delete
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAssuredworkloads
  *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
  */
 @interface GTLRAssuredworkloadsQuery_OrganizationsLocationsWorkloadsDelete : GTLRAssuredworkloadsQuery
@@ -1005,6 +326,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAssuredworkloadsViewViolationViewUnspeci
  *  Method: assuredworkloads.organizations.locations.workloads.enableComplianceUpdates
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAssuredworkloads
  *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
  */
 @interface GTLRAssuredworkloadsQuery_OrganizationsLocationsWorkloadsEnableComplianceUpdates : GTLRAssuredworkloadsQuery
@@ -1043,6 +365,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAssuredworkloadsViewViolationViewUnspeci
  *  Method: assuredworkloads.organizations.locations.workloads.enableResourceMonitoring
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAssuredworkloads
  *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
  */
 @interface GTLRAssuredworkloadsQuery_OrganizationsLocationsWorkloadsEnableResourceMonitoring : GTLRAssuredworkloadsQuery
@@ -1075,7 +398,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAssuredworkloadsViewViolationViewUnspeci
  *  Method: assuredworkloads.organizations.locations.workloads.get
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAssuredworkloads
  *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
+ *    @c kGTLRAuthScopeAssuredworkloadsReadonly
  */
 @interface GTLRAssuredworkloadsQuery_OrganizationsLocationsWorkloadsGet : GTLRAssuredworkloadsQuery
 
@@ -1111,7 +436,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAssuredworkloadsViewViolationViewUnspeci
  *  Method: assuredworkloads.organizations.locations.workloads.list
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAssuredworkloads
  *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
+ *    @c kGTLRAuthScopeAssuredworkloadsReadonly
  */
 @interface GTLRAssuredworkloadsQuery_OrganizationsLocationsWorkloadsList : GTLRAssuredworkloadsQuery
 
@@ -1164,6 +491,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAssuredworkloadsViewViolationViewUnspeci
  *  Method: assuredworkloads.organizations.locations.workloads.mutatePartnerPermissions
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAssuredworkloads
  *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
  */
 @interface GTLRAssuredworkloadsQuery_OrganizationsLocationsWorkloadsMutatePartnerPermissions : GTLRAssuredworkloadsQuery
@@ -1203,6 +531,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAssuredworkloadsViewViolationViewUnspeci
  *  Method: assuredworkloads.organizations.locations.workloads.patch
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAssuredworkloads
  *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
  */
 @interface GTLRAssuredworkloadsQuery_OrganizationsLocationsWorkloadsPatch : GTLRAssuredworkloadsQuery
@@ -1253,6 +582,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAssuredworkloadsViewViolationViewUnspeci
  *  Method: assuredworkloads.organizations.locations.workloads.restrictAllowedResources
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAssuredworkloads
  *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
  */
 @interface GTLRAssuredworkloadsQuery_OrganizationsLocationsWorkloadsRestrictAllowedResources : GTLRAssuredworkloadsQuery
@@ -1299,6 +629,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAssuredworkloadsViewViolationViewUnspeci
  *  Method: assuredworkloads.organizations.locations.workloads.updates.apply
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAssuredworkloads
  *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
  */
 @interface GTLRAssuredworkloadsQuery_OrganizationsLocationsWorkloadsUpdatesApply : GTLRAssuredworkloadsQuery
@@ -1333,7 +664,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAssuredworkloadsViewViolationViewUnspeci
  *  Method: assuredworkloads.organizations.locations.workloads.updates.list
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAssuredworkloads
  *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
+ *    @c kGTLRAuthScopeAssuredworkloadsReadonly
  */
 @interface GTLRAssuredworkloadsQuery_OrganizationsLocationsWorkloadsUpdatesList : GTLRAssuredworkloadsQuery
 
@@ -1377,6 +710,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAssuredworkloadsViewViolationViewUnspeci
  *  Method: assuredworkloads.organizations.locations.workloads.violations.acknowledge
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAssuredworkloads
  *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
  */
 @interface GTLRAssuredworkloadsQuery_OrganizationsLocationsWorkloadsViolationsAcknowledge : GTLRAssuredworkloadsQuery
@@ -1416,7 +750,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAssuredworkloadsViewViolationViewUnspeci
  *  Method: assuredworkloads.organizations.locations.workloads.violations.get
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAssuredworkloads
  *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
+ *    @c kGTLRAuthScopeAssuredworkloadsReadonly
  */
 @interface GTLRAssuredworkloadsQuery_OrganizationsLocationsWorkloadsViolationsGet : GTLRAssuredworkloadsQuery
 
@@ -1469,7 +805,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAssuredworkloadsViewViolationViewUnspeci
  *  Method: assuredworkloads.organizations.locations.workloads.violations.list
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAssuredworkloads
  *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
+ *    @c kGTLRAuthScopeAssuredworkloadsReadonly
  */
 @interface GTLRAssuredworkloadsQuery_OrganizationsLocationsWorkloadsViolationsList : GTLRAssuredworkloadsQuery
 
@@ -1563,340 +901,6 @@ FOUNDATION_EXTERN NSString * const kGTLRAssuredworkloadsViewViolationViewUnspeci
  *    `organizations/{organization}/locations/{location}/workloads/{workload}`
  *
  *  @return GTLRAssuredworkloadsQuery_OrganizationsLocationsWorkloadsViolationsList
- *
- *  @note Automatic pagination will be done when @c shouldFetchNextPages is
- *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
- *        information.
- */
-+ (instancetype)queryWithParent:(NSString *)parent;
-
-@end
-
-/**
- *  Lists summaries of the active findings in a Data Boundary scope (an
- *  organization, folder, or project), with one summary for each finding
- *  category.
- *
- *  Method: assuredworkloads.projects.locations.dbFindingSummaries.list
- *
- *  Authorization scope(s):
- *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
- */
-@interface GTLRAssuredworkloadsQuery_ProjectsLocationsDbFindingSummariesList : GTLRAssuredworkloadsQuery
-
-/**
- *  Optional. A filter expression that restricts the framework deployments whose
- *  findings are summarized. The syntax follows
- *  [AIP-160](https://google.aip.dev/160). Supported fields are
- *  `framework_deployment`, `framework_name`, and `framework_revision` (the
- *  major revision ID of the framework).
- */
-@property(nonatomic, copy, nullable) NSString *filter;
-
-/**
- *  Optional. The requested page size. The server might return fewer items than
- *  requested. If unspecified, the server picks an appropriate default.
- */
-@property(nonatomic, assign) NSInteger pageSize;
-
-/**
- *  Optional. A token that identifies the page of results that the server should
- *  return. Pass the `next_page_token` value from a previous result.
- */
-@property(nonatomic, copy, nullable) NSString *pageToken;
-
-/**
- *  Required. The parent scope to list finding summaries for. Formats: *
- *  `organizations/{organization}/locations/{location}` *
- *  `folders/{folder}/locations/{location}` *
- *  `projects/{project}/locations/{location}`
- */
-@property(nonatomic, copy, nullable) NSString *parent;
-
-/**
- *  Fetches a @c
- *  GTLRAssuredworkloads_GoogleCloudAssuredworkloadsV1ListDbFindingSummariesResponse.
- *
- *  Lists summaries of the active findings in a Data Boundary scope (an
- *  organization, folder, or project), with one summary for each finding
- *  category.
- *
- *  @param parent Required. The parent scope to list finding summaries for.
- *    Formats: * `organizations/{organization}/locations/{location}` *
- *    `folders/{folder}/locations/{location}` *
- *    `projects/{project}/locations/{location}`
- *
- *  @return GTLRAssuredworkloadsQuery_ProjectsLocationsDbFindingSummariesList
- *
- *  @note Automatic pagination will be done when @c shouldFetchNextPages is
- *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
- *        information.
- */
-+ (instancetype)queryWithParent:(NSString *)parent;
-
-@end
-
-/**
- *  Gets daily compliance reports over a time range for a framework that's
- *  deployed in a Data Boundary scope.
- *
- *  Method: assuredworkloads.projects.locations.dbFrameworkComplianceReports.aggregate
- *
- *  Authorization scope(s):
- *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
- */
-@interface GTLRAssuredworkloadsQuery_ProjectsLocationsDbFrameworkComplianceReportsAggregate : GTLRAssuredworkloadsQuery
-
-/**
- *  Optional. A filter expression that restricts the framework deployments that
- *  are included in the report. The syntax follows
- *  [AIP-160](https://google.aip.dev/160). Supported fields are
- *  `framework_deployment`, `framework_name`, and `framework_revision` (the
- *  major revision ID of the framework).
- */
-@property(nonatomic, copy, nullable) NSString *filter;
-
-/**
- *  Optional. Exclusive end of the interval. If specified, a Timestamp matching
- *  this interval will have to be before the end.
- */
-@property(nonatomic, strong, nullable) GTLRDateTime *intervalEndTime;
-
-/**
- *  Optional. Inclusive start of the interval. If specified, a Timestamp
- *  matching this interval will have to be the same or after the start.
- */
-@property(nonatomic, strong, nullable) GTLRDateTime *intervalStartTime;
-
-/**
- *  Required. The name of the framework compliance report to aggregate over
- *  time. The report ID is the ID of the compliance framework, for example
- *  `builtin-fedramp-high`. Format:
- *  `organizations/{organization_id}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- */
-@property(nonatomic, copy, nullable) NSString *name;
-
-/**
- *  Fetches a @c
- *  GTLRAssuredworkloads_GoogleCloudAssuredworkloadsV1AggregateDbFrameworkComplianceReportResponse.
- *
- *  Gets daily compliance reports over a time range for a framework that's
- *  deployed in a Data Boundary scope.
- *
- *  @param name Required. The name of the framework compliance report to
- *    aggregate over time. The report ID is the ID of the compliance framework,
- *    for example `builtin-fedramp-high`. Format:
- *    `organizations/{organization_id}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *
- *  @return GTLRAssuredworkloadsQuery_ProjectsLocationsDbFrameworkComplianceReportsAggregate
- */
-+ (instancetype)queryWithName:(NSString *)name;
-
-@end
-
-/**
- *  Lists the compliance summaries of the controls in a framework compliance
- *  report.
- *
- *  Method: assuredworkloads.projects.locations.dbFrameworkComplianceReports.dbControlComplianceSummaries.list
- *
- *  Authorization scope(s):
- *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
- */
-@interface GTLRAssuredworkloadsQuery_ProjectsLocationsDbFrameworkComplianceReportsDbControlComplianceSummariesList : GTLRAssuredworkloadsQuery
-
-/**
- *  Optional. A filter expression that restricts the results. The syntax follows
- *  [AIP-160](https://google.aip.dev/160). Supported fields are
- *  `framework_deployment`, `framework_name`, `framework_revision` (the major
- *  revision ID of the framework), and `end_time`. The `end_time` field accepts
- *  a single equality comparison with an [RFC
- *  3339](https://www.ietf.org/rfc/rfc3339.txt) timestamp, for example `end_time
- *  = "2026-01-01T00:00:00Z"`. Only findings that were updated at or after this
- *  time are counted.
- */
-@property(nonatomic, copy, nullable) NSString *filter;
-
-/**
- *  Optional. The requested page size. The server might return fewer items than
- *  requested. If unspecified, the default page size is 50. The maximum value is
- *  1000.
- */
-@property(nonatomic, assign) NSInteger pageSize;
-
-/**
- *  Optional. A token that identifies the page of results that the server should
- *  return. Pass the `next_page_token` value from a previous result.
- */
-@property(nonatomic, copy, nullable) NSString *pageToken;
-
-/**
- *  Required. The framework compliance report to list control compliance
- *  summaries for. Formats: *
- *  `organizations/{organization}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *  *
- *  `folders/{folder}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *  *
- *  `projects/{project}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- */
-@property(nonatomic, copy, nullable) NSString *parent;
-
-/**
- *  Fetches a @c
- *  GTLRAssuredworkloads_GoogleCloudAssuredworkloadsV1ListDbControlComplianceSummariesResponse.
- *
- *  Lists the compliance summaries of the controls in a framework compliance
- *  report.
- *
- *  @param parent Required. The framework compliance report to list control
- *    compliance summaries for. Formats: *
- *    `organizations/{organization}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *    *
- *    `folders/{folder}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *    *
- *    `projects/{project}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *
- *  @return GTLRAssuredworkloadsQuery_ProjectsLocationsDbFrameworkComplianceReportsDbControlComplianceSummariesList
- *
- *  @note Automatic pagination will be done when @c shouldFetchNextPages is
- *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
- *        information.
- */
-+ (instancetype)queryWithParent:(NSString *)parent;
-
-@end
-
-/**
- *  Fetches the current compliance report for a framework that's deployed in a
- *  Data Boundary scope (an organization, folder, or project). The report
- *  includes the number of passing, failing, and not assessed controls in the
- *  framework.
- *
- *  Method: assuredworkloads.projects.locations.dbFrameworkComplianceReports.fetch
- *
- *  Authorization scope(s):
- *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
- */
-@interface GTLRAssuredworkloadsQuery_ProjectsLocationsDbFrameworkComplianceReportsFetch : GTLRAssuredworkloadsQuery
-
-/**
- *  Optional. The end time of the report. Reserved for future use. Currently,
- *  the report always reflects the current compliance state.
- */
-@property(nonatomic, strong, nullable) GTLRDateTime *endTime;
-
-/**
- *  Optional. A filter expression that restricts the results. Reserved for
- *  future use.
- */
-@property(nonatomic, copy, nullable) NSString *filter;
-
-/**
- *  Required. The name of the framework compliance report to retrieve. The
- *  report ID is the ID of the compliance framework, for example
- *  `builtin-fedramp-high`. Formats: *
- *  `organizations/{organization}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *  *
- *  `folders/{folder}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *  *
- *  `projects/{project}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- */
-@property(nonatomic, copy, nullable) NSString *name;
-
-/**
- *  Fetches a @c
- *  GTLRAssuredworkloads_GoogleCloudAssuredworkloadsV1FetchDbFrameworkComplianceReportResponse.
- *
- *  Fetches the current compliance report for a framework that's deployed in a
- *  Data Boundary scope (an organization, folder, or project). The report
- *  includes the number of passing, failing, and not assessed controls in the
- *  framework.
- *
- *  @param name Required. The name of the framework compliance report to
- *    retrieve. The report ID is the ID of the compliance framework, for example
- *    `builtin-fedramp-high`. Formats: *
- *    `organizations/{organization}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *    *
- *    `folders/{folder}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *    *
- *    `projects/{project}/locations/{location}/dbFrameworkComplianceReports/{db_framework_compliance_report}`
- *
- *  @return GTLRAssuredworkloadsQuery_ProjectsLocationsDbFrameworkComplianceReportsFetch
- */
-+ (instancetype)queryWithName:(NSString *)name;
-
-@end
-
-/**
- *  Lists the compliance summaries of the frameworks that are deployed in a Data
- *  Boundary scope (an organization, folder, or project).
- *
- *  Method: assuredworkloads.projects.locations.dbFrameworkComplianceSummaries.list
- *
- *  Authorization scope(s):
- *    @c kGTLRAuthScopeAssuredworkloadsCloudPlatform
- */
-@interface GTLRAssuredworkloadsQuery_ProjectsLocationsDbFrameworkComplianceSummariesList : GTLRAssuredworkloadsQuery
-
-/**
- *  Optional. A filter expression that restricts the results. Reserved for
- *  future use.
- */
-@property(nonatomic, copy, nullable) NSString *filter;
-
-/**
- *  Optional. The requested page size. The server might return fewer items than
- *  requested. If unspecified, the default page size is 50. The maximum value is
- *  1000.
- */
-@property(nonatomic, assign) NSInteger pageSize;
-
-/**
- *  Optional. A token that identifies the page of results that the server should
- *  return. Pass the `next_page_token` value from a previous result.
- */
-@property(nonatomic, copy, nullable) NSString *pageToken;
-
-/**
- *  Required. The parent scope to list framework compliance summaries for.
- *  Formats: * `organizations/{organization}/locations/{location}` *
- *  `folders/{folder}/locations/{location}` *
- *  `projects/{project}/locations/{location}`
- */
-@property(nonatomic, copy, nullable) NSString *parent;
-
-/**
- *  Optional. The level of detail to return for each summary. If not specified,
- *  `FRAMEWORK_COMPLIANCE_SUMMARY_VIEW_BASIC` is used.
- *
- *  Likely values:
- *    @arg @c kGTLRAssuredworkloadsViewFrameworkComplianceSummaryViewUnspecified
- *        The default / unset value. The API will default to the BASIC view.
- *        (Value: "FRAMEWORK_COMPLIANCE_SUMMARY_VIEW_UNSPECIFIED")
- *    @arg @c kGTLRAssuredworkloadsViewFrameworkComplianceSummaryViewBasic
- *        Includes basic compliance metadata, but omits trend data. (Value:
- *        "FRAMEWORK_COMPLIANCE_SUMMARY_VIEW_BASIC")
- *    @arg @c kGTLRAssuredworkloadsViewFrameworkComplianceSummaryViewFull
- *        Includes all information, including finding_count and
- *        controls_passing_trend. Trend data is provided for the last 30 days.
- *        (Value: "FRAMEWORK_COMPLIANCE_SUMMARY_VIEW_FULL")
- */
-@property(nonatomic, copy, nullable) NSString *view;
-
-/**
- *  Fetches a @c
- *  GTLRAssuredworkloads_GoogleCloudAssuredworkloadsV1ListDbFrameworkComplianceSummariesResponse.
- *
- *  Lists the compliance summaries of the frameworks that are deployed in a Data
- *  Boundary scope (an organization, folder, or project).
- *
- *  @param parent Required. The parent scope to list framework compliance
- *    summaries for. Formats: *
- *    `organizations/{organization}/locations/{location}` *
- *    `folders/{folder}/locations/{location}` *
- *    `projects/{project}/locations/{location}`
- *
- *  @return GTLRAssuredworkloadsQuery_ProjectsLocationsDbFrameworkComplianceSummariesList
  *
  *  @note Automatic pagination will be done when @c shouldFetchNextPages is
  *        enabled. See @c shouldFetchNextPages on @c GTLRService for more

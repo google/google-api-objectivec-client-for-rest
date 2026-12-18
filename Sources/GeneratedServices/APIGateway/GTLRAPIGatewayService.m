@@ -9,9 +9,11 @@
 #import <GoogleAPIClientForREST/GTLRAPIGateway.h>
 
 // ----------------------------------------------------------------------------
-// Authorization scope
+// Authorization scopes
 
+NSString * const kGTLRAuthScopeAPIGateway              = @"https://www.googleapis.com/auth/apigateway";
 NSString * const kGTLRAuthScopeAPIGatewayCloudPlatform = @"https://www.googleapis.com/auth/cloud-platform";
+NSString * const kGTLRAuthScopeAPIGatewayReadonly      = @"https://www.googleapis.com/auth/apigateway.readonly";
 
 // ----------------------------------------------------------------------------
 //   GTLRAPIGatewayService

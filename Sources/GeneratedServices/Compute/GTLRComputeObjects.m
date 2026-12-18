@@ -980,6 +980,7 @@ NSString * const kGTLRCompute_Commitment_Type_GeneralPurposeC4 = @"GENERAL_PURPO
 NSString * const kGTLRCompute_Commitment_Type_GeneralPurposeC4a = @"GENERAL_PURPOSE_C4A";
 NSString * const kGTLRCompute_Commitment_Type_GeneralPurposeC4d = @"GENERAL_PURPOSE_C4D";
 NSString * const kGTLRCompute_Commitment_Type_GeneralPurposeE2 = @"GENERAL_PURPOSE_E2";
+NSString * const kGTLRCompute_Commitment_Type_GeneralPurposeE4a = @"GENERAL_PURPOSE_E4A";
 NSString * const kGTLRCompute_Commitment_Type_GeneralPurposeN2 = @"GENERAL_PURPOSE_N2";
 NSString * const kGTLRCompute_Commitment_Type_GeneralPurposeN2d = @"GENERAL_PURPOSE_N2D";
 NSString * const kGTLRCompute_Commitment_Type_GeneralPurposeN4 = @"GENERAL_PURPOSE_N4";

@@ -1323,6 +1323,16 @@ NSString * const kGTLRThreatIntelligenceService_VulnerabilityMatch_RiskRating_Un
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRThreatIntelligenceService_ProfileMatch
+//
+
+@implementation GTLRThreatIntelligenceService_ProfileMatch
+@dynamic postIndicator, profileEntry;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRThreatIntelligenceService_PublicExploit
 //
 
@@ -1358,7 +1368,8 @@ NSString * const kGTLRThreatIntelligenceService_VulnerabilityMatch_RiskRating_Un
 //
 
 @implementation GTLRThreatIntelligenceService_RelevanceAnalysis
-@dynamic confidence, evidence, reasoning, relevanceLevel, relevant;
+@dynamic confidence, evidence, profileMatch, reasoning, relevanceLevel,
+         relevant;
 @end
 
 

@@ -22,7 +22,7 @@
 NS_ASSUME_NONNULL_BEGIN
 
 // ----------------------------------------------------------------------------
-// Authorization scopes
+// Authorization scope
 
 /**
  *  Authorization scope: Read, write, and delete your Colab resources
@@ -30,12 +30,6 @@ NS_ASSUME_NONNULL_BEGIN
  *  Value "https://www.googleapis.com/auth/colaboratory"
  */
 FOUNDATION_EXTERN NSString * const kGTLRAuthScopeColab;
-/**
- *  Authorization scope: Read-only access to your Colab resources
- *
- *  Value "https://www.googleapis.com/auth/colaboratory.readonly"
- */
-FOUNDATION_EXTERN NSString * const kGTLRAuthScopeColabReadonly;
 
 // ----------------------------------------------------------------------------
 //   GTLRColabService

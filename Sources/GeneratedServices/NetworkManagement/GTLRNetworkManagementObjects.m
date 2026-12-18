@@ -71,6 +71,7 @@ NSString * const kGTLRNetworkManagement_AuditLogConfig_LogType_DataWrite = @"DAT
 NSString * const kGTLRNetworkManagement_AuditLogConfig_LogType_LogTypeUnspecified = @"LOG_TYPE_UNSPECIFIED";
 
 // GTLRNetworkManagement_DeliverInfo.googleServiceType
+NSString * const kGTLRNetworkManagement_DeliverInfo_GoogleServiceType_ChromeEnterprisePremium = @"CHROME_ENTERPRISE_PREMIUM";
 NSString * const kGTLRNetworkManagement_DeliverInfo_GoogleServiceType_CloudDns = @"CLOUD_DNS";
 NSString * const kGTLRNetworkManagement_DeliverInfo_GoogleServiceType_GfeProxyOrHealthCheckProber = @"GFE_PROXY_OR_HEALTH_CHECK_PROBER";
 NSString * const kGTLRNetworkManagement_DeliverInfo_GoogleServiceType_GoogleServiceTypeUnspecified = @"GOOGLE_SERVICE_TYPE_UNSPECIFIED";
@@ -204,6 +205,7 @@ NSString * const kGTLRNetworkManagement_DropInfo_Cause_RouteNextHopResourceNotFo
 NSString * const kGTLRNetworkManagement_DropInfo_Cause_RouteNextHopVpnTunnelNotEstablished = @"ROUTE_NEXT_HOP_VPN_TUNNEL_NOT_ESTABLISHED";
 NSString * const kGTLRNetworkManagement_DropInfo_Cause_RouteWrongNetwork = @"ROUTE_WRONG_NETWORK";
 NSString * const kGTLRNetworkManagement_DropInfo_Cause_RoutingLoop = @"ROUTING_LOOP";
+NSString * const kGTLRNetworkManagement_DropInfo_Cause_SmtpEgressBlocked = @"SMTP_EGRESS_BLOCKED";
 NSString * const kGTLRNetworkManagement_DropInfo_Cause_TrafficFromHybridEndpointToInternetDisallowed = @"TRAFFIC_FROM_HYBRID_ENDPOINT_TO_INTERNET_DISALLOWED";
 NSString * const kGTLRNetworkManagement_DropInfo_Cause_TrafficTypeBlocked = @"TRAFFIC_TYPE_BLOCKED";
 NSString * const kGTLRNetworkManagement_DropInfo_Cause_UnknownExternalAddress = @"UNKNOWN_EXTERNAL_ADDRESS";
@@ -328,7 +330,17 @@ NSString * const kGTLRNetworkManagement_GkeNetworkPolicySkippedInfo_Reason_Netwo
 NSString * const kGTLRNetworkManagement_GkeNetworkPolicySkippedInfo_Reason_NetworkPolicyNotAppliedToResponseTraffic = @"NETWORK_POLICY_NOT_APPLIED_TO_RESPONSE_TRAFFIC";
 NSString * const kGTLRNetworkManagement_GkeNetworkPolicySkippedInfo_Reason_ReasonUnspecified = @"REASON_UNSPECIFIED";
 
+// GTLRNetworkManagement_GoogleManagedServiceInfo.serviceType
+NSString * const kGTLRNetworkManagement_GoogleManagedServiceInfo_ServiceType_CloudSql = @"CLOUD_SQL";
+NSString * const kGTLRNetworkManagement_GoogleManagedServiceInfo_ServiceType_DatastreamPrivateConnection = @"DATASTREAM_PRIVATE_CONNECTION";
+NSString * const kGTLRNetworkManagement_GoogleManagedServiceInfo_ServiceType_DmsPrivateConnection = @"DMS_PRIVATE_CONNECTION";
+NSString * const kGTLRNetworkManagement_GoogleManagedServiceInfo_ServiceType_GkeClusterControlPlane = @"GKE_CLUSTER_CONTROL_PLANE";
+NSString * const kGTLRNetworkManagement_GoogleManagedServiceInfo_ServiceType_RedisCluster = @"REDIS_CLUSTER";
+NSString * const kGTLRNetworkManagement_GoogleManagedServiceInfo_ServiceType_RedisInstance = @"REDIS_INSTANCE";
+NSString * const kGTLRNetworkManagement_GoogleManagedServiceInfo_ServiceType_ServiceTypeUnspecified = @"SERVICE_TYPE_UNSPECIFIED";
+
 // GTLRNetworkManagement_GoogleServiceInfo.googleServiceType
+NSString * const kGTLRNetworkManagement_GoogleServiceInfo_GoogleServiceType_ChromeEnterprisePremium = @"CHROME_ENTERPRISE_PREMIUM";
 NSString * const kGTLRNetworkManagement_GoogleServiceInfo_GoogleServiceType_CloudDns = @"CLOUD_DNS";
 NSString * const kGTLRNetworkManagement_GoogleServiceInfo_GoogleServiceType_GfeProxyOrHealthCheckProber = @"GFE_PROXY_OR_HEALTH_CHECK_PROBER";
 NSString * const kGTLRNetworkManagement_GoogleServiceInfo_GoogleServiceType_GoogleApi = @"GOOGLE_API";
@@ -513,6 +525,10 @@ NSString * const kGTLRNetworkManagement_RouteInfo_RouteType_RouteTypeUnspecified
 NSString * const kGTLRNetworkManagement_RouteInfo_RouteType_Static = @"STATIC";
 NSString * const kGTLRNetworkManagement_RouteInfo_RouteType_Subnet = @"SUBNET";
 
+// GTLRNetworkManagement_ServerlessEndpointInfo.endpointType
+NSString * const kGTLRNetworkManagement_ServerlessEndpointInfo_EndpointType_CloudRunWorkerPoolRevision = @"CLOUD_RUN_WORKER_POOL_REVISION";
+NSString * const kGTLRNetworkManagement_ServerlessEndpointInfo_EndpointType_ServerlessEndpointTypeUnspecified = @"SERVERLESS_ENDPOINT_TYPE_UNSPECIFIED";
+
 // GTLRNetworkManagement_SingleEdgeResponse.result
 NSString * const kGTLRNetworkManagement_SingleEdgeResponse_Result_ProbingResultUnspecified = @"PROBING_RESULT_UNSPECIFIED";
 NSString * const kGTLRNetworkManagement_SingleEdgeResponse_Result_ReachabilityInconsistent = @"REACHABILITY_INCONSISTENT";
@@ -531,10 +547,12 @@ NSString * const kGTLRNetworkManagement_Step_State_ApplyIngressGkeNetworkPolicy 
 NSString * const kGTLRNetworkManagement_Step_State_ApplyRoute  = @"APPLY_ROUTE";
 NSString * const kGTLRNetworkManagement_Step_State_ArriveAtExternalLoadBalancer = @"ARRIVE_AT_EXTERNAL_LOAD_BALANCER";
 NSString * const kGTLRNetworkManagement_Step_State_ArriveAtGkePod = @"ARRIVE_AT_GKE_POD";
+NSString * const kGTLRNetworkManagement_Step_State_ArriveAtGoogleManagedService = @"ARRIVE_AT_GOOGLE_MANAGED_SERVICE";
 NSString * const kGTLRNetworkManagement_Step_State_ArriveAtHybridSubnet = @"ARRIVE_AT_HYBRID_SUBNET";
 NSString * const kGTLRNetworkManagement_Step_State_ArriveAtInstance = @"ARRIVE_AT_INSTANCE";
 NSString * const kGTLRNetworkManagement_Step_State_ArriveAtInterconnectAttachment = @"ARRIVE_AT_INTERCONNECT_ATTACHMENT";
 NSString * const kGTLRNetworkManagement_Step_State_ArriveAtInternalLoadBalancer = @"ARRIVE_AT_INTERNAL_LOAD_BALANCER";
+NSString * const kGTLRNetworkManagement_Step_State_ArriveAtServerlessEndpoint = @"ARRIVE_AT_SERVERLESS_ENDPOINT";
 NSString * const kGTLRNetworkManagement_Step_State_ArriveAtVpcConnector = @"ARRIVE_AT_VPC_CONNECTOR";
 NSString * const kGTLRNetworkManagement_Step_State_ArriveAtVpnGateway = @"ARRIVE_AT_VPN_GATEWAY";
 NSString * const kGTLRNetworkManagement_Step_State_ArriveAtVpnTunnel = @"ARRIVE_AT_VPN_TUNNEL";
@@ -545,6 +563,7 @@ NSString * const kGTLRNetworkManagement_Step_State_Forward     = @"FORWARD";
 NSString * const kGTLRNetworkManagement_Step_State_Nat         = @"NAT";
 NSString * const kGTLRNetworkManagement_Step_State_NgfwPacketInspection = @"NGFW_PACKET_INSPECTION";
 NSString * const kGTLRNetworkManagement_Step_State_ProxyConnection = @"PROXY_CONNECTION";
+NSString * const kGTLRNetworkManagement_Step_State_ResolveDirectVpcIngressDestinationIpAddress = @"RESOLVE_DIRECT_VPC_INGRESS_DESTINATION_IP_ADDRESS";
 NSString * const kGTLRNetworkManagement_Step_State_ServerlessExternalConnection = @"SERVERLESS_EXTERNAL_CONNECTION";
 NSString * const kGTLRNetworkManagement_Step_State_SkipGkeEgressNetworkPolicy = @"SKIP_GKE_EGRESS_NETWORK_POLICY";
 NSString * const kGTLRNetworkManagement_Step_State_SkipGkeIngressNetworkPolicy = @"SKIP_GKE_INGRESS_NETWORK_POLICY";
@@ -767,7 +786,7 @@ NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_WorkflowTypeUnspeci
 //
 
 @implementation GTLRNetworkManagement_CloudRunRevisionEndpoint
-@dynamic serviceUri, uri;
+@dynamic serviceUri, uri, workerPoolUri;
 @end
 
 
@@ -848,6 +867,17 @@ NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_WorkflowTypeUnspeci
 
 @implementation GTLRNetworkManagement_DirectVpcEgressConnectionInfo
 @dynamic networkUri, region, selectedIpAddress, selectedIpRange, subnetworkUri;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRNetworkManagement_DirectVpcIngressConnectionInfo
+//
+
+@implementation GTLRNetworkManagement_DirectVpcIngressConnectionInfo
+@dynamic endpointUri, networkUri, region, selectedIpAddress, selectedIpRange,
+         subnetworkUri;
 @end
 
 
@@ -1065,6 +1095,16 @@ NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_WorkflowTypeUnspeci
 
 @implementation GTLRNetworkManagement_GkePodInfo
 @dynamic ipAddress, networkUri, podUri;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRNetworkManagement_GoogleManagedServiceInfo
+//
+
+@implementation GTLRNetworkManagement_GoogleManagedServiceInfo
+@dynamic ipAddress, networkUri, serviceType, serviceUri;
 @end
 
 
@@ -1806,6 +1846,16 @@ NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_WorkflowTypeUnspeci
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRNetworkManagement_ServerlessEndpointInfo
+//
+
+@implementation GTLRNetworkManagement_ServerlessEndpointInfo
+@dynamic endpointType, ipAddress, networkUri, uri, workerPoolUri;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRNetworkManagement_ServerlessExternalConnectionInfo
 //
 
@@ -1909,12 +1959,13 @@ NSString * const kGTLRNetworkManagement_WebPath_WorkflowType_WorkflowTypeUnspeci
 @dynamic abort, appEngineVersion, causesDrop, cloudFunction, cloudRunJob,
          cloudRunRevision, cloudSqlInstance, datastreamPrivateConnection,
          deliver, descriptionProperty, directVpcEgressConnection,
-         dmsPrivateConnection, drop, endpoint, firewall, forward,
-         forwardingRule, gkeMaster, gkeNetworkPolicy, gkeNetworkPolicySkipped,
-         gkePod, googleService, hybridSubnet, instance, interconnectAttachment,
-         ipMasqueradingSkipped, loadBalancer, loadBalancerBackendInfo, nat,
-         network, ngfwPacketInspection, projectId, proxyConnection,
-         redisCluster, redisInstance, route, serverlessExternalConnection,
+         directVpcIngressConnection, dmsPrivateConnection, drop, endpoint,
+         firewall, forward, forwardingRule, gkeMaster, gkeNetworkPolicy,
+         gkeNetworkPolicySkipped, gkePod, googleManagedService, googleService,
+         hybridSubnet, instance, interconnectAttachment, ipMasqueradingSkipped,
+         loadBalancer, loadBalancerBackendInfo, nat, network,
+         ngfwPacketInspection, projectId, proxyConnection, redisCluster,
+         redisInstance, route, serverlessEndpoint, serverlessExternalConnection,
          serverlessNeg, state, storageBucket, viewerPermissionMissingInfo,
          vpcConnector, vpnGateway, vpnTunnel;
 

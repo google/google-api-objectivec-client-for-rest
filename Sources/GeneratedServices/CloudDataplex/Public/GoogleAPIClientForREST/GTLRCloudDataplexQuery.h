@@ -225,6 +225,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeCloudDataplexReadonly
  *    @c kGTLRAuthScopeCloudDataplexReadWrite
  */
 @interface GTLRCloudDataplexQuery_OrganizationsLocationsEncryptionConfigsGetIamPolicy : GTLRCloudDataplexQuery
@@ -554,6 +556,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeCloudDataplexReadonly
  *    @c kGTLRAuthScopeCloudDataplexReadWrite
  */
 @interface GTLRCloudDataplexQuery_OrganizationsLocationsOperationsGet : GTLRCloudDataplexQuery
@@ -637,6 +641,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeCloudDataplexReadonly
  *    @c kGTLRAuthScopeCloudDataplexReadWrite
  */
 @interface GTLRCloudDataplexQuery_ProjectsLocationsAgentTasksGetIamPolicy : GTLRCloudDataplexQuery
@@ -889,6 +895,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeCloudDataplexReadonly
  *    @c kGTLRAuthScopeCloudDataplexReadWrite
  */
 @interface GTLRCloudDataplexQuery_ProjectsLocationsAspectTypesGetIamPolicy : GTLRCloudDataplexQuery
@@ -1247,6 +1255,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeCloudDataplexReadonly
  *    @c kGTLRAuthScopeCloudDataplexReadWrite
  */
 @interface GTLRCloudDataplexQuery_ProjectsLocationsChangeRequestsGetIamPolicy : GTLRCloudDataplexQuery
@@ -1511,6 +1521,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeCloudDataplexReadonly
  *    @c kGTLRAuthScopeCloudDataplexReadWrite
  */
 @interface GTLRCloudDataplexQuery_ProjectsLocationsDataAttributeBindingsGetIamPolicy : GTLRCloudDataplexQuery
@@ -1918,6 +1930,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeCloudDataplexReadonly
  *    @c kGTLRAuthScopeCloudDataplexReadWrite
  */
 @interface GTLRCloudDataplexQuery_ProjectsLocationsDataDomainsGetIamPolicy : GTLRCloudDataplexQuery
@@ -2522,6 +2536,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeCloudDataplexReadonly
  *    @c kGTLRAuthScopeCloudDataplexReadWrite
  */
 @interface GTLRCloudDataplexQuery_ProjectsLocationsDataProductsGetIamPolicy : GTLRCloudDataplexQuery
@@ -3009,6 +3025,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeCloudDataplexReadonly
  *    @c kGTLRAuthScopeCloudDataplexReadWrite
  */
 @interface GTLRCloudDataplexQuery_ProjectsLocationsDataScansGetIamPolicy : GTLRCloudDataplexQuery
@@ -3053,7 +3071,10 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
 @end
 
 /**
- *  Cancels a running/pending DataScan job.
+ *  Cancels a running or pending DataScanJob resource.Canceling a job for a
+ *  DataScan resource of type DATA_DOCUMENTATION is not supported. You can
+ *  cancel jobs only for DataScan resources of type DATA_QUALITY, DATA_PROFILE,
+ *  DATA_DISCOVERY, or DATA_QUALITY_ROLLUP.
  *
  *  Method: dataplex.projects.locations.dataScans.jobs.cancel
  *
@@ -3075,7 +3096,10 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
  *  Fetches a @c
  *  GTLRCloudDataplex_GoogleCloudDataplexV1CancelDataScanJobResponse.
  *
- *  Cancels a running/pending DataScan job.
+ *  Cancels a running or pending DataScanJob resource.Canceling a job for a
+ *  DataScan resource of type DATA_DOCUMENTATION is not supported. You can
+ *  cancel jobs only for DataScan resources of type DATA_QUALITY, DATA_PROFILE,
+ *  DATA_DISCOVERY, or DATA_QUALITY_ROLLUP.
  *
  *  @param object The @c
  *    GTLRCloudDataplex_GoogleCloudDataplexV1CancelDataScanJobRequest to include
@@ -3505,6 +3529,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeCloudDataplexReadonly
  *    @c kGTLRAuthScopeCloudDataplexReadWrite
  */
 @interface GTLRCloudDataplexQuery_ProjectsLocationsDataTaxonomiesAttributesGetIamPolicy : GTLRCloudDataplexQuery
@@ -3642,6 +3668,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeCloudDataplexReadonly
  *    @c kGTLRAuthScopeCloudDataplexReadWrite
  */
 @interface GTLRCloudDataplexQuery_ProjectsLocationsDataTaxonomiesGetIamPolicy : GTLRCloudDataplexQuery
@@ -3805,6 +3833,112 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
  */
 + (instancetype)queryWithObject:(GTLRCloudDataplex_GoogleCloudDataplexV1BatchChangeMetadataRequest *)object
                            name:(NSString *)name;
+
+@end
+
+/**
+ *  Gets details of a single ChangeEvent.
+ *
+ *  Method: dataplex.projects.locations.entryGroups.changeEvents.get
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeCloudDataplexReadonly
+ *    @c kGTLRAuthScopeCloudDataplexReadWrite
+ */
+@interface GTLRCloudDataplexQuery_ProjectsLocationsEntryGroupsChangeEventsGet : GTLRCloudDataplexQuery
+
+/**
+ *  Required. The resource name of the ChangeEvent, in the format:
+ *  projects/{project_id_or_number}/locations/{location_id}/entryGroups/{entry_group_id}/changeEvents/{change_event_id}.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRCloudDataplex_GoogleCloudDataplexV1ChangeEvent.
+ *
+ *  Gets details of a single ChangeEvent.
+ *
+ *  @param name Required. The resource name of the ChangeEvent, in the format:
+ *    projects/{project_id_or_number}/locations/{location_id}/entryGroups/{entry_group_id}/changeEvents/{change_event_id}.
+ *
+ *  @return GTLRCloudDataplexQuery_ProjectsLocationsEntryGroupsChangeEventsGet
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Lists ChangeEvents under an entry group, or across all entry groups in a
+ *  project and location (using wildcard -). Results are returned in reverse
+ *  chronological order (event_time descending). The new_state and old_state
+ *  fields in the returned ChangeEvent objects are omitted. Use GetChangeEvent
+ *  to retrieve them.
+ *
+ *  Method: dataplex.projects.locations.entryGroups.changeEvents.list
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeCloudDataplexReadonly
+ *    @c kGTLRAuthScopeCloudDataplexReadWrite
+ */
+@interface GTLRCloudDataplexQuery_ProjectsLocationsEntryGroupsChangeEventsList : GTLRCloudDataplexQuery
+
+/**
+ *  Optional. Filter expression to restrict the returned change events.
+ *  Supported filter fields and operators: - resource: Exact match (=) or prefix
+ *  match (:). - resource_type: Exact match (=). - action_type: Exact match (=).
+ *  - author: Exact match (=). - event_time: Relational operators (>, >=, <,
+ *  <=). - aspect_keys: Has element operator (:). Filters by modified aspect
+ *  keys.String equality (=) and aspect_keys (:) support * wildcards. * cannot
+ *  be escaped to match a literal asterisk in these operators (\\* is still
+ *  treated as a wildcard), whereas resource: performs a literal prefix match.
+ */
+@property(nonatomic, copy, nullable) NSString *filter;
+
+/**
+ *  Optional. Maximum number of ChangeEvents to return. The service may return
+ *  fewer than this value. If unspecified, at most 10 events will be returned.
+ *  The maximum value is 100; values above 100 will be coerced to 100.
+ */
+@property(nonatomic, assign) NSInteger pageSize;
+
+/**
+ *  Optional. A page token, received from a previous ListChangeEvents call.
+ *  Provide this to retrieve the subsequent page.
+ */
+@property(nonatomic, copy, nullable) NSString *pageToken;
+
+/**
+ *  Required. The parent entry group name, in the format:
+ *  projects/{project_id_or_number}/locations/{location_id}/entryGroups/{entry_group_id}.
+ *  Use - as the entry_group_id to list change events across all entry groups.
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c
+ *  GTLRCloudDataplex_GoogleCloudDataplexV1ListChangeEventsResponse.
+ *
+ *  Lists ChangeEvents under an entry group, or across all entry groups in a
+ *  project and location (using wildcard -). Results are returned in reverse
+ *  chronological order (event_time descending). The new_state and old_state
+ *  fields in the returned ChangeEvent objects are omitted. Use GetChangeEvent
+ *  to retrieve them.
+ *
+ *  @param parent Required. The parent entry group name, in the format:
+ *    projects/{project_id_or_number}/locations/{location_id}/entryGroups/{entry_group_id}.
+ *    Use - as the entry_group_id to list change events across all entry groups.
+ *
+ *  @return GTLRCloudDataplexQuery_ProjectsLocationsEntryGroupsChangeEventsList
+ *
+ *  @note Automatic pagination will be done when @c shouldFetchNextPages is
+ *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
+ *        information.
+ */
++ (instancetype)queryWithParent:(NSString *)parent;
 
 @end
 
@@ -4285,6 +4419,67 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
 @end
 
 /**
+ *  Lists Entry Links within an Entry Group.
+ *
+ *  Method: dataplex.projects.locations.entryGroups.entryLinks.list
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexReadWrite
+ */
+@interface GTLRCloudDataplexQuery_ProjectsLocationsEntryGroupsEntryLinksList : GTLRCloudDataplexQuery
+
+/**
+ *  A filter on the entry links to return. Filters are case-sensitive. You can
+ *  filter the request by the following fields: entry_link_type: Filters all the
+ *  entry links of the specified entry link type. entry_references.name: Filters
+ *  all the entry links that have the specified entry as a reference.Example
+ *  filter expressions:
+ *  entry_link_type="projects/{project_number}/locations/{location_id}/entryLinkTypes/{entry_link_type}"
+ *  entry_references.name="projects/{project_number}/locations/{location_id}/entryGroups/{entry_group_id}/entries/{entry_id}"Note
+ *  that filter supports only project number in the filter expression. Project
+ *  ID is not supported.
+ */
+@property(nonatomic, copy, nullable) NSString *filter;
+
+/**
+ *  Maximum number of EntryLinks to return. The service may return fewer than
+ *  this value. If unspecified, at most 10 EntryLinks will be returned. The
+ *  maximum value is 1000; values above 1000 will be coerced to 1000.
+ */
+@property(nonatomic, assign) NSInteger pageSize;
+
+/**
+ *  Page token received from a previous ListEntryLinks call. Provide this to
+ *  retrieve the subsequent page.
+ */
+@property(nonatomic, copy, nullable) NSString *pageToken;
+
+/**
+ *  Required. The resource name of the EntryGroup, of the form:
+ *  projects/{project_number}/locations/{location_id}/entryGroups/{entry_group_id}.
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c GTLRCloudDataplex_GoogleCloudDataplexV1ListEntryLinksResponse.
+ *
+ *  Lists Entry Links within an Entry Group.
+ *
+ *  @param parent Required. The resource name of the EntryGroup, of the form:
+ *    projects/{project_number}/locations/{location_id}/entryGroups/{entry_group_id}.
+ *
+ *  @return GTLRCloudDataplexQuery_ProjectsLocationsEntryGroupsEntryLinksList
+ *
+ *  @note Automatic pagination will be done when @c shouldFetchNextPages is
+ *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
+ *        information.
+ */
++ (instancetype)queryWithParent:(NSString *)parent;
+
+@end
+
+/**
  *  Updates an Entry Link.
  *
  *  Method: dataplex.projects.locations.entryGroups.entryLinks.patch
@@ -4376,6 +4571,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeCloudDataplexReadonly
  *    @c kGTLRAuthScopeCloudDataplexReadWrite
  */
 @interface GTLRCloudDataplexQuery_ProjectsLocationsEntryGroupsGetIamPolicy : GTLRCloudDataplexQuery
@@ -4656,6 +4853,126 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
 @end
 
 /**
+ *  Creates an EntryLinkType
+ *
+ *  Method: dataplex.projects.locations.entryLinkTypes.create
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexReadWrite
+ */
+@interface GTLRCloudDataplexQuery_ProjectsLocationsEntryLinkTypesCreate : GTLRCloudDataplexQuery
+
+/**
+ *  Required. EntryLinkType identifier. * Must contain only lowercase letters,
+ *  numbers and hyphens. * Must start with a letter. * Must be between 1-63
+ *  characters. * Must end with a number or a letter. * Must be unique within
+ *  the Project.
+ */
+@property(nonatomic, copy, nullable) NSString *entryLinkTypeId;
+
+/**
+ *  Required. The resource name of the parent Location, of the form:
+ *  projects/{project_number}/locations/{location_id} where location_id refers
+ *  to a Google Cloud region.
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Optional. The service validates the request without performing any
+ *  mutations. The default is false.
+ */
+@property(nonatomic, assign) BOOL validateOnly;
+
+/**
+ *  Fetches a @c GTLRCloudDataplex_GoogleLongrunningOperation.
+ *
+ *  Creates an EntryLinkType
+ *
+ *  @param object The @c GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkType to
+ *    include in the query.
+ *  @param parent Required. The resource name of the parent Location, of the
+ *    form: projects/{project_number}/locations/{location_id} where location_id
+ *    refers to a Google Cloud region.
+ *
+ *  @return GTLRCloudDataplexQuery_ProjectsLocationsEntryLinkTypesCreate
+ */
++ (instancetype)queryWithObject:(GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkType *)object
+                         parent:(NSString *)parent;
+
+@end
+
+/**
+ *  Deletes an EntryLinkType resource.
+ *
+ *  Method: dataplex.projects.locations.entryLinkTypes.delete
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexReadWrite
+ */
+@interface GTLRCloudDataplexQuery_ProjectsLocationsEntryLinkTypesDelete : GTLRCloudDataplexQuery
+
+/**
+ *  Optional. If the client provided etag value does not match the current etag
+ *  value, the DeleteEntryLinkType method returns an ABORTED error response.
+ */
+@property(nonatomic, copy, nullable) NSString *ETag;
+
+/**
+ *  Required. The resource name of the EntryLinkType:
+ *  projects/{project_number}/locations/{location_id}/entryLinkTypes/{entry_link_type}
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRCloudDataplex_GoogleLongrunningOperation.
+ *
+ *  Deletes an EntryLinkType resource.
+ *
+ *  @param name Required. The resource name of the EntryLinkType:
+ *    projects/{project_number}/locations/{location_id}/entryLinkTypes/{entry_link_type}
+ *
+ *  @return GTLRCloudDataplexQuery_ProjectsLocationsEntryLinkTypesDelete
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Retrieves an EntryLinkType resource.
+ *
+ *  Method: dataplex.projects.locations.entryLinkTypes.get
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeCloudDataplexReadonly
+ *    @c kGTLRAuthScopeCloudDataplexReadWrite
+ */
+@interface GTLRCloudDataplexQuery_ProjectsLocationsEntryLinkTypesGet : GTLRCloudDataplexQuery
+
+/**
+ *  Required. The resource name of the EntryLinkType:
+ *  projects/{project_number}/locations/{location_id}/entryLinkTypes/{entry_link_type}.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkType.
+ *
+ *  Retrieves an EntryLinkType resource.
+ *
+ *  @param name Required. The resource name of the EntryLinkType:
+ *    projects/{project_number}/locations/{location_id}/entryLinkTypes/{entry_link_type}.
+ *
+ *  @return GTLRCloudDataplexQuery_ProjectsLocationsEntryLinkTypesGet
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
  *  Gets the access control policy for a resource. Returns an empty policy if
  *  the resource exists and does not have a policy set.
  *
@@ -4663,6 +4980,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeCloudDataplexReadonly
  *    @c kGTLRAuthScopeCloudDataplexReadWrite
  */
 @interface GTLRCloudDataplexQuery_ProjectsLocationsEntryLinkTypesGetIamPolicy : GTLRCloudDataplexQuery
@@ -4703,6 +5022,125 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
  *  @return GTLRCloudDataplexQuery_ProjectsLocationsEntryLinkTypesGetIamPolicy
  */
 + (instancetype)queryWithResource:(NSString *)resource;
+
+@end
+
+/**
+ *  Lists EntryLinkType resources in a project and location.
+ *
+ *  Method: dataplex.projects.locations.entryLinkTypes.list
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeCloudDataplexReadonly
+ *    @c kGTLRAuthScopeCloudDataplexReadWrite
+ */
+@interface GTLRCloudDataplexQuery_ProjectsLocationsEntryLinkTypesList : GTLRCloudDataplexQuery
+
+/**
+ *  Optional. Filter request. Filters are case-sensitive. The service supports
+ *  the following formats: labels.key1 = "value1" labels:key1 name =
+ *  "value"These restrictions can be combined using logical operators AND and
+ *  OR, and negation operators NOT and -.
+ */
+@property(nonatomic, copy, nullable) NSString *filter;
+
+/**
+ *  Optional. Orders the result by name or create_time fields. If not specified,
+ *  the ordering is undefined.
+ */
+@property(nonatomic, copy, nullable) NSString *orderBy;
+
+/**
+ *  Optional. Maximum number of EntryLinkTypes to return. The service may return
+ *  fewer than this value. If unspecified, the service returns at most 10
+ *  EntryLinkTypes. The maximum value is 1000; values above 1000 will be coerced
+ *  to 1000.
+ */
+@property(nonatomic, assign) NSInteger pageSize;
+
+/**
+ *  Optional. Page token received from a previous ListEntryLinkTypes call.
+ *  Provide this to retrieve the subsequent page. When paginating, all other
+ *  parameters you provided to ListEntryLinkTypes must match the call that
+ *  provided the page token.
+ */
+@property(nonatomic, copy, nullable) NSString *pageToken;
+
+/**
+ *  Required. The resource name of the EntryLinkType location, of the form:
+ *  projects/{project_number}/locations/{location_id} where location_id refers
+ *  to a Google Cloud region.
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c
+ *  GTLRCloudDataplex_GoogleCloudDataplexV1ListEntryLinkTypesResponse.
+ *
+ *  Lists EntryLinkType resources in a project and location.
+ *
+ *  @param parent Required. The resource name of the EntryLinkType location, of
+ *    the form: projects/{project_number}/locations/{location_id} where
+ *    location_id refers to a Google Cloud region.
+ *
+ *  @return GTLRCloudDataplexQuery_ProjectsLocationsEntryLinkTypesList
+ *
+ *  @note Automatic pagination will be done when @c shouldFetchNextPages is
+ *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
+ *        information.
+ */
++ (instancetype)queryWithParent:(NSString *)parent;
+
+@end
+
+/**
+ *  Updates an EntryLinkType resource.
+ *
+ *  Method: dataplex.projects.locations.entryLinkTypes.patch
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexReadWrite
+ */
+@interface GTLRCloudDataplexQuery_ProjectsLocationsEntryLinkTypesPatch : GTLRCloudDataplexQuery
+
+/**
+ *  Output only. Immutable. Identifier. The relative resource name of
+ *  EntryLinkType, of the form:
+ *  projects/{project_number}/locations/{location_id}/entryLinkTypes/{entry_link_type}.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Required. Mask of fields to update.
+ *
+ *  String format is a comma-separated list of fields.
+ */
+@property(nonatomic, copy, nullable) NSString *updateMask;
+
+/**
+ *  Optional. Only validate the request, but do not perform mutations. The
+ *  default is false.
+ */
+@property(nonatomic, assign) BOOL validateOnly;
+
+/**
+ *  Fetches a @c GTLRCloudDataplex_GoogleLongrunningOperation.
+ *
+ *  Updates an EntryLinkType resource.
+ *
+ *  @param object The @c GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkType to
+ *    include in the query.
+ *  @param name Output only. Immutable. Identifier. The relative resource name
+ *    of EntryLinkType, of the form:
+ *    projects/{project_number}/locations/{location_id}/entryLinkTypes/{entry_link_type}.
+ *
+ *  @return GTLRCloudDataplexQuery_ProjectsLocationsEntryLinkTypesPatch
+ */
++ (instancetype)queryWithObject:(GTLRCloudDataplex_GoogleCloudDataplexV1EntryLinkType *)object
+                           name:(NSString *)name;
 
 @end
 
@@ -4915,6 +5353,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeCloudDataplexReadonly
  *    @c kGTLRAuthScopeCloudDataplexReadWrite
  */
 @interface GTLRCloudDataplexQuery_ProjectsLocationsEntryTypesGetIamPolicy : GTLRCloudDataplexQuery
@@ -5168,6 +5608,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeCloudDataplexReadonly
  *    @c kGTLRAuthScopeCloudDataplexReadWrite
  */
 @interface GTLRCloudDataplexQuery_ProjectsLocationsGet : GTLRCloudDataplexQuery
@@ -5305,6 +5747,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeCloudDataplexReadonly
  *    @c kGTLRAuthScopeCloudDataplexReadWrite
  */
 @interface GTLRCloudDataplexQuery_ProjectsLocationsGlossariesCategoriesGetIamPolicy : GTLRCloudDataplexQuery
@@ -5679,6 +6123,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeCloudDataplexReadonly
  *    @c kGTLRAuthScopeCloudDataplexReadWrite
  */
 @interface GTLRCloudDataplexQuery_ProjectsLocationsGlossariesGetIamPolicy : GTLRCloudDataplexQuery
@@ -5993,6 +6439,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeCloudDataplexReadonly
  *    @c kGTLRAuthScopeCloudDataplexReadWrite
  */
 @interface GTLRCloudDataplexQuery_ProjectsLocationsGlossariesTermsGetIamPolicy : GTLRCloudDataplexQuery
@@ -6293,6 +6741,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeCloudDataplexReadonly
  *    @c kGTLRAuthScopeCloudDataplexReadWrite
  */
 @interface GTLRCloudDataplexQuery_ProjectsLocationsGovernanceRulesGetIamPolicy : GTLRCloudDataplexQuery
@@ -6599,6 +7049,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeCloudDataplexReadonly
  *    @c kGTLRAuthScopeCloudDataplexReadWrite
  */
 @interface GTLRCloudDataplexQuery_ProjectsLocationsLakesGetIamPolicy : GTLRCloudDataplexQuery
@@ -6904,6 +7356,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeCloudDataplexReadonly
  *    @c kGTLRAuthScopeCloudDataplexReadWrite
  */
 @interface GTLRCloudDataplexQuery_ProjectsLocationsLakesTasksGetIamPolicy : GTLRCloudDataplexQuery
@@ -7563,6 +8017,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeCloudDataplexReadonly
  *    @c kGTLRAuthScopeCloudDataplexReadWrite
  */
 @interface GTLRCloudDataplexQuery_ProjectsLocationsLakesZonesAssetsGetIamPolicy : GTLRCloudDataplexQuery
@@ -8335,6 +8791,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeCloudDataplexReadonly
  *    @c kGTLRAuthScopeCloudDataplexReadWrite
  */
 @interface GTLRCloudDataplexQuery_ProjectsLocationsLakesZonesGetIamPolicy : GTLRCloudDataplexQuery
@@ -8646,7 +9104,11 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
 @end
 
 /**
- *  Looks up LLM Context for the specified resources.
+ *  Looks up LLM Context for the specified resources.Note: For each resource,
+ *  LookupContext retrieves up to 10 linked Business Glossary terms (definition
+ *  entry links) and includes up to 25 top-level schema fields by default (when
+ *  all_schema_fields is false, subject to context_budget). On wide tables with
+ *  many column-level glossary terms, some linked terms may not be returned.
  *
  *  Method: dataplex.projects.locations.lookupContext
  *
@@ -8667,7 +9129,11 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
 /**
  *  Fetches a @c GTLRCloudDataplex_GoogleCloudDataplexV1LookupContextResponse.
  *
- *  Looks up LLM Context for the specified resources.
+ *  Looks up LLM Context for the specified resources.Note: For each resource,
+ *  LookupContext retrieves up to 10 linked Business Glossary terms (definition
+ *  entry links) and includes up to 25 top-level schema fields by default (when
+ *  all_schema_fields is false, subject to context_budget). On wide tables with
+ *  many column-level glossary terms, some linked terms may not be returned.
  *
  *  @param object The @c
  *    GTLRCloudDataplex_GoogleCloudDataplexV1LookupContextRequest to include in
@@ -9362,6 +9828,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudDataplexViewTables;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeCloudDataplexCloudPlatform
+ *    @c kGTLRAuthScopeCloudDataplexCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeCloudDataplexReadonly
  *    @c kGTLRAuthScopeCloudDataplexReadWrite
  */
 @interface GTLRCloudDataplexQuery_ProjectsLocationsOperationsGet : GTLRCloudDataplexQuery

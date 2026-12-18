@@ -107,6 +107,12 @@ NSString * const kGTLRContainer_ClusterUpdate_DesiredInTransitEncryptionConfig_I
 NSString * const kGTLRContainer_ClusterUpdate_DesiredInTransitEncryptionConfig_InTransitEncryptionDisabled = @"IN_TRANSIT_ENCRYPTION_DISABLED";
 NSString * const kGTLRContainer_ClusterUpdate_DesiredInTransitEncryptionConfig_InTransitEncryptionInterNodeTransparent = @"IN_TRANSIT_ENCRYPTION_INTER_NODE_TRANSPARENT";
 
+// GTLRContainer_ClusterUpdate.desiredNetworkSuite
+NSString * const kGTLRContainer_ClusterUpdate_DesiredNetworkSuite_NetworkSuiteEnterprise = @"NETWORK_SUITE_ENTERPRISE";
+NSString * const kGTLRContainer_ClusterUpdate_DesiredNetworkSuite_NetworkSuiteEssentials = @"NETWORK_SUITE_ESSENTIALS";
+NSString * const kGTLRContainer_ClusterUpdate_DesiredNetworkSuite_NetworkSuiteStandard = @"NETWORK_SUITE_STANDARD";
+NSString * const kGTLRContainer_ClusterUpdate_DesiredNetworkSuite_NetworkSuiteUnspecified = @"NETWORK_SUITE_UNSPECIFIED";
+
 // GTLRContainer_ClusterUpdate.desiredPrivateIpv6GoogleAccess
 NSString * const kGTLRContainer_ClusterUpdate_DesiredPrivateIpv6GoogleAccess_PrivateIpv6GoogleAccessBidirectional = @"PRIVATE_IPV6_GOOGLE_ACCESS_BIDIRECTIONAL";
 NSString * const kGTLRContainer_ClusterUpdate_DesiredPrivateIpv6GoogleAccess_PrivateIpv6GoogleAccessDisabled = @"PRIVATE_IPV6_GOOGLE_ACCESS_DISABLED";
@@ -342,6 +348,12 @@ NSString * const kGTLRContainer_NetworkConfig_DatapathProvider_MigrateToLegacyDa
 NSString * const kGTLRContainer_NetworkConfig_InTransitEncryptionConfig_InTransitEncryptionConfigUnspecified = @"IN_TRANSIT_ENCRYPTION_CONFIG_UNSPECIFIED";
 NSString * const kGTLRContainer_NetworkConfig_InTransitEncryptionConfig_InTransitEncryptionDisabled = @"IN_TRANSIT_ENCRYPTION_DISABLED";
 NSString * const kGTLRContainer_NetworkConfig_InTransitEncryptionConfig_InTransitEncryptionInterNodeTransparent = @"IN_TRANSIT_ENCRYPTION_INTER_NODE_TRANSPARENT";
+
+// GTLRContainer_NetworkConfig.networkSuite
+NSString * const kGTLRContainer_NetworkConfig_NetworkSuite_NetworkSuiteEnterprise = @"NETWORK_SUITE_ENTERPRISE";
+NSString * const kGTLRContainer_NetworkConfig_NetworkSuite_NetworkSuiteEssentials = @"NETWORK_SUITE_ESSENTIALS";
+NSString * const kGTLRContainer_NetworkConfig_NetworkSuite_NetworkSuiteStandard = @"NETWORK_SUITE_STANDARD";
+NSString * const kGTLRContainer_NetworkConfig_NetworkSuite_NetworkSuiteUnspecified = @"NETWORK_SUITE_UNSPECIFIED";
 
 // GTLRContainer_NetworkConfig.privateIpv6GoogleAccess
 NSString * const kGTLRContainer_NetworkConfig_PrivateIpv6GoogleAccess_PrivateIpv6GoogleAccessBidirectional = @"PRIVATE_IPV6_GOOGLE_ACCESS_BIDIRECTIONAL";
@@ -621,6 +633,7 @@ NSString * const kGTLRContainer_UsableSubnetworkSecondaryRange_Status_Unused = @
 // GTLRContainer_WindowsNodeConfig.osVersion
 NSString * const kGTLRContainer_WindowsNodeConfig_OsVersion_OsVersionLtsc2019 = @"OS_VERSION_LTSC2019";
 NSString * const kGTLRContainer_WindowsNodeConfig_OsVersion_OsVersionLtsc2022 = @"OS_VERSION_LTSC2022";
+NSString * const kGTLRContainer_WindowsNodeConfig_OsVersion_OsVersionLtsc2025 = @"OS_VERSION_LTSC2025";
 NSString * const kGTLRContainer_WindowsNodeConfig_OsVersion_OsVersionUnspecified = @"OS_VERSION_UNSPECIFIED";
 
 // GTLRContainer_WorkloadMetadataConfig.mode
@@ -1176,7 +1189,7 @@ NSString * const kGTLRContainer_WorkloadMetadataConfig_Mode_ModeUnspecified = @"
 @dynamic autopilotGeneralProfile, autoprovisioningLocations,
          autoprovisioningNodePoolDefaults, autoprovisioningRestrictionConfig,
          autoscalingProfile, defaultComputeClassConfig,
-         enableNodeAutoprovisioning, resourceLimits;
+         enableNodeAutoprovisioning, resourceLimits, scaleToZeroConfig;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
@@ -1230,7 +1243,7 @@ NSString * const kGTLRContainer_WorkloadMetadataConfig_Mode_ModeUnspecified = @"
          desiredEmulatedVersion, desiredEnableCiliumClusterwideNetworkPolicy,
          desiredEnableFqdnNetworkPolicy, desiredEnableMultiNetworking,
          desiredEnablePrivateEndpoint, desiredEnterpriseConfig, desiredFleet,
-         desiredGatewayApiConfig, desiredGcfsConfig,
+         desiredGatewayApiConfig, desiredGcfsConfig, desiredGranularNatConfig,
          desiredIdentityServiceConfig, desiredImage, desiredImageProject,
          desiredImageType, desiredIntraNodeVisibilityConfig,
          desiredInTransitEncryptionConfig, desiredK8sBetaApis,
@@ -1240,8 +1253,9 @@ NSString * const kGTLRContainer_WorkloadMetadataConfig_Mode_ModeUnspecified = @"
          desiredMasterAuthorizedNetworksConfig, desiredMasterVersion,
          desiredMeshCertificates, desiredMonitoringConfig,
          desiredMonitoringService, desiredNetworkPerformanceConfig,
-         desiredNetworkTierConfig, desiredNodeCreationConfig,
-         desiredNodeKubeletConfig, desiredNodePoolAutoConfigKubeletConfig,
+         desiredNetworkSuite, desiredNetworkTierConfig,
+         desiredNodeCreationConfig, desiredNodeKubeletConfig,
+         desiredNodePoolAutoConfigKubeletConfig,
          desiredNodePoolAutoConfigLinuxNodeConfig,
          desiredNodePoolAutoConfigNetworkTags,
          desiredNodePoolAutoConfigResourceManagerTags,
@@ -1570,7 +1584,7 @@ NSString * const kGTLRContainer_WorkloadMetadataConfig_Mode_ModeUnspecified = @"
 //
 
 @implementation GTLRContainer_DefaultComputeClassConfig
-@dynamic enabled;
+@dynamic computeClass, enabled;
 @end
 
 
@@ -1984,6 +1998,16 @@ NSString * const kGTLRContainer_WorkloadMetadataConfig_Mode_ModeUnspecified = @"
 
 @implementation GTLRContainer_GPUSharingConfig
 @dynamic gpuSharingStrategy, maxSharedClientsPerGpu;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRContainer_GranularNATConfig
+//
+
+@implementation GTLRContainer_GranularNATConfig
+@dynamic enabled;
 @end
 
 
@@ -2589,9 +2613,10 @@ NSString * const kGTLRContainer_WorkloadMetadataConfig_Mode_ModeUnspecified = @"
          disableL4LbFirewallReconciliation, dnsConfig,
          enableCiliumClusterwideNetworkPolicy, enableFqdnNetworkPolicy,
          enableIntraNodeVisibility, enableL4ilbSubsetting,
-         enableMultiNetworking, gatewayApiConfig, inTransitEncryptionConfig,
-         network, networkPerformanceConfig, privateIpv6GoogleAccess,
-         serviceExternalIpsConfig, subnetwork;
+         enableMultiNetworking, gatewayApiConfig, granularNatConfig,
+         inTransitEncryptionConfig, network, networkPerformanceConfig,
+         networkSuite, privateIpv6GoogleAccess, serviceExternalIpsConfig,
+         subnetwork;
 @end
 
 
@@ -3569,6 +3594,16 @@ NSString * const kGTLRContainer_WorkloadMetadataConfig_Mode_ModeUnspecified = @"
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRContainer_ScaleToZeroConfig
+//
+
+@implementation GTLRContainer_ScaleToZeroConfig
+@dynamic delay, enabled;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRContainer_ScheduleUpgradeConfig
 //
 
@@ -4303,7 +4338,8 @@ NSString * const kGTLRContainer_WorkloadMetadataConfig_Mode_ModeUnspecified = @"
 //
 
 @implementation GTLRContainer_WizSensorConfig
-@dynamic apiKeySecretUri, enabled, proxySecretUri, registrySecretUri;
+@dynamic apiKeySecretUri, effectiveImageTag, enabled, imageTag, proxySecretUri,
+         registrySecretUri, systemCriticalPriorityEnabled;
 @end
 
 

@@ -485,7 +485,7 @@ NS_ASSUME_NONNULL_BEGIN
 /**
  *  Optional. Destination task list identifier. If set, the task is moved from
  *  tasklist to the destinationTasklist list. Otherwise the task is moved within
- *  its current list. Recurrent tasks cannot currently be moved between lists.
+ *  its current list.
  */
 @property(nonatomic, copy, nullable) NSString *destinationTasklist;
 

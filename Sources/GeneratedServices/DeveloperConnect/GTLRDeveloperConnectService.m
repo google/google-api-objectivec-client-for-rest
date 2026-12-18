@@ -11,9 +11,11 @@
 #import <GoogleAPIClientForREST/GTLRDeveloperConnect.h>
 
 // ----------------------------------------------------------------------------
-// Authorization scope
+// Authorization scopes
 
 NSString * const kGTLRAuthScopeDeveloperConnectCloudPlatform = @"https://www.googleapis.com/auth/cloud-platform";
+NSString * const kGTLRAuthScopeDeveloperConnectReadOnly      = @"https://www.googleapis.com/auth/developerconnect.read-only";
+NSString * const kGTLRAuthScopeDeveloperConnectReadWrite     = @"https://www.googleapis.com/auth/developerconnect.read-write";
 
 // ----------------------------------------------------------------------------
 //   GTLRDeveloperConnectService

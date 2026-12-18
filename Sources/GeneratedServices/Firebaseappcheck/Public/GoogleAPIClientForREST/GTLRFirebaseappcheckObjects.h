@@ -296,6 +296,14 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseappcheck_GoogleFirebaseAppcheckV
 @interface GTLRFirebaseappcheck_GoogleFirebaseAppcheckV1AppAttestConfig : GTLRObject
 
 /**
+ *  This checksum is computed by the server based on the value of other fields,
+ *  and may be sent on update and delete requests to ensure the client has an
+ *  up-to-date value before proceeding. This etag is strongly validated as
+ *  defined by RFC 7232.
+ */
+@property(nonatomic, copy, nullable) NSString *ETag;
+
+/**
  *  Required. The relative resource name of the App Attest configuration object,
  *  in the format: ``` projects/{project_number}/apps/{app_id}/appAttestConfig
  *  ```
@@ -308,6 +316,12 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseappcheck_GoogleFirebaseAppcheckV
  *  Must be between 30 minutes and 7 days, inclusive.
  */
 @property(nonatomic, strong, nullable) GTLRDuration *tokenTtl;
+
+/**
+ *  Output only. Timestamp when this App Attest configuration object was most
+ *  recently updated.
+ */
+@property(nonatomic, strong, nullable) GTLRDateTime *updateTime;
 
 @end
 
@@ -479,10 +493,10 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseappcheck_GoogleFirebaseAppcheckV
 @property(nonatomic, copy, nullable) NSString *displayName;
 
 /**
- *  Optional. This checksum is computed by the server based on the value of
- *  other fields, and may be sent on update and delete requests to ensure the
- *  client has an up-to-date value before proceeding. This etag is strongly
- *  validated as defined by RFC 7232.
+ *  This checksum is computed by the server based on the value of other fields,
+ *  and may be sent on update and delete requests to ensure the client has an
+ *  up-to-date value before proceeding. This etag is strongly validated as
+ *  defined by RFC 7232.
  */
 @property(nonatomic, copy, nullable) NSString *ETag;
 
@@ -1596,10 +1610,10 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseappcheck_GoogleFirebaseAppcheckV
 @property(nonatomic, copy, nullable) NSString *enforcementMode;
 
 /**
- *  Optional. This checksum is computed by the server based on the value of
- *  other fields, and may be sent on update and delete requests to ensure the
- *  client has an up-to-date value before proceeding. This etag is strongly
- *  validated as defined by RFC 7232.
+ *  This checksum is computed by the server based on the value of other fields,
+ *  and may be sent on update and delete requests to ensure the client has an
+ *  up-to-date value before proceeding. This etag is strongly validated as
+ *  defined by RFC 7232.
  */
 @property(nonatomic, copy, nullable) NSString *ETag;
 

@@ -541,7 +541,7 @@ NSString * const kGTLRStorage_RapidCachePolicy_IngestOnWrite_Unspecified = @"uns
 
 @implementation GTLRStorage_BucketStorageLayout
 @dynamic bucket, customPlacementConfig, hierarchicalNamespace, kind, location,
-         locationType;
+         locationType, rapidCacheInfo;
 @end
 
 
@@ -570,6 +570,16 @@ NSString * const kGTLRStorage_RapidCachePolicy_IngestOnWrite_Unspecified = @"uns
 
 @implementation GTLRStorage_BucketStorageLayout_HierarchicalNamespace
 @dynamic enabled;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRStorage_BucketStorageLayout_RapidCacheInfo
+//
+
+@implementation GTLRStorage_BucketStorageLayout_RapidCacheInfo
+@dynamic cacheType;
 @end
 
 
@@ -939,7 +949,7 @@ NSString * const kGTLRStorage_RapidCachePolicy_IngestOnWrite_Unspecified = @"uns
          metadata, metageneration, name, owner, restoreToken, retention,
          retentionExpirationTime, selfLink, size, softDeleteTime, storageClass,
          temporaryHold, timeCreated, timeDeleted, timeFinalized,
-         timeStorageClassUpdated, updated;
+         timeStorageClassUpdated, updated, zonalAvailabilityInfo;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   NSDictionary<NSString *, NSString *> *map = @{
@@ -1010,6 +1020,24 @@ NSString * const kGTLRStorage_RapidCachePolicy_IngestOnWrite_Unspecified = @"uns
 
 @implementation GTLRStorage_Object_Retention
 @dynamic mode, retainUntilTime;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRStorage_Object_ZonalAvailabilityInfo
+//
+
+@implementation GTLRStorage_Object_ZonalAvailabilityInfo
+@dynamic availableZones;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"availableZones" : [NSString class]
+  };
+  return map;
+}
+
 @end
 
 

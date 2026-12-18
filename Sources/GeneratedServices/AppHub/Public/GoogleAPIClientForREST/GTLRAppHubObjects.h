@@ -320,6 +320,12 @@ FOUNDATION_EXTERN NSString * const kGTLRAppHub_RegistrationType_Type_TypeUnspeci
  */
 FOUNDATION_EXTERN NSString * const kGTLRAppHub_Scope_Type_Global;
 /**
+ *  Multi-regional type.
+ *
+ *  Value: "MULTI_REGIONAL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAppHub_Scope_Type_MultiRegional;
+/**
  *  Regional type.
  *
  *  Value: "REGIONAL"
@@ -1669,6 +1675,8 @@ FOUNDATION_EXTERN NSString * const kGTLRAppHub_Workload_State_StateUnspecified;
  *
  *  Likely values:
  *    @arg @c kGTLRAppHub_Scope_Type_Global Global type. (Value: "GLOBAL")
+ *    @arg @c kGTLRAppHub_Scope_Type_MultiRegional Multi-regional type. (Value:
+ *        "MULTI_REGIONAL")
  *    @arg @c kGTLRAppHub_Scope_Type_Regional Regional type. (Value: "REGIONAL")
  *    @arg @c kGTLRAppHub_Scope_Type_TypeUnspecified Unspecified type. (Value:
  *        "TYPE_UNSPECIFIED")

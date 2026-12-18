@@ -403,13 +403,32 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_ChannelSectionSnippet_Type_Upcom
 // ----------------------------------------------------------------------------
 // GTLRYouTube_ChannelStatus.longUploadsStatus
 
-/** Value: "allowed" */
+/**
+ *  The channel can upload videos longer than 15 minutes.
+ *
+ *  Value: "allowed"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_ChannelStatus_LongUploadsStatus_Allowed;
-/** Value: "disallowed" */
+/**
+ *  The channel isn't eligible to upload videos longer than 15 minutes and can't
+ *  unlock the feature through account verification.
+ *
+ *  Value: "disallowed"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_ChannelStatus_LongUploadsStatus_Disallowed;
-/** Value: "eligible" */
+/**
+ *  The channel can upload videos longer than 15 minutes after the owner
+ *  verifies their account at https://www.youtube.com/verify.
+ *
+ *  Value: "eligible"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_ChannelStatus_LongUploadsStatus_Eligible;
-/** Value: "longUploadsUnspecified" */
+/**
+ *  The long upload status isn't available or the request isn't authorized by
+ *  the channel owner.
+ *
+ *  Value: "longUploadsUnspecified"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_ChannelStatus_LongUploadsStatus_LongUploadsUnspecified;
 
 // ----------------------------------------------------------------------------
@@ -493,7 +512,12 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_ChannelToStoreLinkDetailsMerchan
  *  Value: "heldForReview"
  */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_CommentSnippet_ModerationStatus_HeldForReview;
-/** Value: "likelySpam" */
+/**
+ *  The comment is classified as likely spam. This value can't be set using
+ *  `comments.setModerationStatus`.
+ *
+ *  Value: "likelySpam"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_CommentSnippet_ModerationStatus_LikelySpam;
 /**
  *  The comment is available for public display.
@@ -1534,7 +1558,6 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_ContentRating_DjctqRatingReasons
  */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_ContentRating_DjctqRatingReasons_DjctqSexualContent;
 /**
- *  Brazil rating content descriptors. See http://go/brazilratings section F.
  *  Violência (Violence)
  *
  *  Value: "djctqViolence"
@@ -2686,11 +2709,7 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_ContentRating_MenaMpaaRating_Men
  *  Value: "menaMpaaR"
  */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_ContentRating_MenaMpaaRating_MenaMpaaR;
-/**
- *  To keep the same enum values as MPAA's items have, skip NC_17.
- *
- *  Value: "menaMpaaUnrated"
- */
+/** Value: "menaMpaaUnrated" */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_ContentRating_MenaMpaaRating_MenaMpaaUnrated;
 /** Value: "menaMpaaUnspecified" */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_ContentRating_MenaMpaaRating_MenaMpaaUnspecified;
@@ -2855,7 +2874,7 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_ContentRating_MpaaRating_MpaaUnr
 /** Value: "mpaaUnspecified" */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_ContentRating_MpaaRating_MpaaUnspecified;
 /**
- *  ! X
+ *  X
  *
  *  Value: "mpaaX"
  */
@@ -3089,7 +3108,7 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_ContentRating_NfvcbRating_NfvcbU
  */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_ContentRating_NkclvRating_Nkclv12plus;
 /**
- *  ! 16+
+ *  16+
  *
  *  Value: "nkclv16plus"
  */
@@ -3617,15 +3636,14 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_Cuepoint_CueType_CueTypeUnspecif
 // GTLRYouTube_CuepointSchedule.scheduleStrategy
 
 /**
- *  Strategy to schedule cuepoints at one time for all viewers.
+ *  Schedules cuepoints at the same time for all viewers.
  *
  *  Value: "concurrent"
  */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_CuepointSchedule_ScheduleStrategy_Concurrent;
 /**
- *  Strategy to schedule cuepoints at an increased rate to allow viewers to
- *  receive cuepoints when eligible. See go/lcr-non-concurrent-ads for more
- *  details.
+ *  Schedules cuepoints at an increased rate so viewers receive cuepoints when
+ *  eligible.
  *
  *  Value: "nonConcurrent"
  */
@@ -3654,9 +3672,17 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_InvideoPosition_Type_Corner;
 // ----------------------------------------------------------------------------
 // GTLRYouTube_InvideoTiming.type
 
-/** Value: "offsetFromEnd" */
+/**
+ *  The `offsetMs` value specifies a time offset from the end of the video.
+ *
+ *  Value: "offsetFromEnd"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_InvideoTiming_Type_OffsetFromEnd;
-/** Value: "offsetFromStart" */
+/**
+ *  The `offsetMs` value specifies a time offset from the start of the video.
+ *
+ *  Value: "offsetFromStart"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_InvideoTiming_Type_OffsetFromStart;
 
 // ----------------------------------------------------------------------------
@@ -3677,20 +3703,20 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveBroadcastContentDetails_Clos
 /** Value: "latencyPreferenceUnspecified" */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveBroadcastContentDetails_LatencyPreference_LatencyPreferenceUnspecified;
 /**
- *  Best for: near real-time interaction, with minimal playback buffering.
+ *  Best for near real-time interaction with minimal playback buffering.
  *
  *  Value: "low"
  */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveBroadcastContentDetails_LatencyPreference_Low;
 /**
- *  Best for: highest quality viewer playbacks and higher resolutions.
+ *  Best for highest-quality viewer playback and higher resolutions.
  *
  *  Value: "normal"
  */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveBroadcastContentDetails_LatencyPreference_Normal;
 /**
- *  Best for: real-time interaction Does not support: Closed captions, 1440p,
- *  and 4k resolutions
+ *  Best for real-time interaction. Doesn't support closed captions, broadcast
+ *  delay, or resolutions above 1080p.
  *
  *  Value: "ultraLow"
  */
@@ -3730,7 +3756,7 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveBroadcastContentDetails_Ster
  */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveBroadcastStatus_LifeCycleStatus_Complete;
 /**
- *  Incomplete settings, but otherwise valid
+ *  Incomplete settings, but otherwise valid.
  *
  *  Value: "created"
  */
@@ -3742,37 +3768,37 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveBroadcastStatus_LifeCycleSta
  */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveBroadcastStatus_LifeCycleStatus_LifeCycleStatusUnspecified;
 /**
- *  Viper is recording; this means the "clock" is running
+ *  The broadcast is visible to its audience.
  *
  *  Value: "live"
  */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveBroadcastStatus_LifeCycleStatus_Live;
 /**
- *  Transition into LIVE has been requested
+ *  A state change to live has been requested.
  *
  *  Value: "liveStarting"
  */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveBroadcastStatus_LifeCycleStatus_LiveStarting;
 /**
- *  Complete settings
+ *  Complete settings, ready to broadcast.
  *
  *  Value: "ready"
  */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveBroadcastStatus_LifeCycleStatus_Ready;
 /**
- *  This broadcast was removed by admin action
+ *  This broadcast was removed by admin action.
  *
  *  Value: "revoked"
  */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveBroadcastStatus_LifeCycleStatus_Revoked;
 /**
- *  Visible only to partner, may need special UI treatment
+ *  The broadcast is visible only to the partner.
  *
  *  Value: "testing"
  */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveBroadcastStatus_LifeCycleStatus_Testing;
 /**
- *  Transition into TESTING has been requested
+ *  A state change to testing has been requested.
  *
  *  Value: "testStarting"
  */
@@ -3823,19 +3849,19 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveBroadcastStatus_PrivacyStatu
  */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveBroadcastStatus_RecordingStatus_LiveBroadcastRecordingStatusUnspecified;
 /**
- *  The recording has not yet been started.
+ *  The recording has not yet started.
  *
  *  Value: "notRecording"
  */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveBroadcastStatus_RecordingStatus_NotRecording;
 /**
- *  The recording is completed, and cannot be started again.
+ *  The recording is complete and can't restart.
  *
  *  Value: "recorded"
  */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveBroadcastStatus_RecordingStatus_Recorded;
 /**
- *  The recording is currently on.
+ *  The recording is active.
  *
  *  Value: "recording"
  */
@@ -3866,53 +3892,117 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveChatBanSnippet_Type_Temporar
 // ----------------------------------------------------------------------------
 // GTLRYouTube_LiveChatMessageSnippet.type
 
-/** Value: "chatEndedEvent" */
+/**
+ *  Legacy event type no longer emitted by the API.
+ *
+ *  Value: "chatEndedEvent"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveChatMessageSnippet_Type_ChatEndedEvent;
-/** Value: "fanFundingEvent" */
-FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveChatMessageSnippet_Type_FanFundingEvent;
+/**
+ *  Deprecated: Fan Funding events are no longer returned.
+ *
+ *  Value: "fanFundingEvent"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveChatMessageSnippet_Type_FanFundingEvent GTLR_DEPRECATED;
 /**
  *  A virtual gift sent by a viewer to support a creator.
  *
  *  Value: "giftEvent"
  */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveChatMessageSnippet_Type_GiftEvent;
-/** Value: "giftMembershipReceivedEvent" */
+/**
+ *  A viewer received a gift membership.
+ *
+ *  Value: "giftMembershipReceivedEvent"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveChatMessageSnippet_Type_GiftMembershipReceivedEvent;
 /** Value: "invalidType" */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveChatMessageSnippet_Type_InvalidType;
-/** Value: "memberMilestoneChatEvent" */
+/**
+ *  A channel member sent a Member Milestone Chat.
+ *
+ *  Value: "memberMilestoneChatEvent"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveChatMessageSnippet_Type_MemberMilestoneChatEvent;
-/** Value: "membershipGiftingEvent" */
+/**
+ *  A user purchased gift memberships for other viewers.
+ *
+ *  Value: "membershipGiftingEvent"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveChatMessageSnippet_Type_MembershipGiftingEvent;
 /** Value: "messageDeletedEvent" */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveChatMessageSnippet_Type_MessageDeletedEvent GTLR_DEPRECATED;
 /** Value: "messageRetractedEvent" */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveChatMessageSnippet_Type_MessageRetractedEvent GTLR_DEPRECATED;
-/** Value: "newSponsorEvent" */
+/**
+ *  A viewer joined or upgraded a channel membership.
+ *
+ *  Value: "newSponsorEvent"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveChatMessageSnippet_Type_NewSponsorEvent;
-/** Value: "pollEvent" */
+/**
+ *  A live poll was created or closed.
+ *
+ *  Value: "pollEvent"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveChatMessageSnippet_Type_PollEvent;
-/** Value: "sponsorOnlyModeEndedEvent" */
+/**
+ *  The chat exited members-only mode.
+ *
+ *  Value: "sponsorOnlyModeEndedEvent"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveChatMessageSnippet_Type_SponsorOnlyModeEndedEvent;
-/** Value: "sponsorOnlyModeStartedEvent" */
+/**
+ *  The chat entered members-only mode.
+ *
+ *  Value: "sponsorOnlyModeStartedEvent"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveChatMessageSnippet_Type_SponsorOnlyModeStartedEvent;
-/** Value: "superChatEvent" */
+/**
+ *  A user purchased a Super Chat.
+ *
+ *  Value: "superChatEvent"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveChatMessageSnippet_Type_SuperChatEvent;
-/** Value: "superStickerEvent" */
+/**
+ *  A user purchased a Super Sticker.
+ *
+ *  Value: "superStickerEvent"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveChatMessageSnippet_Type_SuperStickerEvent;
-/** Value: "textMessageEvent" */
+/**
+ *  A user sent a text message.
+ *
+ *  Value: "textMessageEvent"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveChatMessageSnippet_Type_TextMessageEvent;
-/** Value: "tombstone" */
+/**
+ *  Signifies that a message was deleted after creation.
+ *
+ *  Value: "tombstone"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveChatMessageSnippet_Type_Tombstone;
-/** Value: "userBannedEvent" */
+/**
+ *  A moderator banned or timed out a user.
+ *
+ *  Value: "userBannedEvent"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveChatMessageSnippet_Type_UserBannedEvent;
 
 // ----------------------------------------------------------------------------
 // GTLRYouTube_LiveChatPollDetails.status
 
-/** Value: "active" */
+/**
+ *  The poll is open for voting.
+ *
+ *  Value: "active"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveChatPollDetails_Status_Active;
-/** Value: "closed" */
+/**
+ *  The poll has ended.
+ *
+ *  Value: "closed"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveChatPollDetails_Status_Closed;
 /** Value: "unknown" */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveChatPollDetails_Status_Unknown;
@@ -3920,9 +4010,17 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveChatPollDetails_Status_Unkno
 // ----------------------------------------------------------------------------
 // GTLRYouTube_LiveChatUserBannedMessageDetails.banType
 
-/** Value: "permanent" */
+/**
+ *  The user is permanently banned from the live chat.
+ *
+ *  Value: "permanent"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveChatUserBannedMessageDetails_BanType_Permanent;
-/** Value: "temporary" */
+/**
+ *  The user is temporarily timed out from the live chat.
+ *
+ *  Value: "temporary"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveChatUserBannedMessageDetails_BanType_Temporary;
 
 // ----------------------------------------------------------------------------
@@ -4039,7 +4137,7 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_LiveStreamStatus_StreamStatus_Re
 // GTLRYouTube_PlaylistImageSnippet.type
 
 /**
- *  The main image that will be used for this playlist.
+ *  The main custom thumbnail image for the playlist.
  *
  *  Value: "hero"
  */
@@ -4104,11 +4202,19 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_SearchResultSnippet_LiveBroadcas
 // ----------------------------------------------------------------------------
 // GTLRYouTube_SubscriptionContentDetails.activityType
 
-/** Value: "all" */
+/**
+ *  All public activity.
+ *
+ *  Value: "all"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_SubscriptionContentDetails_ActivityType_All;
 /** Value: "subscriptionActivityTypeUnspecified" */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_SubscriptionContentDetails_ActivityType_SubscriptionActivityTypeUnspecified;
-/** Value: "uploads" */
+/**
+ *  Uploads only.
+ *
+ *  Value: "uploads"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_SubscriptionContentDetails_ActivityType_Uploads;
 
 // ----------------------------------------------------------------------------
@@ -4193,25 +4299,25 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoContentDetails_Projection_X
 // GTLRYouTube_VideoFileDetails.fileType
 
 /**
- *  Archive file (e.g., a ZIP archive).
+ *  Archive file (such as a ZIP archive).
  *
  *  Value: "archive"
  */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoFileDetails_FileType_Archive;
 /**
- *  Audio only file (e.g., an MP3 file).
+ *  Audio-only file (such as an MP3 file).
  *
  *  Value: "audio"
  */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoFileDetails_FileType_Audio;
 /**
- *  Document or text file (e.g., MS Word document).
+ *  Document or text file (such as an MS Word document).
  *
  *  Value: "document"
  */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoFileDetails_FileType_Document;
 /**
- *  Image file (e.g., a JPEG image).
+ *  Image file (such as a JPEG image).
  *
  *  Value: "image"
  */
@@ -4223,13 +4329,13 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoFileDetails_FileType_Image;
  */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoFileDetails_FileType_Other;
 /**
- *  Movie project file (e.g., Microsoft Windows Movie Maker project).
+ *  Movie project file (such as a Microsoft Windows Movie Maker project).
  *
  *  Value: "project"
  */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoFileDetails_FileType_Project;
 /**
- *  Known video file (e.g., an MP4 file).
+ *  Known video file (such as an MP4 file).
  *
  *  Value: "video"
  */
@@ -4238,39 +4344,91 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoFileDetails_FileType_Video;
 // ----------------------------------------------------------------------------
 // GTLRYouTube_VideoFileDetailsVideoStream.rotation
 
-/** Value: "clockwise" */
+/**
+ *  Rotate 90 degrees clockwise.
+ *
+ *  Value: "clockwise"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoFileDetailsVideoStream_Rotation_Clockwise;
-/** Value: "counterClockwise" */
+/**
+ *  Rotate 90 degrees counterclockwise.
+ *
+ *  Value: "counterClockwise"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoFileDetailsVideoStream_Rotation_CounterClockwise;
-/** Value: "none" */
+/**
+ *  No rotation is required.
+ *
+ *  Value: "none"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoFileDetailsVideoStream_Rotation_None;
-/** Value: "other" */
+/**
+ *  Rotate by a custom angle.
+ *
+ *  Value: "other"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoFileDetailsVideoStream_Rotation_Other;
-/** Value: "upsideDown" */
+/**
+ *  Rotate 180 degrees.
+ *
+ *  Value: "upsideDown"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoFileDetailsVideoStream_Rotation_UpsideDown;
 
 // ----------------------------------------------------------------------------
 // GTLRYouTube_VideoProcessingDetails.processingFailureReason
 
-/** Value: "other" */
+/**
+ *  Some other processing component has failed.
+ *
+ *  Value: "other"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoProcessingDetails_ProcessingFailureReason_Other;
-/** Value: "streamingFailed" */
+/**
+ *  Video could not be sent to streamers.
+ *
+ *  Value: "streamingFailed"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoProcessingDetails_ProcessingFailureReason_StreamingFailed;
-/** Value: "transcodeFailed" */
+/**
+ *  Content transcoding has failed.
+ *
+ *  Value: "transcodeFailed"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoProcessingDetails_ProcessingFailureReason_TranscodeFailed;
-/** Value: "uploadFailed" */
+/**
+ *  File delivery has failed.
+ *
+ *  Value: "uploadFailed"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoProcessingDetails_ProcessingFailureReason_UploadFailed;
 
 // ----------------------------------------------------------------------------
 // GTLRYouTube_VideoProcessingDetails.processingStatus
 
-/** Value: "failed" */
+/**
+ *  Video processing has failed.
+ *
+ *  Value: "failed"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoProcessingDetails_ProcessingStatus_Failed;
-/** Value: "processing" */
+/**
+ *  Video is being processed.
+ *
+ *  Value: "processing"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoProcessingDetails_ProcessingStatus_Processing;
-/** Value: "succeeded" */
+/**
+ *  Video has been successfully processed.
+ *
+ *  Value: "succeeded"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoProcessingDetails_ProcessingStatus_Succeeded;
-/** Value: "terminated" */
+/**
+ *  Processing information is no longer available.
+ *
+ *  Value: "terminated"
+ */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoProcessingDetails_ProcessingStatus_Terminated;
 
 // ----------------------------------------------------------------------------
@@ -4441,7 +4599,7 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoStatus_RejectionReason_Term
  */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoStatus_RejectionReason_Trademark;
 /**
- *  Uploader closed his/her account.
+ *  Uploader closed their account.
  *
  *  Value: "uploaderAccountClosed"
  */
@@ -4520,25 +4678,25 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_EditorSuggestio
 // GTLRYouTube_VideoSuggestions.processingErrors
 
 /**
- *  An archive file (e.g., a ZIP archive).
+ *  An archive file (such as a ZIP archive).
  *
  *  Value: "archiveFile"
  */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingErrors_ArchiveFile;
 /**
- *  File contains audio only (e.g., an MP3 file).
+ *  File contains audio only (such as an MP3 file).
  *
  *  Value: "audioFile"
  */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingErrors_AudioFile;
 /**
- *  Document or text file (e.g., MS Word document).
+ *  Document or text file (such as an MS Word document).
  *
  *  Value: "docFile"
  */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingErrors_DocFile;
 /**
- *  Image file (e.g., a JPEG image).
+ *  Image file (such as a JPEG image).
  *
  *  Value: "imageFile"
  */
@@ -4550,7 +4708,7 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingError
  */
 FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingErrors_NotAVideoFile;
 /**
- *  Movie project file (e.g., Microsoft Windows Movie Maker project).
+ *  Movie project file (such as a Microsoft Windows Movie Maker project).
  *
  *  Value: "projectFile"
  */
@@ -4608,7 +4766,7 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingHints
 // GTLRYouTube_VideoSuggestions.processingWarnings
 
 /**
- *  Edit lists are not currently supported.
+ *  Edit lists are not supported.
  *
  *  Value: "hasEditlist"
  */
@@ -4740,18 +4898,18 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 /**
  *  An `activity` resource contains information about an action that a
  *  particular channel, or user, has taken on YouTube. The actions reported in
- *  activity feeds include sharing a video, uploading a video, and so forth.
- *  Each `activity` resource identifies the type of action, the channel
- *  associated with the action, and the resource(s) associated with the action,
- *  such as the video that was rated or uploaded.
+ *  activity feeds include uploading a video, subscribing to a channel, and
+ *  adding a video to a playlist. Each `activity` resource identifies the type
+ *  of action, the channel associated with the action, and the resource(s)
+ *  associated with the action, such as the uploaded video or subscribed
+ *  channel.
  */
 @interface GTLRYouTube_Activity : GTLRObject
 
 /**
  *  The `contentDetails` object contains information about the content
  *  associated with the activity. For example, if the `snippet.type` value is
- *  `videoRated`, then the `contentDetails` object's content identifies the
- *  rated video.
+ *  `upload`, then the `contentDetails` object identifies the uploaded video.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_ActivityContentDetails *contentDetails;
 
@@ -4773,7 +4931,7 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 
 /**
  *  The `snippet` object contains basic details about the activity, including
- *  the activity's type and group ID.
+ *  the activity's type, title, description, and thumbnails.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_ActivitySnippet *snippet;
 
@@ -4834,7 +4992,7 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 /**
  *  The `subscription` object contains information about a channel that a user
  *  subscribed to. This property is only present if the `snippet.type` is
- *  `subscription`.
+ *  `subscription` and the channel's subscriptions are public.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_ActivityContentDetailsSubscription *subscription;
 
@@ -4854,7 +5012,7 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 
 /**
  *  The `resourceId` object contains information that identifies the resource
- *  associated with a bulletin post. \@mutable youtube.activities.insert
+ *  associated with a bulletin post.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_ResourceId *resourceId;
 
@@ -5086,7 +5244,7 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 @property(nonatomic, copy, nullable) NSString *eventId GTLR_DEPRECATED;
 
 /**
- *  items
+ *  A list of activities that match the request criteria.
  *
  *  @note This property is used to support NSFastEnumeration and indexed
  *        subscripting on this class.
@@ -5124,7 +5282,7 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 
 /**
  *  Basic details about an activity, including title, description, thumbnails,
- *  activity type and group. Next ID: 12
+ *  and activity type.
  */
 @interface GTLRYouTube_ActivitySnippet : GTLRObject
 
@@ -5139,7 +5297,6 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 
 /**
  *  The description of the resource primarily associated with the activity.
- *  \@mutable youtube.activities.insert
  *
  *  Remapped to 'descriptionProperty' to avoid NSObject's 'description'.
  */
@@ -5216,15 +5373,20 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
  */
 @interface GTLRYouTube_AvailabilityConfigGlobalConfig : GTLRObject
 
-/** Optional. Regions where video is blocked */
+/**
+ *  Optional. Regions where the video is blocked, specified as uppercase
+ *  two-letter ISO 3166-1 alpha-2 country codes.
+ */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *excludedRegionCodes;
 
 /**
- *  Default time window where video is available for all non-blocked regions Not
- *  supported for upcoming / active live broadcasts. If start time is
- *  unspecified, video is already available If end time is unspecified, video is
- *  available forever Specified start and end times cannot be more than five
- *  years in the future.
+ *  Default time window when the video is available for all non-blocked regions.
+ *  Required for VODs and completed live broadcasts (pass an empty `{}` object
+ *  for immediate, indefinite availability); not supported for upcoming or
+ *  active live broadcasts. If the start time is unspecified, the video is
+ *  available immediately. If the end time is unspecified, the video is
+ *  available indefinitely. Start and end times can't be more than five years in
+ *  the future.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_Interval *interval;
 
@@ -5237,8 +5399,8 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 @interface GTLRYouTube_AvailabilityConfigRegionsConfig : GTLRObject
 
 /**
- *  Required. List of regions and time windows where video is available. If a
- *  region is specified multiple times, the union of all intervals is used.
+ *  Required. A list of regions and time windows where the video is available.
+ *  If a region is specified multiple times, the union of all intervals is used.
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRYouTube_AvailabilityConfigRegionsConfigRegionInterval *> *regionIntervals;
 
@@ -5251,26 +5413,27 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 @interface GTLRYouTube_AvailabilityConfigRegionsConfigRegionInterval : GTLRObject
 
 /**
- *  Time window where video is available for the region. Not supported for
- *  upcoming / active live broadcasts. If start time is unspecified, video is
- *  already available If end time is unspecified, video is available forever
- *  Specified start and end times cannot be more than five years in the future.
+ *  Time window when the video is available for the region. Required for VODs
+ *  and completed live broadcasts (pass an empty `{}` object for immediate,
+ *  indefinite availability); not supported for upcoming or active live
+ *  broadcasts. If the start time is unspecified, the video is available
+ *  immediately. If the end time is unspecified, the video is available
+ *  indefinitely. Start and end times can't be more than five years in the
+ *  future.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_Interval *interval;
 
-/** Required. Region where video is available */
+/**
+ *  Required. Region where the video is available, specified as an uppercase
+ *  two-letter ISO 3166-1 alpha-2 country code.
+ */
 @property(nonatomic, copy, nullable) NSString *regionCode;
 
 @end
 
 
 /**
- *  Response for the Videos.stats API. Returns VideoStat information about a
- *  batch of videos. VideoStat contains a subset of the information in Video
- *  that is relevant to statistics and content details. BatchGetStats is
- *  intentionally not atomic to provide a better user experience.
- *  BatchGetStatsResponse returns a summary to help users understand the outcome
- *  of the operation.
+ *  Returns video statistics for the requested videos.
  *
  *  @note This class supports NSFastEnumeration and indexed subscripting over
  *        its "items" property.
@@ -5290,7 +5453,7 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 
 /**
  *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#batchGetStatsResponse".
+ *  `"youtube#batchGetStatsResponse"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
@@ -5299,21 +5462,31 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 
 /**
  *  Details about the brand partner linked to the video for Creator Initiated
- *  Linking (CIL). Next ID: 6
+ *  Brand Partner Access (CI BPA).
  */
 @interface GTLRYouTube_BrandPartner : GTLRObject
 
-/** Required. Channel handle, must begin with "\@" */
+/**
+ *  Optional. Input only. Channel handle (must begin with `"\@"`). Set either
+ *  `channelId` or `channelHandle` when linking a brand partner. This field is
+ *  accepted on write requests only; responses return `channelId`.
+ */
 @property(nonatomic, copy, nullable) NSString *channelHandle;
 
-/** Required. External Channel ID, must begin with "UC" */
+/**
+ *  Optional. External channel ID (must begin with `"UC"`). Set either
+ *  `channelId` or `channelHandle` when linking a brand partner (only
+ *  `channelId` is returned in responses). Omitting both (or omitting the
+ *  `brandPartner` object from the request body) when updating the
+ *  `brandPartner` part removes an existing link.
+ */
 @property(nonatomic, copy, nullable) NSString *channelId;
 
 @end
 
 
 /**
- *  A *caption* resource represents a YouTube caption track. A caption track is
+ *  A `caption` resource represents a YouTube caption track. A caption track is
  *  associated with exactly one YouTube video.
  */
 @interface GTLRYouTube_Caption : GTLRObject
@@ -5329,12 +5502,12 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 @property(nonatomic, copy, nullable) NSString *identifier;
 
 /**
- *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#caption".
+ *  Output only. Identifies what kind of resource this is. Value: the fixed
+ *  string `"youtube#caption"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
-/** The snippet object contains basic details about the caption. */
+/** The `snippet` object contains basic details about the caption. */
 @property(nonatomic, strong, nullable) GTLRYouTube_CaptionSnippet *snippet;
 
 @end
@@ -5380,7 +5553,12 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 @interface GTLRYouTube_CaptionSnippet : GTLRObject
 
 /**
- *  The type of audio track associated with the caption track.
+ *  The type of audio track associated with the caption track. `unknown` is the
+ *  default value; `primary` corresponds to the video's primary audio track;
+ *  `commentary` corresponds to an alternate audio track with commentary, such
+ *  as director's commentary; `descriptive` corresponds to an alternate audio
+ *  track with additional descriptive audio. This property is read-only; setting
+ *  it in a `captions.insert` request fails with `400 invalidMetadata`.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_CaptionSnippet_AudioTrackType_Commentary Value
@@ -5394,7 +5572,12 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 
 /**
  *  The reason that YouTube failed to process the caption track. This property
- *  is only present if the state property's value is failed.
+ *  is only present if the `snippet.status` property's value is `failed`.
+ *  `unknownFormat` means the track's format wasn't recognized;
+ *  `unsupportedFormat` means the format isn't supported; `processingFailed`
+ *  means YouTube failed to process the uploaded track. This property is
+ *  read-only; setting it in a `captions.insert` request fails with `400
+ *  invalidMetadata`.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_CaptionSnippet_FailureReason_ProcessingFailed Value
@@ -5407,13 +5590,11 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 @property(nonatomic, copy, nullable) NSString *failureReason;
 
 /**
- *  Indicates whether YouTube synchronized the caption track to the audio track
- *  in the video. The value will be true if a sync was explicitly requested when
- *  the caption track was uploaded. For example, when calling the
- *  captions.insert or captions.update methods, you can set the sync parameter
- *  to true to instruct YouTube to sync the uploaded track to the video. If the
- *  value is false, YouTube uses the time codes in the uploaded caption track to
- *  determine when to display captions.
+ *  Indicates whether YouTube automatically synchronized the caption track to
+ *  the video's audio track. If the value is `false`, YouTube uses the time
+ *  codes in the uploaded caption track to determine when to display captions.
+ *  This property is read-only; setting it in a `captions.insert` request fails
+ *  with `400 invalidMetadata`.
  *
  *  Uses NSNumber of boolValue.
  */
@@ -5421,24 +5602,26 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 
 /**
  *  Indicates whether the track contains closed captions for the deaf and hard
- *  of hearing. The default value is false.
+ *  of hearing. The default value is `false`. This property is read-only;
+ *  setting it in a `captions.insert` request fails with `400 invalidMetadata`.
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *isCC;
 
 /**
- *  Indicates whether the caption track is a draft. If the value is true, then
- *  the track is not publicly visible. The default value is false. \@mutable
- *  youtube.captions.insert youtube.captions.update
+ *  Indicates whether the caption track is a draft. If the value is `true`, then
+ *  the track is not publicly visible. The default value is `false`.
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *isDraft;
 
 /**
- *  Indicates whether caption track is formatted for "easy reader," meaning it
- *  is at a third-grade level for language learners. The default value is false.
+ *  Indicates whether the caption track is formatted for "easy reader," meaning
+ *  it is at a third-grade level for language learners. The default value is
+ *  `false`. This property is read-only; setting it in a `captions.insert`
+ *  request fails with `400 invalidMetadata`.
  *
  *  Uses NSNumber of boolValue.
  */
@@ -5446,15 +5629,16 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 
 /**
  *  Indicates whether the caption track uses large text for the vision-impaired.
- *  The default value is false.
+ *  The default value is `false`. This property is read-only; setting it in a
+ *  `captions.insert` request fails with `400 invalidMetadata`.
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *isLarge;
 
 /**
- *  The language of the caption track. The property value is a BCP-47 language
- *  tag.
+ *  The language of the caption track. The property value is a
+ *  [BCP-47](https://www.rfc-editor.org/info/bcp47/) language tag.
  */
 @property(nonatomic, copy, nullable) NSString *language;
 
@@ -5463,12 +5647,17 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 
 /**
  *  The name of the caption track. The name is intended to be visible to the
- *  user as an option during playback.
+ *  user as an option during playback. The maximum supported length is 150 bytes
+ *  (UTF-8 encoded).
  */
 @property(nonatomic, copy, nullable) NSString *name;
 
 /**
- *  The caption track's status.
+ *  The caption track's status. `serving` indicates the track has been processed
+ *  and is available to serve (draft tracks remain hidden from viewers);
+ *  `syncing` indicates the track is being processed; `failed` indicates YouTube
+ *  failed to process the track. This property is read-only; setting it in a
+ *  `captions.insert` request fails with `400 invalidMetadata`.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_CaptionSnippet_Status_Failed Value "failed"
@@ -5478,7 +5667,12 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 @property(nonatomic, copy, nullable) NSString *status;
 
 /**
- *  The caption track's type.
+ *  The caption track's type. `standard` (the default) identifies a regular
+ *  caption track; `ASR` identifies a track generated using automatic speech
+ *  recognition; `forced` identifies a track that plays when no other track is
+ *  selected in the player (for example, subtitles for an alien language). This
+ *  property is read-only; setting it in a `captions.insert` request fails with
+ *  `400 invalidMetadata`.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_CaptionSnippet_TrackKind_Asr Value "ASR"
@@ -5489,7 +5683,7 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 
 /**
  *  The ID that YouTube uses to uniquely identify the video associated with the
- *  caption track. \@mutable youtube.captions.insert
+ *  caption track.
  */
 @property(nonatomic, copy, nullable) NSString *videoId;
 
@@ -5501,11 +5695,20 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
  */
 @interface GTLRYouTube_CdnSettings : GTLRObject
 
-/** The format of the video stream that you are sending to Youtube. */
+/**
+ *  Deprecated: No longer supported; any supplied value is ignored. Use
+ *  `cdn.frameRate` and `cdn.resolution` instead to specify the frame rate and
+ *  resolution separately.
+ */
 @property(nonatomic, copy, nullable) NSString *format GTLR_DEPRECATED;
 
 /**
- *  The frame rate of the inbound video data.
+ *  The frame rate of the inbound video data. Set this property to `variable` to
+ *  have YouTube automatically detect your streamed video's frame rate; when
+ *  using `variable`, you must also set `cdn.resolution` to `variable`. The
+ *  `60fps` value is only valid when `cdn.resolution` is `720p`, `1080p`,
+ *  `1440p`, or `2160p`. See the YouTube Help Center for [recommended encoder
+ *  settings](https://support.google.com/youtube/answer/2853702).
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_CdnSettings_FrameRate_Variable Value "variable"
@@ -5515,13 +5718,14 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 @property(nonatomic, copy, nullable) NSString *frameRate;
 
 /**
- *  The ingestionInfo object contains information that YouTube provides that you
- *  need to transmit your RTMP or HTTP stream to YouTube.
+ *  Output only. The `ingestionInfo` object contains information that YouTube
+ *  provides that you need to transmit your stream to YouTube.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_IngestionInfo *ingestionInfo;
 
 /**
- *  The method or protocol used to transmit the video stream.
+ *  The method or protocol used to transmit the video stream. The `rtmp` value
+ *  includes RTMPS.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_CdnSettings_IngestionType_Dash Value "dash"
@@ -5532,7 +5736,12 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 @property(nonatomic, copy, nullable) NSString *ingestionType;
 
 /**
- *  The resolution of the inbound video data.
+ *  The resolution of the inbound video data. Set this property to `variable` to
+ *  have YouTube automatically detect your streamed video's resolution; when
+ *  using `variable`, you must also set `cdn.frameRate` to `variable`. Setting
+ *  `cdn.frameRate` to `60fps` requires a resolution of `720p`, `1080p`,
+ *  `1440p`, or `2160p`. See the YouTube Help Center for [recommended encoder
+ *  settings](https://support.google.com/youtube/answer/2853702).
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_CdnSettings_Resolution_Variable Value "variable"
@@ -5555,8 +5764,11 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 @interface GTLRYouTube_Channel : GTLRObject
 
 /**
- *  The auditionDetails object encapsulates channel data that is relevant for
- *  YouTube Partners during the audition process.
+ *  Encapsulates channel data that is relevant for YouTube Partners during the
+ *  audit process. Accessing this object requires authorization from the channel
+ *  owner with the `youtubepartner-channel-audit` OAuth scope, which is revoked
+ *  when an audit decision is made or two weeks after authorization. Requests
+ *  for unowned channels return an empty `auditDetails` object.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_ChannelAuditDetails *auditDetails;
 
@@ -5573,8 +5785,10 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 @property(nonatomic, strong, nullable) GTLRYouTube_ChannelContentDetails *contentDetails;
 
 /**
- *  The contentOwnerDetails object encapsulates channel data that is relevant
- *  for YouTube Partners linked with the channel.
+ *  Encapsulates channel data that is relevant for YouTube Partners linked with
+ *  the channel. This object's fields are populated only when the request sets
+ *  the `onBehalfOfContentOwner` parameter and is authorized by the linked
+ *  content owner; other requests return an empty `contentOwnerDetails` object.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_ChannelContentOwnerDetails *contentOwnerDetails;
 
@@ -5600,7 +5814,12 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
-/** Localizations for different languages */
+/**
+ *  Encapsulates translations of the channel's metadata. The property value is a
+ *  map of string keys to objects. Each key is a [BCP-47 language
+ *  tag](https://www.rfc-editor.org/info/bcp47) that identifies a language to
+ *  which the channel's metadata has been translated.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_Channel_Localizations *localizations;
 
 /**
@@ -5619,8 +5838,11 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 @property(nonatomic, strong, nullable) GTLRYouTube_ChannelStatus *status;
 
 /**
- *  The topicDetails object encapsulates information about Freebase topics
- *  associated with the channel.
+ *  Encapsulates information about topics associated with the channel. Freebase
+ *  topic IDs (`topicDetails.topicIds`) were deprecated on November 10, 2016, as
+ *  announced in the [API revision
+ *  history](https://developers.google.com/youtube/data/revision_history#release_notes_11_10_2016);
+ *  use `topicDetails.topicCategories` instead.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_ChannelTopicDetails *topicDetails;
 
@@ -5628,7 +5850,10 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 
 
 /**
- *  Localizations for different languages
+ *  Encapsulates translations of the channel's metadata. The property value is a
+ *  map of string keys to objects. Each key is a [BCP-47 language
+ *  tag](https://www.rfc-editor.org/info/bcp47) that identifies a language to
+ *  which the channel's metadata has been translated.
  *
  *  @note This class is documented as having more properties of
  *        GTLRYouTube_ChannelLocalization. Use @c -additionalJSONKeys and @c
@@ -5640,27 +5865,30 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 
 
 /**
- *  The auditDetails object encapsulates channel data that is relevant for
- *  YouTube Partners during the audit process.
+ *  Encapsulates channel data that is relevant for YouTube Partners during the
+ *  audit process.
  */
 @interface GTLRYouTube_ChannelAuditDetails : GTLRObject
 
 /**
- *  Whether or not the channel respects the community guidelines.
+ *  Whether the channel respects the community guidelines (`true` indicates good
+ *  standing).
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *communityGuidelinesGoodStanding;
 
 /**
- *  Whether or not the channel has any unresolved claims.
+ *  Whether the channel has any unresolved Content ID claims (`true` indicates
+ *  no unresolved claims). This property always returns `true`.
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *contentIdClaimsGoodStanding;
 
 /**
- *  Whether or not the channel has any copyright strikes.
+ *  Whether the channel has any copyright strikes (`true` indicates no copyright
+ *  strikes).
  *
  *  Uses NSNumber of boolValue.
  */
@@ -5670,10 +5898,11 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 
 
 /**
- *  A channel banner returned as the response to a channel_banner.insert call.
+ *  A channel banner returned as the response to a `channelBanners.insert` call.
  */
 @interface GTLRYouTube_ChannelBannerResource : GTLRObject
 
+/** Etag of this resource. */
 @property(nonatomic, copy, nullable) NSString *ETag;
 
 /**
@@ -5713,13 +5942,24 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
  */
 @interface GTLRYouTube_ChannelContentDetails : GTLRObject
 
+/**
+ *  Encapsulates information about the playlists associated with the channel,
+ *  such as its uploaded or liked videos. Retrieve playlist metadata with
+ *  [`playlists.list`](https://developers.google.com/youtube/data/reference/rest/v3/playlists/list)
+ *  or the videos in a playlist with
+ *  [`playlistItems.list`](https://developers.google.com/youtube/data/reference/rest/v3/playlistItems/list).
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_ChannelContentDetails_RelatedPlaylists *relatedPlaylists;
 
 @end
 
 
 /**
- *  GTLRYouTube_ChannelContentDetails_RelatedPlaylists
+ *  Encapsulates information about the playlists associated with the channel,
+ *  such as its uploaded or liked videos. Retrieve playlist metadata with
+ *  [`playlists.list`](https://developers.google.com/youtube/data/reference/rest/v3/playlists/list)
+ *  or the videos in a playlist with
+ *  [`playlistItems.list`](https://developers.google.com/youtube/data/reference/rest/v3/playlistItems/list).
  */
 @interface GTLRYouTube_ChannelContentDetails_RelatedPlaylists : GTLRObject
 
@@ -5733,16 +5973,17 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 @property(nonatomic, copy, nullable) NSString *favorites GTLR_DEPRECATED;
 
 /**
- *  The ID of the playlist that contains the channel"s liked videos. Use the
+ *  The ID of the playlist that contains the channel's liked videos. Use the
  *  [`playlistItems.insert`](https://developers.google.com/youtube/data/reference/rest/v3/playlistItems/insert)
  *  and
  *  [`playlistItems.delete`](https://developers.google.com/youtube/data/reference/rest/v3/playlistItems/delete)
- *  to add or remove items from that list.
+ *  methods to add or remove items from that list. Populated with `"LL"` only
+ *  for the channel owner (empty string for other callers).
  */
 @property(nonatomic, copy, nullable) NSString *likes;
 
 /**
- *  The ID of the playlist that contains the channel"s uploaded videos. Use the
+ *  The ID of the playlist that contains the channel's uploaded videos. Use the
  *  [`videos.insert`](https://developers.google.com/youtube/data/reference/rest/v3/videos/insert)
  *  method to upload new videos and the
  *  [`videos.delete`](https://developers.google.com/youtube/data/reference/rest/v3/videos/delete)
@@ -5853,7 +6094,7 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 @property(nonatomic, copy, nullable) NSString *eventId GTLR_DEPRECATED;
 
 /**
- *  items
+ *  A list of channels that match the request criteria.
  *
  *  @note This property is used to support NSFastEnumeration and indexed
  *        subscripting on this class.
@@ -5876,32 +6117,33 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 @property(nonatomic, strong, nullable) GTLRYouTube_PageInfo *pageInfo;
 
 /**
- *  The token that can be used as the value of the pageToken parameter to
- *  retrieve the previous page in the result set.
+ *  The token that can be used as the value of the `pageToken` parameter to
+ *  retrieve the previous page in the result set. The `channels.list` method
+ *  doesn't populate this property.
  */
 @property(nonatomic, copy, nullable) NSString *prevPageToken;
 
 @property(nonatomic, strong, nullable) GTLRYouTube_TokenPagination *tokenPagination GTLR_DEPRECATED;
 
-/** The visitorId identifies the visitor. */
+/** Identifies the visitor. */
 @property(nonatomic, copy, nullable) NSString *visitorId GTLR_DEPRECATED;
 
 @end
 
 
 /**
- *  Channel localization setting
+ *  Channel localization setting.
  */
 @interface GTLRYouTube_ChannelLocalization : GTLRObject
 
 /**
- *  The localized strings for channel's description.
+ *  The localized channel description.
  *
  *  Remapped to 'descriptionProperty' to avoid NSObject's 'description'.
  */
 @property(nonatomic, copy, nullable) NSString *descriptionProperty;
 
-/** The localized strings for channel's title. */
+/** The localized channel title. */
 @property(nonatomic, copy, nullable) NSString *title;
 
 @end
@@ -5921,19 +6163,22 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 /** The channel's display name. */
 @property(nonatomic, copy, nullable) NSString *displayName;
 
-/** The channels's avatar URL. */
+/** The channel's avatar URL. */
 @property(nonatomic, copy, nullable) NSString *profileImageUrl;
 
 @end
 
 
 /**
- *  GTLRYouTube_ChannelSection
+ *  A `channelSection` resource contains information about a set of videos that
+ *  a channel has chosen to feature. For example, a section can feature a
+ *  channel's latest uploads, most popular uploads, or videos from one or more
+ *  playlists. A channel can create a maximum of 10 channel sections.
  */
 @interface GTLRYouTube_ChannelSection : GTLRObject
 
 /**
- *  The contentDetails object contains details about the channel section
+ *  The `contentDetails` object contains details about the channel section's
  *  content, such as a list of playlists or channels featured in the section.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_ChannelSectionContentDetails *contentDetails;
@@ -5950,7 +6195,7 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 
 /**
  *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#channelSection".
+ *  `"youtube#channelSection"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
@@ -5958,8 +6203,8 @@ FOUNDATION_EXTERN NSString * const kGTLRYouTube_VideoSuggestions_ProcessingWarni
 @property(nonatomic, strong, nullable) GTLRYouTube_ChannelSection_Localizations *localizations GTLR_DEPRECATED;
 
 /**
- *  The snippet object contains basic details about the channel section, such as
- *  its type, style and title.
+ *  The `snippet` object contains basic details about the channel section, such
+ *  as its type, title, and position.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_ChannelSectionSnippet *snippet;
 
@@ -5986,16 +6231,26 @@ GTLR_DEPRECATED
 
 
 /**
- *  Details about a channelsection, including playlists and channels.
+ *  Details about a channel section, including featured playlists and channels.
  */
 @interface GTLRYouTube_ChannelSectionContentDetails : GTLRObject
 
-/** The channel ids for type multiple_channels. */
+/**
+ *  A list of 1 to 100 unique public channel IDs featured in a channel section.
+ *  Specify this property only when `snippet.type` is `multipleChannels`. The
+ *  API returns `channelsNotExpected` for `singlePlaylist` and
+ *  `multiplePlaylists` sections and ignores the property for other section
+ *  types.
+ */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *channels;
 
 /**
- *  The playlist ids for type single_playlist and multiple_playlists. For
- *  singlePlaylist, only one playlistId is allowed.
+ *  A list of one or more unique public playlist IDs featured in a channel
+ *  section. Specify this property only when `snippet.type` is `singlePlaylist`
+ *  or `multiplePlaylists`. The API returns `playlistsNotExpected` for
+ *  `multipleChannels` sections and ignores the property for other section
+ *  types. For `singlePlaylist`, specify exactly one playlist ID. For
+ *  `multiplePlaylists`, specify between 1 and 100 playlist IDs.
  */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *playlists;
 
@@ -6017,7 +6272,7 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *eventId GTLR_DEPRECATED;
 
 /**
- *  A list of ChannelSections that match the request criteria.
+ *  A list of channel sections that match the request criteria.
  *
  *  @note This property is used to support NSFastEnumeration and indexed
  *        subscripting on this class.
@@ -6026,7 +6281,7 @@ GTLR_DEPRECATED
 
 /**
  *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#channelSectionListResponse".
+ *  `"youtube#channelSectionListResponse"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
@@ -6048,13 +6303,13 @@ GTLR_DEPRECATED
 
 
 /**
- *  Basic details about a channel section, including title, style and position.
+ *  Basic details about a channel section, including title and position.
  */
 @interface GTLRYouTube_ChannelSectionSnippet : GTLRObject
 
 /**
- *  The ID that YouTube uses to uniquely identify the channel that published the
- *  channel section.
+ *  Output only. The ID that YouTube uses to uniquely identify the channel that
+ *  published the channel section.
  */
 @property(nonatomic, copy, nullable) NSString *channelId;
 
@@ -6065,7 +6320,14 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) GTLRYouTube_ChannelSectionLocalization *localized GTLR_DEPRECATED;
 
 /**
- *  The position of the channel section in the channel.
+ *  The section's position on the channel page. This property uses a 0-based
+ *  index, where `0` identifies the first section, `1` identifies the second
+ *  section, and so forth. When omitted in a `channelSections.insert` request,
+ *  the new section is appended to the end of the channel's sections; however,
+ *  if the channel already has sections, the insert response returns the first
+ *  existing section (`position` `0`) instead of the newly created section. When
+ *  omitted in a `channelSections.update` request, the section keeps its
+ *  existing position.
  *
  *  Uses NSNumber of unsignedIntValue.
  */
@@ -6085,12 +6347,17 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *style GTLR_DEPRECATED;
 
 /**
- *  The channel section's title for multiple_playlists and multiple_channels.
+ *  The section's title. This property should be set when `snippet.type` is
+ *  `multiplePlaylists` or `multipleChannels` and has a maximum length of 100
+ *  bytes.
  */
 @property(nonatomic, copy, nullable) NSString *title;
 
 /**
- *  The type of the channel section.
+ *  The channel section's type. `channelsectionTypeUndefined` is returned in
+ *  read responses for channel section types that the API doesn't represent and
+ *  can't be set in `channelSections.insert` or `channelSections.update`
+ *  requests.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_ChannelSectionSnippet_Type_AllPlaylists Value
@@ -6154,16 +6421,22 @@ GTLR_DEPRECATED
  */
 @interface GTLRYouTube_ChannelSettings : GTLRObject
 
-/** The country of the channel. */
+/** The country with which the channel is associated. */
 @property(nonatomic, copy, nullable) NSString *country;
 
+/**
+ *  The default language of the channel's title and description. When updating
+ *  `brandingSettings`, omitting this property sets the default language to
+ *  `"en"`.
+ */
 @property(nonatomic, copy, nullable) NSString *defaultLanguage;
 
 /** Which content tab users should see when viewing the channel. */
 @property(nonatomic, copy, nullable) NSString *defaultTab GTLR_DEPRECATED;
 
 /**
- *  Specifies the channel description.
+ *  Specifies the channel description. The property value has a maximum length
+ *  of 1,000 characters.
  *
  *  Remapped to 'descriptionProperty' to avoid NSObject's 'description'.
  */
@@ -6175,7 +6448,11 @@ GTLR_DEPRECATED
 /** The list of featured channels. */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *featuredChannelsUrls GTLR_DEPRECATED;
 
-/** Lists keywords associated with the channel, comma-separated. */
+/**
+ *  Lists keywords associated with the channel, separated by spaces. Use
+ *  quotation marks around multi-word keywords. The property value has a maximum
+ *  length of 500 characters.
+ */
 @property(nonatomic, copy, nullable) NSString *keywords;
 
 /**
@@ -6203,16 +6480,23 @@ GTLR_DEPRECATED
  */
 @property(nonatomic, strong, nullable) NSNumber *showRelatedChannels GTLR_DEPRECATED;
 
-/** Specifies the channel title. */
+/**
+ *  The channel's title. When updating `brandingSettings`, the API ignores this
+ *  field; update the title in YouTube Studio instead.
+ */
 @property(nonatomic, copy, nullable) NSString *title;
 
 /**
- *  The ID for a Google Analytics account to track and measure traffic to the
- *  channels.
+ *  The ID for a [Google
+ *  Analytics](https://marketingplatform.google.com/about/analytics/) account to
+ *  track and measure traffic to the channel.
  */
 @property(nonatomic, copy, nullable) NSString *trackingAnalyticsAccountId;
 
-/** The trailer of the channel, for users that are not subscribers. */
+/**
+ *  The video ID of the trailer that plays on the channel page for users who
+ *  aren't subscribed to the channel.
+ */
 @property(nonatomic, copy, nullable) NSString *unsubscribedTrailer;
 
 @end
@@ -6223,23 +6507,36 @@ GTLR_DEPRECATED
  */
 @interface GTLRYouTube_ChannelSnippet : GTLRObject
 
-/** The country of the channel. */
+/**
+ *  The country with which the channel is associated. Set this value using
+ *  `brandingSettings.channel.country`.
+ */
 @property(nonatomic, copy, nullable) NSString *country;
 
-/** The custom url of the channel. */
+/**
+ *  The channel's custom URL (`\@handle` or legacy custom URL). The [YouTube
+ *  Help Center](https://support.google.com/youtube/answer/2657968) explains
+ *  custom URLs and handles.
+ */
 @property(nonatomic, copy, nullable) NSString *customUrl;
 
 /** The language of the channel's default title and description. */
 @property(nonatomic, copy, nullable) NSString *defaultLanguage;
 
 /**
- *  The description of the channel.
+ *  The description of the channel. The property value has a maximum length of
+ *  1,000 characters.
  *
  *  Remapped to 'descriptionProperty' to avoid NSObject's 'description'.
  */
 @property(nonatomic, copy, nullable) NSString *descriptionProperty;
 
-/** Localized title and description, read-only. */
+/**
+ *  Localized title and description, read-only. This object contains the
+ *  localized metadata for the language requested in the `hl` parameter, or
+ *  falls back to the channel's `defaultLanguage` if no matching localization
+ *  exists in `localizations`.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_ChannelLocalization *localized;
 
 /** The date and time that the channel was created. */
@@ -6248,16 +6545,13 @@ GTLR_DEPRECATED
 /**
  *  A map of thumbnail images associated with the channel. For each object in
  *  the map, the key is the name of the thumbnail image, and the value is an
- *  object that contains other information about the thumbnail. When displaying
- *  thumbnails in your application, make sure that your code uses the image URLs
- *  exactly as they are returned in API responses. For example, your application
- *  should not use the http domain instead of the https domain in a URL returned
- *  in an API response. Beginning in July 2018, channel thumbnail URLs will only
- *  be available in the https domain, which is how the URLs appear in API
- *  responses. After that time, you might see broken images in your application
- *  if it tries to load YouTube images from the http domain. Thumbnail images
- *  might be empty for newly created channels and might take up to one day to
- *  populate.
+ *  object that contains other information about the thumbnail. Valid key values
+ *  are `default` (88px wide and 88px tall), `medium` (240px wide and 240px
+ *  tall), and `high` (800px wide and 800px tall). When displaying thumbnails in
+ *  your application, use the image URLs exactly as returned in API responses.
+ *  Channel thumbnail URLs use the `https` domain; loading them over `http`
+ *  might fail. Thumbnail images might be empty for newly created channels and
+ *  can take up to one day to populate.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_ThumbnailDetails *thumbnails;
 
@@ -6274,35 +6568,49 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_ChannelStatistics : GTLRObject
 
 /**
- *  The number of comments for the channel.
+ *  Deprecated: This property isn't populated.
  *
  *  Uses NSNumber of unsignedLongLongValue.
  */
-@property(nonatomic, strong, nullable) NSNumber *commentCount;
+@property(nonatomic, strong, nullable) NSNumber *commentCount GTLR_DEPRECATED;
 
 /**
- *  Whether or not the number of subscribers is shown for this user.
+ *  Indicates whether the channel's subscriber count is hidden from public view
+ *  (`true` means the subscriber count is hidden).
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *hiddenSubscriberCount;
 
 /**
- *  The number of subscribers that the channel has.
+ *  The number of subscribers that the channel has. This value is rounded down
+ *  to three significant figures, as explained in the [API revision
+ *  history](https://developers.google.com/youtube/data/revision_history#release_notes_09_10_2019)
+ *  and the [YouTube Help
+ *  Center](https://support.google.com/youtube/answer/6051134). If
+ *  `hiddenSubscriberCount` is `true`, this value is returned only to the
+ *  channel owner.
  *
  *  Uses NSNumber of unsignedLongLongValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *subscriberCount;
 
 /**
- *  The number of videos uploaded to the channel.
+ *  The number of public videos uploaded to the channel. Private and unlisted
+ *  videos aren't included, even when requested by the channel owner.
  *
  *  Uses NSNumber of unsignedLongLongValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *videoCount;
 
 /**
- *  The number of times the channel has been viewed.
+ *  The sum of the number of times all the videos in all formats have been
+ *  viewed for a channel. For all video formats (long-form, Live, and Shorts) on
+ *  a channel, `viewCount` counts views the moment a video begins to play
+ *  (includes autoplay, hold the pointer over, and click/tap to play). For all
+ *  video formats (long-form, Live, and Shorts) on a channel, `viewCount`
+ *  includes co-views when multiple people watch together on a television
+ *  screen.
  *
  *  Uses NSNumber of unsignedLongLongValue.
  */
@@ -6317,46 +6625,65 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_ChannelStatus : GTLRObject
 
 /**
- *  Whether the channel is considered ypp monetization enabled. See go/yppornot
- *  for more details.
+ *  isChannelMonetizationEnabled
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *isChannelMonetizationEnabled;
 
 /**
- *  If true, then the user is linked to either a YouTube username or G+ account.
- *  Otherwise, the user doesn't have a public YouTube identity.
+ *  Indicates whether the user is linked to a YouTube channel identity. For
+ *  existing channels, this property is always `true`.
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *isLinked;
 
 /**
- *  The long uploads status of this channel. See
- *  https://support.google.com/youtube/answer/71673 for more information.
+ *  The long uploads status of this channel, indicating whether it can upload
+ *  videos longer than 15 minutes. An `allowed` channel can upload longer
+ *  videos. An `eligible` channel can upload longer videos after the owner
+ *  verifies their account at
+ *  [youtube.com/verify](https://www.youtube.com/verify). A `disallowed` channel
+ *  isn't eligible to upload longer videos and can't unlock the feature through
+ *  account verification (for example, due to account eligibility restrictions
+ *  or a copyright or [Community
+ *  Guidelines](https://www.youtube.com/t/community_guidelines) strike).
+ *  Requests not authorized by the channel owner always return
+ *  `longUploadsUnspecified`. See the [YouTube Help
+ *  Center](https://support.google.com/youtube/answer/71673) for details.
  *
  *  Likely values:
- *    @arg @c kGTLRYouTube_ChannelStatus_LongUploadsStatus_Allowed Value
- *        "allowed"
- *    @arg @c kGTLRYouTube_ChannelStatus_LongUploadsStatus_Disallowed Value
- *        "disallowed"
- *    @arg @c kGTLRYouTube_ChannelStatus_LongUploadsStatus_Eligible Value
- *        "eligible"
+ *    @arg @c kGTLRYouTube_ChannelStatus_LongUploadsStatus_Allowed The channel
+ *        can upload videos longer than 15 minutes. (Value: "allowed")
+ *    @arg @c kGTLRYouTube_ChannelStatus_LongUploadsStatus_Disallowed The
+ *        channel isn't eligible to upload videos longer than 15 minutes and
+ *        can't unlock the feature through account verification. (Value:
+ *        "disallowed")
+ *    @arg @c kGTLRYouTube_ChannelStatus_LongUploadsStatus_Eligible The channel
+ *        can upload videos longer than 15 minutes after the owner verifies
+ *        their account at https://www.youtube.com/verify. (Value: "eligible")
  *    @arg @c kGTLRYouTube_ChannelStatus_LongUploadsStatus_LongUploadsUnspecified
- *        Value "longUploadsUnspecified"
+ *        The long upload status isn't available or the request isn't authorized
+ *        by the channel owner. (Value: "longUploadsUnspecified")
  */
 @property(nonatomic, copy, nullable) NSString *longUploadsStatus;
 
 /**
- *  madeForKids
+ *  Indicates whether the channel is designated as child-directed, and contains
+ *  the channel's "made for kids" status as determined by the creator's setting
+ *  (`selfDeclaredMadeForKids`) or YouTube's determination. See the [YouTube
+ *  Help Center](https://support.google.com/youtube/answer/9527654) for details.
+ *  This property is read-only.
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *madeForKids;
 
 /**
- *  Privacy status of the channel.
+ *  Privacy status of the channel. Although the shared enum includes `unlisted`,
+ *  channels only use `public` and `private`. Private channels are returned only
+ *  to the channel owner or authorized delegates.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_ChannelStatus_PrivacyStatus_Private Value "private"
@@ -6366,7 +6693,12 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *privacyStatus;
 
 /**
- *  selfDeclaredMadeForKids
+ *  In a `channels.list` response, this property indicates whether the channel
+ *  owner designated the channel as child-directed. In a
+ *  [`channels.update`](https://developers.google.com/youtube/data/reference/rest/v3/channels/update)
+ *  request, set this property to designate the channel as "made for kids"
+ *  (`true`) or not (`false`). This property is writable and is returned only to
+ *  an authorized owner of the channel.
  *
  *  Uses NSNumber of boolValue.
  */
@@ -6411,7 +6743,7 @@ GTLR_DEPRECATED
 
 
 /**
- *  Freebase topic information related to the channel.
+ *  Wikipedia topic information related to the channel.
  */
 @interface GTLRYouTube_ChannelTopicDetails : GTLRObject
 
@@ -6419,8 +6751,11 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) NSArray<NSString *> *topicCategories;
 
 /**
- *  A list of Freebase topic IDs associated with the channel. You can retrieve
- *  information about each topic using the Freebase Topic API.
+ *  Deprecated: A list of Freebase topic IDs associated with the channel.
+ *  Freebase topic IDs were deprecated on November 10, 2016, as announced in the
+ *  [API revision
+ *  history](https://developers.google.com/youtube/data/revision_history#release_notes_11_10_2016);
+ *  use `topicCategories` instead.
  */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *topicIds GTLR_DEPRECATED;
 
@@ -6506,7 +6841,11 @@ GTLR_DEPRECATED
 
 
 /**
- *  A *comment* represents a single YouTube comment.
+ *  A `comment` resource contains information about a single YouTube comment on
+ *  a video or a post. The comment can be a top-level comment or a reply to a
+ *  top-level comment. Comments on posts are in a pilot phase with access
+ *  limited to select launch partners (approved Google Cloud projects). Broader
+ *  public API access is planned for General Availability in 2027.
  */
 @interface GTLRYouTube_Comment : GTLRObject
 
@@ -6522,11 +6861,11 @@ GTLR_DEPRECATED
 
 /**
  *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#comment".
+ *  `"youtube#comment"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
-/** The snippet object contains basic details about the comment. */
+/** The `snippet` object contains basic details about the comment. */
 @property(nonatomic, strong, nullable) GTLRYouTube_CommentSnippet *snippet;
 
 @end
@@ -6545,7 +6884,6 @@ GTLR_DEPRECATED
 /** Etag of this resource. */
 @property(nonatomic, copy, nullable) NSString *ETag;
 
-/** Serialized EventId of the request which produced this response. */
 @property(nonatomic, copy, nullable) NSString *eventId GTLR_DEPRECATED;
 
 /**
@@ -6558,12 +6896,12 @@ GTLR_DEPRECATED
 
 /**
  *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#commentListResponse".
+ *  `"youtube#commentListResponse"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
 /**
- *  The token that can be used as the value of the pageToken parameter to
+ *  The token that can be used as the value of the `pageToken` parameter to
  *  retrieve the next page in the result set.
  */
 @property(nonatomic, copy, nullable) NSString *nextPageToken;
@@ -6572,8 +6910,6 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) GTLRYouTube_PageInfo *pageInfo;
 
 @property(nonatomic, strong, nullable) GTLRYouTube_TokenPagination *tokenPagination GTLR_DEPRECATED;
-
-/** The visitorId identifies the visitor. */
 @property(nonatomic, copy, nullable) NSString *visitorId GTLR_DEPRECATED;
 
 @end
@@ -6584,28 +6920,31 @@ GTLR_DEPRECATED
  */
 @interface GTLRYouTube_CommentSnippet : GTLRObject
 
+/**
+ *  Encapsulates information about the comment author's YouTube channel, if
+ *  available.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_CommentSnippetAuthorChannelId *authorChannelId;
 
-/** Link to the author's YouTube channel, if any. */
+/** The URL of the comment author's YouTube channel, if available. */
 @property(nonatomic, copy, nullable) NSString *authorChannelUrl;
 
-/** The name of the user who posted the comment. */
+/** The display name of the user who posted the comment. */
 @property(nonatomic, copy, nullable) NSString *authorDisplayName;
 
 /** The URL for the avatar of the user who posted the comment. */
 @property(nonatomic, copy, nullable) NSString *authorProfileImageUrl;
 
 /**
- *  Whether the current viewer can rate this comment.
+ *  Indicates whether the viewer can rate the comment.
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *canRate;
 
 /**
- *  The id of the corresponding YouTube channel. In case of a channel comment
- *  this is the channel the comment refers to. In case of a video or post
- *  comment it's the video/post's channel.
+ *  The ID of the YouTube channel associated with the comment (the channel that
+ *  owns the video or post the comment refers to).
  */
 @property(nonatomic, copy, nullable) NSString *channelId;
 
@@ -6618,21 +6957,23 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *imageUrl;
 
 /**
- *  The total number of likes this comment has received.
+ *  The total number of likes (positive ratings) the comment has received.
  *
  *  Uses NSNumber of unsignedIntValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *likeCount;
 
 /**
- *  The comment's moderation status. Will not be set if the comments were
- *  requested through the id filter.
+ *  The comment's moderation status. This property is populated whenever a
+ *  returned comment is held for review (`heldForReview`) or flagged as spam
+ *  (`likelySpam`), and is omitted for published comments.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_CommentSnippet_ModerationStatus_HeldForReview The
  *        comment is awaiting review by a moderator. (Value: "heldForReview")
- *    @arg @c kGTLRYouTube_CommentSnippet_ModerationStatus_LikelySpam Value
- *        "likelySpam"
+ *    @arg @c kGTLRYouTube_CommentSnippet_ModerationStatus_LikelySpam The
+ *        comment is classified as likely spam. This value can't be set using
+ *        `comments.setModerationStatus`. (Value: "likelySpam")
  *    @arg @c kGTLRYouTube_CommentSnippet_ModerationStatus_Published The comment
  *        is available for public display. (Value: "published")
  *    @arg @c kGTLRYouTube_CommentSnippet_ModerationStatus_Rejected The comment
@@ -6640,37 +6981,39 @@ GTLR_DEPRECATED
  */
 @property(nonatomic, copy, nullable) NSString *moderationStatus;
 
-/** The unique id of the top-level comment, only set for replies. */
+/**
+ *  The unique ID of the parent top-level comment. This property is only set if
+ *  the comment was submitted as a reply to another comment.
+ */
 @property(nonatomic, copy, nullable) NSString *parentId;
 
 /** The date and time when the comment was originally published. */
 @property(nonatomic, strong, nullable) GTLRDateTime *publishedAt;
 
 /**
- *  The comment's text. The format is either plain text or HTML dependent on
- *  what has been requested. Even the plain text representation may differ from
- *  the text originally posted in that it may replace video links with video
- *  titles etc.
+ *  The comment's text, formatted as either HTML or plain text depending on the
+ *  `textFormat` parameter in `comments.list` and `commentThreads.list` requests
+ *  (or plain text in `comments.insert` and `comments.update` responses).
  */
 @property(nonatomic, copy, nullable) NSString *textDisplay;
 
 /**
- *  The comment's original raw text as initially posted or last updated. The
- *  original text will only be returned if it is accessible to the viewer, which
- *  is only guaranteed if the viewer is the comment's author.
+ *  The original, raw text of the comment as initially posted or last updated.
  */
 @property(nonatomic, copy, nullable) NSString *textOriginal;
 
 /** The date and time when the comment was last updated. */
 @property(nonatomic, strong, nullable) GTLRDateTime *updatedAt;
 
-/** The ID of the video the comment refers to, if any. */
+/**
+ *  The ID of the video the comment refers to, if any. The API returns this
+ *  field only for comments in a `commentThread` resource, in
+ *  `snippet.topLevelComment` and `replies.comments[]`.
+ */
 @property(nonatomic, copy, nullable) NSString *videoId;
 
 /**
- *  The rating the viewer has given to this comment. For the time being this
- *  will never return RATE_TYPE_DISLIKE and instead return RATE_TYPE_NONE. This
- *  may change in the future.
+ *  The rating the viewer has given to this comment.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_CommentSnippet_ViewerRating_Dislike The entity is
@@ -6686,20 +7029,29 @@ GTLR_DEPRECATED
 
 
 /**
- *  Contains the id of the author's YouTube channel, if any.
+ *  Encapsulates information about the comment author's YouTube channel.
  */
 @interface GTLRYouTube_CommentSnippetAuthorChannelId : GTLRObject
 
-/** The id of the author's YouTube channel. */
+/** The ID of the comment author's YouTube channel, if available. */
 @property(nonatomic, copy, nullable) NSString *value;
 
 @end
 
 
 /**
- *  A *comment thread* represents information that applies to a top level
- *  comment and all its replies. It can also include the top level comment
- *  itself and some of the replies.
+ *  A `commentThread` resource contains information about a YouTube comment
+ *  thread, which comprises a top-level comment and replies, if any exist, to
+ *  that comment. A `commentThread` resource represents comments on a video or a
+ *  post. Both the top-level comment and the replies are
+ *  [`comment`](https://developers.google.com/youtube/data/reference/rest/v3/comments)
+ *  resources nested inside the `commentThread` resource. A `commentThread`
+ *  resource doesn't necessarily contain all replies to a comment; call the
+ *  [`comments.list`](https://developers.google.com/youtube/data/reference/rest/v3/comments/list)
+ *  method to retrieve all replies for a particular comment. Some comments don't
+ *  have replies. Comments on posts are in a pilot phase with access limited to
+ *  select launch partners (approved Google Cloud projects). Broader public API
+ *  access is planned for General Availability in 2027.
  */
 @interface GTLRYouTube_CommentThread : GTLRObject
 
@@ -6715,19 +7067,21 @@ GTLR_DEPRECATED
 
 /**
  *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#commentThread".
+ *  `"youtube#commentThread"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
 /**
- *  The replies object contains a limited number of replies (if any) to the top
- *  level comment found in the snippet.
+ *  The `replies` object contains a limited number of replies, if any exist, to
+ *  the top-level comment in the `snippet` object.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_CommentThreadReplies *replies;
 
 /**
- *  The snippet object contains basic details about the comment thread and also
- *  the top level comment.
+ *  The `snippet` object contains basic details about the comment thread. It
+ *  also contains the thread's top-level comment, which is a
+ *  [`comment`](https://developers.google.com/youtube/data/reference/rest/v3/comments)
+ *  resource.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_CommentThreadSnippet *snippet;
 
@@ -6760,17 +7114,23 @@ GTLR_DEPRECATED
 
 /**
  *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#commentThreadListResponse".
+ *  `"youtube#commentThreadListResponse"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
 /**
- *  The token that can be used as the value of the pageToken parameter to
+ *  The token that can be used as the value of the `pageToken` parameter to
  *  retrieve the next page in the result set.
  */
 @property(nonatomic, copy, nullable) NSString *nextPageToken;
 
-/** General pagination information. */
+/**
+ *  Encapsulates paging information for the result set. In `commentThreads.list`
+ *  responses, `pageInfo.totalResults` is the number of items in the current
+ *  response, not the total number of matching comment threads, and
+ *  `pageInfo.resultsPerPage` is the `maxResults` value clamped to the range 1
+ *  to 100.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_PageInfo *pageInfo;
 
 @property(nonatomic, strong, nullable) GTLRYouTube_TokenPagination *tokenPagination GTLR_DEPRECATED;
@@ -6782,14 +7142,17 @@ GTLR_DEPRECATED
 
 
 /**
- *  Comments written in (direct or indirect) reply to the top level comment.
+ *  Comments written in direct or indirect reply to the top-level comment.
  */
 @interface GTLRYouTube_CommentThreadReplies : GTLRObject
 
 /**
- *  A limited number of replies. Unless the number of replies returned equals
- *  total_reply_count in the snippet the returned replies are only a subset of
- *  the total number of replies.
+ *  A list of one or more replies to the top-level comment. The list contains a
+ *  limited number of replies (at most 5). Unless the number of returned items
+ *  equals `snippet.totalReplyCount`, the list is only a subset of the total
+ *  replies. To retrieve all replies for the top-level comment, call
+ *  [`comments.list`](https://developers.google.com/youtube/data/reference/rest/v3/comments/list)
+ *  and set the `parentId` parameter to the top-level comment's ID.
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRYouTube_Comment *> *comments;
 
@@ -6802,33 +7165,33 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_CommentThreadSnippet : GTLRObject
 
 /**
- *  Whether the current viewer of the thread can reply to it. This is viewer
- *  specific - other viewers may see a different value for this field.
+ *  Indicates whether the viewer can reply to the thread. This value is
+ *  viewer-specific; other viewers might see a different value.
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *canReply;
 
 /**
- *  The YouTube channel the comments in the thread refer to or the channel with
- *  the video the comments refer to. If neither video_id nor post_id is set the
- *  comments refer to the channel itself.
+ *  The YouTube channel associated with the comments in the thread. The
+ *  `snippet.videoId` or `snippet.postId` property identifies the video or post.
  */
 @property(nonatomic, copy, nullable) NSString *channelId;
 
 /**
- *  Whether the thread (and therefore all its comments) is visible to all
- *  YouTube users.
+ *  Indicates whether the thread, including all of its comments and replies, is
+ *  visible to all YouTube users. Always `true`.
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *isPublic;
 
-/** The top level comment of this thread. */
+/** The thread's top-level comment. */
 @property(nonatomic, strong, nullable) GTLRYouTube_Comment *topLevelComment;
 
 /**
- *  The total number of replies (not including the top level comment).
+ *  The total number of replies submitted in response to the top-level comment
+ *  (excluding the top-level comment itself).
  *
  *  Uses NSNumber of unsignedIntValue.
  */
@@ -6983,7 +7346,8 @@ GTLR_DEPRECATED
 /**
  *  The video's rating from the Canadian Radio-Television and Telecommunications
  *  Commission (CRTC) for Canadian French-language broadcasts. For more
- *  information, see the Canadian Broadcast Standards Council website.
+ *  information, see the [Canadian Broadcast Standards
+ *  Council](https://www.cbsc.ca/fr/les-outils/classifications) website.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_ContentRating_CatvfrRating_Catvfr13plus 13+ (Value:
@@ -7005,10 +7369,10 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *catvfrRating;
 
 /**
- *  Rating system for Canadian TV - Canadian TV Classification System The
- *  video's rating from the Canadian Radio-Television and Telecommunications
+ *  The video's rating from the Canadian Radio-Television and Telecommunications
  *  Commission (CRTC) for Canadian English-language broadcasts. For more
- *  information, see the Canadian Broadcast Standards Council website.
+ *  information, see the [Canadian Broadcast Standards
+ *  Council](https://www.cbsc.ca/tools/ratings-classifications) website.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_ContentRating_CatvRating_Catv14plus 14+ (Value:
@@ -7070,7 +7434,7 @@ GTLR_DEPRECATED
 
 /**
  *  The video's rating from Portugal's Comissão de Classificação de
- *  Espect´culos.
+ *  Espectáculos.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_ContentRating_CceRating_CceM12 12 (Value: "cceM12")
@@ -7160,7 +7524,7 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *cnaRating;
 
 /**
- *  Rating system in France - Commission de classification cinematographique
+ *  Rating system in France - Commission de classification cinématographique.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_ContentRating_CncRating_Cnc10 10 (Value: "cnc10")
@@ -7178,7 +7542,7 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *cncRating;
 
 /**
- *  The video's rating from France's Conseil supérieur de l’audiovisuel, which
+ *  The video's rating from France's Conseil supérieur de l'audiovisuel, which
  *  rates broadcast content.
  *
  *  Likely values:
@@ -7235,7 +7599,7 @@ GTLR_DEPRECATED
 
 /**
  *  The video's Departamento de Justiça, Classificação, Qualificação e Títulos
- *  (DJCQT - Brazil) rating.
+ *  (DJCTQ - Brazil) rating.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_ContentRating_DjctqRating_Djctq10 10 (Value:
@@ -7272,12 +7636,12 @@ GTLR_DEPRECATED
  */
 @property(nonatomic, copy, nullable) NSString *djctqRating;
 
-/** Reasons that explain why the video received its DJCQT (Brazil) rating. */
+/** Reasons that explain why the video received its DJCTQ (Brazil) rating. */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *djctqRatingReasons;
 
 /**
  *  Rating system in Turkey - Evaluation and Classification Board of the
- *  Ministry of Culture and Tourism
+ *  Ministry of Culture and Tourism.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_ContentRating_EcbmctRating_Ecbmct13a 13A (Value:
@@ -7407,8 +7771,9 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *fcoRating;
 
 /**
- *  This property has been deprecated. Use the
- *  contentDetails.contentRating.cncRating instead.
+ *  Deprecated: As of November 4, 2015, use
+ *  `contentDetails.contentRating.cncRating` instead. The video's Centre
+ *  national du cinéma et de l'image animée (French Ministry of Culture) rating.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_ContentRating_FmocRating_Fmoc10 10 (Value: "fmoc10")
@@ -7514,7 +7879,7 @@ GTLR_DEPRECATED
 
 /**
  *  The video's Irish Film Classification Office (IFCO - Ireland) rating. See
- *  the IFCO website for more information.
+ *  the [IFCO](https://www.ifco.ie/) website for more information.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_ContentRating_IfcoRating_Ifco12 12 (Value: "ifco12")
@@ -7703,7 +8068,7 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *mccypRating;
 
 /**
- *  The video's rating system for Vietnam - MCST
+ *  The video's rating system for Vietnam - MCST.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_ContentRating_McstRating_Mcst0 0 (Value: "mcst0")
@@ -7727,7 +8092,7 @@ GTLR_DEPRECATED
 
 /**
  *  The video's rating from Singapore's Media Development Authority (MDA) and,
- *  specifically, it's Board of Film Censors (BFC).
+ *  specifically, its Board of Film Censors (BFC).
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_ContentRating_MdaRating_MdaG G (Value: "mdaG")
@@ -7789,9 +8154,7 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *mekuRating;
 
 /**
- *  The rating system for MENA countries, a clone of MPAA. It is needed to
- *  prevent titles go live w/o additional QC check, since some of them can be
- *  inappropriate for the countries at all. See b/33408548 for more details.
+ *  The rating system for MENA countries, a clone of MPAA.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_ContentRating_MenaMpaaRating_MenaMpaaG G (Value:
@@ -7802,9 +8165,8 @@ GTLR_DEPRECATED
  *        (Value: "menaMpaaPg13")
  *    @arg @c kGTLRYouTube_ContentRating_MenaMpaaRating_MenaMpaaR R (Value:
  *        "menaMpaaR")
- *    @arg @c kGTLRYouTube_ContentRating_MenaMpaaRating_MenaMpaaUnrated To keep
- *        the same enum values as MPAA's items have, skip NC_17. (Value:
- *        "menaMpaaUnrated")
+ *    @arg @c kGTLRYouTube_ContentRating_MenaMpaaRating_MenaMpaaUnrated Value
+ *        "menaMpaaUnrated"
  *    @arg @c kGTLRYouTube_ContentRating_MenaMpaaRating_MenaMpaaUnspecified
  *        Value "menaMpaaUnspecified"
  */
@@ -7883,13 +8245,13 @@ GTLR_DEPRECATED
  *        "mpaaUnrated"
  *    @arg @c kGTLRYouTube_ContentRating_MpaaRating_MpaaUnspecified Value
  *        "mpaaUnspecified"
- *    @arg @c kGTLRYouTube_ContentRating_MpaaRating_MpaaX ! X (Value: "mpaaX")
+ *    @arg @c kGTLRYouTube_ContentRating_MpaaRating_MpaaX X (Value: "mpaaX")
  */
 @property(nonatomic, copy, nullable) NSString *mpaaRating;
 
 /**
- *  The rating system for trailer, DVD, and Ad in the US. See
- *  http://movielabs.com/md/ratings/v2.3/html/US_MPAAT_Ratings.html.
+ *  The rating system for trailer, DVD, and Ad in the US. See [US MPAAT
+ *  Ratings](https://movielabs.com/md/ratings/v2.3/html/US_MPAAT_Ratings.html).
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_ContentRating_MpaatRating_MpaatGb GB (Value:
@@ -7962,7 +8324,8 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *nbcRating;
 
 /**
- *  The video's rating from the Bulgarian National Film Center.
+ *  The video's rating from the [Bulgarian National Film
+ *  Center](https://www.nfc.bg/).
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_ContentRating_NfrcRating_NfrcA A (Value: "nfrcA")
@@ -8002,13 +8365,13 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *nfvcbRating;
 
 /**
- *  The video's rating from the Nacionãlais Kino centrs (National Film Centre of
+ *  The video's rating from the Nacionālais Kino centrs (National Film Centre of
  *  Latvia).
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_ContentRating_NkclvRating_Nkclv12plus 12+ (Value:
  *        "nkclv12plus")
- *    @arg @c kGTLRYouTube_ContentRating_NkclvRating_Nkclv16plus ! 16+ (Value:
+ *    @arg @c kGTLRYouTube_ContentRating_NkclvRating_Nkclv16plus 16+ (Value:
  *        "nkclv16plus")
  *    @arg @c kGTLRYouTube_ContentRating_NkclvRating_Nkclv18plus 18+ (Value:
  *        "nkclv18plus")
@@ -8277,14 +8640,15 @@ GTLR_DEPRECATED
 
 
 /**
- *  Note that there may be a 5-second end-point resolution issue. For instance,
- *  if a cuepoint comes in for 22:03:27, we may stuff the cuepoint into 22:03:25
- *  or 22:03:30, depending. This is an artifact of HLS.
+ *  Represents an ad cuepoint inserted into a live broadcast. Because of HLS
+ *  segment boundaries, the actual insertion point can shift by up to 5 seconds
+ *  from the requested time.
  */
 @interface GTLRYouTube_Cuepoint : GTLRObject
 
 /**
- *  cueType
+ *  Required. The cuepoint type. Valid value is `cueTypeAd` (inserts an ad
+ *  break).
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_Cuepoint_CueType_CueTypeAd Value "cueTypeAd"
@@ -8294,32 +8658,41 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *cueType;
 
 /**
- *  The duration of this cuepoint.
+ *  Duration of the cuepoint in seconds. Defaults to `30` for broadcasts with
+ *  fixed-duration ad breaks and `60` otherwise.
  *
  *  Uses NSNumber of unsignedIntValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *durationSecs;
 
+/** Etag of this resource. */
 @property(nonatomic, copy, nullable) NSString *ETag;
 
 /**
- *  The identifier for cuepoint resource.
+ *  Output only. Unique identifier assigned by YouTube for the inserted cuepoint
+ *  resource.
  *
  *  identifier property maps to 'id' in JSON (to avoid Objective C's 'id').
  */
 @property(nonatomic, copy, nullable) NSString *identifier;
 
 /**
- *  The time when the cuepoint should be inserted by offset to the broadcast
- *  actual start time.
+ *  Non-negative offset in milliseconds from the beginning of the broadcast's
+ *  monitor stream (including the `testing` phase, if applicable) at which to
+ *  insert the cuepoint; see [Setting time
+ *  offsets](https://developers.google.com/youtube/data/live/getting-started#Setting_Time_Offsets).
+ *  Setting this field (including `0`) requires `enableMonitorStream` to be
+ *  `true`. Omit both `insertionOffsetTimeMs` and `walltimeMs` to insert the
+ *  cuepoint immediately without requiring a monitor stream. Mutually exclusive
+ *  with `walltimeMs`.
  *
  *  Uses NSNumber of longLongValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *insertionOffsetTimeMs;
 
 /**
- *  The wall clock time at which the cuepoint should be inserted. Only one of
- *  insertion_offset_time_ms and walltime_ms may be set at a time.
+ *  Unix epoch time in milliseconds (`> 0`) at which to insert the cuepoint.
+ *  Mutually exclusive with `insertionOffsetTimeMs`.
  *
  *  Uses NSNumber of unsignedLongLongValue.
  */
@@ -8329,21 +8702,27 @@ GTLR_DEPRECATED
 
 
 /**
- *  Schedule to insert cuepoints into a broadcast by ads automator.
+ *  Schedule for inserting automated midroll ad cuepoints into a broadcast.
  */
 @interface GTLRYouTube_CuepointSchedule : GTLRObject
 
 /**
- *  This field is semantically required. If it is set false or not set, other
- *  fields in this message will be ignored.
+ *  Whether automated midroll ad insertion is enabled (`false` by default).
+ *  Required when updating `monetizationDetails` with `adsMonetizationStatus`
+ *  set to `on`, except for pause-only updates that specify only
+ *  `cuepointSchedule.pauseAdsUntil`. If `false`, other `cuepointSchedule`
+ *  fields must be omitted.
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *enabled;
 
 /**
- *  If set, automatic cuepoint insertion is paused until this timestamp ("No Ad
- *  Zone"). The value is specified in ISO 8601 format.
+ *  Pauses automatic cuepoint insertion until this timestamp, in [ISO
+ *  8601](https://www.w3.org/TR/NOTE-datetime) format. The timestamp can be at
+ *  most 10 minutes in the future and is valid only while the broadcast is
+ *  `live` and ads automation is enabled. Setting an empty string or a past
+ *  timestamp resumes automatic cuepoint insertion.
  */
 @property(nonatomic, copy, nullable) NSString *pauseAdsUntil;
 
@@ -8359,13 +8738,12 @@ GTLR_DEPRECATED
  *  The strategy to use when scheduling cuepoints.
  *
  *  Likely values:
- *    @arg @c kGTLRYouTube_CuepointSchedule_ScheduleStrategy_Concurrent Strategy
- *        to schedule cuepoints at one time for all viewers. (Value:
+ *    @arg @c kGTLRYouTube_CuepointSchedule_ScheduleStrategy_Concurrent
+ *        Schedules cuepoints at the same time for all viewers. (Value:
  *        "concurrent")
  *    @arg @c kGTLRYouTube_CuepointSchedule_ScheduleStrategy_NonConcurrent
- *        Strategy to schedule cuepoints at an increased rate to allow viewers
- *        to receive cuepoints when eligible. See go/lcr-non-concurrent-ads for
- *        more details. (Value: "nonConcurrent")
+ *        Schedules cuepoints at an increased rate so viewers receive cuepoints
+ *        when eligible. (Value: "nonConcurrent")
  *    @arg @c kGTLRYouTube_CuepointSchedule_ScheduleStrategy_ScheduleStrategyUnspecified
  *        Value "scheduleStrategyUnspecified"
  */
@@ -8422,8 +8800,15 @@ GTLR_DEPRECATED
 
 
 /**
- *  An *i18nLanguage* resource identifies a UI language currently supported by
- *  YouTube.
+ *  An `i18nLanguage` resource identifies an application language that the
+ *  YouTube website supports. The application language can also be referred to
+ *  as a UI language. For the YouTube website, an application language can be
+ *  automatically selected based on Google Account settings, browser language,
+ *  or IP location, or manually selected from the YouTube site footer. Each
+ *  `i18nLanguage` resource identifies a language code and a localized name. The
+ *  language code can be used as the value of the `hl` parameter when calling
+ *  API methods such as `videoCategories.list`, `i18nRegions.list`,
+ *  `videos.list`, and `channels.list`.
  */
 @interface GTLRYouTube_I18nLanguage : GTLRObject
 
@@ -8467,8 +8852,7 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *eventId;
 
 /**
- *  A list of supported i18n languages. In this map, the i18n language ID is the
- *  map key, and its value is the corresponding i18nLanguage resource.
+ *  A list of supported i18n languages.
  *
  *  @note This property is used to support NSFastEnumeration and indexed
  *        subscripting on this class.
@@ -8481,7 +8865,7 @@ GTLR_DEPRECATED
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
-/** The visitorId identifies the visitor. */
+/** Identifies the visitor. */
 @property(nonatomic, copy, nullable) NSString *visitorId;
 
 @end
@@ -8493,17 +8877,29 @@ GTLR_DEPRECATED
  */
 @interface GTLRYouTube_I18nLanguageSnippet : GTLRObject
 
-/** A short BCP-47 code that uniquely identifies a language. */
+/** A BCP-47 code that uniquely identifies a language. */
 @property(nonatomic, copy, nullable) NSString *hl;
 
-/** The human-readable name of the language in the language itself. */
+/**
+ *  The human-readable name of the language as written in the language specified
+ *  by the `i18nLanguages.list` method's
+ *  [`hl`](https://developers.google.com/youtube/data/reference/rest/v3/i18nLanguages/list#body.QUERY_PARAMETERS.hl)
+ *  parameter.
+ */
 @property(nonatomic, copy, nullable) NSString *name;
 
 @end
 
 
 /**
- *  A *i18nRegion* resource identifies a region where YouTube is available.
+ *  An `i18nRegion` resource identifies a geographic area that a YouTube user
+ *  can select as the preferred content region, also called a content locale. On
+ *  the YouTube website, a content region can be selected automatically from
+ *  heuristics such as the YouTube domain or the user's IP location, or manually
+ *  from the YouTube site footer. Each `i18nRegion` resource identifies a region
+ *  code and a name. Use the region code as the value of the `regionCode`
+ *  parameter when calling API methods such as `search.list`, `videos.list`, and
+ *  `videoCategories.list`.
  */
 @interface GTLRYouTube_I18nRegion : GTLRObject
 
@@ -8519,12 +8915,12 @@ GTLR_DEPRECATED
 
 /**
  *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#i18nRegion".
+ *  `"youtube#i18nRegion"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
 /**
- *  The snippet object contains basic details about the i18n region, such as
+ *  The `snippet` object contains basic details about the i18n region, such as
  *  region code and human-readable name.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_I18nRegionSnippet *snippet;
@@ -8543,12 +8939,10 @@ GTLR_DEPRECATED
 /** Etag of this resource. */
 @property(nonatomic, copy, nullable) NSString *ETag;
 
-/** Serialized EventId of the request which produced this response. */
 @property(nonatomic, copy, nullable) NSString *eventId GTLR_DEPRECATED;
 
 /**
- *  A list of regions where YouTube is available. In this map, the i18n region
- *  ID is the map key, and its value is the corresponding i18nRegion resource.
+ *  A list of regions where YouTube is available.
  *
  *  @note This property is used to support NSFastEnumeration and indexed
  *        subscripting on this class.
@@ -8557,11 +8951,11 @@ GTLR_DEPRECATED
 
 /**
  *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#i18nRegionListResponse".
+ *  `"youtube#i18nRegionListResponse"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
-/** The visitorId identifies the visitor. */
+/** Identifies the visitor. */
 @property(nonatomic, copy, nullable) NSString *visitorId GTLR_DEPRECATED;
 
 @end
@@ -8594,8 +8988,9 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) GTLRYouTube_LocalizedProperty *backgroundImageUrl GTLR_DEPRECATED;
 
 /**
- *  This is generated when a ChannelBanner.Insert request has succeeded for the
- *  given channel.
+ *  This value is generated when a
+ *  [`channelBanners.insert`](https://developers.google.com/youtube/data/reference/rest/v3/channelBanners/insert)
+ *  request succeeds for the channel.
  */
 @property(nonatomic, copy, nullable) NSString *bannerExternalUrl;
 
@@ -8673,39 +9068,45 @@ GTLR_DEPRECATED
 
 
 /**
- *  Describes information necessary for ingesting an RTMP, HTTP, or SRT stream.
+ *  Describes information necessary for ingesting an RTMP, DASH, or HLS stream.
  */
 @interface GTLRYouTube_IngestionInfo : GTLRObject
 
 /**
- *  The backup ingestion URL that you should use to stream video to YouTube. You
- *  have the option of simultaneously streaming the content that you are sending
- *  to the ingestionAddress to this URL.
+ *  Output only. The backup ingestion URL that you should use to stream video to
+ *  YouTube if you use RTMP, DASH, or HLS. You have the option of simultaneously
+ *  streaming the content that you are sending to `ingestionAddress` to this
+ *  URL.
  */
 @property(nonatomic, copy, nullable) NSString *backupIngestionAddress;
 
 /**
- *  The primary ingestion URL that you should use to stream video to YouTube.
- *  You must stream video to this URL. Depending on which application or tool
- *  you use to encode your video stream, you may need to enter the stream URL
- *  and stream name separately or you may need to concatenate them in the
- *  following format: *STREAM_URL/STREAM_NAME*
+ *  Output only. The primary ingestion URL that you should use to stream video
+ *  to YouTube if you use RTMP, DASH, or HLS. You must stream video to this URL.
+ *  Depending on which application or tool you use to encode your video stream,
+ *  you may need to enter the stream URL and stream name separately or
+ *  concatenate them in the format `STREAM_URL/STREAM_NAME`.
  */
 @property(nonatomic, copy, nullable) NSString *ingestionAddress;
 
 /**
- *  This ingestion url may be used instead of backupIngestionAddress in order to
- *  stream via RTMPS. Not applicable to non-RTMP streams.
+ *  Output only. The backup ingestion URL that you should use to stream video to
+ *  YouTube instead of `backupIngestionAddress` when streaming using RTMPS. Not
+ *  applicable to non-RTMP streams.
  */
 @property(nonatomic, copy, nullable) NSString *rtmpsBackupIngestionAddress;
 
 /**
- *  This ingestion url may be used instead of ingestionAddress in order to
- *  stream via RTMPS. Not applicable to non-RTMP streams.
+ *  Output only. The primary ingestion URL that you should use to stream video
+ *  to YouTube instead of `ingestionAddress` when streaming using RTMPS. Not
+ *  applicable to non-RTMP streams. Depending on which application or tool you
+ *  use to encode your video stream, you may need to enter the stream URL and
+ *  stream name separately or concatenate them in the format
+ *  `STREAM_URL/STREAM_NAME`.
  */
 @property(nonatomic, copy, nullable) NSString *rtmpsIngestionAddress;
 
-/** The stream name that YouTube assigns to the video stream. */
+/** Output only. The stream name that YouTube assigns to the video stream. */
 @property(nonatomic, copy, nullable) NSString *streamName;
 
 @end
@@ -8735,12 +9136,16 @@ GTLR_DEPRECATED
 
 
 /**
- *  Describes an invideo branding.
+ *  A `watermark` resource (`InvideoBranding`) identifies an image that displays
+ *  during playbacks of a channel's videos, along with the timing details that
+ *  control when and how long it appears and an optional target channel that it
+ *  links to.
  */
 @interface GTLRYouTube_InvideoBranding : GTLRObject
 
 /**
- *  The bytes the uploaded image. Only used in api to youtube communication.
+ *  Ignored in API requests. To set a watermark image, upload the image as media
+ *  content with `watermarks.set`.
  *
  *  Contains encoded binary data; GTLRBase64 can encode/decode (probably
  *  web-safe format).
@@ -8748,7 +9153,8 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *imageBytes;
 
 /**
- *  The url of the uploaded image. Only used in apiary to api communication.
+ *  The URL of the uploaded watermark image. Ignored in `watermarks.set`
+ *  requests; upload the image as media content instead.
  */
 @property(nonatomic, copy, nullable) NSString *imageUrl;
 
@@ -8759,13 +9165,16 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) GTLRYouTube_InvideoPosition *position GTLR_DEPRECATED;
 
 /**
- *  The channel to which this branding links. If not present it defaults to the
- *  current channel.
+ *  The YouTube channel ID of the channel that the watermark image links to. If
+ *  omitted, the watermark links to the channel specified by the `channelId`
+ *  query parameter. If set to a different channel ID, the authenticated user
+ *  must also have write permission on that target channel.
  */
 @property(nonatomic, copy, nullable) NSString *targetChannelId;
 
 /**
- *  The temporal position within the video where watermark will be displayed.
+ *  Required. The temporal position within a video where the watermark image
+ *  displays.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_InvideoTiming *timing;
 
@@ -8805,38 +9214,46 @@ GTLR_DEPRECATED
 
 
 /**
- *  Describes a temporal position of a visual widget inside a video.
+ *  Describes the temporal position of a watermark image during video playback.
  */
 @interface GTLRYouTube_InvideoTiming : GTLRObject
 
 /**
- *  Defines the duration in milliseconds for which the promotion should be
- *  displayed. If missing, the client should use the default.
+ *  The length of time, in milliseconds, that the watermark image displays. If
+ *  specified, the value must be at least `1000` milliseconds, and when `type`
+ *  is `offsetFromEnd`, `durationMs` must not exceed `offsetMs`. If omitted, the
+ *  watermark remains visible until the end of the video. If the video has end
+ *  screens, the watermark is hidden before they appear, even when `durationMs`
+ *  is set.
  *
  *  Uses NSNumber of unsignedLongLongValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *durationMs;
 
 /**
- *  Defines the time at which the promotion will appear. Depending on the value
- *  of type the value of the offsetMs field will represent a time offset from
- *  the start or from the end of the video, expressed in milliseconds.
+ *  Required. The time offset, in milliseconds, that determines when the
+ *  watermark image appears during video playback. Depending on `type`, this
+ *  value represents an offset from the start (`offsetFromStart`) or end
+ *  (`offsetFromEnd`) of the video. When `type` is `offsetFromEnd`, `offsetMs`
+ *  must be at least `1000` milliseconds.
  *
  *  Uses NSNumber of unsignedLongLongValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *offsetMs;
 
 /**
- *  Describes a timing type. If the value is offsetFromStart, then the offsetMs
- *  field represents an offset from the start of the video. If the value is
- *  offsetFromEnd, then the offsetMs field represents an offset from the end of
- *  the video.
+ *  Required. The timing method that determines when the watermark image appears
+ *  during video playback. If the value is `offsetFromStart`, `offsetMs`
+ *  represents an offset from the start of the video. If the value is
+ *  `offsetFromEnd`, `offsetMs` represents an offset from the end of the video.
  *
  *  Likely values:
- *    @arg @c kGTLRYouTube_InvideoTiming_Type_OffsetFromEnd Value
- *        "offsetFromEnd"
- *    @arg @c kGTLRYouTube_InvideoTiming_Type_OffsetFromStart Value
- *        "offsetFromStart"
+ *    @arg @c kGTLRYouTube_InvideoTiming_Type_OffsetFromEnd The `offsetMs` value
+ *        specifies a time offset from the end of the video. (Value:
+ *        "offsetFromEnd")
+ *    @arg @c kGTLRYouTube_InvideoTiming_Type_OffsetFromStart The `offsetMs`
+ *        value specifies a time offset from the start of the video. (Value:
+ *        "offsetFromStart")
  */
 @property(nonatomic, copy, nullable) NSString *type;
 
@@ -8858,23 +9275,22 @@ GTLR_DEPRECATED
  */
 @interface GTLRYouTube_LevelDetails : GTLRObject
 
-/** The name that should be used when referring to this level. */
+/** The level's display name. */
 @property(nonatomic, copy, nullable) NSString *displayName;
 
 @end
 
 
 /**
- *  A *liveBroadcast* resource represents an event that will be streamed, via
- *  live video, on YouTube.
+ *  A `liveBroadcast` resource represents an event that is streamed as live
+ *  video on YouTube.
  */
 @interface GTLRYouTube_LiveBroadcast : GTLRObject
 
 /**
- *  The contentDetails object contains information about the event's video
- *  content, such as whether the content can be shown in an embedded video
- *  player or if it will be archived and therefore available for viewing after
- *  the event has concluded.
+ *  The `contentDetails` object contains information about the event's video
+ *  content, such as whether the content can play in an embedded player or is
+ *  recorded so viewers can watch it after the event ends.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_LiveBroadcastContentDetails *contentDetails;
 
@@ -8889,32 +9305,32 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *identifier;
 
 /**
- *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#liveBroadcast".
+ *  Output only. Identifies what kind of resource this is. Value: the fixed
+ *  string `"youtube#liveBroadcast"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
 /**
- *  The monetizationDetails object contains information about the event's
- *  monetization details.
+ *  The `monetizationDetails` object contains monetization details for the
+ *  broadcast. This object is available only to channels eligible for
+ *  monetization through the YouTube Partner Program (YPP).
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_LiveBroadcastMonetizationDetails *monetizationDetails;
 
 /**
- *  The snippet object contains basic details about the event, including its
+ *  The `snippet` object contains basic details about the event, including its
  *  title, description, start time, and end time.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_LiveBroadcastSnippet *snippet;
 
 /**
- *  The statistics object contains info about the event's current stats. These
- *  include concurrent viewers and total chat count. Statistics can change (in
- *  either direction) during the lifetime of an event. Statistics are only
- *  returned while the event is live.
+ *  Output only. The `statistics` object contains snapshot statistics for the
+ *  broadcast, such as the number of concurrent viewers. Statistics can increase
+ *  or decrease over the lifetime of an event.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_LiveBroadcastStatistics *statistics;
 
-/** The status object contains information about the event's status. */
+/** The `status` object contains information about the event's status. */
 @property(nonatomic, strong, nullable) GTLRYouTube_LiveBroadcastStatus *status;
 
 @end
@@ -8926,15 +9342,15 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_LiveBroadcastContentDetails : GTLRObject
 
 /**
- *  Optional. The broadcast's availability config. Used to set specific region
- *  availability or block specific regions It is optional - if not set, it is
- *  not enforced.
+ *  Optional. The broadcast's region availability or restriction configuration.
+ *  If unset, no region restriction is enforced. Setting this property requires
+ *  creator geo-restriction eligibility (`403 forbidden` otherwise).
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_AvailabilityConfig *availabilityConfig;
 
 /**
- *  This value uniquely identifies the [`live
- *  stream`](https://developers.google.com/youtube/data/live/reference/rest/v3/liveStreams)
+ *  Output only. The unique ID of the [live
+ *  stream](https://developers.google.com/youtube/data/reference/rest/v3/liveStreams)
  *  bound to the broadcast.
  */
 @property(nonatomic, copy, nullable) NSString *boundStreamId;
@@ -8946,7 +9362,18 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) GTLRDateTime *boundStreamLastUpdateTimeMs;
 
 /**
- *  closedCaptionsType
+ *  Configures closed captioning for the broadcast. Valid values are
+ *  `closedCaptionsDisabled` (the default; disables closed captions),
+ *  `closedCaptionsHttpPost` (send captions using HTTP POST to the ingestion URL
+ *  returned on the bound
+ *  [`liveStream`](https://developers.google.com/youtube/data/reference/rest/v3/liveStreams#LiveStream.FIELDS.content_details)
+ *  resource), and `closedCaptionsEmbedded` (captions encoded in the video using
+ *  EIA-608 or CEA-708). This property is unsupported with `ultraLow` latency
+ *  and can't be modified once `testing` or `live` starts. Omitting both
+ *  `closedCaptionsType` and `enableClosedCaptions` in `liveBroadcasts.update`
+ *  when `part` includes `contentDetails` disables captions before testing; once
+ *  `testing` or `live` starts, omitting them fails if captions are enabled on
+ *  the broadcast and succeeds if captions are already disabled.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_LiveBroadcastContentDetails_ClosedCaptionsType_ClosedCaptionsDisabled
@@ -8961,98 +9388,121 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *closedCaptionsType;
 
 /**
- *  This setting indicates whether auto start is enabled for this broadcast. The
- *  default value for this property is false. This setting can only be used by
- *  Events.
+ *  Whether the broadcast starts automatically when you begin streaming video to
+ *  the bound live stream, transitioning directly to `live` without calling
+ *  `liveBroadcasts.transition`. The default value is `false`. This property can
+ *  be modified only before `testing` or `live` starts and while the bound
+ *  ingestion is inactive. This setting can be used only for events.
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *enableAutoStart;
 
 /**
- *  This setting indicates whether auto stop is enabled for this broadcast. The
- *  default value for this property is false. This setting can only be used by
- *  Events.
+ *  Whether the broadcast stops automatically about one minute after you stop
+ *  streaming video to the bound live stream. The default value is `false`. This
+ *  setting can be used only for events.
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *enableAutoStop;
 
 /**
- *  This setting indicates whether HTTP POST closed captioning is enabled for
- *  this broadcast. The ingestion URL of the closed captions is returned through
- *  the liveStreams API. This is mutually exclusive with using the
- *  closed_captions_type property, and is equivalent to setting
- *  closed_captions_type to CLOSED_CAPTIONS_HTTP_POST.
+ *  Deprecated: Use `closedCaptionsType` instead. Whether HTTP POST closed
+ *  captioning is enabled for this broadcast (`false` corresponds to
+ *  `closedCaptionsDisabled`, and `true` corresponds to
+ *  `closedCaptionsHttpPost`). When enabled, the captions ingestion URL is
+ *  returned on the bound
+ *  [`liveStream`](https://developers.google.com/youtube/data/reference/rest/v3/liveStreams#LiveStream.FIELDS.content_details)
+ *  resource. Setting this to `true` is mutually exclusive with setting
+ *  `closedCaptionsType` to `closedCaptionsEmbedded`. Omitting both
+ *  closed-caption properties in `liveBroadcasts.update` when `part` includes
+ *  `contentDetails` disables captions before testing; once `testing` or `live`
+ *  starts, omitting them fails if captions are enabled on the broadcast and
+ *  succeeds if captions are already disabled.
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *enableClosedCaptions GTLR_DEPRECATED;
 
 /**
- *  This setting indicates whether YouTube should enable content encryption for
- *  the broadcast.
+ *  Whether YouTube enables content encryption for the broadcast. Accepted in
+ *  `liveBroadcasts.insert` and returned in responses; ignored in
+ *  `liveBroadcasts.update`.
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *enableContentEncryption;
 
 /**
- *  This setting determines whether viewers can access DVR controls while
- *  watching the video. DVR controls enable the viewer to control the video
- *  playback experience by pausing, rewinding, or fast forwarding content. The
- *  default value for this property is true. *Important:* You must set the value
- *  to true and also set the enableArchive property's value to true if you want
- *  to make playback available immediately after the broadcast ends.
+ *  Whether viewers can access DVR controls (pausing, rewinding, or fast
+ *  forwarding) while watching the video. The default value is `true`. Set both
+ *  `enableDvr` and `recordFromStart` to `true` to make playback available
+ *  immediately after the broadcast ends. Omitting this property in
+ *  `liveBroadcasts.update` preserves its existing value, and it can be updated
+ *  while the broadcast is live.
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *enableDvr;
 
 /**
- *  This setting indicates whether the broadcast video can be played in an
- *  embedded player. If you choose to archive the video (using the enableArchive
- *  property), this setting will also apply to the archived video.
+ *  Whether the broadcast video can play in an embedded player. If you also
+ *  record the video (using `recordFromStart`), this setting applies to the
+ *  recorded video. The default value is `true`. Omitting this property in
+ *  `liveBroadcasts.update` preserves its existing value. Enabling embedding
+ *  requires live embedding eligibility for the video.
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *enableEmbed;
 
 /**
- *  Indicates whether this broadcast has low latency enabled.
+ *  Deprecated: Use `latencyPreference` instead. Whether low latency is enabled
+ *  for this broadcast. Incompatible with a nonzero `broadcastStreamDelayMs`. If
+ *  both `enableLowLatency` and `latencyPreference` are set, they must match
+ *  (`false` matches `normal`, `true` matches `low`, and `ultraLow` requires
+ *  omitting `enableLowLatency`). Can't be modified once `testing` or `live`
+ *  starts.
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *enableLowLatency GTLR_DEPRECATED;
 
 /**
- *  If both this and enable_low_latency are set, they must match. LATENCY_NORMAL
- *  should match enable_low_latency=false LATENCY_LOW should match
- *  enable_low_latency=true LATENCY_ULTRA_LOW should have enable_low_latency
- *  omitted.
+ *  The broadcast latency mode. Valid values are `normal` (best for
+ *  highest-quality viewer playback and higher resolutions), `low` (near
+ *  real-time interaction with minimal buffering; doesn't support a nonzero
+ *  `broadcastStreamDelayMs`), and `ultraLow` (real-time interaction; doesn't
+ *  support closed captions, a nonzero `broadcastStreamDelayMs`, or resolutions
+ *  above 1080p such as 1440p and 4K). If both `latencyPreference` and the
+ *  deprecated `enableLowLatency` property are set, they must match (`normal`
+ *  matches `false`, `low` matches `true`, and `ultraLow` requires omitting
+ *  `enableLowLatency`). Can't be modified once `testing` or `live` starts.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_LiveBroadcastContentDetails_LatencyPreference_LatencyPreferenceUnspecified
  *        Value "latencyPreferenceUnspecified"
  *    @arg @c kGTLRYouTube_LiveBroadcastContentDetails_LatencyPreference_Low
- *        Best for: near real-time interaction, with minimal playback buffering.
+ *        Best for near real-time interaction with minimal playback buffering.
  *        (Value: "low")
  *    @arg @c kGTLRYouTube_LiveBroadcastContentDetails_LatencyPreference_Normal
- *        Best for: highest quality viewer playbacks and higher resolutions.
+ *        Best for highest-quality viewer playback and higher resolutions.
  *        (Value: "normal")
  *    @arg @c kGTLRYouTube_LiveBroadcastContentDetails_LatencyPreference_UltraLow
- *        Best for: real-time interaction Does not support: Closed captions,
- *        1440p, and 4k resolutions (Value: "ultraLow")
+ *        Best for real-time interaction. Doesn't support closed captions,
+ *        broadcast delay, or resolutions above 1080p. (Value: "ultraLow")
  */
 @property(nonatomic, copy, nullable) NSString *latencyPreference;
 
 /**
- *  The mesh for projecting the video if projection is mesh. The mesh value must
- *  be a UTF-8 string containing the base-64 encoding of 3D mesh data that
- *  follows the [Spherical Video V2 RFC
+ *  The projection mesh when `projection` is `mesh`. Required if and only if
+ *  `projection` is `mesh` when creating a broadcast, and can't be modified once
+ *  `testing` or `live` starts. The value must be a UTF-8 string containing the
+ *  base64-encoded 3D mesh data following the [Spherical Video V2 RFC
  *  specification](https://github.com/google/spatial-media/blob/master/docs/spherical-video-v2-rfc.md)
- *  for an mshp box, excluding the box size and type but including the following
- *  four reserved zero bytes for the version and flags.
+ *  for an `mshp` box, excluding the box size and type but including the
+ *  following four reserved zero bytes for the version and flags.
  *
  *  Contains encoded binary data; GTLRBase64 can encode/decode (probably
  *  web-safe format).
@@ -9060,14 +9510,17 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *mesh;
 
 /**
- *  The monitorStream object contains information about the monitor stream,
+ *  The `monitorStream` object contains information about the monitor stream,
  *  which the broadcaster can use to review the event content before the
  *  broadcast stream is shown publicly.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_MonitorStreamInfo *monitorStream;
 
 /**
- *  The projection format of this broadcast. This defaults to rectangular.
+ *  The projection format of this broadcast. Valid values are `rectangular` (the
+ *  default), `360`, and `mesh`. Can't be modified once `testing` or `live`
+ *  starts. When updating `contentDetails` on a `360` broadcast after testing
+ *  starts, continue to include `projection: "360"`.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_LiveBroadcastContentDetails_Projection_Mesh Value
@@ -9082,13 +9535,13 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *projection;
 
 /**
- *  Automatically start recording after the event goes live. The default value
- *  for this property is true. *Important:* You must also set the enableDvr
- *  property's value to true if you want the playback to be available
- *  immediately after the broadcast ends. If you set this property's value to
- *  true but do not also set the enableDvr property to true, there may be a
- *  delay of around one day before the archived video will be available for
- *  playback.
+ *  Whether YouTube automatically starts recording when the event goes live. The
+ *  default value is `true`. Setting this property to `false` requires
+ *  permission to modify recording settings (`403 forbidden` otherwise), and it
+ *  can't be modified once the broadcast is `live`. Set both `recordFromStart`
+ *  and `enableDvr` to `true` to make recorded playback available immediately
+ *  after the broadcast ends; if `recordFromStart` is `true` and `enableDvr` is
+ *  `false`, recorded playback can take up to one day to become available.
  *
  *  Uses NSNumber of boolValue.
  */
@@ -9152,12 +9605,12 @@ GTLR_DEPRECATED
 
 /**
  *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#liveBroadcastListResponse".
+ *  `"youtube#liveBroadcastListResponse"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
 /**
- *  The token that can be used as the value of the pageToken parameter to
+ *  The token that can be used as the value of the `pageToken` parameter to
  *  retrieve the next page in the result set.
  */
 @property(nonatomic, copy, nullable) NSString *nextPageToken;
@@ -9166,7 +9619,7 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) GTLRYouTube_PageInfo *pageInfo;
 
 /**
- *  The token that can be used as the value of the pageToken parameter to
+ *  The token that can be used as the value of the `pageToken` parameter to
  *  retrieve the previous page in the result set.
  */
 @property(nonatomic, copy, nullable) NSString *prevPageToken;
@@ -9184,6 +9637,13 @@ GTLR_DEPRECATED
  */
 @interface GTLRYouTube_LiveBroadcastMonetizationDetails : GTLRObject
 
+/**
+ *  Automated midroll ad cuepoint schedule for the broadcast. Required when
+ *  `adsMonetizationStatus` is `on`, and must be omitted when
+ *  `adsMonetizationStatus` is `off`. Pause-only updates can set only
+ *  `cuepointSchedule.pauseAdsUntil` without specifying `adsMonetizationStatus`
+ *  or `cuepointSchedule.enabled`.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_CuepointSchedule *cuepointSchedule;
 
 @end
@@ -9209,20 +9669,21 @@ GTLR_DEPRECATED
 /**
  *  The YouTube [video
  *  category](https://developers.google.com/youtube/data/reference/rest/v3/videoCategories/list)
- *  associated with the video broadcast.
+ *  associated with the broadcast. If omitted when creating a broadcast, YouTube
+ *  assigns the Entertainment category.
  */
 @property(nonatomic, copy, nullable) NSString *categoryId;
 
 /**
- *  The ID that YouTube uses to uniquely identify the channel that is publishing
- *  the broadcast.
+ *  Output only. The ID that YouTube uses to uniquely identify the channel that
+ *  is publishing the broadcast.
  */
 @property(nonatomic, copy, nullable) NSString *channelId;
 
 /**
- *  The broadcast's description. As with the title, you can set this field by
- *  modifying the broadcast resource or by setting the
- *  [`description`](https://developers.google.com/youtube/data/reference/rest/v3/videos#snippet.description)
+ *  The broadcast's description, up to 5000 characters long. You can set this
+ *  field by modifying the broadcast resource or by setting the
+ *  [`description`](https://developers.google.com/youtube/data/reference/rest/v3/videos#Video.FIELDS.snippet)
  *  field of the corresponding video resource.
  *
  *  Remapped to 'descriptionProperty' to avoid NSObject's 'description'.
@@ -9230,13 +9691,24 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *descriptionProperty;
 
 /**
- *  Indicates whether this broadcast is the default broadcast. Internal only.
+ *  Whether this broadcast is the channel's default broadcast for the deprecated
+ *  Stream Now workflow. See the [YouTube Live Streaming API revision
+ *  history](https://developers.google.com/youtube/data/live/revision_history#release_notes_04_16_2020)
+ *  for details. This field is read-only; setting it to `true` in
+ *  `liveBroadcasts.insert` or changing it in `liveBroadcasts.update` returns an
+ *  error.
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *isDefaultBroadcast;
 
-/** The id of the live chat for this broadcast. */
+/**
+ *  Output only. The ID of the live chat bound to this broadcast. You can use
+ *  this value with `liveChatMessages`, `liveChatModerators`, and `liveChatBans`
+ *  methods to manage live chat messages (see the
+ *  [`liveChatMessage`](https://developers.google.com/youtube/data/reference/rest/v3/liveChatMessages#LiveChatMessage)
+ *  resource).
+ */
 @property(nonatomic, copy, nullable) NSString *liveChatId;
 
 /**
@@ -9252,17 +9724,18 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) GTLRDateTime *scheduledStartTime;
 
 /**
- *  A map of thumbnail images associated with the broadcast. For each nested
- *  object in this object, the key is the name of the thumbnail image, and the
- *  value is an object that contains other information about the thumbnail.
+ *  Output only. A map of thumbnail images associated with the broadcast. For
+ *  each nested object in this object, the key is the name of the thumbnail
+ *  image, and the value is an object that contains other information about the
+ *  thumbnail.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_ThumbnailDetails *thumbnails;
 
 /**
- *  The broadcast's title. Note that the broadcast represents exactly one
- *  YouTube video. You can set this field by modifying the broadcast resource or
- *  by setting the
- *  [`title`](https://developers.google.com/youtube/data/reference/rest/v3/videos#snippet.title)
+ *  The broadcast's title, up to 100 characters long. Required when creating a
+ *  broadcast. Each broadcast represents one YouTube video, so you can set this
+ *  field by modifying the broadcast resource or by setting the
+ *  [`title`](https://developers.google.com/youtube/data/reference/rest/v3/videos#Video.FIELDS.snippet)
  *  field of the corresponding video resource.
  */
 @property(nonatomic, copy, nullable) NSString *title;
@@ -9271,19 +9744,16 @@ GTLR_DEPRECATED
 
 
 /**
- *  Statistics about the live broadcast. These represent a snapshot of the
- *  values at the time of the request. Statistics are only returned for live
- *  broadcasts.
+ *  Statistics about a live broadcast, representing a snapshot at the time of
+ *  the request.
  */
 @interface GTLRYouTube_LiveBroadcastStatistics : GTLRObject
 
 /**
- *  The number of viewers currently watching the broadcast. The property and its
- *  value will be present if the broadcast has current viewers and the broadcast
- *  owner has not hidden the viewcount for the video. Note that YouTube stops
- *  tracking the number of concurrent viewers for a broadcast when the broadcast
- *  ends. So, this property would not identify the number of viewers watching an
- *  archived video of a live broadcast that already ended.
+ *  Output only. Number of viewers watching the broadcast. Defaults to `0` when
+ *  the broadcast isn't live or when view counts are hidden or unavailable.
+ *  YouTube stops tracking concurrent viewers when the broadcast ends, so this
+ *  property doesn't reflect viewers watching an archived replay.
  *
  *  Uses NSNumber of unsignedLongLongValue.
  */
@@ -9298,30 +9768,35 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_LiveBroadcastStatus : GTLRObject
 
 /**
- *  The broadcast's status. The status can be updated using the API's
- *  [`liveBroadcasts.transition`](https://developers.google.com/youtube/data/live/reference/rest/v3/liveBroadcasts/transition)
- *  method.
+ *  Output only. The broadcast's status, updated using the
+ *  [`liveBroadcasts.transition`](https://developers.google.com/youtube/data/reference/rest/v3/liveBroadcasts/transition)
+ *  method. Valid values are `complete` (the broadcast is finished), `created`
+ *  (incomplete settings, but otherwise valid), `live` (the broadcast is visible
+ *  to its audience), `liveStarting` (moving into the `live` state), `ready`
+ *  (complete settings, ready to start), `revoked` (removed by admin action),
+ *  `testStarting` (moving into the `testing` state), and `testing` (visible
+ *  only to the partner).
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_LiveBroadcastStatus_LifeCycleStatus_Complete The
  *        broadcast is finished. (Value: "complete")
  *    @arg @c kGTLRYouTube_LiveBroadcastStatus_LifeCycleStatus_Created
- *        Incomplete settings, but otherwise valid (Value: "created")
+ *        Incomplete settings, but otherwise valid. (Value: "created")
  *    @arg @c kGTLRYouTube_LiveBroadcastStatus_LifeCycleStatus_LifeCycleStatusUnspecified
  *        No value or the value is unknown. (Value:
  *        "lifeCycleStatusUnspecified")
- *    @arg @c kGTLRYouTube_LiveBroadcastStatus_LifeCycleStatus_Live Viper is
- *        recording; this means the "clock" is running (Value: "live")
- *    @arg @c kGTLRYouTube_LiveBroadcastStatus_LifeCycleStatus_LiveStarting
- *        Transition into LIVE has been requested (Value: "liveStarting")
+ *    @arg @c kGTLRYouTube_LiveBroadcastStatus_LifeCycleStatus_Live The
+ *        broadcast is visible to its audience. (Value: "live")
+ *    @arg @c kGTLRYouTube_LiveBroadcastStatus_LifeCycleStatus_LiveStarting A
+ *        state change to live has been requested. (Value: "liveStarting")
  *    @arg @c kGTLRYouTube_LiveBroadcastStatus_LifeCycleStatus_Ready Complete
- *        settings (Value: "ready")
+ *        settings, ready to broadcast. (Value: "ready")
  *    @arg @c kGTLRYouTube_LiveBroadcastStatus_LifeCycleStatus_Revoked This
- *        broadcast was removed by admin action (Value: "revoked")
- *    @arg @c kGTLRYouTube_LiveBroadcastStatus_LifeCycleStatus_Testing Visible
- *        only to partner, may need special UI treatment (Value: "testing")
- *    @arg @c kGTLRYouTube_LiveBroadcastStatus_LifeCycleStatus_TestStarting
- *        Transition into TESTING has been requested (Value: "testStarting")
+ *        broadcast was removed by admin action. (Value: "revoked")
+ *    @arg @c kGTLRYouTube_LiveBroadcastStatus_LifeCycleStatus_Testing The
+ *        broadcast is visible only to the partner. (Value: "testing")
+ *    @arg @c kGTLRYouTube_LiveBroadcastStatus_LifeCycleStatus_TestStarting A
+ *        state change to testing has been requested. (Value: "testStarting")
  */
 @property(nonatomic, copy, nullable) NSString *lifeCycleStatus;
 
@@ -9344,20 +9819,21 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *liveBroadcastPriority;
 
 /**
- *  Whether the broadcast is made for kids or not, decided by YouTube instead of
- *  the creator. This field is read only.
+ *  Whether YouTube designates the broadcast as made for kids. This field is
+ *  read-only; setting it in `liveBroadcasts.insert` or changing it in
+ *  `liveBroadcasts.update` returns an error.
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *madeForKids;
 
 /**
- *  The broadcast's privacy status. Note that the broadcast represents exactly
- *  one YouTube video, so the privacy settings are identical to those supported
- *  for videos. In addition, you can set this field by modifying the broadcast
- *  resource or by setting the
- *  [`privacyStatus`](https://developers.google.com/youtube/data/reference/rest/v3/videos#status.privacyStatus)
- *  field of the corresponding video resource.
+ *  The broadcast's privacy status. Each broadcast represents one YouTube video,
+ *  so privacy settings match those supported for videos. You can set this field
+ *  by modifying the broadcast resource or by setting the
+ *  [`privacyStatus`](https://developers.google.com/youtube/data/reference/rest/v3/videos#Video.FIELDS.status)
+ *  field of the corresponding video resource. Valid values are `private`,
+ *  `public`, and `unlisted`.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_LiveBroadcastStatus_PrivacyStatus_Private Value
@@ -9370,25 +9846,29 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *privacyStatus;
 
 /**
- *  The broadcast's recording status.
+ *  Output only. The broadcast's recording status. Valid values are
+ *  `notRecording` (the recording has not started), `recorded` (the recording is
+ *  complete and can't restart), and `recording` (the recording is active).
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_LiveBroadcastStatus_RecordingStatus_LiveBroadcastRecordingStatusUnspecified
  *        No value or the value is unknown. (Value:
  *        "liveBroadcastRecordingStatusUnspecified")
  *    @arg @c kGTLRYouTube_LiveBroadcastStatus_RecordingStatus_NotRecording The
- *        recording has not yet been started. (Value: "notRecording")
+ *        recording has not yet started. (Value: "notRecording")
  *    @arg @c kGTLRYouTube_LiveBroadcastStatus_RecordingStatus_Recorded The
- *        recording is completed, and cannot be started again. (Value:
- *        "recorded")
+ *        recording is complete and can't restart. (Value: "recorded")
  *    @arg @c kGTLRYouTube_LiveBroadcastStatus_RecordingStatus_Recording The
- *        recording is currently on. (Value: "recording")
+ *        recording is active. (Value: "recording")
  */
 @property(nonatomic, copy, nullable) NSString *recordingStatus;
 
 /**
- *  This field will be set to True if the creator declares the broadcast to be
- *  kids only: go/live-cw-work.
+ *  Whether the creator declares the broadcast to be made for kids. You can set
+ *  this value only when creating a broadcast with `liveBroadcasts.insert`; it
+ *  can't be modified in `liveBroadcasts.update`. In `liveBroadcasts.list`
+ *  responses, this property is returned only when the request is authorized by
+ *  the channel owner.
  *
  *  Uses NSNumber of boolValue.
  */
@@ -9398,27 +9878,31 @@ GTLR_DEPRECATED
 
 
 /**
- *  A `__liveChatBan__` resource represents a ban for a YouTube live chat.
+ *  A `liveChatBan` resource identifies a YouTube user and a YouTube live chat
+ *  that the user is banned from participating in.
  */
 @interface GTLRYouTube_LiveChatBan : GTLRObject
 
-/** Etag of this resource. */
+/** Output only. Etag of this resource. */
 @property(nonatomic, copy, nullable) NSString *ETag;
 
 /**
- *  The ID that YouTube assigns to uniquely identify the ban.
+ *  Output only. The ID that YouTube assigns to uniquely identify the ban.
  *
  *  identifier property maps to 'id' in JSON (to avoid Objective C's 'id').
  */
 @property(nonatomic, copy, nullable) NSString *identifier;
 
 /**
- *  Identifies what kind of resource this is. Value: the fixed string
- *  `"youtube#liveChatBan"`.
+ *  Output only. Identifies what kind of resource this is. Value: the fixed
+ *  string `"youtube#liveChatBan"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
-/** The `snippet` object contains basic details about the ban. */
+/**
+ *  Required. The `snippet` object identifies the banned user and contains
+ *  details about the ban.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_LiveChatBanSnippet *snippet;
 
 @end
@@ -9430,19 +9914,32 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_LiveChatBanSnippet : GTLRObject
 
 /**
- *  The duration of a ban, only filled if the ban has type TEMPORARY.
+ *  Optional. Input only. The duration of the ban, in seconds. Set a value for
+ *  this property only if the ban's type is `temporary`; the property is ignored
+ *  for `permanent` bans. Acceptable values are up to `86400` (24 hours). The
+ *  default value is `300` (5 minutes).
  *
  *  Uses NSNumber of unsignedLongLongValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *banDurationSeconds;
 
+/**
+ *  Required. Identifies the banned user. In `liveChatBans.insert` requests, set
+ *  only `channelId`; the API populates `channelUrl`, `displayName`, and
+ *  `profileImageUrl` in the response.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_ChannelProfileDetails *bannedUserDetails;
 
-/** The chat this ban is pertinent to. */
+/**
+ *  Required. Input only. The live chat to which the ban applies. The live chat
+ *  ID associated with a broadcast is returned in the
+ *  [`liveBroadcast`](https://developers.google.com/youtube/data/reference/rest/v3/liveBroadcasts)
+ *  resource's `snippet.liveChatId` property.
+ */
 @property(nonatomic, copy, nullable) NSString *liveChatId;
 
 /**
- *  The type of ban.
+ *  Required. The type of ban.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_LiveChatBanSnippet_Type_LiveChatBanTypeUnspecified An
@@ -9463,18 +9960,20 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_LiveChatFanFundingEventDetails : GTLRObject
 
 /**
- *  A rendered string that displays the fund amount and currency to the user.
+ *  A rendered string that displays the contribution amount and currency to the
+ *  user.
  */
 @property(nonatomic, copy, nullable) NSString *amountDisplayString;
 
 /**
- *  The amount of the fund.
+ *  The amount of the fan funding contribution, in micros of the contribution
+ *  currency.
  *
  *  Uses NSNumber of unsignedLongLongValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *amountMicros;
 
-/** The currency in which the fund was made. */
+/** The currency in which the fan funding contribution was made. */
 @property(nonatomic, copy, nullable) NSString *currency;
 
 /** The comment added by the user to this fan funding event. */
@@ -9484,27 +9983,28 @@ GTLR_DEPRECATED
 
 
 /**
- *  Details about the gift event, this is only set if the type is `giftEvent`.
+ *  Details about the gift event. Only set if `snippet.type` is `giftEvent`.
  */
 @interface GTLRYouTube_LiveChatGiftDetails : GTLRObject
 
-/** The alternative text to be used for accessibility. */
+/** The alternative text to use for accessibility. */
 @property(nonatomic, copy, nullable) NSString *altText;
 
 /**
- *  The number of times the gift has been sent in a row.
+ *  The number of times the gift has been sent in a row. Omitted when the gift
+ *  is not part of a combo.
  *
  *  Uses NSNumber of intValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *comboCount;
 
-/** The duration of the gift. */
+/** The duration to display the gift. */
 @property(nonatomic, strong, nullable) GTLRDuration *giftDuration;
 
 /** The name of the gift. */
 @property(nonatomic, copy, nullable) NSString *giftName;
 
-/** The URL of the gift image. */
+/** The URL of the gift asset. */
 @property(nonatomic, copy, nullable) NSString *giftUrl;
 
 /**
@@ -9515,13 +10015,13 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) NSNumber *hasVisualEffect;
 
 /**
- *  The value of the gift in jewels.
+ *  The number of Jewels redeemed for the gift.
  *
  *  Uses NSNumber of intValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *jewelsAmount;
 
-/** The BCP-47 language code of the gift. */
+/** The BCP-47 language code of `altText` and `giftName`. */
 @property(nonatomic, copy, nullable) NSString *language;
 
 @end
@@ -9534,7 +10034,7 @@ GTLR_DEPRECATED
 
 /**
  *  The ID of the membership gifting message that is related to this gift
- *  membership. This ID will always refer to a message whose type is
+ *  membership. This ID refers to a message whose `snippet.type` is
  *  `membershipGiftingEvent`.
  */
 @property(nonatomic, copy, nullable) NSString *associatedMembershipGiftingMessageId;
@@ -9546,10 +10046,10 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *gifterChannelId;
 
 /**
- *  The name of the Level at which the viewer is a member. This matches the
+ *  The name of the level at which the viewer is a member. This matches the
  *  `snippet.membershipGiftingDetails.giftMembershipsLevelName` of the
- *  associated membership gifting message. The Level names are defined by the
- *  YouTube channel offering the Membership. In some situations this field isn't
+ *  associated membership gifting message. Level names are defined by the
+ *  YouTube channel offering the membership. In some situations this field isn't
  *  filled.
  */
 @property(nonatomic, copy, nullable) NSString *memberLevelName;
@@ -9563,24 +10063,24 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_LiveChatMemberMilestoneChatDetails : GTLRObject
 
 /**
- *  The name of the Level at which the viever is a member. The Level names are
- *  defined by the YouTube channel offering the Membership. In some situations
+ *  The name of the level at which the viewer is a member. Level names are
+ *  defined by the YouTube channel offering the membership. In some situations
  *  this field isn't filled.
  */
 @property(nonatomic, copy, nullable) NSString *memberLevelName;
 
 /**
- *  The total amount of months (rounded up) the viewer has been a member that
+ *  The total number of months (rounded up) the viewer has been a member that
  *  granted them this Member Milestone Chat. This is the same number of months
- *  as is being displayed to YouTube users.
+ *  displayed to YouTube users.
  *
  *  Uses NSNumber of unsignedIntValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *memberMonth;
 
 /**
- *  The comment added by the member to this Member Milestone Chat. This field is
- *  empty for messages without a comment from the member.
+ *  The comment added by the member to this Member Milestone Chat. Empty for
+ *  messages without a comment from the member.
  */
 @property(nonatomic, copy, nullable) NSString *userComment;
 
@@ -9600,9 +10100,9 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) NSNumber *giftMembershipsCount;
 
 /**
- *  The name of the level of the gift memberships purchased by the user. The
- *  Level names are defined by the YouTube channel offering the Membership. In
- *  some situations this field isn't filled.
+ *  The name of the level of the gift memberships purchased by the user. Level
+ *  names are defined by the YouTube channel offering the membership. In some
+ *  situations this field isn't filled.
  */
 @property(nonatomic, copy, nullable) NSString *giftMembershipsLevelName;
 
@@ -9610,34 +10110,40 @@ GTLR_DEPRECATED
 
 
 /**
- *  A *liveChatMessage* resource represents a chat message in a YouTube Live
- *  Chat.
+ *  A `liveChatMessage` resource represents a chat message in a YouTube live
+ *  chat. The resource can contain details about several types of messages, such
+ *  as text messages, Super Chats, Super Stickers, membership events, live
+ *  polls, and virtual gifts. Live chat is enabled by default for live
+ *  broadcasts and is available while the live broadcast is active. After the
+ *  broadcast ends, live chat is no longer available for that event.
  */
 @interface GTLRYouTube_LiveChatMessage : GTLRObject
 
 /**
- *  The authorDetails object contains basic details about the user that posted
- *  this message.
+ *  Output only. The `authorDetails` object contains basic details about the
+ *  user that posted this message.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_LiveChatMessageAuthorDetails *authorDetails;
 
-/** Etag of this resource. */
+/** Output only. Etag of this resource. */
 @property(nonatomic, copy, nullable) NSString *ETag;
 
 /**
- *  The ID that YouTube assigns to uniquely identify the message.
+ *  Output only. The ID that YouTube assigns to uniquely identify the message.
+ *  For `giftEvent` messages, the same ID can be reused across combo updates to
+ *  increment `snippet.giftDetails.comboCount`.
  *
  *  identifier property maps to 'id' in JSON (to avoid Objective C's 'id').
  */
 @property(nonatomic, copy, nullable) NSString *identifier;
 
 /**
- *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#liveChatMessage".
+ *  Output only. Identifies what kind of resource this is. Value: the fixed
+ *  string `"youtube#liveChatMessage"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
-/** The snippet object contains basic details about the message. */
+/** The `snippet` object contains basic details about the message. */
 @property(nonatomic, strong, nullable) GTLRYouTube_LiveChatMessageSnippet *snippet;
 
 @end
@@ -9648,13 +10154,13 @@ GTLR_DEPRECATED
  */
 @interface GTLRYouTube_LiveChatMessageAuthorDetails : GTLRObject
 
-/** The YouTube channel ID. */
+/** The author's YouTube channel ID. */
 @property(nonatomic, copy, nullable) NSString *channelId;
 
-/** The channel's URL. */
+/** The URL of the author's YouTube channel. */
 @property(nonatomic, copy, nullable) NSString *channelUrl;
 
-/** The channel's display name. */
+/** The display name of the author's YouTube channel. */
 @property(nonatomic, copy, nullable) NSString *displayName;
 
 /**
@@ -9685,7 +10191,7 @@ GTLR_DEPRECATED
  */
 @property(nonatomic, strong, nullable) NSNumber *isVerified;
 
-/** The channels's avatar URL. */
+/** The avatar URL of the author's YouTube channel. */
 @property(nonatomic, copy, nullable) NSString *profileImageUrl;
 
 @end
@@ -9712,17 +10218,21 @@ GTLR_DEPRECATED
  */
 @interface GTLRYouTube_LiveChatMessageListResponse : GTLRCollectionObject
 
-/** Set when there is an active poll. */
+/**
+ *  The active poll, returned as a `liveChatMessage` resource whose
+ *  `snippet.type` is `pollEvent`. Set when there is an active poll; at most one
+ *  active poll can exist per chat.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_LiveChatMessage *activePollItem;
 
-/** Etag of this resource. */
+/** Output only. Etag of this resource. */
 @property(nonatomic, copy, nullable) NSString *ETag;
 
 /** Serialized EventId of the request which produced this response. */
 @property(nonatomic, copy, nullable) NSString *eventId GTLR_DEPRECATED;
 
 /**
- *  items
+ *  A list of messages. Each item is a `liveChatMessage` resource.
  *
  *  @note This property is used to support NSFastEnumeration and indexed
  *        subscripting on this class.
@@ -9730,11 +10240,16 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) NSArray<GTLRYouTube_LiveChatMessage *> *items;
 
 /**
- *  Identifies what kind of resource this is. Value: the fixed string
- *  `"youtube#liveChatMessageListResponse"`.
+ *  Output only. Identifies what kind of resource this is. Value: the fixed
+ *  string `"youtube#liveChatMessageListResponse"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
+/**
+ *  The token to pass as the `pageToken` parameter to retrieve the next page of
+ *  messages, or to reopen `liveChatMessages.streamList` after the server closes
+ *  the stream or your client disconnects.
+ */
 @property(nonatomic, copy, nullable) NSString *nextPageToken;
 
 /** The date and time when the underlying stream went offline. */
@@ -9744,7 +10259,9 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) GTLRYouTube_PageInfo *pageInfo;
 
 /**
- *  The amount of time the client should wait before polling again.
+ *  The amount of time, in milliseconds, that the client should wait before
+ *  polling again. Returned by `liveChatMessages.list` only; omitted by
+ *  `liveChatMessages.streamList`.
  *
  *  Uses NSNumber of unsignedIntValue.
  */
@@ -9770,67 +10287,82 @@ GTLR_DEPRECATED
 
 
 /**
- *  Next ID: 35
+ *  GTLRYouTube_LiveChatMessageSnippet
  */
 @interface GTLRYouTube_LiveChatMessageSnippet : GTLRObject
 
 /**
- *  The ID of the user that authored this message, this field is not always
- *  filled. textMessageEvent - the user that wrote the message fanFundingEvent -
- *  the user that funded the broadcast newSponsorEvent - the user that just
- *  became a sponsor memberMilestoneChatEvent - the member that sent the message
- *  membershipGiftingEvent - the user that made the purchase
- *  giftMembershipReceivedEvent - the user that received the gift membership
- *  messageDeletedEvent - the moderator that took the action. Unused.
- *  messageRetractedEvent - the author that retracted their message. Unused.
- *  userBannedEvent - the moderator that took the action superChatEvent - the
- *  user that made the purchase superStickerEvent - the user that made the
- *  purchase pollEvent - the user that created the poll
+ *  Output only. The ID of the user associated with authoring this message. This
+ *  field is populated based on `snippet.type`: * `textMessageEvent`: The user
+ *  who wrote the message. * `tombstone`: The original author of the deleted
+ *  message. * `sponsorOnlyModeStartedEvent` and `sponsorOnlyModeEndedEvent`:
+ *  The channel owner. * `superChatEvent`: The user who purchased the Super
+ *  Chat. * `superStickerEvent`: The user who purchased the Super Sticker. *
+ *  `newSponsorEvent`: The user who joined or upgraded a membership. *
+ *  `memberMilestoneChatEvent`: The member who sent the milestone message. *
+ *  `membershipGiftingEvent`: The user who purchased the gift memberships. *
+ *  `giftMembershipReceivedEvent`: The user who received the gift membership. *
+ *  `userBannedEvent`: The moderator who took the ban or timeout action. *
+ *  `pollEvent`: The user who created the poll. * `giftEvent`: The user who sent
+ *  the gift. * `fanFundingEvent` (deprecated): The user who funded the
+ *  broadcast.
  */
 @property(nonatomic, copy, nullable) NSString *authorChannelId;
 
 /**
- *  Contains a string that can be displayed to the user. If this field is not
- *  present the message is silent, at the moment only messages of type TOMBSTONE
- *  and CHAT_ENDED_EVENT are silent.
+ *  Output only. Contains a string that can be displayed to users. Omitted for
+ *  silent events that have no display message, such as `tombstone`,
+ *  `userBannedEvent`, and `pollEvent`.
  */
 @property(nonatomic, copy, nullable) NSString *displayMessage;
 
 /**
- *  Details about the funding event, this is only set if the type is
- *  `fanFundingEvent`.
+ *  Output only. Deprecated: As of February 28, 2017, `liveChatMessage`
+ *  resources no longer return details for Fan Funding events. Only set if
+ *  `snippet.type` is `fanFundingEvent`.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_LiveChatFanFundingEventDetails *fanFundingEventDetails GTLR_DEPRECATED;
 
 /**
- *  Details about the gift event, this is only set if the type is `giftEvent`.
+ *  Output only. Details about the gift event. Only set if `snippet.type` is
+ *  `giftEvent`.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_LiveChatGiftDetails *giftDetails;
 
 /**
- *  Details about the Gift Membership Received event, this is only set if the
- *  type is `giftMembershipReceivedEvent`.
+ *  Output only. Details about the Gift Membership Received event. Only set if
+ *  `snippet.type` is `giftMembershipReceivedEvent`.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_LiveChatGiftMembershipReceivedDetails *giftMembershipReceivedDetails;
 
 /**
- *  Whether the message has display content that should be displayed to users.
+ *  Output only. Whether the message has display content that should be
+ *  displayed to users.
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *hasDisplayContent;
 
+/**
+ *  The ID that uniquely identifies the live chat associated with this message.
+ *  The live chat ID for a broadcast appears in the
+ *  [liveBroadcast](https://developers.google.com/youtube/data/reference/rest/v3/liveBroadcasts#LiveBroadcast)
+ *  resource's `snippet.liveChatId` property or the
+ *  [video](https://developers.google.com/youtube/data/reference/rest/v3/videos#Video.FIELDS.live_streaming_details)
+ *  resource's `liveStreamingDetails.activeLiveChatId` property.
+ */
 @property(nonatomic, copy, nullable) NSString *liveChatId;
 
 /**
- *  Details about the Member Milestone Chat event, this is only set if the type
- *  is `memberMilestoneChatEvent`.
+ *  Output only. Details about the [Member Milestone
+ *  Chat](https://support.google.com/youtube/answer/9072033#zippy=%2Cother-updates%2Cmonetization)
+ *  event. Only set if `snippet.type` is `memberMilestoneChatEvent`.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_LiveChatMemberMilestoneChatDetails *memberMilestoneChatDetails;
 
 /**
- *  Details about the Membership Gifting event, this is only set if the type is
- *  `membershipGiftingEvent`.
+ *  Output only. Details about the Membership Gifting event. Only set if
+ *  `snippet.type` is `membershipGiftingEvent`.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_LiveChatMembershipGiftingDetails *membershipGiftingDetails;
 
@@ -9838,13 +10370,13 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) GTLRYouTube_LiveChatMessageRetractedDetails *messageRetractedDetails GTLR_DEPRECATED;
 
 /**
- *  Details about the New Member Announcement event, this is only set if the
- *  type is `newSponsorEvent`. The term "member" replaces "sponsor".
+ *  Output only. Details about the New Member Announcement event. Only set if
+ *  `snippet.type` is `newSponsorEvent`. The term "member" replaces "sponsor".
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_LiveChatNewSponsorDetails *newSponsorDetails NS_RETURNS_NOT_RETAINED;
 
 /**
- *  Details about the poll event, this is only set if the type is `pollEvent`.
+ *  Details about the poll event. Only set if `snippet.type` is `pollEvent`.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_LiveChatPollDetails *pollDetails;
 
@@ -9852,67 +10384,104 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) GTLRDateTime *publishedAt;
 
 /**
- *  Details about the Super Chat event, this is only set if the type is
- *  `superChatEvent`.
+ *  Output only. Details about the Super Chat event. Only set if `snippet.type`
+ *  is `superChatEvent`.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_LiveChatSuperChatDetails *superChatDetails;
 
 /**
- *  Details about the Super Sticker event, this is only set if the type is
- *  `superStickerEvent`.
+ *  Output only. Details about the Super Sticker event. Only set if
+ *  `snippet.type` is `superStickerEvent`.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_LiveChatSuperStickerDetails *superStickerDetails;
 
 /**
- *  Details about the text message, this is only set if the type is
+ *  Details about the text message. Only set if `snippet.type` is
  *  `textMessageEvent`.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_LiveChatTextMessageDetails *textMessageDetails;
 
 /**
- *  The type of message, this will always be present, it determines the contents
- *  of the message as well as which fields will be present.
+ *  The type of message. This property is always present and determines the
+ *  contents of the message and which fields appear in the resource. *
+ *  `textMessageEvent`: A user sent a text message. * `tombstone`: Signifies
+ *  that a message used to exist with this ID and publish time, but has since
+ *  been deleted. Only `snippet.liveChatId`, `snippet.type`,
+ *  `snippet.authorChannelId`, and `snippet.publishedAt` are populated. Removed
+ *  `superChatEvent`, `superStickerEvent`, `newSponsorEvent`,
+ *  `membershipGiftingEvent`, `giftMembershipReceivedEvent`, and `giftEvent`
+ *  messages are omitted instead of returning tombstones; removed
+ *  `memberMilestoneChatEvent` messages return tombstones. * `fanFundingEvent`:
+ *  Deprecated. As of February 28, 2017, `liveChatMessage` resources no longer
+ *  return Fan Funding events. * `chatEndedEvent`: Legacy event type no longer
+ *  emitted by the API. Once a live chat ends, requests return HTTP 403
+ *  `liveChatEnded`. * `sponsorOnlyModeStartedEvent`: The chat entered
+ *  members-only mode, restricting new messages to channel members. Includes
+ *  localized text in `snippet.displayMessage`. * `sponsorOnlyModeEndedEvent`:
+ *  The chat exited members-only mode, allowing non-members to send messages.
+ *  Includes localized text in `snippet.displayMessage`. * `newSponsorEvent`: A
+ *  viewer joined or upgraded a channel membership. `snippet.authorChannelId`
+ *  and `authorDetails` identify the member. * `memberMilestoneChatEvent`: A
+ *  channel member sent a [Member Milestone
+ *  Chat](https://support.google.com/youtube/answer/9072033#zippy=%2Cother-updates%2Cmonetization).
+ *  * `membershipGiftingEvent`: A user purchased gift memberships for other
+ *  viewers. * `giftMembershipReceivedEvent`: A viewer received a gift
+ *  membership. * `userBannedEvent`: A moderator banned or timed out a user.
+ *  `snippet.authorChannelId` and `authorDetails` identify the moderator. *
+ *  `superChatEvent`: A user purchased a Super Chat. * `superStickerEvent`: A
+ *  user purchased a Super Sticker. * `pollEvent`: A live poll was created or
+ *  closed. * `giftEvent`: A user redeemed Jewels for a virtual gift.
  *
  *  Likely values:
- *    @arg @c kGTLRYouTube_LiveChatMessageSnippet_Type_ChatEndedEvent Value
- *        "chatEndedEvent"
- *    @arg @c kGTLRYouTube_LiveChatMessageSnippet_Type_FanFundingEvent Value
- *        "fanFundingEvent"
+ *    @arg @c kGTLRYouTube_LiveChatMessageSnippet_Type_ChatEndedEvent Legacy
+ *        event type no longer emitted by the API. (Value: "chatEndedEvent")
+ *    @arg @c kGTLRYouTube_LiveChatMessageSnippet_Type_FanFundingEvent
+ *        Deprecated: Fan Funding events are no longer returned. (Value:
+ *        "fanFundingEvent")
  *    @arg @c kGTLRYouTube_LiveChatMessageSnippet_Type_GiftEvent A virtual gift
  *        sent by a viewer to support a creator. (Value: "giftEvent")
  *    @arg @c kGTLRYouTube_LiveChatMessageSnippet_Type_GiftMembershipReceivedEvent
- *        Value "giftMembershipReceivedEvent"
+ *        A viewer received a gift membership. (Value:
+ *        "giftMembershipReceivedEvent")
  *    @arg @c kGTLRYouTube_LiveChatMessageSnippet_Type_InvalidType Value
  *        "invalidType"
  *    @arg @c kGTLRYouTube_LiveChatMessageSnippet_Type_MemberMilestoneChatEvent
- *        Value "memberMilestoneChatEvent"
- *    @arg @c kGTLRYouTube_LiveChatMessageSnippet_Type_MembershipGiftingEvent
- *        Value "membershipGiftingEvent"
+ *        A channel member sent a Member Milestone Chat. (Value:
+ *        "memberMilestoneChatEvent")
+ *    @arg @c kGTLRYouTube_LiveChatMessageSnippet_Type_MembershipGiftingEvent A
+ *        user purchased gift memberships for other viewers. (Value:
+ *        "membershipGiftingEvent")
  *    @arg @c kGTLRYouTube_LiveChatMessageSnippet_Type_MessageDeletedEvent Value
  *        "messageDeletedEvent"
  *    @arg @c kGTLRYouTube_LiveChatMessageSnippet_Type_MessageRetractedEvent
  *        Value "messageRetractedEvent"
- *    @arg @c kGTLRYouTube_LiveChatMessageSnippet_Type_NewSponsorEvent Value
- *        "newSponsorEvent"
- *    @arg @c kGTLRYouTube_LiveChatMessageSnippet_Type_PollEvent Value
- *        "pollEvent"
+ *    @arg @c kGTLRYouTube_LiveChatMessageSnippet_Type_NewSponsorEvent A viewer
+ *        joined or upgraded a channel membership. (Value: "newSponsorEvent")
+ *    @arg @c kGTLRYouTube_LiveChatMessageSnippet_Type_PollEvent A live poll was
+ *        created or closed. (Value: "pollEvent")
  *    @arg @c kGTLRYouTube_LiveChatMessageSnippet_Type_SponsorOnlyModeEndedEvent
- *        Value "sponsorOnlyModeEndedEvent"
+ *        The chat exited members-only mode. (Value:
+ *        "sponsorOnlyModeEndedEvent")
  *    @arg @c kGTLRYouTube_LiveChatMessageSnippet_Type_SponsorOnlyModeStartedEvent
- *        Value "sponsorOnlyModeStartedEvent"
- *    @arg @c kGTLRYouTube_LiveChatMessageSnippet_Type_SuperChatEvent Value
- *        "superChatEvent"
- *    @arg @c kGTLRYouTube_LiveChatMessageSnippet_Type_SuperStickerEvent Value
- *        "superStickerEvent"
- *    @arg @c kGTLRYouTube_LiveChatMessageSnippet_Type_TextMessageEvent Value
- *        "textMessageEvent"
- *    @arg @c kGTLRYouTube_LiveChatMessageSnippet_Type_Tombstone Value
- *        "tombstone"
- *    @arg @c kGTLRYouTube_LiveChatMessageSnippet_Type_UserBannedEvent Value
- *        "userBannedEvent"
+ *        The chat entered members-only mode. (Value:
+ *        "sponsorOnlyModeStartedEvent")
+ *    @arg @c kGTLRYouTube_LiveChatMessageSnippet_Type_SuperChatEvent A user
+ *        purchased a Super Chat. (Value: "superChatEvent")
+ *    @arg @c kGTLRYouTube_LiveChatMessageSnippet_Type_SuperStickerEvent A user
+ *        purchased a Super Sticker. (Value: "superStickerEvent")
+ *    @arg @c kGTLRYouTube_LiveChatMessageSnippet_Type_TextMessageEvent A user
+ *        sent a text message. (Value: "textMessageEvent")
+ *    @arg @c kGTLRYouTube_LiveChatMessageSnippet_Type_Tombstone Signifies that
+ *        a message was deleted after creation. (Value: "tombstone")
+ *    @arg @c kGTLRYouTube_LiveChatMessageSnippet_Type_UserBannedEvent A
+ *        moderator banned or timed out a user. (Value: "userBannedEvent")
  */
 @property(nonatomic, copy, nullable) NSString *type;
 
+/**
+ *  Output only. Details about a user banned or timed out from the live chat and
+ *  details about the ban. Only set if `snippet.type` is `userBannedEvent`.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_LiveChatUserBannedMessageDetails *userBannedDetails;
 
 @end
@@ -9920,28 +10489,31 @@ GTLR_DEPRECATED
 
 /**
  *  A *liveChatModerator* resource represents a moderator for a YouTube live
- *  chat. A chat moderator has the ability to ban/unban users from a chat,
- *  remove message, etc.
+ *  chat. A chat moderator has the ability to ban or unban users from a chat,
+ *  remove messages, and perform other administrative actions for the live chat.
  */
 @interface GTLRYouTube_LiveChatModerator : GTLRObject
 
-/** Etag of this resource. */
+/** Output only. Etag of this resource. */
 @property(nonatomic, copy, nullable) NSString *ETag;
 
 /**
- *  The ID that YouTube assigns to uniquely identify the moderator.
+ *  Output only. The ID that YouTube assigns to uniquely identify the moderator
+ *  for a specific live chat. Pass this value to `liveChatModerators.delete`.
  *
  *  identifier property maps to 'id' in JSON (to avoid Objective C's 'id').
  */
 @property(nonatomic, copy, nullable) NSString *identifier;
 
 /**
- *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#liveChatModerator".
+ *  Output only. Identifies what kind of resource this is. Value: the fixed
+ *  string "youtube#liveChatModerator".
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
-/** The snippet object contains basic details about the moderator. */
+/**
+ *  Required. The snippet object contains basic details about the moderator.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_LiveChatModeratorSnippet *snippet;
 
 @end
@@ -10005,10 +10577,23 @@ GTLR_DEPRECATED
  */
 @interface GTLRYouTube_LiveChatModeratorSnippet : GTLRObject
 
-/** The ID of the live chat this moderator can act on. */
+/**
+ *  Required. Input only. The ID of a live chat on the channel that the
+ *  moderator has privileges to administer. The moderator role applies to all
+ *  live chats on that channel. The live chat ID associated with a broadcast is
+ *  returned in the
+ *  [liveBroadcast](https://developers.google.com/youtube/data/reference/rest/v3/liveBroadcasts#LiveBroadcast)
+ *  resource's `snippet.liveChatId` property. Specify this property in
+ *  `liveChatModerators.insert` requests. API responses don't populate this
+ *  property.
+ */
 @property(nonatomic, copy, nullable) NSString *liveChatId;
 
-/** Details about the moderator. */
+/**
+ *  Required. Details about the moderator. In `liveChatModerators.insert`
+ *  requests, set only `channelId`; the API populates `channelUrl`,
+ *  `displayName`, and `profileImageUrl` in the response.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_ChannelProfileDetails *moderatorDetails;
 
 @end
@@ -10020,17 +10605,18 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_LiveChatNewSponsorDetails : GTLRObject
 
 /**
- *  If the viewer just had upgraded from a lower level. For viewers that were
- *  not members at the time of purchase, this field is false.
+ *  Whether the viewer upgraded from a lower membership level. Set to `true` on
+ *  upgrades; omitted or `false` when the viewer wasn't a member at the time of
+ *  purchase.
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *isUpgrade;
 
 /**
- *  The name of the Level that the viewer just had joined. The Level names are
- *  defined by the YouTube channel offering the Membership. In some situations
- *  this field isn't filled.
+ *  The name of the level that the viewer joined. Level names are defined by the
+ *  YouTube channel offering the membership. In some situations this field isn't
+ *  filled.
  */
 @property(nonatomic, copy, nullable) NSString *memberLevelName;
 
@@ -10042,14 +10628,18 @@ GTLR_DEPRECATED
  */
 @interface GTLRYouTube_LiveChatPollDetails : GTLRObject
 
+/** Metadata for the live poll, including the question and options. */
 @property(nonatomic, strong, nullable) GTLRYouTube_LiveChatPollDetailsPollMetadata *metadata;
 
 /**
- *  status
+ *  Output only. The poll's lifecycle status: `active` while open for voting, or
+ *  `closed` once ended. Do not set this field when creating a poll.
  *
  *  Likely values:
- *    @arg @c kGTLRYouTube_LiveChatPollDetails_Status_Active Value "active"
- *    @arg @c kGTLRYouTube_LiveChatPollDetails_Status_Closed Value "closed"
+ *    @arg @c kGTLRYouTube_LiveChatPollDetails_Status_Active The poll is open
+ *        for voting. (Value: "active")
+ *    @arg @c kGTLRYouTube_LiveChatPollDetails_Status_Closed The poll has ended.
+ *        (Value: "closed")
  *    @arg @c kGTLRYouTube_LiveChatPollDetails_Status_Unknown Value "unknown"
  */
 @property(nonatomic, copy, nullable) NSString *status;
@@ -10062,9 +10652,13 @@ GTLR_DEPRECATED
  */
 @interface GTLRYouTube_LiveChatPollDetailsPollMetadata : GTLRObject
 
-/** The options will be returned in the order that is displayed in 1P */
+/**
+ *  The list of poll choices, returned in display order. When creating a poll,
+ *  provide between 2 and 4 options.
+ */
 @property(nonatomic, strong, nullable) NSArray<GTLRYouTube_LiveChatPollDetailsPollMetadataPollOption *> *options;
 
+/** The question text for the live poll. Maximum length is 100 characters. */
 @property(nonatomic, copy, nullable) NSString *questionText;
 
 @end
@@ -10075,10 +10669,16 @@ GTLR_DEPRECATED
  */
 @interface GTLRYouTube_LiveChatPollDetailsPollMetadataPollOption : GTLRObject
 
+/**
+ *  The text displayed for this poll choice. Maximum length is 35 characters.
+ */
 @property(nonatomic, copy, nullable) NSString *optionText;
 
 /**
- *  tally
+ *  Output only. The vote count for this poll option. For an active poll,
+ *  present only when the request is authorized by the channel owner or a user
+ *  who has voted; for a closed poll, present with the final vote count. Do not
+ *  set this field when creating a poll.
  *
  *  Uses NSNumber of longLongValue.
  */
@@ -10093,23 +10693,34 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_LiveChatSuperChatDetails : GTLRObject
 
 /**
- *  A rendered string that displays the fund amount and currency to the user.
+ *  A rendered string that displays the purchase amount and currency (for
+ *  example, `$1.00`) to the user.
  */
 @property(nonatomic, copy, nullable) NSString *amountDisplayString;
 
 /**
- *  The amount purchased by the user, in micros (1,750,000 micros = 1.75).
+ *  The amount purchased by the user, in micros of the purchase currency
+ *  (1,750,000 micros = 1.75).
  *
  *  Uses NSNumber of unsignedLongLongValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *amountMicros;
 
-/** The currency in which the purchase was made. */
+/**
+ *  The currency in which the purchase was made, specified as an [ISO
+ *  4217](https://en.wikipedia.org/wiki/ISO_4217) currency code.
+ */
 @property(nonatomic, copy, nullable) NSString *currency;
 
 /**
- *  The tier in which the amount belongs. Lower amounts belong to lower tiers.
- *  The lowest tier is `1`.
+ *  The tier for the paid message, matching the `snippet.messageType` property
+ *  in a
+ *  [superChatEvent](https://developers.google.com/youtube/data/reference/rest/v3/superChatEvents#SuperChatEvent)
+ *  resource. The tier is based on the purchase amount and determines the
+ *  highlight color in the live chat UI, maximum message length, and ticker pin
+ *  duration. Super Chat tiers are documented in the [YouTube Help
+ *  Center](https://support.google.com/youtube/answer/7277005); the lowest
+ *  purchase amount is tier `1`.
  *
  *  Uses NSNumber of unsignedIntValue.
  */
@@ -10127,26 +10738,38 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_LiveChatSuperStickerDetails : GTLRObject
 
 /**
- *  A rendered string that displays the fund amount and currency to the user.
+ *  A rendered string that displays the purchase amount and currency (for
+ *  example, `$1.00`) to the user.
  */
 @property(nonatomic, copy, nullable) NSString *amountDisplayString;
 
 /**
- *  The amount purchased by the user, in micros (1,750,000 micros = 1.75).
+ *  The amount purchased by the user, in micros of the purchase currency
+ *  (1,750,000 micros = 1.75).
  *
  *  Uses NSNumber of unsignedLongLongValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *amountMicros;
 
-/** The currency in which the purchase was made. */
+/**
+ *  The currency in which the purchase was made, specified as an [ISO
+ *  4217](https://en.wikipedia.org/wiki/ISO_4217) currency code.
+ */
 @property(nonatomic, copy, nullable) NSString *currency;
 
 /** Information about the Super Sticker. */
 @property(nonatomic, strong, nullable) GTLRYouTube_SuperStickerMetadata *superStickerMetadata;
 
 /**
- *  The tier in which the amount belongs. Lower amounts belong to lower tiers.
- *  The lowest tier is `1`.
+ *  The tier for the paid message, matching the `snippet.messageType` property
+ *  in a
+ *  [superChatEvent](https://developers.google.com/youtube/data/reference/rest/v3/superChatEvents#SuperChatEvent)
+ *  resource. The tier is based on the purchase amount and determines the
+ *  highlight color in the live chat UI, maximum message length, and ticker pin
+ *  duration. Super Chat tiers, which also cover Super Stickers, are documented
+ *  in the [YouTube Help
+ *  Center](https://support.google.com/youtube/answer/7277005); the lowest
+ *  purchase amount is tier `1`.
  *
  *  Uses NSNumber of unsignedIntValue.
  */
@@ -10172,8 +10795,8 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_LiveChatUserBannedMessageDetails : GTLRObject
 
 /**
- *  The duration of the ban. This property is only present if the `banType` is
- *  `temporary`.
+ *  The duration of the ban, in seconds. This property is only present if
+ *  `banType` is `temporary`.
  *
  *  Uses NSNumber of unsignedLongLongValue.
  */
@@ -10183,13 +10806,15 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) GTLRYouTube_ChannelProfileDetails *bannedUserDetails;
 
 /**
- *  The type of ban.
+ *  The type of ban. Valid values are `permanent` and `temporary`.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_LiveChatUserBannedMessageDetails_BanType_Permanent
- *        Value "permanent"
+ *        The user is permanently banned from the live chat. (Value:
+ *        "permanent")
  *    @arg @c kGTLRYouTube_LiveChatUserBannedMessageDetails_BanType_Temporary
- *        Value "temporary"
+ *        The user is temporarily timed out from the live chat. (Value:
+ *        "temporary")
  */
 @property(nonatomic, copy, nullable) NSString *banType;
 
@@ -10197,24 +10822,29 @@ GTLR_DEPRECATED
 
 
 /**
- *  A live stream describes a live ingestion point.
+ *  A `liveStream` resource contains information about the video stream that you
+ *  are transmitting to YouTube. The stream provides the content that is
+ *  broadcast to YouTube users. Once created, a `liveStream` resource can be
+ *  bound to one or more
+ *  [`liveBroadcast`](https://developers.google.com/youtube/data/reference/rest/v3/liveBroadcasts)
+ *  resources.
  */
 @interface GTLRYouTube_LiveStream : GTLRObject
 
 /**
- *  The cdn object defines the live stream's content delivery network (CDN)
+ *  The `cdn` object defines the live stream's content delivery network (CDN)
  *  settings. These settings provide details about the manner in which you
  *  stream your content to YouTube.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_CdnSettings *cdn;
 
 /**
- *  The content_details object contains information about the stream, including
+ *  The `contentDetails` object contains information about the stream, including
  *  the closed captions ingestion URL.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_LiveStreamContentDetails *contentDetails;
 
-/** Etag of this resource. */
+/** Output only. Etag of this resource. */
 @property(nonatomic, copy, nullable) NSString *ETag;
 
 /**
@@ -10225,18 +10855,20 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *identifier;
 
 /**
- *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#liveStream".
+ *  Output only. Identifies what kind of resource this is. Value: the fixed
+ *  string `"youtube#liveStream"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
 /**
- *  The snippet object contains basic details about the stream, including its
+ *  The `snippet` object contains basic details about the stream, including its
  *  channel, title, and description.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_LiveStreamSnippet *snippet;
 
-/** The status object contains information about live stream's status. */
+/**
+ *  The `status` object contains information about the live stream's status.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_LiveStreamStatus *status;
 
 @end
@@ -10248,17 +10880,28 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_LiveStreamConfigurationIssue : GTLRObject
 
 /**
- *  The long-form description of the issue and how to resolve it.
+ *  Output only. A detailed description of the issue and, when possible, how to
+ *  resolve it. See [Configuration Issues for LiveStream
+ *  Resources](https://developers.google.com/youtube/data/reference/rest/v3/liveStreams/health_status_messages)
+ *  for details.
  *
  *  Remapped to 'descriptionProperty' to avoid NSObject's 'description'.
  */
 @property(nonatomic, copy, nullable) NSString *descriptionProperty;
 
-/** The short-form reason for this issue. */
+/**
+ *  Output only. A short description of the issue. See [Configuration Issues for
+ *  LiveStream
+ *  Resources](https://developers.google.com/youtube/data/reference/rest/v3/liveStreams/health_status_messages)
+ *  for the reason associated with each issue type.
+ */
 @property(nonatomic, copy, nullable) NSString *reason;
 
 /**
- *  How severe this issue is to the stream.
+ *  Output only. Indicates how severe the issue is to the stream. `info` means
+ *  the video is broadcast to viewers with no adverse effect on performance;
+ *  `warning` means the video is broadcast to viewers, but performance isn't
+ *  optimal; `error` means the video can't be broadcast to viewers.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_LiveStreamConfigurationIssue_Severity_Error Value
@@ -10271,7 +10914,10 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *severity;
 
 /**
- *  The kind of error happening.
+ *  Output only. Identifies the type of configuration issue affecting the
+ *  stream. See [Configuration Issues for LiveStream
+ *  Resources](https://developers.google.com/youtube/data/reference/rest/v3/liveStreams/health_status_messages)
+ *  for issue details. The `videoResolutionSuboptimal` enum value isn't emitted.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_LiveStreamConfigurationIssue_Type_AudioBitrateHigh
@@ -10353,23 +10999,28 @@ GTLR_DEPRECATED
  */
 @interface GTLRYouTube_LiveStreamContentDetails : GTLRObject
 
-/** The ingestion URL where the closed captions of this stream are sent. */
+/**
+ *  Output only. The ingestion URL where the closed captions of this stream are
+ *  sent.
+ */
 @property(nonatomic, copy, nullable) NSString *closedCaptionsIngestionUrl;
 
 /**
  *  Indicates whether the stream is reusable, which means that it can be bound
  *  to multiple broadcasts. It is common for broadcasters to reuse the same
  *  stream for many different broadcasts if those broadcasts occur at different
- *  times. If you set this value to false, then the stream will not be reusable,
- *  which means that it can only be bound to one broadcast. Non-reusable streams
- *  differ from reusable streams in the following ways: * A non-reusable stream
- *  can only be bound to one broadcast. * A non-reusable stream might be deleted
- *  by an automated process after the broadcast ends. * The
- *  [`liveStreams.list`](https://developers.google.com/youtube/data/live/reference/rest/v3/liveStreams/list)
- *  method does not list non-reusable streams if you call the method and set the
- *  mine parameter to true. The only way to use that method to retrieve the
- *  resource for a non-reusable stream is to use the id parameter to identify
- *  the stream.
+ *  times. The default value is `true`, and this property can't be changed after
+ *  the stream is created. If you set this value to `false`, the stream isn't
+ *  reusable, which means that it can only be bound to one broadcast.
+ *  Non-reusable streams differ from reusable streams in the following ways: * A
+ *  non-reusable stream can only be bound to one broadcast. * A non-reusable
+ *  stream might be deleted by an automated process after the broadcast ends. *
+ *  The
+ *  [`liveStreams.list`](https://developers.google.com/youtube/data/reference/rest/v3/liveStreams/list)
+ *  method doesn't list non-reusable streams if you call the method and set the
+ *  `mine` parameter to `true`. The only way to retrieve the resource for a
+ *  non-reusable stream using that method is to specify the stream's `id`
+ *  parameter.
  *
  *  Uses NSNumber of boolValue.
  */
@@ -10383,18 +11034,26 @@ GTLR_DEPRECATED
  */
 @interface GTLRYouTube_LiveStreamHealthStatus : GTLRObject
 
-/** The configurations issues on this stream */
+/** Output only. A list of configuration issues affecting the stream. */
 @property(nonatomic, strong, nullable) NSArray<GTLRYouTube_LiveStreamConfigurationIssue *> *configurationIssues;
 
 /**
- *  The last time this status was updated (in seconds)
+ *  Output only. The last time that the stream's health status was updated, as a
+ *  UNIX timestamp in seconds. The API doesn't populate this field.
  *
  *  Uses NSNumber of unsignedLongLongValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *lastUpdateTimeSeconds;
 
 /**
- *  The status code of this stream
+ *  Output only. The health status code of the stream. Live health data is
+ *  populated only when `status.streamStatus` is `active`; otherwise the value
+ *  is `noData`. Valid values: `good` (no configuration issues with severity
+ *  `warning` or worse), `ok` (one or more configuration issues with severity
+ *  `warning`, and none with severity `error`), `bad` (one or more configuration
+ *  issues with severity `error`), and `noData` (YouTube's live streaming
+ *  servers have no health information for the stream). The `revoked` enum value
+ *  isn't returned.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_LiveStreamHealthStatus_Status_Bad Value "bad"
@@ -10444,6 +11103,7 @@ GTLR_DEPRECATED
  */
 @property(nonatomic, copy, nullable) NSString *nextPageToken;
 
+/** Encapsulates paging information for the result set. */
 @property(nonatomic, strong, nullable) GTLRYouTube_PageInfo *pageInfo;
 
 /**
@@ -10466,30 +11126,36 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_LiveStreamSnippet : GTLRObject
 
 /**
- *  The ID that YouTube uses to uniquely identify the channel that is
- *  transmitting the stream.
+ *  Output only. The ID that YouTube uses to uniquely identify the channel that
+ *  is transmitting the stream.
  */
 @property(nonatomic, copy, nullable) NSString *channelId;
 
 /**
- *  The stream's description. The value cannot be longer than 10000 characters.
+ *  The stream's description. The value can't exceed 10,000 bytes (UTF-8
+ *  encoded) and can't contain `<` or `>` characters. Leading and trailing
+ *  whitespace is trimmed.
  *
  *  Remapped to 'descriptionProperty' to avoid NSObject's 'description'.
  */
 @property(nonatomic, copy, nullable) NSString *descriptionProperty;
 
 /**
- *  isDefaultStream
+ *  Output only. Deprecated: Indicates whether this stream is the channel's
+ *  default stream. YouTube stopped creating default streams in October 2020, so
+ *  this value is `false` for streams created after that time.
  *
  *  Uses NSNumber of boolValue.
  */
-@property(nonatomic, strong, nullable) NSNumber *isDefaultStream;
+@property(nonatomic, strong, nullable) NSNumber *isDefaultStream GTLR_DEPRECATED;
 
 /** The date and time that the stream was created. */
 @property(nonatomic, strong, nullable) GTLRDateTime *publishedAt;
 
 /**
- *  The stream's title. The value must be between 1 and 128 characters long.
+ *  The stream's title. The value must be between 1 and 128 characters long and
+ *  can't contain `<` or `>` characters. Leading and trailing whitespace is
+ *  trimmed.
  */
 @property(nonatomic, copy, nullable) NSString *title;
 
@@ -10501,11 +11167,18 @@ GTLR_DEPRECATED
  */
 @interface GTLRYouTube_LiveStreamStatus : GTLRObject
 
-/** The health status of the stream. */
+/**
+ *  Output only. Contains information about the live stream's health status,
+ *  which helps identify, diagnose, and resolve streaming problems.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_LiveStreamHealthStatus *healthStatus;
 
 /**
- *  streamStatus
+ *  Output only. The stream's status. The API returns `ready` (the stream has
+ *  valid CDN settings), `active` (YouTube is receiving data on the stream), or
+ *  `inactive` (YouTube isn't receiving data on the stream). Legacy enum values
+ *  `created` (stream created without valid CDN settings) and `error` (an error
+ *  condition exists on the stream) aren't returned.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_LiveStreamStatus_StreamStatus_Active Value "active"
@@ -10552,9 +11225,15 @@ GTLR_DEPRECATED
 
 
 /**
- *  A *member* resource represents a member for a YouTube channel. A member
- *  provides recurring monetary support to a creator and receives special
- *  benefits.
+ *  A `member` resource represents a channel member for a YouTube channel. A
+ *  member provides recurring monetary support to a creator and receives special
+ *  benefits. For example, members can chat when the creator turns on
+ *  members-only mode for a chat. The following access restrictions apply: *
+ *  Access to the `members` endpoint is limited to YouTube creators who have a
+ *  dedicated YouTube Partner Manager. * Access requires allowlisting through
+ *  your YouTube Partner Manager. Because of this allowlisting process, the
+ *  `youtube.channel-memberships.creator` OAuth scope doesn't go through the
+ *  standard Google Cloud OAuth verification process.
  */
 @interface GTLRYouTube_Member : GTLRObject
 
@@ -10563,11 +11242,11 @@ GTLR_DEPRECATED
 
 /**
  *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#member".
+ *  `"youtube#member"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
-/** The snippet object contains basic details about the member. */
+/** The `snippet` object contains basic details about the member. */
 @property(nonatomic, strong, nullable) GTLRYouTube_MemberSnippet *snippet;
 
 @end
@@ -10599,17 +11278,24 @@ GTLR_DEPRECATED
 
 /**
  *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#memberListResponse".
+ *  `"youtube#memberListResponse"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
 /**
- *  The token that can be used as the value of the pageToken parameter to
- *  retrieve the next page in the result set.
+ *  The token that can be used as the value of the `pageToken` parameter to
+ *  retrieve the next page in the result set. Tokens expire after a limited time
+ *  and return HTTP 400 `invalidPageToken` if reused after expiration. If a
+ *  token expires, discard it and call the API without `pageToken` to start a
+ *  new request.
  */
 @property(nonatomic, copy, nullable) NSString *nextPageToken;
 
+/**
+ *  The `pageInfo` object encapsulates paging information for the result set.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_PageInfo *pageInfo;
+
 @property(nonatomic, strong, nullable) GTLRYouTube_TokenPagination *tokenPagination GTLR_DEPRECATED;
 
 /** The visitorId identifies the visitor. */
@@ -10624,28 +11310,49 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_MembershipsDetails : GTLRObject
 
 /**
- *  Ids of all levels that the user has access to. This includes the currently
- *  active level and all other levels that are included because of a higher
- *  purchase.
+ *  IDs of all membership levels that the member can access, including the
+ *  active level and all lower levels included through that membership.
  */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *accessibleLevels;
 
-/** Id of the highest level that the user has access to at the moment. */
+/**
+ *  The ID of the highest membership level that the member channel can access.
+ *  Corresponds to the
+ *  [`id`](https://developers.google.com/youtube/data/reference/rest/v3/membershipsLevels#MembershipsLevel.FIELDS.id)
+ *  property of a `membershipsLevel` resource.
+ */
 @property(nonatomic, copy, nullable) NSString *highestAccessibleLevel;
 
 /**
- *  Display name for the highest level that the user has access to at the
- *  moment.
+ *  The display name of the highest membership level that the member channel can
+ *  access. Corresponds to the `snippet.levelDetails.displayName` property of a
+ *  [`membershipsLevel`](https://developers.google.com/youtube/data/reference/rest/v3/membershipsLevels)
+ *  resource. Omitted if the level isn't publicly available (for example, if it
+ *  was rejected or removed).
  */
 @property(nonatomic, copy, nullable) NSString *highestAccessibleLevelDisplayName;
 
 /**
- *  Data about memberships duration without taking into consideration pricing
- *  levels.
+ *  Information about the overall duration of the member's membership without
+ *  regard to pricing levels. The `membershipsDurationAtLevels` array contains
+ *  duration details for each individual level the member can access. For
+ *  example, suppose a member joins at level 1 in January through March, has no
+ *  membership in April and May, restarts at level 1 in June, and upgrades to
+ *  level 2 in August. An API call in October returns: ```json
+ *  "membershipsDetails": { "membershipsDuration": { "memberSince":
+ *  "2020-06-01T12:00:00.000000Z", "memberTotalDurationMonths": 7 },
+ *  "membershipsDurationAtLevels": [ { "level": "level_1_ID", "memberSince":
+ *  "2020-06-01T12:00:00.000000Z", "memberTotalDurationMonths": 7 }, { "level":
+ *  "level_2_ID", "memberSince": "2020-08-01T12:00:00.000000Z",
+ *  "memberTotalDurationMonths": 2 } ] } ```
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_MembershipsDuration *membershipsDuration;
 
-/** Data about memberships duration on particular pricing levels. */
+/**
+ *  Duration details for each membership level that the member can access. Each
+ *  item covers a level included in `accessibleLevels` for which a duration
+ *  summary is available.
+ */
 @property(nonatomic, strong, nullable) NSArray<GTLRYouTube_MembershipsDurationAtLevel *> *membershipsDurationAtLevels;
 
 @end
@@ -10657,14 +11364,17 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_MembershipsDuration : GTLRObject
 
 /**
- *  The date and time when the user became a continuous member across all
- *  levels.
+ *  The date and time when the member's continuous active membership started
+ *  across all levels, formatted in UTC ISO 8601
+ *  (`YYYY-MM-DDThh:mm:ss.ssssssZ`). Different periods of that continuous
+ *  membership might have been spent at different levels.
  */
 @property(nonatomic, copy, nullable) NSString *memberSince;
 
 /**
- *  The cumulative time the user has been a member across all levels in complete
- *  months (the time is rounded down to the nearest integer).
+ *  The cumulative number of complete months (rounded down to the nearest
+ *  integer) that the user has been a member across all levels. This total
+ *  doesn't imply that the membership was continuous for that entire duration.
  *
  *  Uses NSNumber of intValue.
  */
@@ -10678,18 +11388,25 @@ GTLR_DEPRECATED
  */
 @interface GTLRYouTube_MembershipsDurationAtLevel : GTLRObject
 
-/** Pricing level ID. */
+/**
+ *  The membership level ID. Corresponds to the
+ *  [`id`](https://developers.google.com/youtube/data/reference/rest/v3/membershipsLevels#MembershipsLevel.FIELDS.id)
+ *  property of a `membershipsLevel` resource.
+ */
 @property(nonatomic, copy, nullable) NSString *level;
 
 /**
- *  The date and time when the user became a continuous member for the given
- *  level.
+ *  The date and time from which the member has continuously had access to the
+ *  specified level, formatted in UTC ISO 8601 (`YYYY-MM-DDThh:mm:ss.ssssssZ`).
+ *  Different periods of access might have been spent at higher levels.
  */
 @property(nonatomic, copy, nullable) NSString *memberSince;
 
 /**
- *  The cumulative time the user has been a member for the given level in
- *  complete months (the time is rounded down to the nearest integer).
+ *  The cumulative number of complete months (rounded down to the nearest
+ *  integer) that the user has had access to the specified level, including time
+ *  spent at higher levels. This total doesn't imply continuous access for that
+ *  entire duration.
  *
  *  Uses NSNumber of intValue.
  */
@@ -10699,10 +11416,11 @@ GTLR_DEPRECATED
 
 
 /**
- *  A *membershipsLevel* resource represents an offer made by YouTube creators
- *  for their fans. Users can become members of the channel by joining one of
- *  the available levels. They will provide recurring monetary support and
- *  receives special benefits.
+ *  A `membershipsLevel` resource identifies a pricing level managed by a
+ *  YouTube creator for channel memberships. Users can become channel members by
+ *  joining an available level to provide recurring monetary support and receive
+ *  perks. This resource is available only for the channel-memberships-enabled
+ *  YouTube channel that authorized the API request.
  */
 @interface GTLRYouTube_MembershipsLevel : GTLRObject
 
@@ -10710,7 +11428,8 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *ETag;
 
 /**
- *  The ID that YouTube assigns to uniquely identify the memberships level.
+ *  The ID that YouTube assigns to uniquely identify the membership level. This
+ *  value doesn't change even if the level's display name changes.
  *
  *  identifier property maps to 'id' in JSON (to avoid Objective C's 'id').
  */
@@ -10718,11 +11437,11 @@ GTLR_DEPRECATED
 
 /**
  *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#membershipsLevelListResponse".
+ *  `"youtube#membershipsLevel"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
-/** The snippet object contains basic details about the level. */
+/** The `snippet` object contains basic details about the membership level. */
 @property(nonatomic, strong, nullable) GTLRYouTube_MembershipsLevelSnippet *snippet;
 
 @end
@@ -10743,7 +11462,8 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *eventId GTLR_DEPRECATED;
 
 /**
- *  A list of pricing levels offered by a creator to the fans.
+ *  A list of `membershipsLevel` resources owned by the channel that authorized
+ *  the API request.
  *
  *  @note This property is used to support NSFastEnumeration and indexed
  *        subscripting on this class.
@@ -10752,11 +11472,11 @@ GTLR_DEPRECATED
 
 /**
  *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#membershipsLevelListResponse".
+ *  `"youtube#membershipsLevelListResponse"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
-/** The visitorId identifies the visitor. */
+/** Identifies the visitor. */
 @property(nonatomic, copy, nullable) NSString *visitorId GTLR_DEPRECATED;
 
 @end
@@ -10767,7 +11487,7 @@ GTLR_DEPRECATED
  */
 @interface GTLRYouTube_MembershipsLevelSnippet : GTLRObject
 
-/** The id of the channel that's offering channel memberships. */
+/** The YouTube channel ID of the creator that owns the pricing level. */
 @property(nonatomic, copy, nullable) NSString *creatorChannelId;
 
 /** Details about the pricing level. */
@@ -10781,45 +11501,58 @@ GTLR_DEPRECATED
  */
 @interface GTLRYouTube_MemberSnippet : GTLRObject
 
-/** The id of the channel that's offering memberships. */
+/** The YouTube channel ID of the creator that offers memberships. */
 @property(nonatomic, copy, nullable) NSString *creatorChannelId;
 
-/** Details about the member. */
+/**
+ *  Profile data about the YouTube channel paying for the membership. A channel
+ *  can have members whose profile data is unavailable (for example, members who
+ *  deleted their channels while still paying for memberships). API responses
+ *  include `member` resources for those members to keep counts accurate,
+ *  omitting `memberDetails` (so `channelId` isn't available as a unique
+ *  identifier) while still populating `membershipsDetails`. When populated,
+ *  `memberDetails.displayName` returns the member channel's `\@handle`, and
+ *  `memberDetails.channelId` uniquely identifies the member.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_ChannelProfileDetails *memberDetails;
 
-/** Details about the user's membership. */
+/** Membership details for the member channel. */
 @property(nonatomic, strong, nullable) GTLRYouTube_MembershipsDetails *membershipsDetails;
 
 @end
 
 
 /**
- *  Settings and Info of the monitor stream
+ *  Settings and details of the monitor stream.
  */
 @interface GTLRYouTube_MonitorStreamInfo : GTLRObject
 
 /**
- *  If you have set the
- *  [`enableMonitorStream`](https://developers.google.com/youtube/data/live/reference/rest/v3/liveBroadcasts#contentDetails.monitorStream.enableMonitorStream)
- *  property to true, then this property determines the length of the live
- *  broadcast delay.
+ *  Length of the live broadcast delay in milliseconds when
+ *  `enableMonitorStream` is `true`. The default value is `0`. Nonzero delays
+ *  aren't supported with `low` or `ultraLow` latency. This property is required
+ *  in `liveBroadcasts.update` when `part` includes `contentDetails` and
+ *  `enableMonitorStream` is `true`.
  *
  *  Uses NSNumber of unsignedIntValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *broadcastStreamDelayMs;
 
-/** HTML code that embeds a player that plays the monitor stream. */
+/**
+ *  Output only. HTML code that embeds a player for the monitor stream,
+ *  populated when `enableMonitorStream` is `true`.
+ */
 @property(nonatomic, copy, nullable) NSString *embedHtml;
 
 /**
- *  This value determines whether the monitor stream is enabled for the
- *  broadcast. If the monitor stream is enabled, then YouTube will broadcast the
- *  event content on a special stream intended only for the broadcaster's
- *  consumption. The broadcaster can use the stream to review the event content
- *  and also to identify the optimal times to insert cuepoints. You need to set
- *  this value to true if you intend to have a broadcast delay for your event.
- *  *Note:* This property cannot be updated once the broadcast is in the testing
- *  or live state.
+ *  Whether the monitor stream is enabled for the broadcast. When `true` (the
+ *  default), YouTube streams event content to a special stream visible only to
+ *  the broadcaster so you can review the video before going live, and you must
+ *  change the broadcast status to `testing` before moving to `live`. Set this
+ *  to `true` to use `broadcastStreamDelayMs`. When `false`, you can move
+ *  directly to `live`. This property is required in `liveBroadcasts.update`
+ *  when `part` includes `contentDetails`, and can't be modified once `testing`
+ *  or `live` starts.
  *
  *  Uses NSNumber of boolValue.
  */
@@ -10852,30 +11585,28 @@ GTLR_DEPRECATED
 
 
 /**
- *  A *playlist* resource represents a YouTube playlist. A playlist is a
+ *  A `playlist` resource represents a YouTube playlist. A playlist is a
  *  collection of videos that can be viewed sequentially and shared with other
- *  users. A playlist can contain up to 200 videos, and YouTube does not limit
- *  the number of playlists that each user creates. By default, playlists are
- *  publicly visible to other users, but playlists can be public or private.
- *  YouTube also uses playlists to identify special collections of videos for a
- *  channel, such as: * uploaded videos * favorite videos * positively rated
- *  (liked) videos * watch history * watch later To be more specific, these
- *  lists are associated with a channel, which is a collection of a person,
- *  group, or company's videos, playlists, and other YouTube information. You
- *  can retrieve the playlist IDs for each of these lists from the [`channel
- *  resource`](https://developers.google.com/youtube/data/reference/rest/v3/channels)
- *  for a given channel. You can then use the
+ *  users. Playlists can be `public`, `private`, or `unlisted`; playlists
+ *  created with the API default to `private`. YouTube also uses playlists to
+ *  identify special collections of videos for a channel, such as uploaded
+ *  videos and positively rated (liked) videos. These lists are associated with
+ *  a channel, and you can retrieve their playlist IDs from the [channel
+ *  resource](https://developers.google.com/youtube/data/reference/rest/v3/channels).
+ *  You can call
  *  [`playlistItems.list`](https://developers.google.com/youtube/data/reference/rest/v3/playlistItems/list)
- *  method to retrieve any of those lists. You can also add or remove items from
- *  those lists by calling the
+ *  to retrieve any of those lists, and
  *  [`playlistItems.insert`](https://developers.google.com/youtube/data/reference/rest/v3/playlistItems/insert)
- *  and
+ *  or
  *  [`playlistItems.delete`](https://developers.google.com/youtube/data/reference/rest/v3/playlistItems/delete)
- *  methods.
+ *  to add or remove items from supported lists.
  */
 @interface GTLRYouTube_Playlist : GTLRObject
 
-/** The contentDetails object contains information like video count. */
+/**
+ *  Output only. The `contentDetails` object contains information about the
+ *  playlist content, including the number of videos in the playlist.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_PlaylistContentDetails *contentDetails;
 
 /** Etag of this resource. */
@@ -10889,34 +11620,44 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *identifier;
 
 /**
- *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#playlist".
+ *  Output only. Identifies what kind of resource this is. Value: the fixed
+ *  string `"youtube#playlist"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
-/** Localizations for different languages */
+/**
+ *  The `localizations` object encapsulates translations of the playlist's
+ *  metadata. Each map key is a [BCP-47](https://www.rfc-editor.org/info/bcp47/)
+ *  language code identifying the language of the localized title and
+ *  description. Read responses include this object only when the playlist has a
+ *  `defaultLanguage` or translations set.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_Playlist_Localizations *localizations;
 
 /**
- *  The player object contains information that you would use to play the
- *  playlist in an embedded player.
+ *  Output only. The `player` object contains information that you use to play
+ *  the playlist in an embedded player.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_PlaylistPlayer *player;
 
 /**
- *  The snippet object contains basic details about the playlist, such as its
+ *  The `snippet` object contains basic details about the playlist, such as its
  *  title and description.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_PlaylistSnippet *snippet;
 
-/** The status object contains status information for the playlist. */
+/** The `status` object contains status information for the playlist. */
 @property(nonatomic, strong, nullable) GTLRYouTube_PlaylistStatus *status;
 
 @end
 
 
 /**
- *  Localizations for different languages
+ *  The `localizations` object encapsulates translations of the playlist's
+ *  metadata. Each map key is a [BCP-47](https://www.rfc-editor.org/info/bcp47/)
+ *  language code identifying the language of the localized title and
+ *  description. Read responses include this object only when the playlist has a
+ *  `defaultLanguage` or translations set.
  *
  *  @note This class is documented as having more properties of
  *        GTLRYouTube_PlaylistLocalization. Use @c -additionalJSONKeys and @c
@@ -10933,7 +11674,7 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_PlaylistContentDetails : GTLRObject
 
 /**
- *  The number of videos in the playlist.
+ *  Output only. The number of videos in the playlist.
  *
  *  Uses NSNumber of unsignedIntValue.
  */
@@ -10943,23 +11684,29 @@ GTLR_DEPRECATED
 
 
 /**
- *  GTLRYouTube_PlaylistImage
+ *  A `playlistImage` resource identifies a thumbnail image associated with a
+ *  playlist.
  */
 @interface GTLRYouTube_PlaylistImage : GTLRObject
 
 /**
- *  Identifies this resource (playlist id and image type).
+ *  The ID that YouTube uses to uniquely identify the playlist image (combines
+ *  the playlist ID and image type).
  *
  *  identifier property maps to 'id' in JSON (to avoid Objective C's 'id').
  */
 @property(nonatomic, copy, nullable) NSString *identifier;
 
 /**
- *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#playlistImages".
+ *  Output only. Identifies what kind of resource this is. Value: the fixed
+ *  string `"youtube#playlistImage"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
+/**
+ *  The `snippet` object contains basic details about the playlist image, such
+ *  as its associated playlist, type, and dimensions.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_PlaylistImageSnippet *snippet;
 
 @end
@@ -10976,7 +11723,7 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_PlaylistImageListResponse : GTLRCollectionObject
 
 /**
- *  items
+ *  A list of playlist images that match the request criteria.
  *
  *  @note This property is used to support NSFastEnumeration and indexed
  *        subscripting on this class.
@@ -10985,12 +11732,12 @@ GTLR_DEPRECATED
 
 /**
  *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#playlistImageListResponse".
+ *  `"youtube#playlistImageListResponse"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
 /**
- *  The token that can be used as the value of the pageToken parameter to
+ *  The token that can be used as the value of the `pageToken` parameter to
  *  retrieve the next page in the result set.
  */
 @property(nonatomic, copy, nullable) NSString *nextPageToken;
@@ -10999,7 +11746,7 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) GTLRYouTube_PageInfo *pageInfo;
 
 /**
- *  The token that can be used as the value of the pageToken parameter to
+ *  The token that can be used as the value of the `pageToken` parameter to
  *  retrieve the previous page in the result set.
  */
 @property(nonatomic, copy, nullable) NSString *prevPageToken;
@@ -11008,49 +11755,35 @@ GTLR_DEPRECATED
 
 
 /**
- *  A *playlistImage* resource identifies another resource, such as a image,
- *  that is associated with a playlist. In addition, the playlistImage resource
- *  contains details about the included resource that pertain specifically to
- *  how that resource is used in that playlist. YouTube uses playlists to
- *  identify special collections of videos for a channel, such as: * uploaded
- *  videos * favorite videos * positively rated (liked) videos * watch history
- *  To be more specific, these lists are associated with a channel, which is a
- *  collection of a person, group, or company's videos, playlists, and other
- *  YouTube information. You can retrieve the playlist IDs for each of these
- *  lists from the [`channel
- *  resource`](https://developers.google.com/youtube/data/reference/rest/v3/channels)
- *  for a given channel. You can then use the
- *  [`playlistImages.list`](https://developers.google.com/youtube/data/reference/rest/v3/playlistImages/list)
- *  method to retrieve image data for any of those playlists. You can also add
- *  or remove images from those lists by calling the
- *  [`playlistImages.insert`](https://developers.google.com/youtube/data/reference/rest/v3/playlistImages/insert)
- *  and
- *  [`playlistImages.delete`](https://developers.google.com/youtube/data/reference/rest/v3/playlistImages/delete)
- *  methods.
+ *  Basic details about a playlist image, including its associated playlist,
+ *  type, and dimensions.
  */
 @interface GTLRYouTube_PlaylistImageSnippet : GTLRObject
 
 /**
- *  The image height.
+ *  Read-only. The image height, in pixels. The server computes this value from
+ *  the uploaded image and rejects requests that specify it on insert or update.
  *
  *  Uses NSNumber of intValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *height;
 
-/** The Playlist ID of the playlist this image is associated with. */
+/** The ID of the playlist that this image is associated with. */
 @property(nonatomic, copy, nullable) NSString *playlistId;
 
 /**
- *  The image type.
+ *  The image type. `hero` identifies the main custom thumbnail image for the
+ *  playlist.
  *
  *  Likely values:
- *    @arg @c kGTLRYouTube_PlaylistImageSnippet_Type_Hero The main image that
- *        will be used for this playlist. (Value: "hero")
+ *    @arg @c kGTLRYouTube_PlaylistImageSnippet_Type_Hero The main custom
+ *        thumbnail image for the playlist. (Value: "hero")
  */
 @property(nonatomic, copy, nullable) NSString *type;
 
 /**
- *  The image width.
+ *  Read-only. The image width, in pixels. The server computes this value from
+ *  the uploaded image and rejects requests that specify it on insert or update.
  *
  *  Uses NSNumber of intValue.
  */
@@ -11060,32 +11793,22 @@ GTLR_DEPRECATED
 
 
 /**
- *  A *playlistItem* resource identifies another resource, such as a video, that
- *  is included in a playlist. In addition, the playlistItem resource contains
+ *  A `playlistItem` resource identifies another resource, such as a video, that
+ *  is included in a playlist. In addition, the `playlistItem` resource contains
  *  details about the included resource that pertain specifically to how that
- *  resource is used in that playlist. YouTube uses playlists to identify
- *  special collections of videos for a channel, such as: * uploaded videos *
- *  favorite videos * positively rated (liked) videos * watch history * watch
- *  later To be more specific, these lists are associated with a channel, which
- *  is a collection of a person, group, or company's videos, playlists, and
- *  other YouTube information. You can retrieve the playlist IDs for each of
- *  these lists from the [`channel
- *  resource`](https://developers.google.com/youtube/data/reference/rest/v3/channels)
- *  for a given channel. You can then use the
+ *  resource is used in that playlist. YouTube also uses a playlist to identify
+ *  a channel's list of uploaded videos, with each `playlistItem` in that list
+ *  representing one uploaded video. You can retrieve the playlist ID for that
+ *  list from the
+ *  [`channel`](https://developers.google.com/youtube/data/reference/rest/v3/channels)
+ *  resource for a given channel, and then call the
  *  [`playlistItems.list`](https://developers.google.com/youtube/data/reference/rest/v3/playlistItems/list)
- *  method to retrieve any of those lists. You can also add or remove items from
- *  those lists by calling the
- *  [`playlistItems.insert`](https://developers.google.com/youtube/data/reference/rest/v3/playlistItems/insert)
- *  and
- *  [`playlistItems.delete`](https://developers.google.com/youtube/data/reference/rest/v3/playlistItems/delete)
- *  methods. For example, if a user gives a positive rating to a video, you
- *  would insert that video into the liked videos playlist for that user's
- *  channel.
+ *  method to retrieve the list.
  */
 @interface GTLRYouTube_PlaylistItem : GTLRObject
 
 /**
- *  The contentDetails object is included in the resource if the included item
+ *  The `contentDetails` object is included in the resource if the included item
  *  is a YouTube video. The object contains additional information about the
  *  video.
  */
@@ -11102,19 +11825,19 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *identifier;
 
 /**
- *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#playlistItem".
+ *  Output only. Identifies what kind of resource this is. Value: the fixed
+ *  string `"youtube#playlistItem"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
 /**
- *  The snippet object contains basic details about the playlist item, such as
+ *  The `snippet` object contains basic details about the playlist item, such as
  *  its title and position in the playlist.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_PlaylistItemSnippet *snippet;
 
 /**
- *  The status object contains information about the playlist item's privacy
+ *  The `status` object contains information about the playlist item's privacy
  *  status.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_PlaylistItemStatus *status;
@@ -11127,31 +11850,23 @@ GTLR_DEPRECATED
  */
 @interface GTLRYouTube_PlaylistItemContentDetails : GTLRObject
 
-/**
- *  The time, measured in seconds from the start of the video, when the video
- *  should stop playing. (The playlist owner can specify the times when the
- *  video should start and stop playing when the video is played in the context
- *  of the playlist.) By default, assume that the video.endTime is the end of
- *  the video.
- */
+/** Deprecated: This property is ignored if set. */
 @property(nonatomic, copy, nullable) NSString *endAt GTLR_DEPRECATED;
 
-/** A user-generated note for this item. */
+/**
+ *  A user-generated note for this item. The property value has a maximum length
+ *  of 280 characters. Set this property using `playlistItems.update`.
+ */
 @property(nonatomic, copy, nullable) NSString *note;
 
-/**
- *  The time, measured in seconds from the start of the video, when the video
- *  should start playing. (The playlist owner can specify the times when the
- *  video should start and stop playing when the video is played in the context
- *  of the playlist.) The default value is 0.
- */
+/** Deprecated: This property is ignored if set. */
 @property(nonatomic, copy, nullable) NSString *startAt GTLR_DEPRECATED;
 
 /**
- *  The ID that YouTube uses to uniquely identify a video. To [retrieve the
- *  `video`
- *  resource](https://developers.google.com/youtube/data/reference/rest/v3/videos/list),
- *  set the id query parameter to this value in your API request.
+ *  Output only. The ID that YouTube uses to uniquely identify a video. To
+ *  retrieve the
+ *  [`video`](https://developers.google.com/youtube/data/reference/rest/v3/videos/list)
+ *  resource, set the `id` query parameter to this value in your API request.
  */
 @property(nonatomic, copy, nullable) NSString *videoId;
 
@@ -11171,6 +11886,7 @@ GTLR_DEPRECATED
  */
 @interface GTLRYouTube_PlaylistItemListResponse : GTLRCollectionObject
 
+/** Etag of this resource. */
 @property(nonatomic, copy, nullable) NSString *ETag;
 
 /** Serialized EventId of the request which produced this response. */
@@ -11186,12 +11902,12 @@ GTLR_DEPRECATED
 
 /**
  *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#playlistItemListResponse".
+ *  `"youtube#playlistItemListResponse"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
 /**
- *  The token that can be used as the value of the pageToken parameter to
+ *  The token that can be used as the value of the `pageToken` parameter to
  *  retrieve the next page in the result set.
  */
 @property(nonatomic, copy, nullable) NSString *nextPageToken;
@@ -11200,7 +11916,7 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) GTLRYouTube_PageInfo *pageInfo;
 
 /**
- *  The token that can be used as the value of the pageToken parameter to
+ *  The token that can be used as the value of the `pageToken` parameter to
  *  retrieve the previous page in the result set.
  */
 @property(nonatomic, copy, nullable) NSString *prevPageToken;
@@ -11214,37 +11930,42 @@ GTLR_DEPRECATED
 
 
 /**
- *  Basic details about a playlist, including title, description and thumbnails.
- *  Basic details of a YouTube Playlist item provided by the author. Next ID: 15
+ *  Basic details about a playlist item, including its title, description,
+ *  thumbnails, and position in the playlist.
  */
 @interface GTLRYouTube_PlaylistItemSnippet : GTLRObject
 
 /**
- *  The ID that YouTube uses to uniquely identify the user that added the item
- *  to the playlist.
+ *  Output only. The ID that YouTube uses to uniquely identify the channel that
+ *  owns the playlist item.
  */
 @property(nonatomic, copy, nullable) NSString *channelId;
 
-/** Channel title for the channel that the playlist item belongs to. */
+/**
+ *  Output only. The channel title of the channel that the playlist item belongs
+ *  to.
+ */
 @property(nonatomic, copy, nullable) NSString *channelTitle;
 
 /**
- *  The item's description.
+ *  Output only. The item's description. For private videos that aren't
+ *  accessible to the caller, this value is `"This video is private."`; for
+ *  deleted videos, it is `"This video is unavailable."`.
  *
  *  Remapped to 'descriptionProperty' to avoid NSObject's 'description'.
  */
 @property(nonatomic, copy, nullable) NSString *descriptionProperty;
 
 /**
- *  The ID that YouTube uses to uniquely identify thGe playlist that the
- *  playlist item is in.
+ *  The ID that YouTube uses to uniquely identify the playlist that the playlist
+ *  item is in.
  */
 @property(nonatomic, copy, nullable) NSString *playlistId;
 
 /**
  *  The order in which the item appears in the playlist. The value uses a
- *  zero-based index, so the first item has a position of 0, the second item has
- *  a position of 1, and so forth.
+ *  zero-based index, so the first item has a position of `0`, the second item
+ *  has a position of `1`, and so forth.
  *
  *  Uses NSNumber of unsignedIntValue.
  */
@@ -11254,25 +11975,37 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) GTLRDateTime *publishedAt;
 
 /**
- *  The id object contains information that can be used to uniquely identify the
- *  resource that is included in the playlist as the playlist item.
+ *  The `resourceId` object contains information that can be used to uniquely
+ *  identify the resource that is included in the playlist as the playlist item.
+ *  For playlist items, `kind` must be `youtube#video` and `videoId` identifies
+ *  the video.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_ResourceId *resourceId;
 
 /**
- *  A map of thumbnail images associated with the playlist item. For each object
- *  in the map, the key is the name of the thumbnail image, and the value is an
- *  object that contains other information about the thumbnail.
+ *  Output only. A map of thumbnail images associated with the playlist item.
+ *  For each object in the map, the key is the name of the thumbnail image, and
+ *  the value is an object that contains other information about the thumbnail.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_ThumbnailDetails *thumbnails;
 
-/** The item's title. */
+/**
+ *  Output only. The item's title. For private videos that aren't accessible to
+ *  the caller, this value is `"Private video"`; for deleted videos, it is
+ *  `"Deleted video"`.
+ */
 @property(nonatomic, copy, nullable) NSString *title;
 
-/** Channel id for the channel this video belongs to. */
+/**
+ *  Output only. The channel ID of the channel that uploaded this video. Omitted
+ *  for private or deleted videos that aren't accessible to the caller.
+ */
 @property(nonatomic, copy, nullable) NSString *videoOwnerChannelId;
 
-/** Channel title for the channel this video belongs to. */
+/**
+ *  Output only. The channel title of the channel that uploaded this video.
+ *  Omitted for private or deleted videos that aren't accessible to the caller.
+ */
 @property(nonatomic, copy, nullable) NSString *videoOwnerChannelTitle;
 
 @end
@@ -11284,7 +12017,13 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_PlaylistItemStatus : GTLRObject
 
 /**
- *  This resource's privacy status.
+ *  Output only. The playlist item's privacy status. The channel that uploaded
+ *  the video that the playlist item represents can set this value using either
+ *  the
+ *  [`videos.insert`](https://developers.google.com/youtube/data/reference/rest/v3/videos/insert)
+ *  or
+ *  [`videos.update`](https://developers.google.com/youtube/data/reference/rest/v3/videos/update)
+ *  method.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_PlaylistItemStatus_PrivacyStatus_Private Value
@@ -11316,7 +12055,7 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *eventId GTLR_DEPRECATED;
 
 /**
- *  A list of playlists that match the request criteria
+ *  A list of playlists that match the request criteria.
  *
  *  @note This property is used to support NSFastEnumeration and indexed
  *        subscripting on this class.
@@ -11325,28 +12064,28 @@ GTLR_DEPRECATED
 
 /**
  *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#playlistListResponse".
+ *  `"youtube#playlistListResponse"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
 /**
- *  The token that can be used as the value of the pageToken parameter to
+ *  The token that can be used as the value of the `pageToken` parameter to
  *  retrieve the next page in the result set.
  */
 @property(nonatomic, copy, nullable) NSString *nextPageToken;
 
-/** General pagination information. */
+/** Encapsulates paging information for the result set. */
 @property(nonatomic, strong, nullable) GTLRYouTube_PageInfo *pageInfo;
 
 /**
- *  The token that can be used as the value of the pageToken parameter to
+ *  The token that can be used as the value of the `pageToken` parameter to
  *  retrieve the previous page in the result set.
  */
 @property(nonatomic, copy, nullable) NSString *prevPageToken;
 
 @property(nonatomic, strong, nullable) GTLRYouTube_TokenPagination *tokenPagination GTLR_DEPRECATED;
 
-/** The visitorId identifies the visitor. */
+/** Identifies the visitor. */
 @property(nonatomic, copy, nullable) NSString *visitorId GTLR_DEPRECATED;
 
 @end
@@ -11358,13 +12097,13 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_PlaylistLocalization : GTLRObject
 
 /**
- *  The localized strings for playlist's description.
+ *  The localized playlist description.
  *
  *  Remapped to 'descriptionProperty' to avoid NSObject's 'description'.
  */
 @property(nonatomic, copy, nullable) NSString *descriptionProperty;
 
-/** The localized strings for playlist's title. */
+/** The localized playlist title. */
 @property(nonatomic, copy, nullable) NSString *title;
 
 @end
@@ -11375,7 +12114,7 @@ GTLR_DEPRECATED
  */
 @interface GTLRYouTube_PlaylistPlayer : GTLRObject
 
-/** An <iframe> tag that embeds a player that will play the playlist. */
+/** Output only. An `` tag that embeds a player that plays the playlist. */
 @property(nonatomic, copy, nullable) NSString *embedHtml;
 
 @end
@@ -11387,37 +12126,57 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_PlaylistSnippet : GTLRObject
 
 /**
- *  The ID that YouTube uses to uniquely identify the channel that published the
- *  playlist.
+ *  Output only. The ID that YouTube uses to uniquely identify the channel that
+ *  published the playlist.
  */
 @property(nonatomic, copy, nullable) NSString *channelId;
 
-/** The channel title of the channel that the video belongs to. */
+/**
+ *  Output only. The channel title of the channel that the playlist belongs to.
+ */
 @property(nonatomic, copy, nullable) NSString *channelTitle;
 
-/** The language of the playlist's default title and description. */
+/**
+ *  The language of the text in the `playlist` resource's `snippet.title` and
+ *  `snippet.description` properties, specified as a
+ *  [BCP-47](https://www.rfc-editor.org/info/bcp47/) language code. Required
+ *  whenever `localizations` is included in the `part` parameter on
+ *  `playlists.insert` and `playlists.update` requests.
+ */
 @property(nonatomic, copy, nullable) NSString *defaultLanguage;
 
 /**
- *  The playlist's description.
+ *  The playlist's description. The description can be up to 5,000 characters
+ *  long and can't contain HTML tags.
  *
  *  Remapped to 'descriptionProperty' to avoid NSObject's 'description'.
  */
 @property(nonatomic, copy, nullable) NSString *descriptionProperty;
 
-/** Localized title and description, read-only. */
+/**
+ *  Output only. Contains either a localized title and description for the
+ *  playlist or the title and description in the playlist's default language.
+ *  Localized text is returned when a
+ *  [`playlists.list`](https://developers.google.com/youtube/data/reference/rest/v3/playlists/list)
+ *  request specifies the `hl` parameter and localized text is available in that
+ *  language. Otherwise, metadata for the default language is returned. Use the
+ *  `localizations` object to add, update, or delete localized metadata.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_PlaylistLocalization *localized;
 
 /** The date and time that the playlist was created. */
 @property(nonatomic, strong, nullable) GTLRDateTime *publishedAt;
 
-/** Keyword tags associated with the playlist. */
+/**
+ *  Deprecated: Keyword tags associated with the playlist. YouTube no longer
+ *  supports playlist keyword tags.
+ */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *tags GTLR_DEPRECATED;
 
 /**
- *  A map of thumbnail images associated with the playlist. For each object in
- *  the map, the key is the name of the thumbnail image, and the value is an
- *  object that contains other information about the thumbnail.
+ *  Output only. A map of thumbnail images associated with the playlist. For
+ *  each object in the map, the key is the name of the thumbnail image, and the
+ *  value is an object that contains other information about the thumbnail.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_ThumbnailDetails *thumbnails;
 
@@ -11433,7 +12192,10 @@ GTLR_DEPRECATED
  */
 @property(nonatomic, copy, nullable) NSString *thumbnailVideoId;
 
-/** The playlist's title. */
+/**
+ *  The playlist's title. The title must be 1 to 150 characters long and can't
+ *  contain HTML tags.
+ */
 @property(nonatomic, copy, nullable) NSString *title;
 
 @end
@@ -11445,7 +12207,14 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_PlaylistStatus : GTLRObject
 
 /**
- *  The playlist's podcast status.
+ *  The playlist's podcast status. When set to `enabled`, the playlist is marked
+ *  as a podcast show. This property is writable only in
+ *  [`playlists.update`](https://developers.google.com/youtube/data/reference/rest/v3/playlists/update)
+ *  requests. Before setting `podcastStatus` to `enabled`, the playlist must
+ *  have a square [playlist
+ *  image](https://developers.google.com/youtube/data/reference/rest/v3/playlistImages/insert)
+ *  (aspect ratio within 5% of 1:1), or the API returns `400
+ *  failedPrecondition`.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_PlaylistStatus_PodcastStatus_Disabled Value
@@ -11455,7 +12224,8 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *podcastStatus;
 
 /**
- *  The playlist's privacy status.
+ *  The playlist's privacy status. Defaults to `private` when omitted in a
+ *  `playlists.insert` request.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_PlaylistStatus_PrivacyStatus_Private Value "private"
@@ -11542,7 +12312,7 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *eventId;
 
 /**
- *  Pagination information for token pagination.
+ *  A list of search results that match the search criteria.
  *
  *  @note This property is used to support NSFastEnumeration and indexed
  *        subscripting on this class.
@@ -11677,7 +12447,7 @@ GTLR_DEPRECATED
 
 
 /**
- *  A *subscription* resource contains information about a YouTube user
+ *  A `subscription` resource contains information about a YouTube user
  *  subscription. A subscription notifies a user when new videos are added to a
  *  channel or when another user takes one of several actions on YouTube, such
  *  as uploading a video, rating a video, or commenting on a video.
@@ -11685,34 +12455,37 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_Subscription : GTLRObject
 
 /**
- *  The contentDetails object contains basic statistics about the subscription.
+ *  The `contentDetails` object contains basic statistics about the
+ *  subscription.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_SubscriptionContentDetails *contentDetails;
 
-/** Etag of this resource. */
+/** Output only. Etag of this resource. */
 @property(nonatomic, copy, nullable) NSString *ETag;
 
 /**
- *  The ID that YouTube uses to uniquely identify the subscription.
+ *  Output only. The ID that YouTube uses to uniquely identify the subscription.
  *
  *  identifier property maps to 'id' in JSON (to avoid Objective C's 'id').
  */
 @property(nonatomic, copy, nullable) NSString *identifier;
 
 /**
- *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#subscription".
+ *  Output only. Identifies what kind of resource this is. Value: the fixed
+ *  string `"youtube#subscription"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
 /**
- *  The snippet object contains basic details about the subscription, including
- *  its title and the channel that the user subscribed to.
+ *  The `snippet` object contains basic details about the subscription,
+ *  including its title and the channel that the user subscribed to.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_SubscriptionSnippet *snippet;
 
 /**
- *  The subscriberSnippet object contains basic details about the subscriber.
+ *  Output only. The `subscriberSnippet` object contains basic details about the
+ *  subscriber. This object is empty (`{}`) if the subscriber doesn't have a
+ *  YouTube channel.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_SubscriptionSubscriberSnippet *subscriberSnippet;
 
@@ -11720,32 +12493,40 @@ GTLR_DEPRECATED
 
 
 /**
- *  Details about the content to witch a subscription refers.
+ *  Details about the content to which a subscription refers.
  */
 @interface GTLRYouTube_SubscriptionContentDetails : GTLRObject
 
 /**
- *  The type of activity this subscription is for (only uploads, everything).
+ *  The type of activity this subscription is for: `all` for all public activity
+ *  or `uploads` for uploads only. `subscriptions.insert` always creates
+ *  subscriptions with all public activity enabled; passing `uploads` only
+ *  changes the immediate response.
  *
  *  Likely values:
- *    @arg @c kGTLRYouTube_SubscriptionContentDetails_ActivityType_All Value
- *        "all"
+ *    @arg @c kGTLRYouTube_SubscriptionContentDetails_ActivityType_All All
+ *        public activity. (Value: "all")
  *    @arg @c kGTLRYouTube_SubscriptionContentDetails_ActivityType_SubscriptionActivityTypeUnspecified
  *        Value "subscriptionActivityTypeUnspecified"
- *    @arg @c kGTLRYouTube_SubscriptionContentDetails_ActivityType_Uploads Value
- *        "uploads"
+ *    @arg @c kGTLRYouTube_SubscriptionContentDetails_ActivityType_Uploads
+ *        Uploads only. (Value: "uploads")
  */
 @property(nonatomic, copy, nullable) NSString *activityType;
 
 /**
- *  The number of new items in the subscription since its content was last read.
+ *  Output only. The number of new items in the subscription since its content
+ *  was last read. `subscriptions.list` returns `0` or `1` to indicate whether
+ *  new content is available when listing the authenticated user's own
+ *  subscriptions (`mine=true`, or `channelId` matching the caller), and `0` for
+ *  `subscriptions.insert` and other `subscriptions.list` filters.
  *
  *  Uses NSNumber of unsignedIntValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *newItemCount NS_RETURNS_NOT_RETAINED;
 
 /**
- *  The approximate number of items that the subscription points to.
+ *  Output only. The approximate number of items that the subscription points
+ *  to.
  *
  *  Uses NSNumber of unsignedIntValue.
  */
@@ -11780,20 +12561,21 @@ GTLR_DEPRECATED
 
 /**
  *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#subscriptionListResponse".
+ *  `"youtube#SubscriptionListResponse"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
 /**
- *  The token that can be used as the value of the pageToken parameter to
+ *  The token that can be used as the value of the `pageToken` parameter to
  *  retrieve the next page in the result set.
  */
 @property(nonatomic, copy, nullable) NSString *nextPageToken;
 
+/** General pagination information for the result set. */
 @property(nonatomic, strong, nullable) GTLRYouTube_PageInfo *pageInfo;
 
 /**
- *  The token that can be used as the value of the pageToken parameter to
+ *  The token that can be used as the value of the `pageToken` parameter to
  *  retrieve the previous page in the result set.
  */
 @property(nonatomic, copy, nullable) NSString *prevPageToken;
@@ -11807,16 +12589,21 @@ GTLR_DEPRECATED
 
 
 /**
- *  Basic details about a subscription, including title, description and
- *  thumbnails of the subscribed item.
+ *  Basic details about a subscription, including title, description, and
+ *  thumbnails of the subscribed channel.
  */
 @interface GTLRYouTube_SubscriptionSnippet : GTLRObject
 
-/** The ID that YouTube uses to uniquely identify the subscriber's channel. */
+/**
+ *  The ID that YouTube uses to uniquely identify the subscriber's channel. The
+ *  `snippet.resourceId` object identifies the channel that the user subscribed
+ *  to. In `subscriptions.insert` requests, if this property is specified, it
+ *  must match the authenticated user's channel ID.
+ */
 @property(nonatomic, copy, nullable) NSString *channelId;
 
 /**
- *  The subscription's details.
+ *  Output only. The subscription's details.
  *
  *  Remapped to 'descriptionProperty' to avoid NSObject's 'description'.
  */
@@ -11826,52 +12613,70 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) GTLRDateTime *publishedAt;
 
 /**
- *  The id object contains information about the channel that the user
- *  subscribed to.
+ *  The `resourceId` object contains information about the channel that the user
+ *  subscribed to. For subscriptions, `resourceId.kind` is always
+ *  `"youtube#channel"` and `resourceId.channelId` identifies the subscribed
+ *  channel (`videoId` and `playlistId` aren't used). In `subscriptions.insert`
+ *  requests, `snippet.resourceId.channelId` is required.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_ResourceId *resourceId;
 
 /**
- *  A map of thumbnail images associated with the video. For each object in the
- *  map, the key is the name of the thumbnail image, and the value is an object
- *  that contains other information about the thumbnail.
+ *  Output only. A map of thumbnail images associated with the subscribed
+ *  channel. For each object in the map, the key is the name of the thumbnail
+ *  image, and the value is an object that contains the image URL. Subscriptions
+ *  populate only the `default` (88x88 px), `medium` (240x240 px), and `high`
+ *  (800x800 px) `url` fields without `width` or `height` values.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_ThumbnailDetails *thumbnails;
 
-/** The subscription's title. */
+/** Output only. The subscription's title. */
 @property(nonatomic, copy, nullable) NSString *title;
 
 @end
 
 
 /**
- *  Basic details about a subscription's subscriber including title,
- *  description, channel ID and thumbnails.
+ *  Basic details about a subscription's subscriber, including title,
+ *  description, channel ID, and thumbnails.
  */
 @interface GTLRYouTube_SubscriptionSubscriberSnippet : GTLRObject
 
-/** The channel ID of the subscriber. */
+/**
+ *  Output only. The ID that YouTube assigns to uniquely identify the
+ *  subscriber's channel.
+ */
 @property(nonatomic, copy, nullable) NSString *channelId;
 
 /**
- *  The description of the subscriber.
+ *  Output only. The description of the subscriber's channel.
  *
  *  Remapped to 'descriptionProperty' to avoid NSObject's 'description'.
  */
 @property(nonatomic, copy, nullable) NSString *descriptionProperty;
 
-/** Thumbnails for this subscriber. */
+/**
+ *  Output only. Thumbnail images for the subscriber's channel. Subscriptions
+ *  populate only the `default` (88x88 px), `medium` (240x240 px), and `high`
+ *  (800x800 px) `url` fields without `width` or `height` values.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_ThumbnailDetails *thumbnails;
 
-/** The title of the subscriber. */
+/** Output only. The title of the subscriber's channel. */
 @property(nonatomic, copy, nullable) NSString *title;
 
 @end
 
 
 /**
- *  A `__superChatEvent__` resource represents a Super Chat purchase on a
- *  YouTube channel.
+ *  A `superChatEvent` resource represents a Super Chat or Super Sticker
+ *  purchase during a YouTube live stream. In live chat, Super Chats stand out
+ *  from other messages in two ways: * Super Chats are highlighted with a color.
+ *  * Super Chats stay pinned in the ticker for a set period of time. The
+ *  highlight color, pin duration, and maximum message length depend on the
+ *  purchase amount. See the [YouTube Help
+ *  Center](https://support.google.com/youtube/answer/9178268) to learn more
+ *  about Super Chats and Super Stickers.
  */
 @interface GTLRYouTube_SuperChatEvent : GTLRObject
 
@@ -11910,11 +12715,11 @@ GTLR_DEPRECATED
 /** Etag of this resource. */
 @property(nonatomic, copy, nullable) NSString *ETag;
 
-/** Serialized EventId of the request which produced this response. */
 @property(nonatomic, copy, nullable) NSString *eventId GTLR_DEPRECATED;
 
 /**
- *  A list of Super Chat purchases that match the request criteria.
+ *  A list of Super Chat and Super Sticker purchases that match the request
+ *  criteria.
  *
  *  @note This property is used to support NSFastEnumeration and indexed
  *        subscripting on this class.
@@ -11923,20 +12728,25 @@ GTLR_DEPRECATED
 
 /**
  *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#superChatEventListResponse".
+ *  `"youtube#superChatEventListResponse"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
 /**
- *  The token that can be used as the value of the pageToken parameter to
+ *  The token that can be used as the value of the `pageToken` parameter to
  *  retrieve the next page in the result set.
  */
 @property(nonatomic, copy, nullable) NSString *nextPageToken;
 
+/**
+ *  The `pageInfo` object encapsulates paging information for the result set.
+ *  `totalResults` counts at most the 50 most recent matching events, and both
+ *  `totalResults` and `resultsPerPage` include removed events and events from
+ *  blocked users that are omitted from `items`.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_PageInfo *pageInfo;
-@property(nonatomic, strong, nullable) GTLRYouTube_TokenPagination *tokenPagination GTLR_DEPRECATED;
 
-/** The visitorId identifies the visitor. */
+@property(nonatomic, strong, nullable) GTLRYouTube_TokenPagination *tokenPagination GTLR_DEPRECATED;
 @property(nonatomic, copy, nullable) NSString *visitorId GTLR_DEPRECATED;
 
 @end
@@ -11948,53 +12758,79 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_SuperChatEventSnippet : GTLRObject
 
 /**
- *  The purchase amount, in micros of the purchase currency. e.g., 1 is
- *  represented as 1000000.
+ *  The purchase amount, in micros of the purchase currency. For example, if the
+ *  purchase amount is one dollar, the `snippet.amountMicros` property value is
+ *  `1000000`.
  *
  *  Uses NSNumber of unsignedLongLongValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *amountMicros;
 
-/** Channel id where the event occurred. */
+/**
+ *  The YouTube channel ID that identifies the channel that broadcast the live
+ *  stream associated with the Super Chat event.
+ */
 @property(nonatomic, copy, nullable) NSString *channelId;
 
-/** The text contents of the comment left by the user. */
+/**
+ *  The text content of the supporter's comment. This property is omitted for
+ *  Super Sticker events.
+ */
 @property(nonatomic, copy, nullable) NSString *commentText;
 
 /** The date and time when the event occurred. */
 @property(nonatomic, strong, nullable) GTLRDateTime *createdAt;
 
-/** The currency in which the purchase was made. ISO 4217. */
+/**
+ *  The currency in which the purchase was made. The value is an [ISO
+ *  4217](https://en.wikipedia.org/wiki/ISO_4217) currency code.
+ */
 @property(nonatomic, copy, nullable) NSString *currency;
 
 /**
- *  A rendered string that displays the purchase amount and currency (e.g.,
- *  "$1.00"). The string is rendered for the given language.
+ *  A string, such as `$1.00`, that displays the purchase amount and currency.
+ *  The string is rendered using the conventions for the language specified by
+ *  the
+ *  [`hl`](https://developers.google.com/youtube/data/reference/rest/v3/superChatEvents/list#body.QUERY_PARAMETERS.hl)
+ *  request parameter. By default, display strings use English (`en-US`)
+ *  formatting (for example, `$1.00` rather than `1,00 $`).
  */
 @property(nonatomic, copy, nullable) NSString *displayString;
 
 /**
- *  True if this event is a Super Sticker event.
+ *  Indicates whether the resource represents a Super Sticker, which is a Super
+ *  Chat purchase with an associated sticker image. This property is set to
+ *  `true` for Super Sticker events and omitted for Super Chat events; treat a
+ *  missing value as `false`. When `true`, `snippet.superStickerMetadata`
+ *  contains metadata describing the Super Sticker.
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *isSuperStickerEvent;
 
 /**
- *  The tier for the paid message, which is based on the amount of money spent
- *  to purchase the message.
+ *  The tier for the paid message, based on the purchase amount. In a
+ *  [`liveChatMessage`](https://developers.google.com/youtube/data/reference/rest/v3/liveChatMessages)
+ *  resource, this value appears in `snippet.superChatDetails.tier` (for Super
+ *  Chats) or `snippet.superStickerDetails.tier` (for Super Stickers). The tier
+ *  determines the highlight color in live chat, the maximum message length, and
+ *  how long the message stays pinned in the ticker. For tier details, see the
+ *  [YouTube Help Center](https://support.google.com/youtube/answer/9178268).
  *
  *  Uses NSNumber of unsignedIntValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *messageType;
 
 /**
- *  If this event is a Super Sticker event, this field will contain metadata
- *  about the Super Sticker.
+ *  Metadata about the Super Sticker. This object is only returned when
+ *  `snippet.isSuperStickerEvent` is `true`.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_SuperStickerMetadata *superStickerMetadata;
 
-/** Details about the supporter. */
+/**
+ *  Details about the supporter's channel. In `superChatEvent` resources,
+ *  `channelUrl` is returned as a relative path (for example, `/channel/`).
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_ChannelProfileDetails *supporterDetails;
 
 @end
@@ -12007,17 +12843,25 @@ GTLR_DEPRECATED
 
 /**
  *  Internationalized alt text that describes the sticker image and any
- *  animation associated with it.
+ *  animation associated with it. The `altTextLanguage` field identifies the
+ *  language of this text. Set the `hl` request parameter to retrieve the text
+ *  in a specific language.
  */
 @property(nonatomic, copy, nullable) NSString *altText;
 
-/** Specifies the localization language in which the alt text is returned. */
+/**
+ *  Specifies the localization language in which `altText` is returned. The
+ *  value is derived from the `hl` request parameter.
+ */
 @property(nonatomic, copy, nullable) NSString *altTextLanguage;
 
 /**
- *  Unique identifier of the Super Sticker. This is a shorter form of the
- *  alt_text that includes pack name and a recognizable characteristic of the
- *  sticker.
+ *  Unique identifier of the Super Sticker. This is a shorter form of `altText`
+ *  that includes the pack name and a recognizable characteristic of the
+ *  sticker. The sticker image is displayed in YouTube live chat, and the image
+ *  URL isn't available through the API. For reference, see the [Super Sticker
+ *  ID to URL mapping
+ *  CSV](https://youtube.googleapis.com/super_stickers/sticker_ids_to_urls.csv).
  */
 @property(nonatomic, copy, nullable) NSString *stickerId;
 
@@ -12188,12 +13032,12 @@ GTLR_DEPRECATED
 
 
 /**
- *  A thumbnail is an image representing a YouTube resource.
+ *  A thumbnail image representing a YouTube resource.
  */
 @interface GTLRYouTube_Thumbnail : GTLRObject
 
 /**
- *  (Optional) Height of the thumbnail image.
+ *  The thumbnail image's height in pixels.
  *
  *  Uses NSNumber of unsignedIntValue.
  */
@@ -12203,7 +13047,7 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *url;
 
 /**
- *  (Optional) Width of the thumbnail image.
+ *  The thumbnail image's width in pixels.
  *
  *  Uses NSNumber of unsignedIntValue.
  */
@@ -12213,39 +13057,94 @@ GTLR_DEPRECATED
 
 
 /**
- *  Internal representation of thumbnails for a YouTube resource.
+ *  Identifies different thumbnail image sizes associated with a YouTube
+ *  resource. * A resource's `snippet.thumbnails` property contains the
+ *  thumbnail images available for that resource, keyed by image size
+ *  (`default`, `medium`, `high`, and so on). * Different resource types support
+ *  different thumbnail sizes and define different dimensions for the same size
+ *  name. For example, the `default` thumbnail is 120px wide and 90px tall for a
+ *  video resource, and 88px wide and 88px tall for a channel resource. *
+ *  Resources of the same type can expose different thumbnail sizes depending on
+ *  the resolution of the original image or video. For example, higher
+ *  resolution videos or custom thumbnails can support `standard`, `maxres`,
+ *  `fhd`, `qhd`, or `uhd` images. * Each thumbnail object has `width` and
+ *  `height` properties, though these dimensions might not be returned for every
+ *  resource (for example, channel search results return only `url`). * If an
+ *  uploaded thumbnail image doesn't match the required dimensions, YouTube
+ *  resizes it without changing its aspect ratio. For standard videos, the image
+ *  isn't cropped and might include black bars to fill the frame. For YouTube
+ *  Shorts, custom thumbnail images are center-cropped to a 9:16 portrait aspect
+ *  ratio (up to 2160px wide and 3840px tall).
  */
 @interface GTLRYouTube_ThumbnailDetails : GTLRObject
 
 /**
- *  The default image for this resource.
+ *  The default thumbnail image. For a video (or a resource that refers to a
+ *  video, such as a playlist item or search result), this image is 120px wide
+ *  and 90px tall. For a channel, this image is 88px wide and 88px tall.
  *
  *  Remapped to 'defaultProperty' to avoid language reserved word 'default'.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_Thumbnail *defaultProperty;
 
-/** The full high definition (1080p) quality image for this resource. */
+/**
+ *  The full high definition (1080p) version of the thumbnail image. This image
+ *  size is available for some non-Shorts videos; YouTube generates at most one
+ *  of `fhd`, `qhd`, or `uhd` based on the highest resolution the source image
+ *  supports. This image is 1920px wide and 1080px tall.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_Thumbnail *fhd;
 
-/** The high quality image for this resource. */
+/**
+ *  A high resolution version of the thumbnail image. For a video (or a resource
+ *  that refers to a video), this image is 480px wide and 360px tall. For a
+ *  channel, this image is 800px wide and 800px tall.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_Thumbnail *high;
 
-/** The maximum resolution quality image for this resource. */
+/**
+ *  A high resolution (720p) version of the thumbnail image. This image size is
+ *  available for some videos and other resources that refer to videos, such as
+ *  playlist items or search results. This image is 1280px wide and 720px tall.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_Thumbnail *maxres;
 
-/** The medium quality image for this resource. */
+/**
+ *  A higher resolution version of the thumbnail image. For a video (or a
+ *  resource that refers to a video), this image is 320px wide and 180px tall.
+ *  For a channel, this image is 240px wide and 240px tall.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_Thumbnail *medium;
 
-/** The quad high definition (1440p / 2K) quality image for this resource. */
+/**
+ *  The quad high definition (1440p / 2K) version of the thumbnail image. This
+ *  image size is available for some non-Shorts videos; YouTube generates at
+ *  most one of `fhd`, `qhd`, or `uhd` based on the highest resolution the
+ *  source image supports. This image is 2560px wide and 1440px tall.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_Thumbnail *qhd;
 
-/** The Shorts aspect ratio (9:16) image for this resource. */
+/**
+ *  The Shorts aspect ratio (9:16) version of the thumbnail image. This image
+ *  size is available for YouTube Shorts that have a custom thumbnail set. Its
+ *  dimensions depend on the uploaded image, up to 2160px wide and 3840px tall.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_Thumbnail *shortsAspectRatio;
 
-/** The standard quality image for this resource. */
+/**
+ *  A higher resolution version of the thumbnail image than the `high`
+ *  resolution image. This image size is available for some videos and other
+ *  resources that refer to videos, such as playlist items or search results.
+ *  This image is 640px wide and 480px tall.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_Thumbnail *standard;
 
-/** The ultra-high resolution (4K) quality image for this resource. */
+/**
+ *  The ultra-high resolution (4K) version of the thumbnail image. This image
+ *  size is available for some non-Shorts videos; YouTube generates at most one
+ *  of `fhd`, `qhd`, or `uhd` based on the highest resolution the source image
+ *  supports. This image is 3840px wide and 2160px tall.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_Thumbnail *uhd;
 
 @end
@@ -12275,7 +13174,7 @@ GTLR_DEPRECATED
 
 /**
  *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#thumbnailSetResponse".
+ *  `"youtube#thumbnailSetResponse"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
@@ -12293,7 +13192,7 @@ GTLR_DEPRECATED
 
 
 /**
- *  A *video* resource represents a YouTube video.
+ *  A `video` resource represents a YouTube video.
  */
 @interface GTLRYouTube_Video : GTLRObject
 
@@ -12303,11 +13202,18 @@ GTLR_DEPRECATED
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_VideoAgeGating *ageGating;
 
+/**
+ *  The `brandPartner` object contains details about the brand partner linked to
+ *  the video for Creator Initiated Brand Partner Access (CI BPA). Linking a
+ *  brand partner automatically sets
+ *  `paidProductPlacementDetails.hasPaidProductPlacement` to `true`.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_BrandPartner *brandPartner;
 
 /**
- *  The contentDetails object contains information about the video content,
- *  including the length of the video and its aspect ratio.
+ *  The `contentDetails` object contains information about the video content,
+ *  including the length of the video and an indication of whether captions are
+ *  available for the video.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_VideoContentDetails *contentDetails;
 
@@ -12315,10 +13221,12 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *ETag;
 
 /**
- *  The fileDetails object encapsulates information about the video file that
+ *  The `fileDetails` object encapsulates information about the video file that
  *  was uploaded to YouTube, including the file's resolution, duration, audio
  *  and video codecs, stream bitrates, and more. This data can only be retrieved
- *  by the video owner.
+ *  by the video owner. Full file details are returned only when
+ *  `processingDetails.fileDetailsAvailability` is `available` (basic fields
+ *  such as `fileName` and `fileSize` can still appear from upload metadata).
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_VideoFileDetails *fileDetails;
 
@@ -12331,94 +13239,100 @@ GTLR_DEPRECATED
 
 /**
  *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#video".
+ *  `"youtube#video"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
 /**
- *  The liveStreamingDetails object contains metadata about a live video
- *  broadcast. The object will only be present in a video resource if the video
- *  is an upcoming, live, or completed live broadcast.
+ *  The `liveStreamingDetails` object contains metadata about a live video
+ *  broadcast. The object is only present in a `video` resource if the video is
+ *  an upcoming, live, or completed live broadcast.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_VideoLiveStreamingDetails *liveStreamingDetails;
 
 /**
- *  The localizations object contains localized versions of the basic details
- *  about the video, such as its title and description.
+ *  The `localizations` object contains localized versions of the basic details
+ *  about the video, such as its title and description. Each key is a
+ *  [BCP-47](https://tools.ietf.org/html/bcp47) language code, and its value
+ *  contains localized `title` and `description` properties. Setting non-empty
+ *  `localizations` requires `snippet.defaultLanguage` (or an existing default
+ *  language on update). On update, a non-empty `localizations` map replaces
+ *  existing non-default localizations.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_Video_Localizations *localizations;
 
 /**
- *  The monetizationDetails object encapsulates information about the
+ *  The `monetizationDetails` object encapsulates information about the
  *  monetization status of the video.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_VideoMonetizationDetails *monetizationDetails;
 
+/**
+ *  The `paidProductPlacementDetails` object contains information about paid
+ *  product placement in the video.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_VideoPaidProductPlacementDetails *paidProductPlacementDetails;
 
 /**
- *  The player object contains information that you would use to play the video
- *  in an embedded player.
+ *  The `player` object contains information that you would use to play the
+ *  video in an embedded player.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_VideoPlayer *player;
 
 /**
- *  The processingDetails object encapsulates information about YouTube's
+ *  The `processingDetails` object encapsulates information about YouTube's
  *  progress in processing the uploaded video file. The properties in the object
- *  identify the current processing status and an estimate of the time remaining
- *  until YouTube finishes processing the video. This part also indicates
- *  whether different types of data or content, such as file details or
- *  thumbnail images, are available for the video. The processingProgress object
- *  is designed to be polled so that the video uploaded can track the progress
- *  that YouTube has made in processing the uploaded video file. This data can
- *  only be retrieved by the video owner.
+ *  identify the processing status and an estimate of the time remaining until
+ *  YouTube finishes processing the video. This part also indicates whether
+ *  different types of data or content, such as file details or thumbnail
+ *  images, are available for the video. The `processingProgress` object is
+ *  designed to be polled so that the video uploader can track the progress that
+ *  YouTube has made in processing the uploaded video file. This data can only
+ *  be retrieved by the video owner.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_VideoProcessingDetails *processingDetails;
 
 /**
- *  The projectDetails object contains information about the project specific
- *  video metadata. b/157517979: This part was never populated after it was
- *  added. However, it sees non-zero traffic because there is generated client
- *  code in the wild that refers to it [1]. We keep this field and do NOT remove
- *  it because otherwise V3 would return an error when this part gets requested
- *  [2]. [1]
- *  https://developers.google.com/resources/api-libraries/documentation/youtube/v3/csharp/latest/classGoogle_1_1Apis_1_1YouTube_1_1v3_1_1Data_1_1VideoProjectDetails.html
- *  [2]
- *  http://google3/video/youtube/src/python/servers/data_api/common.py?l=1565-1569&rcl=344141677
+ *  Deprecated: This part is never populated. The `projectDetails` object
+ *  contains information about the project specific video metadata.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_VideoProjectDetails *projectDetails GTLR_DEPRECATED;
 
 /**
- *  The recordingDetails object encapsulates information about the location,
- *  date and address where the video was recorded.
+ *  The `recordingDetails` object encapsulates information about the location,
+ *  date, and address where the video was recorded.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_VideoRecordingDetails *recordingDetails;
 
 /**
- *  The snippet object contains basic details about the video, such as its
+ *  The `snippet` object contains basic details about the video, such as its
  *  title, description, and category.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_VideoSnippet *snippet;
 
-/** The statistics object contains statistics about the video. */
+/** The `statistics` object contains statistics about the video. */
 @property(nonatomic, strong, nullable) GTLRYouTube_VideoStatistics *statistics;
 
 /**
- *  The status object contains information about the video's uploading,
+ *  The `status` object contains information about the video's uploading,
  *  processing, and privacy statuses.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_VideoStatus *status;
 
 /**
- *  The suggestions object encapsulates suggestions that identify opportunities
- *  to improve the video quality or the metadata for the uploaded video. This
- *  data can only be retrieved by the video owner.
+ *  The `suggestions` object encapsulates suggestions that identify
+ *  opportunities to improve the video quality or the metadata for the uploaded
+ *  video. This data can only be retrieved by the video owner. The `suggestions`
+ *  object is returned when processing issues, tag suggestions, or editor
+ *  suggestions are available (`processingDetails.processingIssuesAvailability`,
+ *  `processingDetails.tagSuggestionsAvailability`, or
+ *  `processingDetails.editorSuggestionsAvailability` is `available`).
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_VideoSuggestions *suggestions;
 
 /**
- *  The topicDetails object encapsulates information about
- *  [Freebase](http://www.freebase.com) topics associated with the video.
+ *  The `topicDetails` object encapsulates information about topics associated
+ *  with the video.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_VideoTopicDetails *topicDetails;
 
@@ -12426,8 +13340,13 @@ GTLR_DEPRECATED
 
 
 /**
- *  The localizations object contains localized versions of the basic details
- *  about the video, such as its title and description.
+ *  The `localizations` object contains localized versions of the basic details
+ *  about the video, such as its title and description. Each key is a
+ *  [BCP-47](https://tools.ietf.org/html/bcp47) language code, and its value
+ *  contains localized `title` and `description` properties. Setting non-empty
+ *  `localizations` requires `snippet.defaultLanguage` (or an existing default
+ *  language on update). On update, a non-empty `localizations` map replaces
+ *  existing non-default localizations.
  *
  *  @note This class is documented as having more properties of
  *        GTLRYouTube_VideoLocalization. Use @c -additionalJSONKeys and @c
@@ -12446,32 +13365,45 @@ GTLR_DEPRECATED
 /** Additional comments regarding the abuse report. */
 @property(nonatomic, copy, nullable) NSString *comments;
 
-/** The language that the content was viewed in. */
+/**
+ *  Identifies a language spoken by the reporter (for example, `en-US`) or the
+ *  language in which the content was viewed.
+ */
 @property(nonatomic, copy, nullable) NSString *language;
 
 /**
- *  The high-level, or primary, reason that the content is abusive. The value is
- *  an abuse report reason ID.
+ *  Required. The high-level, or primary, reason that the content is abusive.
+ *  The value is an abuse report reason ID from the `id` property of a resource
+ *  returned by
+ *  [`videoAbuseReportReasons.list`](https://developers.google.com/youtube/data/reference/rest/v3/videoAbuseReportReasons/list).
  */
 @property(nonatomic, copy, nullable) NSString *reasonId;
 
 /**
  *  The specific, or secondary, reason that this content is abusive (if
- *  available). The value is an abuse report reason ID that is a valid secondary
- *  reason for the primary reason.
+ *  available). The value is a `snippet.secondaryReasons[].id` value returned by
+ *  [`videoAbuseReportReasons.list`](https://developers.google.com/youtube/data/reference/rest/v3/videoAbuseReportReasons/list)
+ *  that is a valid secondary reason for the primary reason.
  */
 @property(nonatomic, copy, nullable) NSString *secondaryReasonId;
 
-/** The ID that YouTube uses to uniquely identify the video. */
+/**
+ *  Required. The ID that YouTube uses to uniquely identify the video being
+ *  reported for containing abusive content.
+ */
 @property(nonatomic, copy, nullable) NSString *videoId;
 
 @end
 
 
 /**
- *  A `__videoAbuseReportReason__` resource identifies a reason that a video
- *  could be reported as abusive. Video abuse report reasons are used with
- *  `video.ReportAbuse`.
+ *  A `videoAbuseReportReason` resource contains information about a reason that
+ *  a video can be reported for containing abusive content. When your
+ *  application calls the
+ *  [`videos.reportAbuse`](https://developers.google.com/youtube/data/reference/rest/v3/videos/reportAbuse)
+ *  method to report an abusive video, the request uses the information from a
+ *  `videoAbuseReportReason` resource to identify the reason that the video is
+ *  being reported.
  */
 @interface GTLRYouTube_VideoAbuseReportReason : GTLRObject
 
@@ -12479,7 +13411,9 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *ETag;
 
 /**
- *  The ID of this abuse report reason.
+ *  The ID that YouTube uses to identify the reason. When calling the
+ *  [`videos.reportAbuse`](https://developers.google.com/youtube/data/reference/rest/v3/videos/reportAbuse)
+ *  method, use this value to set the `reasonId` property.
  *
  *  identifier property maps to 'id' in JSON (to avoid Objective C's 'id').
  */
@@ -12514,7 +13448,10 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *eventId GTLR_DEPRECATED;
 
 /**
- *  A list of valid abuse reasons that are used with `video.ReportAbuse`.
+ *  A list of `videoAbuseReportReason` resources that identify valid reasons for
+ *  reporting abusive videos with the
+ *  [`videos.reportAbuse`](https://developers.google.com/youtube/data/reference/rest/v3/videos/reportAbuse)
+ *  method.
  *
  *  @note This property is used to support NSFastEnumeration and indexed
  *        subscripting on this class.
@@ -12534,7 +13471,7 @@ GTLR_DEPRECATED
 
 
 /**
- *  Basic details about a video category, such as its localized title.
+ *  Basic details about an abuse report reason.
  */
 @interface GTLRYouTube_VideoAbuseReportReasonSnippet : GTLRObject
 
@@ -12556,7 +13493,9 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_VideoAbuseReportSecondaryReason : GTLRObject
 
 /**
- *  The ID of this abuse report secondary reason.
+ *  The ID that YouTube uses to identify the secondary reason. When calling the
+ *  [`videos.reportAbuse`](https://developers.google.com/youtube/data/reference/rest/v3/videos/reportAbuse)
+ *  method, use this value to set the `secondaryReasonId` property.
  *
  *  identifier property maps to 'id' in JSON (to avoid Objective C's 'id').
  */
@@ -12609,7 +13548,7 @@ GTLR_DEPRECATED
 
 
 /**
- *  A *videoCategory* resource identifies a category that has been or could be
+ *  A `videoCategory` resource identifies a category that has been or could be
  *  associated with uploaded videos.
  */
 @interface GTLRYouTube_VideoCategory : GTLRObject
@@ -12626,12 +13565,12 @@ GTLR_DEPRECATED
 
 /**
  *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#videoCategory".
+ *  `"youtube#videoCategory"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
 /**
- *  The snippet object contains basic details about the video category,
+ *  The `snippet` object contains basic details about the video category,
  *  including its title.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_VideoCategorySnippet *snippet;
@@ -12656,9 +13595,7 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *eventId GTLR_DEPRECATED;
 
 /**
- *  A list of video categories that can be associated with YouTube videos. In
- *  this map, the video category ID is the map key, and its value is the
- *  corresponding videoCategory resource.
+ *  A list of video categories that can be associated with YouTube videos.
  *
  *  @note This property is used to support NSFastEnumeration and indexed
  *        subscripting on this class.
@@ -12667,7 +13604,7 @@ GTLR_DEPRECATED
 
 /**
  *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#videoCategoryListResponse".
+ *  `"youtube#videoCategoryListResponse"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
@@ -12700,13 +13637,16 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_VideoCategorySnippet : GTLRObject
 
 /**
- *  assignable
+ *  Indicates whether videos can be associated with the category.
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *assignable;
 
-/** The YouTube channel that created the video category. */
+/**
+ *  The YouTube channel that created the video category. Value: the fixed string
+ *  `"UCBR8-60-B28hp2BmDPdntcQ"`.
+ */
 @property(nonatomic, copy, nullable) NSString *channelId;
 
 /** The video category's title. */
@@ -12721,7 +13661,7 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_VideoContentDetails : GTLRObject
 
 /**
- *  The value of captions indicates whether the video has captions or not.
+ *  Indicates whether captions are available for the video.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_VideoContentDetails_Caption_False Value "false"
@@ -12735,14 +13675,14 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) GTLRYouTube_ContentRating *contentRating;
 
 /**
- *  The countryRestriction object contains information about the countries where
- *  a video is (or is not) viewable.
+ *  The `countryRestriction` object contains information about the countries
+ *  where a video is (or is not) viewable.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_AccessPolicy *countryRestriction;
 
 /**
- *  The value of definition indicates whether the video is available in high
- *  definition or only in standard definition.
+ *  Indicates whether the video is available in high definition (`hd`) or only
+ *  in standard definition (`sd`).
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_VideoContentDetails_Definition_Hd hd (Value: "hd")
@@ -12751,19 +13691,23 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *definition;
 
 /**
- *  The value of dimension indicates whether the video is available in 3D or in
- *  2D.
+ *  Indicates whether the video is available in 3D or in 2D. Valid values are
+ *  `2d` and `3d`.
  */
 @property(nonatomic, copy, nullable) NSString *dimension;
 
 /**
- *  The length of the video. The tag value is an ISO 8601 duration in the format
- *  PT#M#S, in which the letters PT indicate that the value specifies a period
- *  of time, and the letters M and S refer to length in minutes and seconds,
- *  respectively. The # characters preceding the M and S letters are both
- *  integers that specify the number of minutes (or seconds) of the video. For
- *  example, a value of PT15M51S indicates that the video is 15 minutes and 51
- *  seconds long.
+ *  The length of the video. The value is an [ISO
+ *  8601](https://en.wikipedia.org/wiki/ISO_8601#Durations) duration. For a
+ *  video at least one minute long and less than one hour long, the duration is
+ *  formatted as `PT#M#S` (`PT` indicates a period of time, and `M` and `S`
+ *  specify minutes and seconds; for example, `PT15M51S`). For videos at least
+ *  one hour long, the format is `PT#H#M#S`. For videos at least one day long,
+ *  the format is `P#DT#H#M#S` (or `P#D` for exact whole days). Live broadcasts
+ *  with zero duration return `P0D`, and upcoming or active live premieres omit
+ *  this property. The returned duration might differ slightly (for example, by
+ *  1 second) from the actual playback duration due to transcoding and encoding
+ *  differences.
  */
 @property(nonatomic, copy, nullable) NSString *duration;
 
@@ -12776,8 +13720,9 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) NSNumber *hasCustomThumbnail;
 
 /**
- *  The value of is_license_content indicates whether the video is licensed
- *  content.
+ *  Indicates whether the video represents licensed content, meaning that the
+ *  content was uploaded to a channel linked to a YouTube content partner and
+ *  then claimed by that partner.
  *
  *  Uses NSNumber of boolValue.
  */
@@ -12794,18 +13739,18 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *projection;
 
 /**
- *  The regionRestriction object contains information about the countries where
- *  a video is (or is not) viewable. The object will contain either the
- *  contentDetails.regionRestriction.allowed property or the
- *  contentDetails.regionRestriction.blocked property.
+ *  The `regionRestriction` object contains information about the countries
+ *  where a video is (or is not) viewable. The object contains either
+ *  `contentDetails.regionRestriction.allowed` or
+ *  `contentDetails.regionRestriction.blocked`.
  */
-@property(nonatomic, strong, nullable) GTLRYouTube_VideoContentDetailsRegionRestriction *regionRestriction GTLR_DEPRECATED;
+@property(nonatomic, strong, nullable) GTLRYouTube_VideoContentDetailsRegionRestriction *regionRestriction;
 
 @end
 
 
 /**
- *  DEPRECATED Region restriction of the video.
+ *  Region restriction of the video.
  */
 @interface GTLRYouTube_VideoContentDetailsRegionRestriction : GTLRObject
 
@@ -12854,9 +13799,10 @@ GTLR_DEPRECATED
 
 /**
  *  The date and time when the uploaded video file was created. The value is
- *  specified in ISO 8601 format. Currently, the following ISO 8601 formats are
- *  supported: - Date only: YYYY-MM-DD - Naive time: YYYY-MM-DDTHH:MM:SS - Time
- *  with timezone: YYYY-MM-DDTHH:MM:SS+HH:MM
+ *  specified in [ISO 8601](https://www.w3.org/TR/NOTE-datetime) format. The
+ *  following ISO 8601 formats are supported: * Date only: `YYYY-MM-DD` * Naive
+ *  time: `YYYY-MM-DDTHH:MM:SS` * Time with timezone:
+ *  `YYYY-MM-DDTHH:MM:SS+HH:MM`
  */
 @property(nonatomic, copy, nullable) NSString *creationTime;
 
@@ -12883,24 +13829,24 @@ GTLR_DEPRECATED
 
 /**
  *  The uploaded file's type as detected by YouTube's video processing engine.
- *  Currently, YouTube only processes video files, but this field is present
- *  whether a video file or another type of file was uploaded.
+ *  YouTube only processes video files, though this field is present whether a
+ *  video file or another type of file was uploaded.
  *
  *  Likely values:
- *    @arg @c kGTLRYouTube_VideoFileDetails_FileType_Archive Archive file (e.g.,
- *        a ZIP archive). (Value: "archive")
- *    @arg @c kGTLRYouTube_VideoFileDetails_FileType_Audio Audio only file
- *        (e.g., an MP3 file). (Value: "audio")
+ *    @arg @c kGTLRYouTube_VideoFileDetails_FileType_Archive Archive file (such
+ *        as a ZIP archive). (Value: "archive")
+ *    @arg @c kGTLRYouTube_VideoFileDetails_FileType_Audio Audio-only file (such
+ *        as an MP3 file). (Value: "audio")
  *    @arg @c kGTLRYouTube_VideoFileDetails_FileType_Document Document or text
- *        file (e.g., MS Word document). (Value: "document")
- *    @arg @c kGTLRYouTube_VideoFileDetails_FileType_Image Image file (e.g., a
+ *        file (such as an MS Word document). (Value: "document")
+ *    @arg @c kGTLRYouTube_VideoFileDetails_FileType_Image Image file (such as a
  *        JPEG image). (Value: "image")
  *    @arg @c kGTLRYouTube_VideoFileDetails_FileType_Other Other non-video file
  *        type. (Value: "other")
  *    @arg @c kGTLRYouTube_VideoFileDetails_FileType_Project Movie project file
- *        (e.g., Microsoft Windows Movie Maker project). (Value: "project")
+ *        (such as a Microsoft Windows Movie Maker project). (Value: "project")
  *    @arg @c kGTLRYouTube_VideoFileDetails_FileType_Video Known video file
- *        (e.g., an MP4 file). (Value: "video")
+ *        (such as an MP4 file). (Value: "video")
  */
 @property(nonatomic, copy, nullable) NSString *fileType;
 
@@ -12936,7 +13882,7 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *codec;
 
 /**
- *  A value that uniquely identifies a video vendor. Typically, the value is a
+ *  A value that uniquely identifies an audio vendor. Typically, the value is a
  *  four-letter vendor code.
  */
 @property(nonatomic, copy, nullable) NSString *vendor;
@@ -12986,16 +13932,16 @@ GTLR_DEPRECATED
  *  properly display the video.
  *
  *  Likely values:
- *    @arg @c kGTLRYouTube_VideoFileDetailsVideoStream_Rotation_Clockwise Value
- *        "clockwise"
+ *    @arg @c kGTLRYouTube_VideoFileDetailsVideoStream_Rotation_Clockwise Rotate
+ *        90 degrees clockwise. (Value: "clockwise")
  *    @arg @c kGTLRYouTube_VideoFileDetailsVideoStream_Rotation_CounterClockwise
- *        Value "counterClockwise"
- *    @arg @c kGTLRYouTube_VideoFileDetailsVideoStream_Rotation_None Value
- *        "none"
- *    @arg @c kGTLRYouTube_VideoFileDetailsVideoStream_Rotation_Other Value
- *        "other"
- *    @arg @c kGTLRYouTube_VideoFileDetailsVideoStream_Rotation_UpsideDown Value
- *        "upsideDown"
+ *        Rotate 90 degrees counterclockwise. (Value: "counterClockwise")
+ *    @arg @c kGTLRYouTube_VideoFileDetailsVideoStream_Rotation_None No rotation
+ *        is required. (Value: "none")
+ *    @arg @c kGTLRYouTube_VideoFileDetailsVideoStream_Rotation_Other Rotate by
+ *        a custom angle. (Value: "other")
+ *    @arg @c kGTLRYouTube_VideoFileDetailsVideoStream_Rotation_UpsideDown
+ *        Rotate 180 degrees. (Value: "upsideDown")
  */
 @property(nonatomic, copy, nullable) NSString *rotation;
 
@@ -13007,7 +13953,7 @@ GTLR_DEPRECATED
 
 /**
  *  The encoded video content's width in pixels. You can calculate the video's
- *  encoding aspect ratio as width_pixels / height_pixels.
+ *  encoding aspect ratio as `widthPixels` / `heightPixels`.
  *
  *  Uses NSNumber of unsignedIntValue.
  */
@@ -13040,7 +13986,7 @@ GTLR_DEPRECATED
 
 /**
  *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#videoGetRatingResponse".
+ *  `"youtube#videoGetRatingResponse"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
@@ -13067,7 +14013,7 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *eventId GTLR_DEPRECATED;
 
 /**
- *  items
+ *  A list of videos that match the request criteria.
  *
  *  @note This property is used to support NSFastEnumeration and indexed
  *        subscripting on this class.
@@ -13076,13 +14022,13 @@ GTLR_DEPRECATED
 
 /**
  *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#videoListResponse".
+ *  `"youtube#videoListResponse"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
 /**
- *  The token that can be used as the value of the pageToken parameter to
- *  retrieve the next page in the result set.
+ *  The token that can be used as the value of `pageToken` to retrieve the next
+ *  page in the result set.
  */
 @property(nonatomic, copy, nullable) NSString *nextPageToken;
 
@@ -13090,8 +14036,8 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) GTLRYouTube_PageInfo *pageInfo;
 
 /**
- *  The token that can be used as the value of the pageToken parameter to
- *  retrieve the previous page in the result set.
+ *  The token that can be used as the value of `pageToken` to retrieve the
+ *  previous page in the result set.
  */
 @property(nonatomic, copy, nullable) NSString *prevPageToken;
 
@@ -13109,12 +14055,12 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_VideoLiveStreamingDetails : GTLRObject
 
 /**
- *  The ID of the currently active live chat attached to this video. This field
- *  is filled only if the video is a currently live broadcast that has live
- *  chat. Once the broadcast transitions to complete this field will be removed
- *  and the live chat closed down. For persistent broadcasts that live chat id
- *  will no longer be tied to this video but rather to the new video being
- *  displayed at the persistent page.
+ *  The ID of the active live chat attached to this video. This field is
+ *  populated only if the video is an active live broadcast with live chat
+ *  enabled. Once the broadcast transitions to complete, this field is removed
+ *  and the live chat closes. For persistent broadcasts, the live chat ID is no
+ *  longer tied to this video, and instead moves to the new video displayed on
+ *  the persistent page.
  */
 @property(nonatomic, copy, nullable) NSString *activeLiveChatId;
 
@@ -13131,12 +14077,16 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) GTLRDateTime *actualStartTime;
 
 /**
- *  The number of viewers currently watching the broadcast. The property and its
- *  value will be present if the broadcast has current viewers and the broadcast
- *  owner has not hidden the viewcount for the video. Note that YouTube stops
- *  tracking the number of concurrent viewers for a broadcast when the broadcast
- *  ends. So, this property would not identify the number of viewers watching an
- *  archived video of a live broadcast that already ended.
+ *  The number of viewers watching the broadcast at the time of the request.
+ *  This count includes co-viewers when multiple people watch together on a
+ *  television screen. The property and its value are present if the broadcast
+ *  has active viewers and the broadcast owner hasn't hidden the viewcount for
+ *  the video. YouTube stops tracking concurrent viewers when a broadcast ends,
+ *  so this property isn't present for archived videos of completed broadcasts.
+ *  The concurrent viewer counts that the YouTube Data API returns might differ
+ *  from the processed, despammed concurrent viewer counts available through
+ *  YouTube Analytics. Learn more about live streaming metrics in the [YouTube
+ *  Help Center](https://support.google.com/youtube/answer/2853833).
  *
  *  Uses NSNumber of unsignedLongLongValue.
  */
@@ -13156,7 +14106,7 @@ GTLR_DEPRECATED
 
 
 /**
- *  Localized versions of certain video properties (e.g. title).
+ *  Localized versions of certain video properties (such as title).
  */
 @interface GTLRYouTube_VideoLocalization : GTLRObject
 
@@ -13187,15 +14137,20 @@ GTLR_DEPRECATED
 
 
 /**
- *  Details about paid content, such as paid product placement, sponsorships or
+ *  Details about paid content, such as paid product placement, sponsorships, or
  *  endorsement, contained in a YouTube video and a method to inform viewers of
- *  paid promotion. This data can only be retrieved by the video owner.
+ *  paid promotion.
  */
 @interface GTLRYouTube_VideoPaidProductPlacementDetails : GTLRObject
 
 /**
- *  This boolean represents whether the video contains Paid Product Placement,
- *  Studio equivalent: https://screenshot.googleplex.com/4Me79DE6AfT2ktp.png
+ *  Set to `true` if the content uses paid product placement. Set to `false` if
+ *  the content doesn't use paid product placement. Omitting the
+ *  `paidProductPlacementDetails` object leaves the declaration unset on
+ *  `videos.insert` and unchanged on `videos.update`; sending
+ *  `paidProductPlacementDetails` without this property sets the declaration to
+ *  `false`. Linking a `brandPartner` on insert or update automatically sets
+ *  this property to `true`.
  *
  *  Uses NSNumber of boolValue.
  */
@@ -13210,17 +14165,42 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_VideoPlayer : GTLRObject
 
 /**
- *  embedHeight
+ *  The height of the embedded player returned in `player.embedHtml`. Returned
+ *  only if the request specifies
+ *  [`maxHeight`](https://developers.google.com/youtube/data/reference/rest/v3/videos/list#body.QUERY_PARAMETERS.max_height)
+ *  or
+ *  [`maxWidth`](https://developers.google.com/youtube/data/reference/rest/v3/videos/list#body.QUERY_PARAMETERS.max_width)
+ *  in
+ *  [`videos.list`](https://developers.google.com/youtube/data/reference/rest/v3/videos/list)
+ *  and the video's aspect ratio is known.
  *
  *  Uses NSNumber of longLongValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *embedHeight;
 
-/** An <iframe> tag that embeds a player that will play the video. */
+/**
+ *  An `` tag that embeds a player that plays the video. * If the request
+ *  specifies
+ *  [`maxHeight`](https://developers.google.com/youtube/data/reference/rest/v3/videos/list#body.QUERY_PARAMETERS.max_height)
+ *  or
+ *  [`maxWidth`](https://developers.google.com/youtube/data/reference/rest/v3/videos/list#body.QUERY_PARAMETERS.max_width)
+ *  in
+ *  [`videos.list`](https://developers.google.com/youtube/data/reference/rest/v3/videos/list),
+ *  the embedded player scales proportionally to fit within those dimensions. *
+ *  If the video's aspect ratio is unknown, the embedded player defaults to a
+ *  4:3 format.
+ */
 @property(nonatomic, copy, nullable) NSString *embedHtml;
 
 /**
- *  The embed width
+ *  The width of the embedded player returned in `player.embedHtml`. Returned
+ *  only if the request specifies
+ *  [`maxHeight`](https://developers.google.com/youtube/data/reference/rest/v3/videos/list#body.QUERY_PARAMETERS.max_height)
+ *  or
+ *  [`maxWidth`](https://developers.google.com/youtube/data/reference/rest/v3/videos/list#body.QUERY_PARAMETERS.max_width)
+ *  in
+ *  [`videos.list`](https://developers.google.com/youtube/data/reference/rest/v3/videos/list)
+ *  and the video's aspect ratio is known.
  *
  *  Uses NSNumber of longLongValue.
  */
@@ -13236,49 +14216,52 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_VideoProcessingDetails : GTLRObject
 
 /**
- *  This value indicates whether video editing suggestions, which might improve
- *  video quality or the playback experience, are available for the video. You
- *  can retrieve these suggestions by requesting the suggestions part in your
- *  videos.list() request.
+ *  Indicates whether video editing suggestions, which might improve video
+ *  quality or the playback experience, are available for the video. Valid
+ *  values are `available` and `inProgress` (omitted if `processingStatus` is
+ *  `terminated`). You can retrieve these suggestions by requesting the
+ *  `suggestions` part in your `videos.list` request.
  */
 @property(nonatomic, copy, nullable) NSString *editorSuggestionsAvailability;
 
 /**
- *  This value indicates whether file details are available for the uploaded
- *  video. You can retrieve a video's file details by requesting the fileDetails
- *  part in your videos.list() request.
+ *  Indicates whether file details are available for the uploaded video. Valid
+ *  values are `available` and `inProgress` (omitted if `processingStatus` is
+ *  `terminated`). You can retrieve a video's file details by requesting the
+ *  `fileDetails` part in your `videos.list` request.
  */
 @property(nonatomic, copy, nullable) NSString *fileDetailsAvailability;
 
 /**
- *  The reason that YouTube failed to process the video. This property will only
- *  have a value if the processingStatus property's value is failed.
+ *  The reason that YouTube failed to process the video. This property has a
+ *  value only if the `processingStatus` property's value is `failed`.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_VideoProcessingDetails_ProcessingFailureReason_Other
- *        Value "other"
+ *        Some other processing component has failed. (Value: "other")
  *    @arg @c kGTLRYouTube_VideoProcessingDetails_ProcessingFailureReason_StreamingFailed
- *        Value "streamingFailed"
+ *        Video could not be sent to streamers. (Value: "streamingFailed")
  *    @arg @c kGTLRYouTube_VideoProcessingDetails_ProcessingFailureReason_TranscodeFailed
- *        Value "transcodeFailed"
+ *        Content transcoding has failed. (Value: "transcodeFailed")
  *    @arg @c kGTLRYouTube_VideoProcessingDetails_ProcessingFailureReason_UploadFailed
- *        Value "uploadFailed"
+ *        File delivery has failed. (Value: "uploadFailed")
  */
 @property(nonatomic, copy, nullable) NSString *processingFailureReason;
 
 /**
- *  This value indicates whether the video processing engine has generated
- *  suggestions that might improve YouTube's ability to process the the video,
- *  warnings that explain video processing problems, or errors that cause video
- *  processing problems. You can retrieve these suggestions by requesting the
- *  suggestions part in your videos.list() request.
+ *  Indicates whether the video processing engine has generated suggestions that
+ *  might improve YouTube's ability to process the video, warnings that explain
+ *  video processing problems, or errors that cause video processing problems.
+ *  Valid values are `available` and `inProgress` (omitted if `processingStatus`
+ *  is `terminated`). You can retrieve these suggestions by requesting the
+ *  `suggestions` part in your `videos.list` request.
  */
 @property(nonatomic, copy, nullable) NSString *processingIssuesAvailability;
 
 /**
- *  The processingProgress object contains information about the progress
- *  YouTube has made in processing the video. The values are really only
- *  relevant if the video's processing status is processing.
+ *  The `processingProgress` object contains information about the progress
+ *  YouTube has made in processing the video. The values are relevant only if
+ *  the video's processing status is `processing`.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_VideoProcessingDetailsProcessingProgress *processingProgress;
 
@@ -13287,28 +14270,29 @@ GTLR_DEPRECATED
  *  to process the video or if the video is still being processed.
  *
  *  Likely values:
- *    @arg @c kGTLRYouTube_VideoProcessingDetails_ProcessingStatus_Failed Value
- *        "failed"
+ *    @arg @c kGTLRYouTube_VideoProcessingDetails_ProcessingStatus_Failed Video
+ *        processing has failed. (Value: "failed")
  *    @arg @c kGTLRYouTube_VideoProcessingDetails_ProcessingStatus_Processing
- *        Value "processing"
+ *        Video is being processed. (Value: "processing")
  *    @arg @c kGTLRYouTube_VideoProcessingDetails_ProcessingStatus_Succeeded
- *        Value "succeeded"
+ *        Video has been successfully processed. (Value: "succeeded")
  *    @arg @c kGTLRYouTube_VideoProcessingDetails_ProcessingStatus_Terminated
- *        Value "terminated"
+ *        Processing information is no longer available. (Value: "terminated")
  */
 @property(nonatomic, copy, nullable) NSString *processingStatus;
 
 /**
- *  This value indicates whether keyword (tag) suggestions are available for the
- *  video. Tags can be added to a video's metadata to make it easier for other
- *  users to find the video. You can retrieve these suggestions by requesting
- *  the suggestions part in your videos.list() request.
+ *  Indicates whether keyword (tag) suggestions are available for the video.
+ *  Valid values are `available` and `inProgress` (omitted if `processingStatus`
+ *  is `terminated`). Tags can be added to a video's metadata to make it easier
+ *  for other users to find the video. You can retrieve these suggestions by
+ *  requesting the `suggestions` part in your `videos.list` request.
  */
 @property(nonatomic, copy, nullable) NSString *tagSuggestionsAvailability;
 
 /**
- *  This value indicates whether thumbnail images have been generated for the
- *  video.
+ *  Indicates whether thumbnail images have been generated for the video. Valid
+ *  values are `available`, `inProgress`, and `notAvailable`.
  */
 @property(nonatomic, copy, nullable) NSString *thumbnailsAvailability;
 
@@ -13323,11 +14307,10 @@ GTLR_DEPRECATED
 /**
  *  The number of parts of the video that YouTube has already processed. You can
  *  estimate the percentage of the video that YouTube has already processed by
- *  calculating: 100 * parts_processed / parts_total Note that since the
- *  estimated number of parts could increase without a corresponding increase in
- *  the number of parts that have already been processed, it is possible that
- *  the calculated progress could periodically decrease while YouTube processes
- *  a video.
+ *  calculating `100 * partsProcessed / partsTotal`. Since the estimated number
+ *  of parts could increase without a corresponding increase in the number of
+ *  parts that have already been processed, the calculated progress could
+ *  periodically decrease while YouTube processes a video.
  *
  *  Uses NSNumber of unsignedLongLongValue.
  */
@@ -13343,7 +14326,7 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) NSNumber *partsTotal;
 
 /**
- *  An estimate of the amount of time, in millseconds, that YouTube needs to
+ *  An estimate of the amount of time, in milliseconds, that YouTube needs to
  *  finish processing the video.
  *
  *  Uses NSNumber of unsignedLongLongValue.
@@ -13373,7 +14356,8 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_VideoRating : GTLRObject
 
 /**
- *  Rating of a video.
+ *  The rating that the authorized user gave to the video. A value of `none`
+ *  indicates the user hasn't rated the video or removed a previous rating.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_VideoRating_Rating_Dislike The entity is disliked.
@@ -13396,10 +14380,26 @@ GTLR_DEPRECATED
  */
 @interface GTLRYouTube_VideoRecordingDetails : GTLRObject
 
-/** The geolocation information associated with the video. */
+/**
+ *  Deprecated: Effective June 1, 2017 (`latitude` and `longitude`) and July 9,
+ *  2018 (`altitude`). See the [June 1,
+ *  2017](https://developers.google.com/youtube/data/revision_history#release_notes_06_01_2017)
+ *  and [July 9,
+ *  2018](https://developers.google.com/youtube/data/revision_history#release_notes_07_09_2018)
+ *  deprecation announcements for details. This field is cleared on
+ *  `videos.insert` and `videos.update` requests, though legacy coordinates
+ *  (with `altitude` set to `0`) can still appear in `videos.list` responses.
+ *  The geolocation information associated with the video.
+ */
 @property(nonatomic, strong, nullable) GTLRYouTube_GeoPoint *location;
 
-/** The text description of the location where the video was recorded. */
+/**
+ *  Deprecated: Effective June 1, 2017. See the [deprecation
+ *  announcement](https://developers.google.com/youtube/data/revision_history#release_notes_06_01_2017)
+ *  for details. This field is cleared on `videos.insert` and `videos.update`
+ *  requests, though legacy values can still appear in `videos.list` responses.
+ *  The text description of the location where the video was recorded.
+ */
 @property(nonatomic, copy, nullable) NSString *locationDescription;
 
 /** The date and time when the video was recorded. */
@@ -13417,39 +14417,52 @@ GTLR_DEPRECATED
 /**
  *  The YouTube [video
  *  category](https://developers.google.com/youtube/data/reference/rest/v3/videoCategories/list)
- *  associated with the video.
+ *  associated with the video. You must set a value for this property if you
+ *  call
+ *  [`videos.update`](https://developers.google.com/youtube/data/reference/rest/v3/videos/update)
+ *  and are updating the `snippet` part of a `video` resource.
  */
 @property(nonatomic, copy, nullable) NSString *categoryId;
 
 /**
- *  The ID that YouTube uses to uniquely identify the channel that the video was
- *  uploaded to.
+ *  Output only. The ID that YouTube uses to uniquely identify the channel that
+ *  the video was uploaded to. This value can change over time, such as when a
+ *  video is reassigned to a different channel (for example, a topic channel or
+ *  artist channel).
  */
 @property(nonatomic, copy, nullable) NSString *channelId;
 
-/** Channel title for the channel that the video belongs to. */
+/** Output only. Channel title for the channel that the video belongs to. */
 @property(nonatomic, copy, nullable) NSString *channelTitle;
 
-/**
- *  The default_audio_language property specifies the language spoken in the
- *  video's default audio track.
- */
+/** The language spoken in the video's default audio track. */
 @property(nonatomic, copy, nullable) NSString *defaultAudioLanguage;
 
-/** The language of the videos's default snippet. */
+/**
+ *  The language of the text in the `video` resource's `snippet.title` and
+ *  `snippet.description` properties. This property is required when setting
+ *  `localizations` on insert, or on update if the video doesn't already have a
+ *  default language.
+ */
 @property(nonatomic, copy, nullable) NSString *defaultLanguage;
 
 /**
- *  The video's description. \@mutable youtube.videos.insert
- *  youtube.videos.update
+ *  The video's description. The value has a maximum length of 5,000 characters
+ *  and can contain any valid UTF-8 characters except `<` and `>`. For URLs in
+ *  the description to render as clickable links in YouTube UIs, the channel
+ *  must meet platform-level requirements, such as channel verification or
+ *  having Advanced Features enabled. You can create video chapters by including
+ *  formatted timestamps (starting at `00:00`) in the description text.
  *
  *  Remapped to 'descriptionProperty' to avoid NSObject's 'description'.
  */
 @property(nonatomic, copy, nullable) NSString *descriptionProperty;
 
 /**
- *  Indicates if the video is an upcoming/active live broadcast. Or it's "none"
- *  if the video is not an upcoming/active live broadcast.
+ *  Output only. Indicates if the video is an upcoming or active live broadcast,
+ *  or `none` if the video is not an upcoming or active live broadcast. For
+ *  `video` resources, valid returned values are `live`, `none`, and `upcoming`
+ *  (`completed` is not returned).
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_VideoSnippet_LiveBroadcastContent_Completed The live
@@ -13464,8 +14477,12 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *liveBroadcastContent;
 
 /**
- *  Localized snippet selected with the hl parameter. If no such localization
- *  exists, this field is populated with the default snippet. (Read-only)
+ *  Output only. Localized snippet selected with the `hl` parameter, containing
+ *  either a localized title and description or the default-language metadata.
+ *  Localized text is returned if the `videos.list` request specifies a
+ *  supported `hl` value and localization is available in that language.
+ *  Otherwise, default-language metadata is returned. Use the `localizations`
+ *  object to add, update, or delete localized metadata.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_VideoLocalization *localized;
 
@@ -13473,19 +14490,29 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) GTLRDateTime *publishedAt;
 
 /**
- *  A list of keyword tags associated with the video. Tags may contain spaces.
+ *  A list of keyword tags associated with the video. Tags can contain spaces.
+ *  The value has a maximum total length of 500 characters, checked before
+ *  filtering (each single-space separator between tags counts toward the limit,
+ *  and tags containing spaces count as wrapped in quotation marks, adding 2
+ *  characters). Within the 500-character total limit, tags longer than 100
+ *  characters, single-character ASCII or Latin-1 tags, and duplicates are
+ *  silently dropped without returning an error.
  */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *tags;
 
 /**
- *  A map of thumbnail images associated with the video. For each object in the
- *  map, the key is the name of the thumbnail image, and the value is an object
- *  that contains other information about the thumbnail.
+ *  Output only. A map of thumbnail images associated with the video. For each
+ *  object in the map, the key is the name of the thumbnail image, and the value
+ *  is an object that contains other information about the thumbnail.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_ThumbnailDetails *thumbnails;
 
 /**
- *  The video's title. \@mutable youtube.videos.insert youtube.videos.update
+ *  The video's title. The value has a maximum length of 100 characters and can
+ *  contain any valid UTF-8 characters except `<` and `>`. You must set a value
+ *  for this property if you call
+ *  [`videos.update`](https://developers.google.com/youtube/data/reference/rest/v3/videos/update)
+ *  and are updating the `snippet` part of a `video` resource.
  */
 @property(nonatomic, copy, nullable) NSString *title;
 
@@ -13493,13 +14520,13 @@ GTLR_DEPRECATED
 
 
 /**
- *  A *VideoStat* resource represents a YouTube video's stats.
+ *  A `VideoStat` resource represents a YouTube video's stats.
  */
 @interface GTLRYouTube_VideoStat : GTLRObject
 
 /**
- *  Output only. The VideoStatsContentDetails object contains information about
- *  the video content, including the length of the video.
+ *  Output only. The `VideoStatsContentDetails` object contains information
+ *  about the video content, including the length of the video.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_VideoStatsContentDetails *contentDetails;
 
@@ -13515,18 +14542,18 @@ GTLR_DEPRECATED
 
 /**
  *  Output only. Identifies what kind of resource this is. Value: the fixed
- *  string "youtube#videoStats".
+ *  string `"youtube#videoStats"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
 /**
- *  Output only. The VideoStatsSnippet object contains basic details about the
- *  video, such publish time.
+ *  Output only. The `VideoStatsSnippet` object contains basic details about the
+ *  video, such as publish time.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_VideoStatsSnippet *snippet;
 
 /**
- *  Output only. The VideoStatsStatistics object contains statistics about the
+ *  Output only. The `VideoStatsStatistics` object contains statistics about the
  *  video.
  */
 @property(nonatomic, strong, nullable) GTLRYouTube_VideoStatsStatistics *statistics;
@@ -13549,14 +14576,19 @@ GTLR_DEPRECATED
 
 /**
  *  The number of users who have indicated that they disliked the video by
- *  giving it a negative rating.
+ *  giving it a negative rating. The `statistics.dislikeCount` property was made
+ *  private as of December 13, 2021. This property is included in an API
+ *  response only if the API request is authenticated by the video owner. See
+ *  the [revision
+ *  history](https://developers.google.com/youtube/data/revision_history#release_notes_12_15_2021)
+ *  for details.
  *
  *  Uses NSNumber of unsignedLongLongValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *dislikeCount;
 
 /**
- *  The number of users who currently have the video marked as a favorite video.
+ *  Deprecated: Effective August 28, 2015, the property value is always `0`.
  *
  *  Uses NSNumber of unsignedLongLongValue.
  */
@@ -13571,7 +14603,12 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) NSNumber *likeCount;
 
 /**
- *  The number of times the video has been viewed.
+ *  The number of times the video has been viewed. For all video formats
+ *  (long-form, Live, and Shorts), `viewCount` counts views the moment a video
+ *  begins to play (includes autoplay, hold the pointer over, and click/tap to
+ *  play). For all video formats (long-form, Live, and Shorts), `viewCount`
+ *  includes co-views when multiple people watch together on a television
+ *  screen.
  *
  *  Uses NSNumber of unsignedLongLongValue.
  */
@@ -13581,16 +14618,12 @@ GTLR_DEPRECATED
 
 
 /**
- *  Details about the content of a YouTube Video. This is a subset of the
- *  information in VideoContentDetails specifically for the Videos.stats API.
+ *  Details about the content of a YouTube video. This is a subset of the
+ *  information in VideoContentDetails.
  */
 @interface GTLRYouTube_VideoStatsContentDetails : GTLRObject
 
-/**
- *  Output only. The length of the video. The property value is a
- *  [`google.protobuf.Duration`](https://developers.google.com/protocol-buffers/docs/reference/google.protobuf#duration)
- *  object.
- */
+/** Output only. The length of the video. */
 @property(nonatomic, strong, nullable) GTLRDuration *duration;
 
 @end
@@ -13598,15 +14631,13 @@ GTLR_DEPRECATED
 
 /**
  *  Basic details about a video. This is a subset of the information in
- *  VideoSnippet specifically for the Videos.stats API.
+ *  VideoSnippet.
  */
 @interface GTLRYouTube_VideoStatsSnippet : GTLRObject
 
 /**
- *  Output only. The date and time that the video was uploaded. The property
- *  value is a
- *  [`google.protobuf.Timestamp`](https://developers.google.com/protocol-buffers/docs/reference/google.protobuf#timestamp)
- *  object.
+ *  Output only. The date and time that the video was published (or uploaded, if
+ *  never published).
  */
 @property(nonatomic, strong, nullable) GTLRDateTime *publishTime;
 
@@ -13635,7 +14666,9 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) NSNumber *likeCount;
 
 /**
- *  Output only. The number of times the video has been viewed.
+ *  Output only. The number of times the video has been viewed. For all video
+ *  formats (long-form, Live, and Shorts), `viewCount` includes co-views when
+ *  multiple people watch together on a television screen.
  *
  *  Uses NSNumber of longLongValue.
  */
@@ -13645,29 +14678,45 @@ GTLR_DEPRECATED
 
 
 /**
- *  Basic details about a video category, such as its localized title. Next Id:
- *  20
+ *  Basic details about a video's upload, processing, and privacy statuses.
  */
 @interface GTLRYouTube_VideoStatus : GTLRObject
 
 /**
- *  Indicates if the video contains altered or synthetic media.
+ *  In a
+ *  [`videos.insert`](https://developers.google.com/youtube/data/reference/rest/v3/videos/insert)
+ *  or
+ *  [`videos.update`](https://developers.google.com/youtube/data/reference/rest/v3/videos/update)
+ *  request, allows the channel owner to disclose that a video contains
+ *  realistic **Altered or Synthetic** (A/S) content (echoed in write responses,
+ *  not returned by
+ *  [`videos.list`](https://developers.google.com/youtube/data/reference/rest/v3/videos/list)).
+ *  Learn more about [YouTube policies related to A/S
+ *  content](https://blog.youtube/inside-youtube/our-approach-to-responsible-ai-innovation/).
+ *  Examples of A/S content include videos that: * Make a real person appear to
+ *  say or do something they didn't actually say or do * Alter footage of a real
+ *  event or place * Generate a realistic-looking scene that did not actually
+ *  occur
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *containsSyntheticMedia;
 
 /**
- *  This value indicates if the video can be embedded on another website.
- *  \@mutable youtube.videos.insert youtube.videos.update
+ *  Indicates if the video can be embedded on another website. Defaults to
+ *  `true` on upload; if omitted in a `videos.update` request with `part`
+ *  including `status`, resets to `false`. Even if uploader settings allow
+ *  embedding, videos can still be blocked from playback in embedded players due
+ *  to platform policies or third-party claims (such as Content ID).
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *embeddable;
 
 /**
- *  This value explains why a video failed to upload. This property is only
- *  present if the `uploadStatus` property indicates that the upload failed.
+ *  Output only. This value explains why a video failed to upload. This property
+ *  is only present if the `uploadStatus` property indicates that the upload
+ *  failed.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_VideoStatus_FailureReason_Codec Unsupported codec.
@@ -13686,7 +14735,7 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *failureReason;
 
 /**
- *  The video's license. \@mutable youtube.videos.insert youtube.videos.update
+ *  The video's license.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_VideoStatus_License_CreativeCommon Creative Commons
@@ -13697,19 +14746,22 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *license;
 
 /**
- *  madeForKids
+ *  Output only. Indicates whether the video is designated as child-directed
+ *  ("made for kids"). For example, this status can reflect
+ *  `selfDeclaredMadeForKids`. See the [YouTube Help
+ *  Center](https://support.google.com/youtube/answer/9527654) for details on
+ *  setting audience designations.
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *madeForKids;
 
 /**
- *  The video's privacy status. In a `videos.insert` request, if you don't
- *  specify a value for this property, the uploaded video's privacy status
- *  defaults to `public`. Certain uploads might default to `private` based on
- *  creator account settings, as explained in the [YouTube Help
- *  Center](https://support.google.com/youtube/answer/157177). Videos uploaded
- *  from unverified API projects are not restricted to private viewing mode.
+ *  The video's privacy status. In a
+ *  [`videos.insert`](https://developers.google.com/youtube/data/reference/rest/v3/videos/insert)
+ *  request, if you don't specify a value for this property, the uploaded
+ *  video's privacy status defaults to `public`. Videos uploaded from unverified
+ *  API projects are not restricted to private viewing mode.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_VideoStatus_PrivacyStatus_Private Value "private"
@@ -13719,10 +14771,11 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *privacyStatus;
 
 /**
- *  This value indicates if the extended video statistics on the watch page can
- *  be viewed by everyone. Note that the view count, likes, etc will still be
- *  visible if this is disabled. \@mutable youtube.videos.insert
- *  youtube.videos.update
+ *  Indicates if the extended video statistics on the watch page can be viewed
+ *  by everyone. Defaults to `true` on upload; if omitted in a `videos.update`
+ *  request with `part` including `status`, resets to `false`. Statistics such
+ *  as view counts and ratings remain publicly visible even if this property is
+ *  set to `false`.
  *
  *  Uses NSNumber of boolValue.
  */
@@ -13735,9 +14788,9 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) GTLRDateTime *publishAt;
 
 /**
- *  This value explains why YouTube rejected an uploaded video. This property is
- *  only present if the `uploadStatus` property indicates that the upload was
- *  rejected.
+ *  Output only. This value explains why YouTube rejected an uploaded video.
+ *  This property is only present if the `uploadStatus` property indicates that
+ *  the upload was rejected.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_VideoStatus_RejectionReason_Claim Blocked by content
@@ -13757,21 +14810,29 @@ GTLR_DEPRECATED
  *    @arg @c kGTLRYouTube_VideoStatus_RejectionReason_Trademark Trademark
  *        infringement. (Value: "trademark")
  *    @arg @c kGTLRYouTube_VideoStatus_RejectionReason_UploaderAccountClosed
- *        Uploader closed his/her account. (Value: "uploaderAccountClosed")
+ *        Uploader closed their account. (Value: "uploaderAccountClosed")
  *    @arg @c kGTLRYouTube_VideoStatus_RejectionReason_UploaderAccountSuspended
  *        Uploader account was suspended. (Value: "uploaderAccountSuspended")
  */
 @property(nonatomic, copy, nullable) NSString *rejectionReason;
 
 /**
- *  selfDeclaredMadeForKids
+ *  In a
+ *  [`videos.insert`](https://developers.google.com/youtube/data/reference/rest/v3/videos/insert)
+ *  or
+ *  [`videos.update`](https://developers.google.com/youtube/data/reference/rest/v3/videos/update)
+ *  request, allows the channel owner to designate the video as child-directed.
+ *  In a
+ *  [`videos.list`](https://developers.google.com/youtube/data/reference/rest/v3/videos/list)
+ *  request, this property is returned only if the channel owner authorized the
+ *  request.
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *selfDeclaredMadeForKids;
 
 /**
- *  The status of the uploaded video.
+ *  Output only. The status of the uploaded video.
  *
  *  Likely values:
  *    @arg @c kGTLRYouTube_VideoStatus_UploadStatus_Deleted Video has been
@@ -13804,9 +14865,9 @@ GTLR_DEPRECATED
 
 /**
  *  A list of errors that will prevent YouTube from successfully processing the
- *  uploaded video video. These errors indicate that, regardless of the video's
- *  current processing status, eventually, that status will almost certainly be
- *  failed.
+ *  uploaded video. These errors indicate that, regardless of the video's
+ *  `processingDetails.processingStatus` value, that status will almost
+ *  certainly become `failed`.
  */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *processingErrors;
 
@@ -13817,12 +14878,12 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) NSArray<NSString *> *processingHints;
 
 /**
- *  A list of reasons why YouTube may have difficulty transcoding the uploaded
+ *  A list of reasons why YouTube might have difficulty transcoding the uploaded
  *  video or that might result in an erroneous transcoding. These warnings are
- *  generated before YouTube actually processes the uploaded video file. In
- *  addition, they identify issues that are unlikely to cause the video
- *  processing to fail but that might cause problems such as sync issues, video
- *  artifacts, or a missing audio track.
+ *  generated before YouTube processes the uploaded video file, and identify
+ *  issues that don't necessarily indicate that video processing will fail,
+ *  though they might cause problems such as sync issues, video artifacts, or a
+ *  missing audio track.
  */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *processingWarnings;
 
@@ -13842,11 +14903,11 @@ GTLR_DEPRECATED
 @interface GTLRYouTube_VideoSuggestionsTagSuggestion : GTLRObject
 
 /**
- *  A set of video categories for which the tag is relevant. You can use this
- *  information to display appropriate tag suggestions based on the video
- *  category that the video uploader associates with the video. By default, tag
- *  suggestions are relevant for all categories if there are no restricts
- *  defined for the keyword.
+ *  A set of category name strings (such as `MUSIC` or `GAMING`) for which the
+ *  tag is relevant. You can use this information to display appropriate tag
+ *  suggestions based on the video category that the video uploader associates
+ *  with the video. By default, tag suggestions are relevant for all categories
+ *  if there are no restricts defined for the keyword.
  */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *categoryRestricts;
 
@@ -13857,16 +14918,16 @@ GTLR_DEPRECATED
 
 
 /**
- *  Freebase topic information related to the video.
+ *  Topic information related to the video.
  */
 @interface GTLRYouTube_VideoTopicDetails : GTLRObject
 
 /**
- *  Similar to topic_id, except that these topics are merely relevant to the
- *  video. These are topics that may be mentioned in, or appear in the video.
- *  You can retrieve information about each topic using Freebase Topic API.
+ *  Deprecated: Announced November 10, 2016, and supported until November 10,
+ *  2017. The API no longer returns values for this property; use
+ *  `topicDetails.topicCategories` instead.
  */
-@property(nonatomic, strong, nullable) NSArray<NSString *> *relevantTopicIds;
+@property(nonatomic, strong, nullable) NSArray<NSString *> *relevantTopicIds GTLR_DEPRECATED;
 
 /**
  *  A list of Wikipedia URLs that provide a high-level description of the
@@ -13875,19 +14936,17 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) NSArray<NSString *> *topicCategories;
 
 /**
- *  A list of Freebase topic IDs that are centrally associated with the video.
- *  These are topics that are centrally featured in the video, and it can be
- *  said that the video is mainly about each of these. You can retrieve
- *  information about each topic using the < a
- *  href="http://wiki.freebase.com/wiki/Topic_API">Freebase Topic API.
+ *  Deprecated: Announced November 10, 2016; the API stopped returning values
+ *  for this property after February 10, 2017. Use
+ *  `topicDetails.topicCategories` instead.
  */
-@property(nonatomic, strong, nullable) NSArray<NSString *> *topicIds;
+@property(nonatomic, strong, nullable) NSArray<NSString *> *topicIds GTLR_DEPRECATED;
 
 @end
 
 
 /**
- *  Specifies who is allowed to train on the video.
+ *  Specifies who is allowed to train AI models on a YouTube video.
  */
 @interface GTLRYouTube_VideoTrainability : GTLRObject
 
@@ -13896,13 +14955,18 @@ GTLR_DEPRECATED
 
 /**
  *  Identifies what kind of resource this is. Value: the fixed string
- *  "youtube#videoTrainability".
+ *  `"youtube#videoTrainability"`.
  */
 @property(nonatomic, copy, nullable) NSString *kind;
 
 /**
- *  Specifies who is allowed to train on the video. Valid values are: - a single
- *  string "all" - a single string "none" - a list of allowed parties
+ *  Specifies who is allowed to train AI models on the video. Valid values are:
+ *  * A single string `"All"`, indicating that any third party can use the video
+ *  for training. * A single string `"None"`, indicating that the video isn't
+ *  permitted for training. The API also returns `["None"]` when a video has no
+ *  third-party training setting enabled (the default), isn't found, or isn't
+ *  accessible. * A list of allowed third-party company names (for example,
+ *  `"Amazon"`, `"Meta"`, or `"OpenAI"`).
  */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *permitted;
 

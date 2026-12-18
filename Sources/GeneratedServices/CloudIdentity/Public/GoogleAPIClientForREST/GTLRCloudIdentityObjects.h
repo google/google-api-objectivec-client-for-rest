@@ -2516,6 +2516,13 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudIdentity_UserInvitation_State_State
 
 
 /**
+ *  Response message for signing out of the device.
+ */
+@interface GTLRCloudIdentity_GoogleAppsCloudidentityDevicesV1SignoutDeviceUserResponse : GTLRObject
+@end
+
+
+/**
  *  Metadata for UpdateClientState LRO.
  */
 @interface GTLRCloudIdentity_GoogleAppsCloudidentityDevicesV1UpdateClientStateMetadata : GTLRObject

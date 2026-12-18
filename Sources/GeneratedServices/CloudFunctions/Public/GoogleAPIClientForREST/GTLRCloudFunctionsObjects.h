@@ -991,8 +991,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudFunctions_UpgradeInfo_UpgradeState_
  *  worker pool is defined and {workerPool} is the short name of the worker
  *  pool. If the project id is not the same as the function, then the Cloud
  *  Functions Service Agent (service-\@gcf-admin-robot.iam.gserviceaccount.com)
- *  must be granted the role Cloud Build Custom Workers Builder
- *  (roles/cloudbuild.customworkers.builder) in the project.
+ *  must be granted the role Cloud Build WorkerPool User
+ *  (roles/cloudbuild.workerPoolUser) in the project.
  */
 @property(nonatomic, copy, nullable) NSString *workerPool;
 

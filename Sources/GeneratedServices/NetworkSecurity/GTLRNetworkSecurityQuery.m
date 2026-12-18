@@ -1165,7 +1165,7 @@
 
 @implementation GTLRNetworkSecurityQuery_ProjectsLocationsAuthorizationPoliciesList
 
-@dynamic pageSize, pageToken, parent;
+@dynamic pageSize, pageToken, parent, returnPartialSuccess;
 
 + (instancetype)queryWithParent:(NSString *)parent {
   NSArray *pathParams = @[ @"parent" ];

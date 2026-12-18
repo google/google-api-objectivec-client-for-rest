@@ -156,24 +156,6 @@ NSString * const kGTLRDataCatalog_GoogleCloudDatacatalogV1RoutineSpecArgument_Mo
 NSString * const kGTLRDataCatalog_GoogleCloudDatacatalogV1RoutineSpecArgument_Mode_ModeUnspecified = @"MODE_UNSPECIFIED";
 NSString * const kGTLRDataCatalog_GoogleCloudDatacatalogV1RoutineSpecArgument_Mode_Out = @"OUT";
 
-// GTLRDataCatalog_GoogleCloudDatacatalogV1SearchCatalogResult.integratedSystem
-NSString * const kGTLRDataCatalog_GoogleCloudDatacatalogV1SearchCatalogResult_IntegratedSystem_Bigquery = @"BIGQUERY";
-NSString * const kGTLRDataCatalog_GoogleCloudDatacatalogV1SearchCatalogResult_IntegratedSystem_CloudBigtable = @"CLOUD_BIGTABLE";
-NSString * const kGTLRDataCatalog_GoogleCloudDatacatalogV1SearchCatalogResult_IntegratedSystem_CloudPubsub = @"CLOUD_PUBSUB";
-NSString * const kGTLRDataCatalog_GoogleCloudDatacatalogV1SearchCatalogResult_IntegratedSystem_CloudSpanner = @"CLOUD_SPANNER";
-NSString * const kGTLRDataCatalog_GoogleCloudDatacatalogV1SearchCatalogResult_IntegratedSystem_CloudSql = @"CLOUD_SQL";
-NSString * const kGTLRDataCatalog_GoogleCloudDatacatalogV1SearchCatalogResult_IntegratedSystem_Dataplex = @"DATAPLEX";
-NSString * const kGTLRDataCatalog_GoogleCloudDatacatalogV1SearchCatalogResult_IntegratedSystem_DataprocMetastore = @"DATAPROC_METASTORE";
-NSString * const kGTLRDataCatalog_GoogleCloudDatacatalogV1SearchCatalogResult_IntegratedSystem_IntegratedSystemUnspecified = @"INTEGRATED_SYSTEM_UNSPECIFIED";
-NSString * const kGTLRDataCatalog_GoogleCloudDatacatalogV1SearchCatalogResult_IntegratedSystem_Looker = @"LOOKER";
-NSString * const kGTLRDataCatalog_GoogleCloudDatacatalogV1SearchCatalogResult_IntegratedSystem_VertexAi = @"VERTEX_AI";
-
-// GTLRDataCatalog_GoogleCloudDatacatalogV1SearchCatalogResult.searchResultType
-NSString * const kGTLRDataCatalog_GoogleCloudDatacatalogV1SearchCatalogResult_SearchResultType_Entry = @"ENTRY";
-NSString * const kGTLRDataCatalog_GoogleCloudDatacatalogV1SearchCatalogResult_SearchResultType_EntryGroup = @"ENTRY_GROUP";
-NSString * const kGTLRDataCatalog_GoogleCloudDatacatalogV1SearchCatalogResult_SearchResultType_SearchResultTypeUnspecified = @"SEARCH_RESULT_TYPE_UNSPECIFIED";
-NSString * const kGTLRDataCatalog_GoogleCloudDatacatalogV1SearchCatalogResult_SearchResultType_TagTemplate = @"TAG_TEMPLATE";
-
 // GTLRDataCatalog_GoogleCloudDatacatalogV1SerializedTaxonomy.activatedPolicyTypes
 NSString * const kGTLRDataCatalog_GoogleCloudDatacatalogV1SerializedTaxonomy_ActivatedPolicyTypes_FineGrainedAccessControl = @"FINE_GRAINED_ACCESS_CONTROL";
 NSString * const kGTLRDataCatalog_GoogleCloudDatacatalogV1SerializedTaxonomy_ActivatedPolicyTypes_PolicyTypeUnspecified = @"POLICY_TYPE_UNSPECIFIED";
@@ -1169,77 +1151,6 @@ NSString * const kGTLRDataCatalog_GoogleCloudDatacatalogV1VertexModelSourceInfo_
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRDataCatalog_GoogleCloudDatacatalogV1SearchCatalogRequest
-//
-
-@implementation GTLRDataCatalog_GoogleCloudDatacatalogV1SearchCatalogRequest
-@dynamic adminSearch, orderBy, pageSize, pageToken, query, scope;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRDataCatalog_GoogleCloudDatacatalogV1SearchCatalogRequestScope
-//
-
-@implementation GTLRDataCatalog_GoogleCloudDatacatalogV1SearchCatalogRequestScope
-@dynamic includeGcpPublicDatasets, includeOrgIds, includeProjectIds,
-         includePublicTagTemplates, restrictedLocations, starredOnly;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"includeOrgIds" : [NSString class],
-    @"includeProjectIds" : [NSString class],
-    @"restrictedLocations" : [NSString class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRDataCatalog_GoogleCloudDatacatalogV1SearchCatalogResponse
-//
-
-@implementation GTLRDataCatalog_GoogleCloudDatacatalogV1SearchCatalogResponse
-@dynamic nextPageToken, results, totalSize, unreachable;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"results" : [GTLRDataCatalog_GoogleCloudDatacatalogV1SearchCatalogResult class],
-    @"unreachable" : [NSString class]
-  };
-  return map;
-}
-
-+ (NSString *)collectionItemsKey {
-  return @"results";
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRDataCatalog_GoogleCloudDatacatalogV1SearchCatalogResult
-//
-
-@implementation GTLRDataCatalog_GoogleCloudDatacatalogV1SearchCatalogResult
-@dynamic descriptionProperty, displayName, fullyQualifiedName, integratedSystem,
-         linkedResource, modifyTime, relativeResourceName, searchResultSubtype,
-         searchResultType, userSpecifiedSystem;
-
-+ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
-  return @{ @"descriptionProperty" : @"description" };
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRDataCatalog_GoogleCloudDatacatalogV1SerializedPolicyTag
 //
 
@@ -1619,67 +1530,6 @@ NSString * const kGTLRDataCatalog_GoogleCloudDatacatalogV1VertexModelSourceInfo_
 
 @implementation GTLRDataCatalog_GoogleCloudDatacatalogV1ViewSpec
 @dynamic viewQuery;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRDataCatalog_ListOperationsResponse
-//
-
-@implementation GTLRDataCatalog_ListOperationsResponse
-@dynamic nextPageToken, operations, unreachable;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"operations" : [GTLRDataCatalog_Operation class],
-    @"unreachable" : [NSString class]
-  };
-  return map;
-}
-
-+ (NSString *)collectionItemsKey {
-  return @"operations";
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRDataCatalog_Operation
-//
-
-@implementation GTLRDataCatalog_Operation
-@dynamic done, error, metadata, name, response;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRDataCatalog_Operation_Metadata
-//
-
-@implementation GTLRDataCatalog_Operation_Metadata
-
-+ (Class)classForAdditionalProperties {
-  return [NSObject class];
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRDataCatalog_Operation_Response
-//
-
-@implementation GTLRDataCatalog_Operation_Response
-
-+ (Class)classForAdditionalProperties {
-  return [NSObject class];
-}
-
 @end
 
 

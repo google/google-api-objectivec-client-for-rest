@@ -31,6 +31,62 @@ NSString * const kGTLRAIPlatformNotebooks_AcceleratorConfig_Type_NvidiaTeslaT4 =
 NSString * const kGTLRAIPlatformNotebooks_AcceleratorConfig_Type_NvidiaTeslaT4Vws = @"NVIDIA_TESLA_T4_VWS";
 NSString * const kGTLRAIPlatformNotebooks_AcceleratorConfig_Type_NvidiaTeslaV100 = @"NVIDIA_TESLA_V100";
 
+// GTLRAIPlatformNotebooks_AgentSessionStart.agent
+NSString * const kGTLRAIPlatformNotebooks_AgentSessionStart_Agent_AgentUnspecified = @"AGENT_UNSPECIFIED";
+NSString * const kGTLRAIPlatformNotebooks_AgentSessionStart_Agent_Antigravity = @"ANTIGRAVITY";
+
+// GTLRAIPlatformNotebooks_AgentSessionStart.surface
+NSString * const kGTLRAIPlatformNotebooks_AgentSessionStart_Surface_NonInteractive = @"NON_INTERACTIVE";
+NSString * const kGTLRAIPlatformNotebooks_AgentSessionStart_Surface_NotebookMagic = @"NOTEBOOK_MAGIC";
+NSString * const kGTLRAIPlatformNotebooks_AgentSessionStart_Surface_SurfaceUnspecified = @"SURFACE_UNSPECIFIED";
+NSString * const kGTLRAIPlatformNotebooks_AgentSessionStart_Surface_Terminal = @"TERMINAL";
+
+// GTLRAIPlatformNotebooks_BigQueryFeatureUse.feature
+NSString * const kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_CopyDataframeCode = @"COPY_DATAFRAME_CODE";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_CopySelectStatement = @"COPY_SELECT_STATEMENT";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_CopyTableId = @"COPY_TABLE_ID";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_FeatureUnspecified = @"FEATURE_UNSPECIFIED";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_FormatSql = @"FORMAT_SQL";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_GenerateStats = @"GENERATE_STATS";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_OpenDetails = @"OPEN_DETAILS";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_OpenHistory = @"OPEN_HISTORY";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_OtherFeature = @"OTHER_FEATURE";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_Search = @"SEARCH";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryFeatureUse_Feature_TablePreview = @"TABLE_PREVIEW";
+
+// GTLRAIPlatformNotebooks_BigQueryJob.failureReason
+NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_AccessDenied = @"ACCESS_DENIED";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_BackendError = @"BACKEND_ERROR";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_BillingNotEnabled = @"BILLING_NOT_ENABLED";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_FailureReasonUnspecified = @"FAILURE_REASON_UNSPECIFIED";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_InvalidRequest = @"INVALID_REQUEST";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_NotFound = @"NOT_FOUND";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_OtherFailure = @"OTHER_FAILURE";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_PolicyViolation = @"POLICY_VIOLATION";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_QuotaExceeded = @"QUOTA_EXCEEDED";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_ResourcesExceeded = @"RESOURCES_EXCEEDED";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_FailureReason_ResponseTooLarge = @"RESPONSE_TOO_LARGE";
+
+// GTLRAIPlatformNotebooks_BigQueryJob.outcome
+NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_Outcome_Cancelled = @"CANCELLED";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_Outcome_Failed = @"FAILED";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_Outcome_OutcomeUnspecified = @"OUTCOME_UNSPECIFIED";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_Outcome_Succeeded = @"SUCCEEDED";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_Outcome_TimedOut = @"TIMED_OUT";
+
+// GTLRAIPlatformNotebooks_BigQueryJob.statementKind
+NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_StatementKind_Ddl = @"DDL";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_StatementKind_Dml = @"DML";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_StatementKind_OtherStatement = @"OTHER_STATEMENT";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_StatementKind_Script = @"SCRIPT";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_StatementKind_Select = @"SELECT";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_StatementKind_StatementKindUnspecified = @"STATEMENT_KIND_UNSPECIFIED";
+
+// GTLRAIPlatformNotebooks_BigQueryJob.surface
+NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_Surface_QueryEditor = @"QUERY_EDITOR";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_Surface_SurfaceUnspecified = @"SURFACE_UNSPECIFIED";
+NSString * const kGTLRAIPlatformNotebooks_BigQueryJob_Surface_TableStats = @"TABLE_STATS";
+
 // GTLRAIPlatformNotebooks_BootDisk.diskEncryption
 NSString * const kGTLRAIPlatformNotebooks_BootDisk_DiskEncryption_Cmek = @"CMEK";
 NSString * const kGTLRAIPlatformNotebooks_BootDisk_DiskEncryption_DiskEncryptionUnspecified = @"DISK_ENCRYPTION_UNSPECIFIED";
@@ -77,6 +133,13 @@ NSString * const kGTLRAIPlatformNotebooks_Event_Type_Idle      = @"IDLE";
 NSString * const kGTLRAIPlatformNotebooks_Event_Type_Maintenance = @"MAINTENANCE";
 NSString * const kGTLRAIPlatformNotebooks_Event_Type_MetadataChange = @"METADATA_CHANGE";
 
+// GTLRAIPlatformNotebooks_InstalledPackage.manager
+NSString * const kGTLRAIPlatformNotebooks_InstalledPackage_Manager_Conda = @"CONDA";
+NSString * const kGTLRAIPlatformNotebooks_InstalledPackage_Manager_ManagerUnspecified = @"MANAGER_UNSPECIFIED";
+NSString * const kGTLRAIPlatformNotebooks_InstalledPackage_Manager_OtherManager = @"OTHER_MANAGER";
+NSString * const kGTLRAIPlatformNotebooks_InstalledPackage_Manager_Pip = @"PIP";
+NSString * const kGTLRAIPlatformNotebooks_InstalledPackage_Manager_R = @"R";
+
 // GTLRAIPlatformNotebooks_Instance.healthState
 NSString * const kGTLRAIPlatformNotebooks_Instance_HealthState_AgentNotInstalled = @"AGENT_NOT_INSTALLED";
 NSString * const kGTLRAIPlatformNotebooks_Instance_HealthState_AgentNotRunning = @"AGENT_NOT_RUNNING";
@@ -98,16 +161,69 @@ NSString * const kGTLRAIPlatformNotebooks_Instance_State_Suspended = @"SUSPENDED
 NSString * const kGTLRAIPlatformNotebooks_Instance_State_Suspending = @"SUSPENDING";
 NSString * const kGTLRAIPlatformNotebooks_Instance_State_Upgrading = @"UPGRADING";
 
+// GTLRAIPlatformNotebooks_Kernel.language
+NSString * const kGTLRAIPlatformNotebooks_Kernel_Language_Julia = @"JULIA";
+NSString * const kGTLRAIPlatformNotebooks_Kernel_Language_LanguageUnspecified = @"LANGUAGE_UNSPECIFIED";
+NSString * const kGTLRAIPlatformNotebooks_Kernel_Language_OtherLanguage = @"OTHER_LANGUAGE";
+NSString * const kGTLRAIPlatformNotebooks_Kernel_Language_Python = @"PYTHON";
+NSString * const kGTLRAIPlatformNotebooks_Kernel_Language_R    = @"R";
+NSString * const kGTLRAIPlatformNotebooks_Kernel_Language_Scala = @"SCALA";
+
+// GTLRAIPlatformNotebooks_Kernel.origin
+NSString * const kGTLRAIPlatformNotebooks_Kernel_Origin_DataprocCluster = @"DATAPROC_CLUSTER";
+NSString * const kGTLRAIPlatformNotebooks_Kernel_Origin_DataprocServerless = @"DATAPROC_SERVERLESS";
+NSString * const kGTLRAIPlatformNotebooks_Kernel_Origin_ImageProvided = @"IMAGE_PROVIDED";
+NSString * const kGTLRAIPlatformNotebooks_Kernel_Origin_OriginUnspecified = @"ORIGIN_UNSPECIFIED";
+NSString * const kGTLRAIPlatformNotebooks_Kernel_Origin_OtherRemote = @"OTHER_REMOTE";
+NSString * const kGTLRAIPlatformNotebooks_Kernel_Origin_UserCreated = @"USER_CREATED";
+
 // GTLRAIPlatformNotebooks_NetworkInterface.nicType
 NSString * const kGTLRAIPlatformNotebooks_NetworkInterface_NicType_Gvnic = @"GVNIC";
 NSString * const kGTLRAIPlatformNotebooks_NetworkInterface_NicType_NicTypeUnspecified = @"NIC_TYPE_UNSPECIFIED";
 NSString * const kGTLRAIPlatformNotebooks_NetworkInterface_NicType_VirtioNet = @"VIRTIO_NET";
+
+// GTLRAIPlatformNotebooks_NotebookFileAction.action
+NSString * const kGTLRAIPlatformNotebooks_NotebookFileAction_Action_ActionUnspecified = @"ACTION_UNSPECIFIED";
+NSString * const kGTLRAIPlatformNotebooks_NotebookFileAction_Action_Copy = @"COPY";
+NSString * const kGTLRAIPlatformNotebooks_NotebookFileAction_Action_Create = @"CREATE";
+NSString * const kGTLRAIPlatformNotebooks_NotebookFileAction_Action_Delete = @"DELETE";
+NSString * const kGTLRAIPlatformNotebooks_NotebookFileAction_Action_Open = @"OPEN";
+NSString * const kGTLRAIPlatformNotebooks_NotebookFileAction_Action_Rename = @"RENAME";
+NSString * const kGTLRAIPlatformNotebooks_NotebookFileAction_Action_Save = @"SAVE";
+NSString * const kGTLRAIPlatformNotebooks_NotebookFileAction_Action_Upload = @"UPLOAD";
 
 // GTLRAIPlatformNotebooks_ReservationAffinity.consumeReservationType
 NSString * const kGTLRAIPlatformNotebooks_ReservationAffinity_ConsumeReservationType_ReservationAny = @"RESERVATION_ANY";
 NSString * const kGTLRAIPlatformNotebooks_ReservationAffinity_ConsumeReservationType_ReservationNone = @"RESERVATION_NONE";
 NSString * const kGTLRAIPlatformNotebooks_ReservationAffinity_ConsumeReservationType_ReservationSpecific = @"RESERVATION_SPECIFIC";
 NSString * const kGTLRAIPlatformNotebooks_ReservationAffinity_ConsumeReservationType_ReservationUnspecified = @"RESERVATION_UNSPECIFIED";
+
+// GTLRAIPlatformNotebooks_RuntimeSession.endReason
+NSString * const kGTLRAIPlatformNotebooks_RuntimeSession_EndReason_EndReasonUnspecified = @"END_REASON_UNSPECIFIED";
+NSString * const kGTLRAIPlatformNotebooks_RuntimeSession_EndReason_ServerStopped = @"SERVER_STOPPED";
+NSString * const kGTLRAIPlatformNotebooks_RuntimeSession_EndReason_ShutDown = @"SHUT_DOWN";
+
+// GTLRAIPlatformNotebooks_RuntimeSession.type
+NSString * const kGTLRAIPlatformNotebooks_RuntimeSession_Type_Console = @"CONSOLE";
+NSString * const kGTLRAIPlatformNotebooks_RuntimeSession_Type_Notebook = @"NOTEBOOK";
+NSString * const kGTLRAIPlatformNotebooks_RuntimeSession_Type_OtherType = @"OTHER_TYPE";
+NSString * const kGTLRAIPlatformNotebooks_RuntimeSession_Type_TypeUnspecified = @"TYPE_UNSPECIFIED";
+
+// GTLRAIPlatformNotebooks_SaveAttempt.failureReason
+NSString * const kGTLRAIPlatformNotebooks_SaveAttempt_FailureReason_Conflict = @"CONFLICT";
+NSString * const kGTLRAIPlatformNotebooks_SaveAttempt_FailureReason_DiskFull = @"DISK_FULL";
+NSString * const kGTLRAIPlatformNotebooks_SaveAttempt_FailureReason_FailureReasonUnspecified = @"FAILURE_REASON_UNSPECIFIED";
+NSString * const kGTLRAIPlatformNotebooks_SaveAttempt_FailureReason_NetworkError = @"NETWORK_ERROR";
+NSString * const kGTLRAIPlatformNotebooks_SaveAttempt_FailureReason_OtherFailure = @"OTHER_FAILURE";
+NSString * const kGTLRAIPlatformNotebooks_SaveAttempt_FailureReason_PermissionDenied = @"PERMISSION_DENIED";
+NSString * const kGTLRAIPlatformNotebooks_SaveAttempt_FailureReason_Timeout = @"TIMEOUT";
+
+// GTLRAIPlatformNotebooks_SaveAttempt.storageType
+NSString * const kGTLRAIPlatformNotebooks_SaveAttempt_StorageType_GcsFuse = @"GCS_FUSE";
+NSString * const kGTLRAIPlatformNotebooks_SaveAttempt_StorageType_LocalDisk = @"LOCAL_DISK";
+NSString * const kGTLRAIPlatformNotebooks_SaveAttempt_StorageType_Nfs = @"NFS";
+NSString * const kGTLRAIPlatformNotebooks_SaveAttempt_StorageType_OtherStorage = @"OTHER_STORAGE";
+NSString * const kGTLRAIPlatformNotebooks_SaveAttempt_StorageType_StorageTypeUnspecified = @"STORAGE_TYPE_UNSPECIFIED";
 
 // GTLRAIPlatformNotebooks_UpgradeHistoryEntry.action
 NSString * const kGTLRAIPlatformNotebooks_UpgradeHistoryEntry_Action_ActionUnspecified = @"ACTION_UNSPECIFIED";
@@ -137,6 +253,37 @@ NSString * const kGTLRAIPlatformNotebooks_UpgradeHistoryEntry_State_Succeeded = 
 
 @implementation GTLRAIPlatformNotebooks_AccessConfig
 @dynamic externalIp;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAIPlatformNotebooks_AgentSessionStart
+//
+
+@implementation GTLRAIPlatformNotebooks_AgentSessionStart
+@dynamic agent, surface;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAIPlatformNotebooks_BigQueryFeatureUse
+//
+
+@implementation GTLRAIPlatformNotebooks_BigQueryFeatureUse
+@dynamic feature;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAIPlatformNotebooks_BigQueryJob
+//
+
+@implementation GTLRAIPlatformNotebooks_BigQueryJob
+@dynamic cacheHit, durationMs, failureReason, outcome, processedBytes,
+         ranSelection, statementKind, surface;
 @end
 
 
@@ -174,6 +321,25 @@ NSString * const kGTLRAIPlatformNotebooks_UpgradeHistoryEntry_State_Succeeded = 
 //
 
 @implementation GTLRAIPlatformNotebooks_CancelOperationRequest
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAIPlatformNotebooks_CellExecution
+//
+
+@implementation GTLRAIPlatformNotebooks_CellExecution
+@dynamic cellTags, importedPackages;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"cellTags" : [NSString class],
+    @"importedPackages" : [NSString class]
+  };
+  return map;
+}
+
 @end
 
 
@@ -316,6 +482,16 @@ NSString * const kGTLRAIPlatformNotebooks_UpgradeHistoryEntry_State_Succeeded = 
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAIPlatformNotebooks_EditingSession
+//
+
+@implementation GTLRAIPlatformNotebooks_EditingSession
+@dynamic durationMs;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAIPlatformNotebooks_Empty
 //
 
@@ -359,6 +535,16 @@ NSString * const kGTLRAIPlatformNotebooks_UpgradeHistoryEntry_State_Succeeded = 
   return @{ @"descriptionProperty" : @"description" };
 }
 
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAIPlatformNotebooks_ExtensionUsage
+//
+
+@implementation GTLRAIPlatformNotebooks_ExtensionUsage
+@dynamic durationMs, extensionName;
 @end
 
 
@@ -473,6 +659,34 @@ NSString * const kGTLRAIPlatformNotebooks_UpgradeHistoryEntry_State_Succeeded = 
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAIPlatformNotebooks_InstalledPackage
+//
+
+@implementation GTLRAIPlatformNotebooks_InstalledPackage
+@dynamic manager, name, version;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAIPlatformNotebooks_InstalledPackages
+//
+
+@implementation GTLRAIPlatformNotebooks_InstalledPackages
+@dynamic packages;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"packages" : [GTLRAIPlatformNotebooks_InstalledPackage class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAIPlatformNotebooks_Instance
 //
 
@@ -523,6 +737,16 @@ NSString * const kGTLRAIPlatformNotebooks_UpgradeHistoryEntry_State_Succeeded = 
   return [NSString class];
 }
 
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAIPlatformNotebooks_Kernel
+//
+
+@implementation GTLRAIPlatformNotebooks_Kernel
+@dynamic language, origin;
 @end
 
 
@@ -652,6 +876,26 @@ NSString * const kGTLRAIPlatformNotebooks_UpgradeHistoryEntry_State_Succeeded = 
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAIPlatformNotebooks_NotebookFileAction
+//
+
+@implementation GTLRAIPlatformNotebooks_NotebookFileAction
+@dynamic action;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAIPlatformNotebooks_NotebookInventory
+//
+
+@implementation GTLRAIPlatformNotebooks_NotebookInventory
+@dynamic notebookCount;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAIPlatformNotebooks_Operation
 //
 
@@ -733,6 +977,34 @@ NSString * const kGTLRAIPlatformNotebooks_UpgradeHistoryEntry_State_Succeeded = 
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAIPlatformNotebooks_ReportInstanceTelemetryRequest
+//
+
+@implementation GTLRAIPlatformNotebooks_ReportInstanceTelemetryRequest
+@dynamic events, vmId;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"events" : [GTLRAIPlatformNotebooks_UsageEvent class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAIPlatformNotebooks_ReportInstanceTelemetryResponse
+//
+
+@implementation GTLRAIPlatformNotebooks_ReportInstanceTelemetryResponse
+@dynamic nextReportDelay;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAIPlatformNotebooks_ReservationAffinity
 //
 
@@ -770,6 +1042,18 @@ NSString * const kGTLRAIPlatformNotebooks_UpgradeHistoryEntry_State_Succeeded = 
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAIPlatformNotebooks_ResourceUsage
+//
+
+@implementation GTLRAIPlatformNotebooks_ResourceUsage
+@dynamic bootDiskTotalBytes, bootDiskUsedPercent, cpuUtilizationMaxPercent,
+         cpuUtilizationPercent, dataDiskTotalBytes, dataDiskUsedPercent,
+         gpuCount, gpuMemoryUsedPercent, gpuUtilizationPercent, windowMs;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAIPlatformNotebooks_RestoreInstanceRequest
 //
 
@@ -785,6 +1069,26 @@ NSString * const kGTLRAIPlatformNotebooks_UpgradeHistoryEntry_State_Succeeded = 
 
 @implementation GTLRAIPlatformNotebooks_RollbackInstanceRequest
 @dynamic revisionId, targetSnapshot;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAIPlatformNotebooks_RuntimeSession
+//
+
+@implementation GTLRAIPlatformNotebooks_RuntimeSession
+@dynamic durationMs, endReason, kernel, type;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAIPlatformNotebooks_SaveAttempt
+//
+
+@implementation GTLRAIPlatformNotebooks_SaveAttempt
+@dynamic durationMs, failureReason, storageType, succeeded;
 @end
 
 
@@ -969,6 +1273,19 @@ NSString * const kGTLRAIPlatformNotebooks_UpgradeHistoryEntry_State_Succeeded = 
 
 @implementation GTLRAIPlatformNotebooks_UpgradeInstanceSystemRequest
 @dynamic vmId;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAIPlatformNotebooks_UsageEvent
+//
+
+@implementation GTLRAIPlatformNotebooks_UsageEvent
+@dynamic agentSessionStart, bigqueryFeatureUse, bigqueryJob, cellExecution,
+         editingSession, eventTime, extensionUsage, installedPackages,
+         notebookFileAction, notebookInventory, resourceUsage, runtimeSession,
+         saveAttempt;
 @end
 
 

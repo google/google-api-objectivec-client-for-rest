@@ -154,6 +154,22 @@ NSString * const kGTLRCloudFilestore_UpdatePolicy_Channel_Week1 = @"WEEK1";
 NSString * const kGTLRCloudFilestore_UpdatePolicy_Channel_Week2 = @"WEEK2";
 NSString * const kGTLRCloudFilestore_UpdatePolicy_Channel_Week5 = @"WEEK5";
 
+// GTLRCloudFilestore_Volume.state
+NSString * const kGTLRCloudFilestore_Volume_State_Cold         = @"COLD";
+NSString * const kGTLRCloudFilestore_Volume_State_Creating     = @"CREATING";
+NSString * const kGTLRCloudFilestore_Volume_State_Hot          = @"HOT";
+NSString * const kGTLRCloudFilestore_Volume_State_StateUnspecified = @"STATE_UNSPECIFIED";
+NSString * const kGTLRCloudFilestore_Volume_State_Warm         = @"WARM";
+
+// GTLRCloudFilestore_VolumePool.state
+NSString * const kGTLRCloudFilestore_VolumePool_State_BadConfig = @"BAD_CONFIG";
+NSString * const kGTLRCloudFilestore_VolumePool_State_Creating = @"CREATING";
+NSString * const kGTLRCloudFilestore_VolumePool_State_Deleting = @"DELETING";
+NSString * const kGTLRCloudFilestore_VolumePool_State_Invalid  = @"INVALID";
+NSString * const kGTLRCloudFilestore_VolumePool_State_LowAvailability = @"LOW_AVAILABILITY";
+NSString * const kGTLRCloudFilestore_VolumePool_State_Ready    = @"READY";
+NSString * const kGTLRCloudFilestore_VolumePool_State_StateUnspecified = @"STATE_UNSPECIFIED";
+
 // ----------------------------------------------------------------------------
 //
 //   GTLRCloudFilestore_Backup
@@ -206,6 +222,24 @@ NSString * const kGTLRCloudFilestore_UpdatePolicy_Channel_Week5 = @"WEEK5";
 //
 
 @implementation GTLRCloudFilestore_CancelOperationRequest
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCloudFilestore_CreateFromSourceRequest
+//
+
+@implementation GTLRCloudFilestore_CreateFromSourceRequest
+@dynamic backup, ipAcls, quota, requestId, volumeId;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"ipAcls" : [GTLRCloudFilestore_NfsExportOptions class]
+  };
+  return map;
+}
+
 @end
 
 
@@ -723,6 +757,52 @@ NSString * const kGTLRCloudFilestore_UpdatePolicy_Channel_Week5 = @"WEEK5";
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRCloudFilestore_ListVolumePoolsResponse
+//
+
+@implementation GTLRCloudFilestore_ListVolumePoolsResponse
+@dynamic nextPageToken, unreachable, volumePools;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"unreachable" : [NSString class],
+    @"volumePools" : [GTLRCloudFilestore_VolumePool class]
+  };
+  return map;
+}
+
++ (NSString *)collectionItemsKey {
+  return @"volumePools";
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCloudFilestore_ListVolumesResponse
+//
+
+@implementation GTLRCloudFilestore_ListVolumesResponse
+@dynamic nextPageToken, unreachable, volumes;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"unreachable" : [NSString class],
+    @"volumes" : [GTLRCloudFilestore_Volume class]
+  };
+  return map;
+}
+
++ (NSString *)collectionItemsKey {
+  return @"volumes";
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRCloudFilestore_Location
 //
 
@@ -796,6 +876,16 @@ NSString * const kGTLRCloudFilestore_UpdatePolicy_Channel_Week5 = @"WEEK5";
 
 @implementation GTLRCloudFilestore_MaintenanceWindow
 @dynamic dailyCycle, weeklyCycle;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCloudFilestore_MountPoint
+//
+
+@implementation GTLRCloudFilestore_MountPoint
+@dynamic ipAddress, mountName;
 @end
 
 
@@ -1098,6 +1188,24 @@ NSString * const kGTLRCloudFilestore_UpdatePolicy_Channel_Week5 = @"WEEK5";
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRCloudFilestore_UnfreezeVolumeRequest
+//
+
+@implementation GTLRCloudFilestore_UnfreezeVolumeRequest
+@dynamic ipAcls, quota, requestId;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"ipAcls" : [GTLRCloudFilestore_NfsExportOptions class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRCloudFilestore_UpdatePolicy
 //
 
@@ -1109,6 +1217,74 @@ NSString * const kGTLRCloudFilestore_UpdatePolicy_Channel_Week5 = @"WEEK5";
     @"denyMaintenancePeriods" : [GTLRCloudFilestore_DenyMaintenancePeriod class]
   };
   return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCloudFilestore_Volume
+//
+
+@implementation GTLRCloudFilestore_Volume
+@dynamic createTime, descriptionProperty, ipAcls, labels, mountPoint, name,
+         quotaMib, state;
+
++ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
+  return @{ @"descriptionProperty" : @"description" };
+}
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"ipAcls" : [GTLRCloudFilestore_NfsExportOptions class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCloudFilestore_Volume_Labels
+//
+
+@implementation GTLRCloudFilestore_Volume_Labels
+
++ (Class)classForAdditionalProperties {
+  return [NSString class];
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCloudFilestore_VolumePool
+//
+
+@implementation GTLRCloudFilestore_VolumePool
+@dynamic activeVolumeCount, activeVolumeIops, autoFreezeDelay, createTime,
+         defaultVolumeQuotaMib, descriptionProperty, labels, name, network,
+         state, uid;
+
++ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
+  return @{ @"descriptionProperty" : @"description" };
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCloudFilestore_VolumePool_Labels
+//
+
+@implementation GTLRCloudFilestore_VolumePool_Labels
+
++ (Class)classForAdditionalProperties {
+  return [NSString class];
 }
 
 @end

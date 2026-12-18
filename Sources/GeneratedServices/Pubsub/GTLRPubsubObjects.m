@@ -83,6 +83,7 @@ NSString * const kGTLRPubsub_CloudStorageConfig_State_VertexAiLocationRestrictio
 // GTLRPubsub_Compression.compressionAlgorithm
 NSString * const kGTLRPubsub_Compression_CompressionAlgorithm_CompressionAlgorithmUnspecified = @"COMPRESSION_ALGORITHM_UNSPECIFIED";
 NSString * const kGTLRPubsub_Compression_CompressionAlgorithm_Zlib = @"ZLIB";
+NSString * const kGTLRPubsub_Compression_CompressionAlgorithm_Zstd = @"ZSTD";
 
 // GTLRPubsub_Compression.compressionMode
 NSString * const kGTLRPubsub_Compression_CompressionMode_Compress = @"COMPRESS";

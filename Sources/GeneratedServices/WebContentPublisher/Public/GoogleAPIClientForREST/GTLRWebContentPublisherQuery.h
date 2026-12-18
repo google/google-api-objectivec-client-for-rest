@@ -433,6 +433,14 @@ NS_ASSUME_NONNULL_BEGIN
 @interface GTLRWebContentPublisherQuery_PublicationsCheckProgramAccess : GTLRWebContentPublisherQuery
 
 /**
+ *  Required. The canonical `https://` URL of the article being accessed,
+ *  matching the `` element on the rendered page. When calling the REST `GET`
+ *  endpoint directly without a client library, callers must percent-encode the
+ *  `canonicalUrl` query parameter; the service URL-decodes it automatically.
+ */
+@property(nonatomic, copy, nullable) NSString *canonicalUrl;
+
+/**
  *  Required. The resource name of the publication. Format:
  *  publications/{publication}
  */

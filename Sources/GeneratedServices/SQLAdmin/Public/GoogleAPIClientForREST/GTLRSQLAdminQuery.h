@@ -818,6 +818,139 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdminViewDetailed;
 @end
 
 /**
+ *  Delete customer managed certificate bundle for an existing Cloud SQL
+ *  instance.
+ *
+ *  Method: sql.customerManagedCertificates.delete
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeSQLAdminCloudPlatform
+ *    @c kGTLRAuthScopeSQLAdminSqlserviceAdmin
+ */
+@interface GTLRSQLAdminQuery_CustomerManagedCertificatesDelete : GTLRSQLAdminQuery
+
+/**
+ *  Required. Name tag of the customer managed certificate bundle to delete. It
+ *  must start with a letter, be alphanumeric, and have a maximum length of 10
+ *  characters.
+ */
+@property(nonatomic, copy, nullable) NSString *certificateBundle;
+
+/** Required. Cloud SQL instance ID. This does not include the project ID. */
+@property(nonatomic, copy, nullable) NSString *instance;
+
+/** Required. Project ID of the project that contains the instance. */
+@property(nonatomic, copy, nullable) NSString *project;
+
+/**
+ *  Fetches a @c GTLRSQLAdmin_Operation.
+ *
+ *  Delete customer managed certificate bundle for an existing Cloud SQL
+ *  instance.
+ *
+ *  @param project Required. Project ID of the project that contains the
+ *    instance.
+ *  @param instance Required. Cloud SQL instance ID. This does not include the
+ *    project ID.
+ *  @param certificateBundle Required. Name tag of the customer managed
+ *    certificate bundle to delete. It must start with a letter, be
+ *    alphanumeric, and have a maximum length of 10 characters.
+ *
+ *  @return GTLRSQLAdminQuery_CustomerManagedCertificatesDelete
+ */
++ (instancetype)queryWithProject:(NSString *)project
+                        instance:(NSString *)instance
+               certificateBundle:(NSString *)certificateBundle;
+
+@end
+
+/**
+ *  List all customer managed certificate bundles for an existing Cloud SQL
+ *  instance.
+ *
+ *  Method: sql.customerManagedCertificates.list
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeSQLAdminCloudPlatform
+ *    @c kGTLRAuthScopeSQLAdminSqlserviceAdmin
+ */
+@interface GTLRSQLAdminQuery_CustomerManagedCertificatesList : GTLRSQLAdminQuery
+
+/** Required. Cloud SQL instance ID. This does not include the project ID. */
+@property(nonatomic, copy, nullable) NSString *instance;
+
+/** Required. Project ID of the project that contains the instance. */
+@property(nonatomic, copy, nullable) NSString *project;
+
+/**
+ *  Fetches a @c GTLRSQLAdmin_ListCustomerManagedCertificatesResponse.
+ *
+ *  List all customer managed certificate bundles for an existing Cloud SQL
+ *  instance.
+ *
+ *  @param project Required. Project ID of the project that contains the
+ *    instance.
+ *  @param instance Required. Cloud SQL instance ID. This does not include the
+ *    project ID.
+ *
+ *  @return GTLRSQLAdminQuery_CustomerManagedCertificatesList
+ */
++ (instancetype)queryWithProject:(NSString *)project
+                        instance:(NSString *)instance;
+
+@end
+
+/**
+ *  Upload and update customer managed certificate bundle for an existing Cloud
+ *  SQL instance.
+ *
+ *  Method: sql.customerManagedCertificates.update
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeSQLAdminCloudPlatform
+ *    @c kGTLRAuthScopeSQLAdminSqlserviceAdmin
+ */
+@interface GTLRSQLAdminQuery_CustomerManagedCertificatesUpdate : GTLRSQLAdminQuery
+
+/**
+ *  Required. Name tag of the customer managed certificate bundle to update. It
+ *  must start with a letter, be alphanumeric, and have a maximum length of 10
+ *  characters.
+ */
+@property(nonatomic, copy, nullable) NSString *certificateBundle;
+
+/** Required. Cloud SQL instance ID. This does not include the project ID. */
+@property(nonatomic, copy, nullable) NSString *instance;
+
+/** Required. Project ID of the project that contains the instance. */
+@property(nonatomic, copy, nullable) NSString *project;
+
+/**
+ *  Fetches a @c GTLRSQLAdmin_Operation.
+ *
+ *  Upload and update customer managed certificate bundle for an existing Cloud
+ *  SQL instance.
+ *
+ *  @param object The @c GTLRSQLAdmin_UpdateCustomerManagedCertificateRequest to
+ *    include in the query.
+ *  @param project Required. Project ID of the project that contains the
+ *    instance.
+ *  @param instance Required. Cloud SQL instance ID. This does not include the
+ *    project ID.
+ *  @param certificateBundle Required. Name tag of the customer managed
+ *    certificate bundle to update. It must start with a letter, be
+ *    alphanumeric, and have a maximum length of 10 characters.
+ *
+ *  @return GTLRSQLAdminQuery_CustomerManagedCertificatesUpdate
+ */
++ (instancetype)queryWithObject:(GTLRSQLAdmin_UpdateCustomerManagedCertificateRequest *)object
+                        project:(NSString *)project
+                       instance:(NSString *)instance
+              certificateBundle:(NSString *)certificateBundle;
+
+@end
+
+/**
  *  Deletes a database from a Cloud SQL instance.
  *
  *  Method: sql.databases.delete
@@ -1497,6 +1630,46 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdminViewDetailed;
  *  @return GTLRSQLAdminQuery_InstancesExecuteSql
  */
 + (instancetype)queryWithObject:(GTLRSQLAdmin_ExecuteSqlPayload *)object
+                        project:(NSString *)project
+                       instance:(NSString *)instance;
+
+@end
+
+/**
+ *  Execute SQL statements in read-only mode.
+ *
+ *  Method: sql.instances.executeSqlReadOnly
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeSQLAdminCloudPlatform
+ *    @c kGTLRAuthScopeSQLAdminSqlserviceAdmin
+ */
+@interface GTLRSQLAdminQuery_InstancesExecuteSqlReadOnly : GTLRSQLAdminQuery
+
+/** Required. Database instance ID. This does not include the project ID. */
+@property(nonatomic, copy, nullable) NSString *instance;
+
+/** Optional. Region of the Cloud SQL instance. */
+@property(nonatomic, copy, nullable) NSString *location;
+
+/** Required. Project ID of the project that contains the instance. */
+@property(nonatomic, copy, nullable) NSString *project;
+
+/**
+ *  Fetches a @c GTLRSQLAdmin_SqlInstancesExecuteSqlReadOnlyResponse.
+ *
+ *  Execute SQL statements in read-only mode.
+ *
+ *  @param object The @c GTLRSQLAdmin_ExecuteSqlReadOnlyPayload to include in
+ *    the query.
+ *  @param project Required. Project ID of the project that contains the
+ *    instance.
+ *  @param instance Required. Database instance ID. This does not include the
+ *    project ID.
+ *
+ *  @return GTLRSQLAdminQuery_InstancesExecuteSqlReadOnly
+ */
++ (instancetype)queryWithObject:(GTLRSQLAdmin_ExecuteSqlReadOnlyPayload *)object
                         project:(NSString *)project
                        instance:(NSString *)instance;
 
@@ -2408,6 +2581,49 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdminViewDetailed;
 @end
 
 /**
+ *  Starts a Cloud SQL instance.
+ *
+ *  Method: sql.instances.start
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeSQLAdminCloudPlatform
+ *    @c kGTLRAuthScopeSQLAdminSqlserviceAdmin
+ */
+@interface GTLRSQLAdminQuery_InstancesStart : GTLRSQLAdminQuery
+
+/** Required. Cloud SQL instance ID. This does not include the project ID. */
+@property(nonatomic, copy, nullable) NSString *instance;
+
+/**
+ *  Optional. The region of the Cloud SQL instance, for example `us-central1`.
+ *  If omitted, the region is determined from the instance.
+ */
+@property(nonatomic, copy, nullable) NSString *location;
+
+/**
+ *  Required. Project ID of the project that contains the instance to be
+ *  started.
+ */
+@property(nonatomic, copy, nullable) NSString *project;
+
+/**
+ *  Fetches a @c GTLRSQLAdmin_Operation.
+ *
+ *  Starts a Cloud SQL instance.
+ *
+ *  @param project Required. Project ID of the project that contains the
+ *    instance to be started.
+ *  @param instance Required. Cloud SQL instance ID. This does not include the
+ *    project ID.
+ *
+ *  @return GTLRSQLAdminQuery_InstancesStart
+ */
++ (instancetype)queryWithProject:(NSString *)project
+                        instance:(NSString *)instance;
+
+@end
+
+/**
  *  Starts the replication in the read replica instance.
  *
  *  Method: sql.instances.startReplica
@@ -2436,6 +2652,49 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdminViewDetailed;
  *  @param instance Cloud SQL read replica instance name.
  *
  *  @return GTLRSQLAdminQuery_InstancesStartReplica
+ */
++ (instancetype)queryWithProject:(NSString *)project
+                        instance:(NSString *)instance;
+
+@end
+
+/**
+ *  Stops a Cloud SQL instance.
+ *
+ *  Method: sql.instances.stop
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeSQLAdminCloudPlatform
+ *    @c kGTLRAuthScopeSQLAdminSqlserviceAdmin
+ */
+@interface GTLRSQLAdminQuery_InstancesStop : GTLRSQLAdminQuery
+
+/** Required. Cloud SQL instance ID. This does not include the project ID. */
+@property(nonatomic, copy, nullable) NSString *instance;
+
+/**
+ *  Optional. The region of the Cloud SQL instance, for example `us-central1`.
+ *  If omitted, the region is determined from the instance.
+ */
+@property(nonatomic, copy, nullable) NSString *location;
+
+/**
+ *  Required. Project ID of the project that contains the instance to be
+ *  stopped.
+ */
+@property(nonatomic, copy, nullable) NSString *project;
+
+/**
+ *  Fetches a @c GTLRSQLAdmin_Operation.
+ *
+ *  Stops a Cloud SQL instance.
+ *
+ *  @param project Required. Project ID of the project that contains the
+ *    instance to be stopped.
+ *  @param instance Required. Cloud SQL instance ID. This does not include the
+ *    project ID.
+ *
+ *  @return GTLRSQLAdminQuery_InstancesStop
  */
 + (instancetype)queryWithProject:(NSString *)project
                         instance:(NSString *)instance;
@@ -2824,6 +3083,48 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdminViewDetailed;
  *  @return GTLRSQLAdminQuery_ProjectsInstancesPerformDiskShrink
  */
 + (instancetype)queryWithObject:(GTLRSQLAdmin_PerformDiskShrinkContext *)object
+                        project:(NSString *)project
+                       instance:(NSString *)instance;
+
+@end
+
+/**
+ *  Repairs and recreates networking resources for a Cloud SQL instance. For
+ *  Private Service Connect (PSC), this operation recreates PSC DNS write
+ *  endpoints on specified VPC networks and reconciles Private Service Connect
+ *  connectivity infrastructure for the instance.
+ *
+ *  Method: sql.projects.instances.reconcileNetworking
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeSQLAdminCloudPlatform
+ *    @c kGTLRAuthScopeSQLAdminSqlserviceAdmin
+ */
+@interface GTLRSQLAdminQuery_ProjectsInstancesReconcileNetworking : GTLRSQLAdminQuery
+
+/** Required. Cloud SQL instance ID. */
+@property(nonatomic, copy, nullable) NSString *instance;
+
+/** Required. Project ID of the project that contains the instance. */
+@property(nonatomic, copy, nullable) NSString *project;
+
+/**
+ *  Fetches a @c GTLRSQLAdmin_Operation.
+ *
+ *  Repairs and recreates networking resources for a Cloud SQL instance. For
+ *  Private Service Connect (PSC), this operation recreates PSC DNS write
+ *  endpoints on specified VPC networks and reconciles Private Service Connect
+ *  connectivity infrastructure for the instance.
+ *
+ *  @param object The @c GTLRSQLAdmin_SqlInstancesReconcileNetworkingRequest to
+ *    include in the query.
+ *  @param project Required. Project ID of the project that contains the
+ *    instance.
+ *  @param instance Required. Cloud SQL instance ID.
+ *
+ *  @return GTLRSQLAdminQuery_ProjectsInstancesReconcileNetworking
+ */
++ (instancetype)queryWithObject:(GTLRSQLAdmin_SqlInstancesReconcileNetworkingRequest *)object
                         project:(NSString *)project
                        instance:(NSString *)instance;
 

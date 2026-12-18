@@ -1085,6 +1085,469 @@ NS_ASSUME_NONNULL_BEGIN
 
 @end
 
+/**
+ *  Creates a volume pool.
+ *
+ *  Method: file.projects.locations.volumePools.create
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeCloudFilestoreCloudPlatform
+ */
+@interface GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsCreate : GTLRCloudFilestoreQuery
+
+/**
+ *  Required. The project and location for which to create the volume pool, in
+ *  the format `projects/{project}/locations/{location}`.
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Required. The ID to use for the volume pool, which will become the final
+ *  component of the volume pool's resource name.
+ */
+@property(nonatomic, copy, nullable) NSString *volumePoolId;
+
+/**
+ *  Fetches a @c GTLRCloudFilestore_Operation.
+ *
+ *  Creates a volume pool.
+ *
+ *  @param object The @c GTLRCloudFilestore_VolumePool to include in the query.
+ *  @param parent Required. The project and location for which to create the
+ *    volume pool, in the format `projects/{project}/locations/{location}`.
+ *
+ *  @return GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsCreate
+ */
++ (instancetype)queryWithObject:(GTLRCloudFilestore_VolumePool *)object
+                         parent:(NSString *)parent;
+
+@end
+
+/**
+ *  Deletes a volume pool.
+ *
+ *  Method: file.projects.locations.volumePools.delete
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeCloudFilestoreCloudPlatform
+ */
+@interface GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsDelete : GTLRCloudFilestoreQuery
+
+/**
+ *  Optional. If set to `true`, the volume pool is deleted even if it has
+ *  volumes, and its volumes are deleted with it. Otherwise, the request fails
+ *  if the volume pool has any volumes.
+ */
+@property(nonatomic, assign) BOOL force;
+
+/**
+ *  Required. The volume pool resource name, in the format
+ *  `projects/{project}/locations/{location}/volumePools/{volume_pool}`.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRCloudFilestore_Operation.
+ *
+ *  Deletes a volume pool.
+ *
+ *  @param name Required. The volume pool resource name, in the format
+ *    `projects/{project}/locations/{location}/volumePools/{volume_pool}`.
+ *
+ *  @return GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsDelete
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Gets the details of a specific volume pool.
+ *
+ *  Method: file.projects.locations.volumePools.get
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeCloudFilestoreCloudPlatform
+ */
+@interface GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsGet : GTLRCloudFilestoreQuery
+
+/**
+ *  Required. The volume pool resource name, in the format
+ *  `projects/{project}/locations/{location}/volumePools/{volume_pool}`.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRCloudFilestore_VolumePool.
+ *
+ *  Gets the details of a specific volume pool.
+ *
+ *  @param name Required. The volume pool resource name, in the format
+ *    `projects/{project}/locations/{location}/volumePools/{volume_pool}`.
+ *
+ *  @return GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsGet
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Lists all volume pools in a project for either a specified location or for
+ *  all locations.
+ *
+ *  Method: file.projects.locations.volumePools.list
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeCloudFilestoreCloudPlatform
+ */
+@interface GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsList : GTLRCloudFilestoreQuery
+
+/** Optional. List filter. */
+@property(nonatomic, copy, nullable) NSString *filter;
+
+/**
+ *  Optional. Sort results. Supported values are "name", "name desc" or ""
+ *  (unsorted).
+ */
+@property(nonatomic, copy, nullable) NSString *orderBy;
+
+/** Optional. The maximum number of items to return. */
+@property(nonatomic, assign) NSInteger pageSize;
+
+/**
+ *  Optional. The next_page_token value to use if there are additional results
+ *  to retrieve for this list request.
+ */
+@property(nonatomic, copy, nullable) NSString *pageToken;
+
+/**
+ *  Required. The project and location for which to retrieve volume pool
+ *  information, in the format `projects/{project}/locations/{location}`. To
+ *  retrieve volume pool information for all locations, use "-" as the value of
+ *  `{location}`.
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c GTLRCloudFilestore_ListVolumePoolsResponse.
+ *
+ *  Lists all volume pools in a project for either a specified location or for
+ *  all locations.
+ *
+ *  @param parent Required. The project and location for which to retrieve
+ *    volume pool information, in the format
+ *    `projects/{project}/locations/{location}`. To retrieve volume pool
+ *    information for all locations, use "-" as the value of `{location}`.
+ *
+ *  @return GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsList
+ *
+ *  @note Automatic pagination will be done when @c shouldFetchNextPages is
+ *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
+ *        information.
+ */
++ (instancetype)queryWithParent:(NSString *)parent;
+
+@end
+
+/**
+ *  Updates the settings of a specific volume pool.
+ *
+ *  Method: file.projects.locations.volumePools.patch
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeCloudFilestoreCloudPlatform
+ */
+@interface GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsPatch : GTLRCloudFilestoreQuery
+
+/**
+ *  Identifier. The resource name of the volume pool, in the format
+ *  `projects/{project}/locations/{location}/volumePools/{volume_pool}`.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Optional. Mask of fields to update. At least one path must be supplied in
+ *  this field.
+ *
+ *  String format is a comma-separated list of fields.
+ */
+@property(nonatomic, copy, nullable) NSString *updateMask;
+
+/**
+ *  Fetches a @c GTLRCloudFilestore_Operation.
+ *
+ *  Updates the settings of a specific volume pool.
+ *
+ *  @param object The @c GTLRCloudFilestore_VolumePool to include in the query.
+ *  @param name Identifier. The resource name of the volume pool, in the format
+ *    `projects/{project}/locations/{location}/volumePools/{volume_pool}`.
+ *
+ *  @return GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsPatch
+ */
++ (instancetype)queryWithObject:(GTLRCloudFilestore_VolumePool *)object
+                           name:(NSString *)name;
+
+@end
+
+/**
+ *  Creates a volume.
+ *
+ *  Method: file.projects.locations.volumePools.volumes.create
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeCloudFilestoreCloudPlatform
+ */
+@interface GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsVolumesCreate : GTLRCloudFilestoreQuery
+
+/**
+ *  Required. The parent volume pool path, in the format
+ *  `projects/{project}/locations/{location}/volumePools/{volume_pool}`.
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Required. The ID to use for the volume. The ID must be unique within the
+ *  specified volume pool.
+ */
+@property(nonatomic, copy, nullable) NSString *volumeId;
+
+/**
+ *  Fetches a @c GTLRCloudFilestore_Volume.
+ *
+ *  Creates a volume.
+ *
+ *  @param object The @c GTLRCloudFilestore_Volume to include in the query.
+ *  @param parent Required. The parent volume pool path, in the format
+ *    `projects/{project}/locations/{location}/volumePools/{volume_pool}`.
+ *
+ *  @return GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsVolumesCreate
+ */
++ (instancetype)queryWithObject:(GTLRCloudFilestore_Volume *)object
+                         parent:(NSString *)parent;
+
+@end
+
+/**
+ *  Creates a volume in a volume pool from an existing data source (such as a
+ *  Filestore backup).
+ *
+ *  Method: file.projects.locations.volumePools.volumes.createFromSource
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeCloudFilestoreCloudPlatform
+ */
+@interface GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsVolumesCreateFromSource : GTLRCloudFilestoreQuery
+
+/**
+ *  Required. The parent resource where this volume will be created. Format:
+ *  projects/{project}/locations/{location}/volumePools/{volume_pool}
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c GTLRCloudFilestore_Operation.
+ *
+ *  Creates a volume in a volume pool from an existing data source (such as a
+ *  Filestore backup).
+ *
+ *  @param object The @c GTLRCloudFilestore_CreateFromSourceRequest to include
+ *    in the query.
+ *  @param parent Required. The parent resource where this volume will be
+ *    created. Format:
+ *    projects/{project}/locations/{location}/volumePools/{volume_pool}
+ *
+ *  @return GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsVolumesCreateFromSource
+ */
++ (instancetype)queryWithObject:(GTLRCloudFilestore_CreateFromSourceRequest *)object
+                         parent:(NSString *)parent;
+
+@end
+
+/**
+ *  Deletes a volume.
+ *
+ *  Method: file.projects.locations.volumePools.volumes.delete
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeCloudFilestoreCloudPlatform
+ */
+@interface GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsVolumesDelete : GTLRCloudFilestoreQuery
+
+/**
+ *  Required. The volume resource name, in the format
+ *  `projects/{project}/locations/{location}/volumePools/{volume_pool}/volumes/{volume}`.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRCloudFilestore_Empty.
+ *
+ *  Deletes a volume.
+ *
+ *  @param name Required. The volume resource name, in the format
+ *    `projects/{project}/locations/{location}/volumePools/{volume_pool}/volumes/{volume}`.
+ *
+ *  @return GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsVolumesDelete
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Gets the details of a specific volume.
+ *
+ *  Method: file.projects.locations.volumePools.volumes.get
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeCloudFilestoreCloudPlatform
+ */
+@interface GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsVolumesGet : GTLRCloudFilestoreQuery
+
+/**
+ *  Required. The volume resource name, in the format
+ *  `projects/{project}/locations/{location}/volumePools/{volume_pool}/volumes/{volume}`.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRCloudFilestore_Volume.
+ *
+ *  Gets the details of a specific volume.
+ *
+ *  @param name Required. The volume resource name, in the format
+ *    `projects/{project}/locations/{location}/volumePools/{volume_pool}/volumes/{volume}`.
+ *
+ *  @return GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsVolumesGet
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Lists all volumes for a specified volume pool.
+ *
+ *  Method: file.projects.locations.volumePools.volumes.list
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeCloudFilestoreCloudPlatform
+ */
+@interface GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsVolumesList : GTLRCloudFilestoreQuery
+
+/** Optional. List filter. */
+@property(nonatomic, copy, nullable) NSString *filter;
+
+/**
+ *  Optional. Sort results. Supported values are "name", "name desc" or ""
+ *  (unsorted).
+ */
+@property(nonatomic, copy, nullable) NSString *orderBy;
+
+/** Optional. The maximum number of items to return. */
+@property(nonatomic, assign) NSInteger pageSize;
+
+/**
+ *  Optional. The next_page_token value to use if there are additional results
+ *  to retrieve for this list request.
+ */
+@property(nonatomic, copy, nullable) NSString *pageToken;
+
+/**
+ *  Required. The volume pool for which to retrieve volume information, in the
+ *  format `projects/{project}/locations/{location}/volumePools/{volume_pool}`.
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c GTLRCloudFilestore_ListVolumesResponse.
+ *
+ *  Lists all volumes for a specified volume pool.
+ *
+ *  @param parent Required. The volume pool for which to retrieve volume
+ *    information, in the format
+ *    `projects/{project}/locations/{location}/volumePools/{volume_pool}`.
+ *
+ *  @return GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsVolumesList
+ *
+ *  @note Automatic pagination will be done when @c shouldFetchNextPages is
+ *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
+ *        information.
+ */
++ (instancetype)queryWithParent:(NSString *)parent;
+
+@end
+
+/**
+ *  Updates the settings of a specific volume.
+ *
+ *  Method: file.projects.locations.volumePools.volumes.patch
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeCloudFilestoreCloudPlatform
+ */
+@interface GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsVolumesPatch : GTLRCloudFilestoreQuery
+
+/**
+ *  Identifier. The resource name of the volume, in the format
+ *  `projects/{project}/locations/{location}/volumePools/{volume_pool}/volumes/{volume}`.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Required. Mask of fields to update. At least one path must be supplied in
+ *  this field.
+ *
+ *  String format is a comma-separated list of fields.
+ */
+@property(nonatomic, copy, nullable) NSString *updateMask;
+
+/**
+ *  Fetches a @c GTLRCloudFilestore_Volume.
+ *
+ *  Updates the settings of a specific volume.
+ *
+ *  @param object The @c GTLRCloudFilestore_Volume to include in the query.
+ *  @param name Identifier. The resource name of the volume, in the format
+ *    `projects/{project}/locations/{location}/volumePools/{volume_pool}/volumes/{volume}`.
+ *
+ *  @return GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsVolumesPatch
+ */
++ (instancetype)queryWithObject:(GTLRCloudFilestore_Volume *)object
+                           name:(NSString *)name;
+
+@end
+
+/**
+ *  Unfreezes a volume.
+ *
+ *  Method: file.projects.locations.volumePools.volumes.unfreeze
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeCloudFilestoreCloudPlatform
+ */
+@interface GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsVolumesUnfreeze : GTLRCloudFilestoreQuery
+
+/**
+ *  Required. The name of the volume to unfreeze. Format:
+ *  `projects/{project}/locations/{location}/volumePools/{volume_pool}/volumes/{volume}`.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRCloudFilestore_Operation.
+ *
+ *  Unfreezes a volume.
+ *
+ *  @param object The @c GTLRCloudFilestore_UnfreezeVolumeRequest to include in
+ *    the query.
+ *  @param name Required. The name of the volume to unfreeze. Format:
+ *    `projects/{project}/locations/{location}/volumePools/{volume_pool}/volumes/{volume}`.
+ *
+ *  @return GTLRCloudFilestoreQuery_ProjectsLocationsVolumePoolsVolumesUnfreeze
+ */
++ (instancetype)queryWithObject:(GTLRCloudFilestore_UnfreezeVolumeRequest *)object
+                           name:(NSString *)name;
+
+@end
+
 NS_ASSUME_NONNULL_END
 
 #pragma clang diagnostic pop

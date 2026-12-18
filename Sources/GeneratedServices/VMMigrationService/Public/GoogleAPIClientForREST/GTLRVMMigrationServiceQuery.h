@@ -1681,6 +1681,184 @@ FOUNDATION_EXTERN NSString * const kGTLRVMMigrationServiceViewUtilizationReportV
 @end
 
 /**
+ *  Creates a batch of MigratingVms in a given Source, or across Sources in a
+ *  given project and location.
+ *
+ *  Method: vmmigration.projects.locations.sources.migratingVms.batchCreate
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeVMMigrationServiceCloudPlatform
+ */
+@interface GTLRVMMigrationServiceQuery_ProjectsLocationsSourcesMigratingVmsBatchCreate : GTLRVMMigrationServiceQuery
+
+/**
+ *  Required. The parent resource shared by all MigratingVms being created.
+ *  Format: `projects/{project}/locations/{location}/sources/{source}` The
+ *  `source` segment may be the wildcard `-` to create MigratingVms across
+ *  multiple sources in the same project and location. If no wildcard is used,
+ *  the `parent` field in each child request can either be empty or match this
+ *  field. If `-` is used, each child request must specify a concrete `parent`
+ *  matching the project and location in this field.
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c GTLRVMMigrationService_Operation.
+ *
+ *  Creates a batch of MigratingVms in a given Source, or across Sources in a
+ *  given project and location.
+ *
+ *  @param object The @c GTLRVMMigrationService_BatchCreateMigratingVmsRequest
+ *    to include in the query.
+ *  @param parent Required. The parent resource shared by all MigratingVms being
+ *    created. Format:
+ *    `projects/{project}/locations/{location}/sources/{source}` The `source`
+ *    segment may be the wildcard `-` to create MigratingVms across multiple
+ *    sources in the same project and location. If no wildcard is used, the
+ *    `parent` field in each child request can either be empty or match this
+ *    field. If `-` is used, each child request must specify a concrete `parent`
+ *    matching the project and location in this field.
+ *
+ *  @return GTLRVMMigrationServiceQuery_ProjectsLocationsSourcesMigratingVmsBatchCreate
+ */
++ (instancetype)queryWithObject:(GTLRVMMigrationService_BatchCreateMigratingVmsRequest *)object
+                         parent:(NSString *)parent;
+
+@end
+
+/**
+ *  Finalizes migration for a batch of MigratingVms in a given Source, or across
+ *  Sources in a given project and location. Only applicable after cutover is
+ *  done.
+ *
+ *  Method: vmmigration.projects.locations.sources.migratingVms.batchFinalizeMigrations
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeVMMigrationServiceCloudPlatform
+ */
+@interface GTLRVMMigrationServiceQuery_ProjectsLocationsSourcesMigratingVmsBatchFinalizeMigrations : GTLRVMMigrationServiceQuery
+
+/**
+ *  Required. The parent resource shared by all MigratingVms in the batch.
+ *  Format: `projects/{project}/locations/{location}/sources/{source}` The
+ *  `source` segment may be the wildcard `-` to act across multiple sources in
+ *  the same project and location. Each child `migrating_vm` resource must
+ *  belong to the specified project, location, and non-wildcard source.
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c GTLRVMMigrationService_Operation.
+ *
+ *  Finalizes migration for a batch of MigratingVms in a given Source, or across
+ *  Sources in a given project and location. Only applicable after cutover is
+ *  done.
+ *
+ *  @param object The @c GTLRVMMigrationService_BatchFinalizeMigrationsRequest
+ *    to include in the query.
+ *  @param parent Required. The parent resource shared by all MigratingVms in
+ *    the batch. Format:
+ *    `projects/{project}/locations/{location}/sources/{source}` The `source`
+ *    segment may be the wildcard `-` to act across multiple sources in the same
+ *    project and location. Each child `migrating_vm` resource must belong to
+ *    the specified project, location, and non-wildcard source.
+ *
+ *  @return GTLRVMMigrationServiceQuery_ProjectsLocationsSourcesMigratingVmsBatchFinalizeMigrations
+ */
++ (instancetype)queryWithObject:(GTLRVMMigrationService_BatchFinalizeMigrationsRequest *)object
+                         parent:(NSString *)parent;
+
+@end
+
+/**
+ *  Starts migration for a batch of MigratingVms in a given Source, or across
+ *  Sources in a given project and location.
+ *
+ *  Method: vmmigration.projects.locations.sources.migratingVms.batchStartMigrations
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeVMMigrationServiceCloudPlatform
+ */
+@interface GTLRVMMigrationServiceQuery_ProjectsLocationsSourcesMigratingVmsBatchStartMigrations : GTLRVMMigrationServiceQuery
+
+/**
+ *  Required. The parent resource shared by all MigratingVms in the batch.
+ *  Format: `projects/{project}/locations/{location}/sources/{source}` The
+ *  `source` segment may be the wildcard `-` to act across multiple sources in
+ *  the same project and location. Each child `migrating_vm` resource must
+ *  belong to the specified project, location, and non-wildcard source.
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c GTLRVMMigrationService_Operation.
+ *
+ *  Starts migration for a batch of MigratingVms in a given Source, or across
+ *  Sources in a given project and location.
+ *
+ *  @param object The @c GTLRVMMigrationService_BatchStartMigrationsRequest to
+ *    include in the query.
+ *  @param parent Required. The parent resource shared by all MigratingVms in
+ *    the batch. Format:
+ *    `projects/{project}/locations/{location}/sources/{source}` The `source`
+ *    segment may be the wildcard `-` to act across multiple sources in the same
+ *    project and location. Each child `migrating_vm` resource must belong to
+ *    the specified project, location, and non-wildcard source.
+ *
+ *  @return GTLRVMMigrationServiceQuery_ProjectsLocationsSourcesMigratingVmsBatchStartMigrations
+ */
++ (instancetype)queryWithObject:(GTLRVMMigrationService_BatchStartMigrationsRequest *)object
+                         parent:(NSString *)parent;
+
+@end
+
+/**
+ *  Initiates CloneJobs for a batch of MigratingVms.
+ *
+ *  Method: vmmigration.projects.locations.sources.migratingVms.cloneJobs.batchCreate
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeVMMigrationServiceCloudPlatform
+ */
+@interface GTLRVMMigrationServiceQuery_ProjectsLocationsSourcesMigratingVmsCloneJobsBatchCreate : GTLRVMMigrationServiceQuery
+
+/**
+ *  Required. The parent resource shared by all CloneJobs being created. Format:
+ *  `projects/{project}/locations/{location}/sources/{source}/migratingVms/{migrating_vm}`
+ *  The `source` and `migrating_vm` segments may be the wildcard `-` to create
+ *  CloneJobs across multiple sources or MigratingVms in the same project and
+ *  location. If no wildcard is used, the `parent` field in each child request
+ *  can either be empty or match this field. If `-` is used, each child request
+ *  must specify a concrete `parent` matching all non-wildcard segments of this
+ *  field.
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c GTLRVMMigrationService_Operation.
+ *
+ *  Initiates CloneJobs for a batch of MigratingVms.
+ *
+ *  @param object The @c GTLRVMMigrationService_BatchCreateCloneJobsRequest to
+ *    include in the query.
+ *  @param parent Required. The parent resource shared by all CloneJobs being
+ *    created. Format:
+ *    `projects/{project}/locations/{location}/sources/{source}/migratingVms/{migrating_vm}`
+ *    The `source` and `migrating_vm` segments may be the wildcard `-` to create
+ *    CloneJobs across multiple sources or MigratingVms in the same project and
+ *    location. If no wildcard is used, the `parent` field in each child request
+ *    can either be empty or match this field. If `-` is used, each child
+ *    request must specify a concrete `parent` matching all non-wildcard
+ *    segments of this field.
+ *
+ *  @return GTLRVMMigrationServiceQuery_ProjectsLocationsSourcesMigratingVmsCloneJobsBatchCreate
+ */
++ (instancetype)queryWithObject:(GTLRVMMigrationService_BatchCreateCloneJobsRequest *)object
+                         parent:(NSString *)parent;
+
+@end
+
+/**
  *  Initiates the cancellation of a running clone job.
  *
  *  Method: vmmigration.projects.locations.sources.migratingVms.cloneJobs.cancel
@@ -1878,6 +2056,53 @@ FOUNDATION_EXTERN NSString * const kGTLRVMMigrationServiceViewUtilizationReportV
  *  @return GTLRVMMigrationServiceQuery_ProjectsLocationsSourcesMigratingVmsCreate
  */
 + (instancetype)queryWithObject:(GTLRVMMigrationService_MigratingVm *)object
+                         parent:(NSString *)parent;
+
+@end
+
+/**
+ *  Initiates CutoverJobs for a batch of MigratingVms.
+ *
+ *  Method: vmmigration.projects.locations.sources.migratingVms.cutoverJobs.batchCreate
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeVMMigrationServiceCloudPlatform
+ */
+@interface GTLRVMMigrationServiceQuery_ProjectsLocationsSourcesMigratingVmsCutoverJobsBatchCreate : GTLRVMMigrationServiceQuery
+
+/**
+ *  Required. The parent resource shared by all CutoverJobs being created.
+ *  Format:
+ *  `projects/{project}/locations/{location}/sources/{source}/migratingVms/{migrating_vm}`
+ *  The `source` and `migrating_vm` segments may be the wildcard `-` to create
+ *  CutoverJobs across multiple sources or MigratingVms in the same project and
+ *  location. If no wildcard is used, the `parent` field in each child request
+ *  can either be empty or match this field. If `-` is used, each child request
+ *  must specify a concrete `parent` matching all non-wildcard segments of this
+ *  field.
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c GTLRVMMigrationService_Operation.
+ *
+ *  Initiates CutoverJobs for a batch of MigratingVms.
+ *
+ *  @param object The @c GTLRVMMigrationService_BatchCreateCutoverJobsRequest to
+ *    include in the query.
+ *  @param parent Required. The parent resource shared by all CutoverJobs being
+ *    created. Format:
+ *    `projects/{project}/locations/{location}/sources/{source}/migratingVms/{migrating_vm}`
+ *    The `source` and `migrating_vm` segments may be the wildcard `-` to create
+ *    CutoverJobs across multiple sources or MigratingVms in the same project
+ *    and location. If no wildcard is used, the `parent` field in each child
+ *    request can either be empty or match this field. If `-` is used, each
+ *    child request must specify a concrete `parent` matching all non-wildcard
+ *    segments of this field.
+ *
+ *  @return GTLRVMMigrationServiceQuery_ProjectsLocationsSourcesMigratingVmsCutoverJobsBatchCreate
+ */
++ (instancetype)queryWithObject:(GTLRVMMigrationService_BatchCreateCutoverJobsRequest *)object
                          parent:(NSString *)parent;
 
 @end

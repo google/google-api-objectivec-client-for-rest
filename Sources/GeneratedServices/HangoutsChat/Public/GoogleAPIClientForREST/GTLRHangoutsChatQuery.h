@@ -436,15 +436,24 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChatSpaceViewSpaceViewUnspecifie
 /**
  *  Uploads an attachment. For an example, see [Upload media as a file
  *  attachment](https://developers.google.com/workspace/chat/upload-media-attachments).
- *  Requires user
- *  [authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-user)
- *  with one of the following [authorization
- *  scopes](https://developers.google.com/workspace/chat/authenticate-authorize#chat-api-scopes):
- *  - `https://www.googleapis.com/auth/chat.messages.create` -
+ *  Supports the following types of
+ *  [authentication](https://developers.google.com/workspace/chat/authenticate-authorize):
+ *  - [App
+ *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-app)
+ *  with the authorization scope: - `https://www.googleapis.com/auth/chat.bot` -
+ *  [User
+ *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-user)
+ *  with one of the following authorization scopes: -
+ *  `https://www.googleapis.com/auth/chat.messages.create` -
  *  `https://www.googleapis.com/auth/chat.messages` -
- *  `https://www.googleapis.com/auth/chat.import` (import mode spaces only) You
- *  can upload attachments up to 200 MB. Certain file types aren't supported.
- *  For details, see [File types blocked by Google
+ *  `https://www.googleapis.com/auth/chat.import` (import mode spaces only) App
+ *  authentication is only supported for private apps, which are Chat apps that
+ *  aren't published publicly to the Google Workspace Marketplace and are only
+ *  available to a single Google Workspace organization. Private apps can only
+ *  upload attachments to spaces and direct messages that belong to that
+ *  organization and don't allow external users. You can upload attachments up
+ *  to 200 MB. Certain file types aren't supported. For details, see [File types
+ *  blocked by Google
  *  Chat](https://support.google.com/chat/answer/7651457?&co=GENIE.Platform%3DDesktop#File%20types%20blocked%20in%20Google%20Chat).
  *
  *  Method: chat.media.upload
@@ -468,15 +477,24 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChatSpaceViewSpaceViewUnspecifie
  *
  *  Uploads an attachment. For an example, see [Upload media as a file
  *  attachment](https://developers.google.com/workspace/chat/upload-media-attachments).
- *  Requires user
- *  [authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-user)
- *  with one of the following [authorization
- *  scopes](https://developers.google.com/workspace/chat/authenticate-authorize#chat-api-scopes):
- *  - `https://www.googleapis.com/auth/chat.messages.create` -
+ *  Supports the following types of
+ *  [authentication](https://developers.google.com/workspace/chat/authenticate-authorize):
+ *  - [App
+ *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-app)
+ *  with the authorization scope: - `https://www.googleapis.com/auth/chat.bot` -
+ *  [User
+ *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-user)
+ *  with one of the following authorization scopes: -
+ *  `https://www.googleapis.com/auth/chat.messages.create` -
  *  `https://www.googleapis.com/auth/chat.messages` -
- *  `https://www.googleapis.com/auth/chat.import` (import mode spaces only) You
- *  can upload attachments up to 200 MB. Certain file types aren't supported.
- *  For details, see [File types blocked by Google
+ *  `https://www.googleapis.com/auth/chat.import` (import mode spaces only) App
+ *  authentication is only supported for private apps, which are Chat apps that
+ *  aren't published publicly to the Google Workspace Marketplace and are only
+ *  available to a single Google Workspace organization. Private apps can only
+ *  upload attachments to spaces and direct messages that belong to that
+ *  organization and don't allow external users. You can upload attachments up
+ *  to 200 MB. Certain file types aren't supported. For details, see [File types
+ *  blocked by Google
  *  Chat](https://support.google.com/chat/answer/7651457?&co=GENIE.Platform%3DDesktop#File%20types%20blocked%20in%20Google%20Chat).
  *
  *  @param object The @c GTLRHangoutsChat_UploadAttachmentRequest to include in
@@ -2462,14 +2480,26 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChatSpaceViewSpaceViewUnspecifie
  *  Creates a reaction and adds it to a message. For an example, see [Add a
  *  reaction to a
  *  message](https://developers.google.com/workspace/chat/create-reactions).
- *  Requires [user
+ *  Supports the following types of
+ *  [authentication](https://developers.google.com/workspace/chat/authenticate-authorize):
+ *  - [App
+ *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-app)
+ *  in [Developer Preview](https://developers.google.com/workspace/preview) with
+ *  the authorization scope: - `https://www.googleapis.com/auth/chat.bot`. With
+ *  this authorization scope, the Chat app can react to messages that it has
+ *  access to, such as direct messages with the Chat app, messages that
+ *  \@mention the Chat app, and messages sent by the Chat app. To react to any
+ *  public message in a space that the Chat app is a member of, also include the
+ *  `https://www.googleapis.com/auth/chat.app.messages.readonly` authorization
+ *  scope, which requires [administrator
+ *  approval](https://support.google.com/a?p=chat-app-auth). - [User
  *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-user)
- *  with one of the following [authorization
- *  scopes](https://developers.google.com/workspace/chat/authenticate-authorize#chat-api-scopes):
- *  - `https://www.googleapis.com/auth/chat.messages.reactions.create` -
+ *  with one of the following authorization scopes: -
+ *  `https://www.googleapis.com/auth/chat.messages.reactions.create` -
  *  `https://www.googleapis.com/auth/chat.messages.reactions` -
  *  `https://www.googleapis.com/auth/chat.messages` -
- *  `https://www.googleapis.com/auth/chat.import` (import mode spaces only)
+ *  `https://www.googleapis.com/auth/chat.import` (import mode spaces only) When
+ *  using app authentication, reactions support only Unicode emoji.
  *
  *  Method: chat.spaces.messages.reactions.create
  *
@@ -2494,14 +2524,26 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChatSpaceViewSpaceViewUnspecifie
  *  Creates a reaction and adds it to a message. For an example, see [Add a
  *  reaction to a
  *  message](https://developers.google.com/workspace/chat/create-reactions).
- *  Requires [user
+ *  Supports the following types of
+ *  [authentication](https://developers.google.com/workspace/chat/authenticate-authorize):
+ *  - [App
+ *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-app)
+ *  in [Developer Preview](https://developers.google.com/workspace/preview) with
+ *  the authorization scope: - `https://www.googleapis.com/auth/chat.bot`. With
+ *  this authorization scope, the Chat app can react to messages that it has
+ *  access to, such as direct messages with the Chat app, messages that
+ *  \@mention the Chat app, and messages sent by the Chat app. To react to any
+ *  public message in a space that the Chat app is a member of, also include the
+ *  `https://www.googleapis.com/auth/chat.app.messages.readonly` authorization
+ *  scope, which requires [administrator
+ *  approval](https://support.google.com/a?p=chat-app-auth). - [User
  *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-user)
- *  with one of the following [authorization
- *  scopes](https://developers.google.com/workspace/chat/authenticate-authorize#chat-api-scopes):
- *  - `https://www.googleapis.com/auth/chat.messages.reactions.create` -
+ *  with one of the following authorization scopes: -
+ *  `https://www.googleapis.com/auth/chat.messages.reactions.create` -
  *  `https://www.googleapis.com/auth/chat.messages.reactions` -
  *  `https://www.googleapis.com/auth/chat.messages` -
- *  `https://www.googleapis.com/auth/chat.import` (import mode spaces only)
+ *  `https://www.googleapis.com/auth/chat.import` (import mode spaces only) When
+ *  using app authentication, reactions support only Unicode emoji.
  *
  *  @param object The @c GTLRHangoutsChat_Reaction to include in the query.
  *  @param parent Required. The message where the reaction is created. Format:
@@ -2517,13 +2559,27 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChatSpaceViewSpaceViewUnspecifie
 /**
  *  Deletes a reaction to a message. For an example, see [Delete a
  *  reaction](https://developers.google.com/workspace/chat/delete-reactions).
- *  Requires [user
+ *  Supports the following types of
+ *  [authentication](https://developers.google.com/workspace/chat/authenticate-authorize):
+ *  - [App
+ *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-app)
+ *  in [Developer Preview](https://developers.google.com/workspace/preview) with
+ *  the authorization scope: - `https://www.googleapis.com/auth/chat.bot`. With
+ *  this authorization scope, the Chat app can delete reactions from messages
+ *  that it has access to, such as direct messages with the Chat app, messages
+ *  that \@mention the Chat app, and messages sent by the Chat app. To delete a
+ *  reaction from any public message in a space that the Chat app is a member
+ *  of, also include the
+ *  `https://www.googleapis.com/auth/chat.app.messages.readonly` authorization
+ *  scope, which requires [administrator
+ *  approval](https://support.google.com/a?p=chat-app-auth). - [User
  *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-user)
- *  with one of the following [authorization
- *  scopes](https://developers.google.com/workspace/chat/authenticate-authorize#chat-api-scopes):
- *  - `https://www.googleapis.com/auth/chat.messages.reactions` -
+ *  with one of the following authorization scopes: -
+ *  `https://www.googleapis.com/auth/chat.messages.reactions` -
  *  `https://www.googleapis.com/auth/chat.messages` -
- *  `https://www.googleapis.com/auth/chat.import` (import mode spaces only)
+ *  `https://www.googleapis.com/auth/chat.import` (import mode spaces only) When
+ *  using app authentication, requests can only delete reactions created by the
+ *  calling Chat app.
  *
  *  Method: chat.spaces.messages.reactions.delete
  *
@@ -2546,13 +2602,27 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChatSpaceViewSpaceViewUnspecifie
  *
  *  Deletes a reaction to a message. For an example, see [Delete a
  *  reaction](https://developers.google.com/workspace/chat/delete-reactions).
- *  Requires [user
+ *  Supports the following types of
+ *  [authentication](https://developers.google.com/workspace/chat/authenticate-authorize):
+ *  - [App
+ *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-app)
+ *  in [Developer Preview](https://developers.google.com/workspace/preview) with
+ *  the authorization scope: - `https://www.googleapis.com/auth/chat.bot`. With
+ *  this authorization scope, the Chat app can delete reactions from messages
+ *  that it has access to, such as direct messages with the Chat app, messages
+ *  that \@mention the Chat app, and messages sent by the Chat app. To delete a
+ *  reaction from any public message in a space that the Chat app is a member
+ *  of, also include the
+ *  `https://www.googleapis.com/auth/chat.app.messages.readonly` authorization
+ *  scope, which requires [administrator
+ *  approval](https://support.google.com/a?p=chat-app-auth). - [User
  *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-user)
- *  with one of the following [authorization
- *  scopes](https://developers.google.com/workspace/chat/authenticate-authorize#chat-api-scopes):
- *  - `https://www.googleapis.com/auth/chat.messages.reactions` -
+ *  with one of the following authorization scopes: -
+ *  `https://www.googleapis.com/auth/chat.messages.reactions` -
  *  `https://www.googleapis.com/auth/chat.messages` -
- *  `https://www.googleapis.com/auth/chat.import` (import mode spaces only)
+ *  `https://www.googleapis.com/auth/chat.import` (import mode spaces only) When
+ *  using app authentication, requests can only delete reactions created by the
+ *  calling Chat app.
  *
  *  @param name Required. Name of the reaction to delete. Format:
  *    `spaces/{space}/messages/{message}/reactions/{reaction}`
@@ -2566,11 +2636,23 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChatSpaceViewSpaceViewUnspecifie
 /**
  *  Lists reactions to a message. For an example, see [List reactions for a
  *  message](https://developers.google.com/workspace/chat/list-reactions).
- *  Requires [user
+ *  Supports the following types of
+ *  [authentication](https://developers.google.com/workspace/chat/authenticate-authorize):
+ *  - [App
+ *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-app)
+ *  in [Developer Preview](https://developers.google.com/workspace/preview) with
+ *  one of the following authorization scopes: -
+ *  `https://www.googleapis.com/auth/chat.bot`. With this authorization scope,
+ *  this method lists reactions to messages that the Chat app has access to,
+ *  such as direct messages with the Chat app, messages that \@mention the Chat
+ *  app, and messages sent by the Chat app. -
+ *  `https://www.googleapis.com/auth/chat.app.messages.readonly` with
+ *  [administrator approval](https://support.google.com/a?p=chat-app-auth). With
+ *  this authorization scope, this method lists reactions to any public message
+ *  in a space that the Chat app is a member of. - [User
  *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-user)
- *  with one of the following [authorization
- *  scopes](https://developers.google.com/workspace/chat/authenticate-authorize#chat-api-scopes):
- *  - `https://www.googleapis.com/auth/chat.messages.reactions.readonly` -
+ *  with one of the following authorization scopes: -
+ *  `https://www.googleapis.com/auth/chat.messages.reactions.readonly` -
  *  `https://www.googleapis.com/auth/chat.messages.reactions` -
  *  `https://www.googleapis.com/auth/chat.messages.readonly` -
  *  `https://www.googleapis.com/auth/chat.messages`
@@ -2629,7 +2711,7 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChatSpaceViewSpaceViewUnspecifie
 @property(nonatomic, copy, nullable) NSString *pageToken;
 
 /**
- *  Required. The message users reacted to. Format:
+ *  Required. The message to list reactions for. Format:
  *  `spaces/{space}/messages/{message}`
  */
 @property(nonatomic, copy, nullable) NSString *parent;
@@ -2639,16 +2721,28 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChatSpaceViewSpaceViewUnspecifie
  *
  *  Lists reactions to a message. For an example, see [List reactions for a
  *  message](https://developers.google.com/workspace/chat/list-reactions).
- *  Requires [user
+ *  Supports the following types of
+ *  [authentication](https://developers.google.com/workspace/chat/authenticate-authorize):
+ *  - [App
+ *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-app)
+ *  in [Developer Preview](https://developers.google.com/workspace/preview) with
+ *  one of the following authorization scopes: -
+ *  `https://www.googleapis.com/auth/chat.bot`. With this authorization scope,
+ *  this method lists reactions to messages that the Chat app has access to,
+ *  such as direct messages with the Chat app, messages that \@mention the Chat
+ *  app, and messages sent by the Chat app. -
+ *  `https://www.googleapis.com/auth/chat.app.messages.readonly` with
+ *  [administrator approval](https://support.google.com/a?p=chat-app-auth). With
+ *  this authorization scope, this method lists reactions to any public message
+ *  in a space that the Chat app is a member of. - [User
  *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-user)
- *  with one of the following [authorization
- *  scopes](https://developers.google.com/workspace/chat/authenticate-authorize#chat-api-scopes):
- *  - `https://www.googleapis.com/auth/chat.messages.reactions.readonly` -
+ *  with one of the following authorization scopes: -
+ *  `https://www.googleapis.com/auth/chat.messages.reactions.readonly` -
  *  `https://www.googleapis.com/auth/chat.messages.reactions` -
  *  `https://www.googleapis.com/auth/chat.messages.readonly` -
  *  `https://www.googleapis.com/auth/chat.messages`
  *
- *  @param parent Required. The message users reacted to. Format:
+ *  @param parent Required. The message to list reactions for. Format:
  *    `spaces/{space}/messages/{message}`
  *
  *  @return GTLRHangoutsChatQuery_SpacesMessagesReactionsList
@@ -2935,7 +3029,7 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChatSpaceViewSpaceViewUnspecifie
 /**
  *  Required. The updated field paths, comma separated if there are multiple.
  *  You can update the following fields for a space: `space_details`: Updates
- *  the space's description and guidelines. You must pass both description and
+ *  the space's description and guidelines. You must pass description and
  *  guidelines in the update request as `SpaceDetails`. If you only want to
  *  update one of the fields, pass the existing value for the other field.
  *  `display_name`: Only supports updating the display name for spaces where
@@ -3591,6 +3685,365 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChatSpaceViewSpaceViewUnspecifie
  *        information.
  */
 + (instancetype)queryWithParent:(NSString *)parent;
+
+@end
+
+/**
+ *  Appends content chunks to an existing stream message in a Google Chat space.
+ *  Requires [app
+ *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-app)
+ *  with the authorization scope: - `https://www.googleapis.com/auth/chat.bot`
+ *
+ *  Method: chat.spaces.streamMessages.appendStreamMessageContent
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeHangoutsChatBot
+ *    @c kGTLRAuthScopeHangoutsChatMessages
+ */
+@interface GTLRHangoutsChatQuery_SpacesStreamMessagesAppendStreamMessageContent : GTLRHangoutsChatQuery
+
+/**
+ *  Required. The resource name of the stream message to append content to.
+ *  Format: `spaces/{space}/streamMessages/{stream_message}`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRHangoutsChat_StreamMessage.
+ *
+ *  Appends content chunks to an existing stream message in a Google Chat space.
+ *  Requires [app
+ *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-app)
+ *  with the authorization scope: - `https://www.googleapis.com/auth/chat.bot`
+ *
+ *  @param object The @c GTLRHangoutsChat_AppendStreamMessageContentRequest to
+ *    include in the query.
+ *  @param name Required. The resource name of the stream message to append
+ *    content to. Format: `spaces/{space}/streamMessages/{stream_message}`
+ *
+ *  @return GTLRHangoutsChatQuery_SpacesStreamMessagesAppendStreamMessageContent
+ */
++ (instancetype)queryWithObject:(GTLRHangoutsChat_AppendStreamMessageContentRequest *)object
+                           name:(NSString *)name;
+
+@end
+
+/**
+ *  Commits an active stream message into a finalized message in a Google Chat
+ *  space. Requires [app
+ *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-app)
+ *  with the authorization scope: - `https://www.googleapis.com/auth/chat.bot`
+ *
+ *  Method: chat.spaces.streamMessages.commit
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeHangoutsChatBot
+ *    @c kGTLRAuthScopeHangoutsChatMessages
+ */
+@interface GTLRHangoutsChatQuery_SpacesStreamMessagesCommit : GTLRHangoutsChatQuery
+
+/**
+ *  Required. The resource name of the stream message to commit. Format:
+ *  `spaces/{space}/streamMessages/{stream_message}`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRHangoutsChat_CommitStreamMessageResponse.
+ *
+ *  Commits an active stream message into a finalized message in a Google Chat
+ *  space. Requires [app
+ *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-app)
+ *  with the authorization scope: - `https://www.googleapis.com/auth/chat.bot`
+ *
+ *  @param object The @c GTLRHangoutsChat_CommitStreamMessageRequest to include
+ *    in the query.
+ *  @param name Required. The resource name of the stream message to commit.
+ *    Format: `spaces/{space}/streamMessages/{stream_message}`
+ *
+ *  @return GTLRHangoutsChatQuery_SpacesStreamMessagesCommit
+ */
++ (instancetype)queryWithObject:(GTLRHangoutsChat_CommitStreamMessageRequest *)object
+                           name:(NSString *)name;
+
+@end
+
+/**
+ *  Initiates a new stream message in a Google Chat space. Requires [app
+ *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-app)
+ *  with the authorization scope: - `https://www.googleapis.com/auth/chat.bot`
+ *
+ *  Method: chat.spaces.streamMessages.create
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeHangoutsChatBot
+ *    @c kGTLRAuthScopeHangoutsChatMessages
+ *    @c kGTLRAuthScopeHangoutsChatMessagesCreate
+ */
+@interface GTLRHangoutsChatQuery_SpacesStreamMessagesCreate : GTLRHangoutsChatQuery
+
+/**
+ *  Required. The resource name of the space where the stream message will be
+ *  created. Format: `spaces/{space}`
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c GTLRHangoutsChat_StreamMessage.
+ *
+ *  Initiates a new stream message in a Google Chat space. Requires [app
+ *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-app)
+ *  with the authorization scope: - `https://www.googleapis.com/auth/chat.bot`
+ *
+ *  @param object The @c GTLRHangoutsChat_StreamMessage to include in the query.
+ *  @param parent Required. The resource name of the space where the stream
+ *    message will be created. Format: `spaces/{space}`
+ *
+ *  @return GTLRHangoutsChatQuery_SpacesStreamMessagesCreate
+ */
++ (instancetype)queryWithObject:(GTLRHangoutsChat_StreamMessage *)object
+                         parent:(NSString *)parent;
+
+@end
+
+/**
+ *  Deletes an active stream message in a Google Chat space. Requires [app
+ *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-app)
+ *  with the authorization scope: - `https://www.googleapis.com/auth/chat.bot`
+ *
+ *  Method: chat.spaces.streamMessages.delete
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeHangoutsChatBot
+ *    @c kGTLRAuthScopeHangoutsChatMessages
+ */
+@interface GTLRHangoutsChatQuery_SpacesStreamMessagesDelete : GTLRHangoutsChatQuery
+
+/**
+ *  Required. The resource name of the stream message to delete. Format:
+ *  `spaces/{space}/streamMessages/{stream_message}`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRHangoutsChat_Empty.
+ *
+ *  Deletes an active stream message in a Google Chat space. Requires [app
+ *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-app)
+ *  with the authorization scope: - `https://www.googleapis.com/auth/chat.bot`
+ *
+ *  @param name Required. The resource name of the stream message to delete.
+ *    Format: `spaces/{space}/streamMessages/{stream_message}`
+ *
+ *  @return GTLRHangoutsChatQuery_SpacesStreamMessagesDelete
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Updates fields in an active stream message in a Google Chat space. Requires
+ *  [app
+ *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-app)
+ *  with the authorization scope: - `https://www.googleapis.com/auth/chat.bot`
+ *
+ *  Method: chat.spaces.streamMessages.patch
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeHangoutsChatBot
+ *    @c kGTLRAuthScopeHangoutsChatMessages
+ */
+@interface GTLRHangoutsChatQuery_SpacesStreamMessagesPatch : GTLRHangoutsChatQuery
+
+/**
+ *  Identifier. Resource name of the stream message. Format:
+ *  `spaces/{space}/streamMessages/{stream_message}`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Required. The field paths to update. Separate multiple values with commas.
+ *  Currently supported field paths: - `progress_text` - `stream_content_chunks`
+ *
+ *  String format is a comma-separated list of fields.
+ */
+@property(nonatomic, copy, nullable) NSString *updateMask;
+
+/**
+ *  Fetches a @c GTLRHangoutsChat_StreamMessage.
+ *
+ *  Updates fields in an active stream message in a Google Chat space. Requires
+ *  [app
+ *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-app)
+ *  with the authorization scope: - `https://www.googleapis.com/auth/chat.bot`
+ *
+ *  @param object The @c GTLRHangoutsChat_StreamMessage to include in the query.
+ *  @param name Identifier. Resource name of the stream message. Format:
+ *    `spaces/{space}/streamMessages/{stream_message}`
+ *
+ *  @return GTLRHangoutsChatQuery_SpacesStreamMessagesPatch
+ */
++ (instancetype)queryWithObject:(GTLRHangoutsChat_StreamMessage *)object
+                           name:(NSString *)name;
+
+@end
+
+/**
+ *  Gets details about a thread in a 1:1 App DM space. Supports the following
+ *  types of
+ *  [authentication](https://developers.google.com/workspace/chat/authenticate-authorize):
+ *  - [App
+ *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-app)
+ *  with the authorization scope: - `https://www.googleapis.com/auth/chat.bot`
+ *  Only supported in 1:1 App DM spaces. Calls in other space types or using
+ *  user authentication will return an error.
+ *
+ *  Method: chat.spaces.threads.get
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeHangoutsChatBot
+ */
+@interface GTLRHangoutsChatQuery_SpacesThreadsGet : GTLRHangoutsChatQuery
+
+/**
+ *  Required. Resource name of the thread to retrieve. Format:
+ *  `spaces/{space}/threads/{thread}`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRHangoutsChat_Thread.
+ *
+ *  Gets details about a thread in a 1:1 App DM space. Supports the following
+ *  types of
+ *  [authentication](https://developers.google.com/workspace/chat/authenticate-authorize):
+ *  - [App
+ *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-app)
+ *  with the authorization scope: - `https://www.googleapis.com/auth/chat.bot`
+ *  Only supported in 1:1 App DM spaces. Calls in other space types or using
+ *  user authentication will return an error.
+ *
+ *  @param name Required. Resource name of the thread to retrieve. Format:
+ *    `spaces/{space}/threads/{thread}`
+ *
+ *  @return GTLRHangoutsChatQuery_SpacesThreadsGet
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Lists threads in a 1:1 App DM space. Supports the following types of
+ *  [authentication](https://developers.google.com/workspace/chat/authenticate-authorize):
+ *  - [App
+ *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-app)
+ *  with the authorization scope: - `https://www.googleapis.com/auth/chat.bot`
+ *  Only supported in 1:1 App DM spaces. Calls in other space types or using
+ *  user authentication will return an error.
+ *
+ *  Method: chat.spaces.threads.list
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeHangoutsChatBot
+ */
+@interface GTLRHangoutsChatQuery_SpacesThreadsList : GTLRHangoutsChatQuery
+
+/**
+ *  Optional. The maximum number of threads to return. The service may return
+ *  fewer than this value. If unspecified, at most 50 threads will be returned.
+ *  The maximum value is 1000; values above 1000 will be coerced to 1000.
+ */
+@property(nonatomic, assign) NSInteger pageSize;
+
+/**
+ *  Optional. A page token received from a previous `ListThreads` call. Provide
+ *  this to retrieve the subsequent page.
+ */
+@property(nonatomic, copy, nullable) NSString *pageToken;
+
+/**
+ *  Required. The resource name of the space to list threads from. Format:
+ *  `spaces/{space}`
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c GTLRHangoutsChat_ListThreadsResponse.
+ *
+ *  Lists threads in a 1:1 App DM space. Supports the following types of
+ *  [authentication](https://developers.google.com/workspace/chat/authenticate-authorize):
+ *  - [App
+ *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-app)
+ *  with the authorization scope: - `https://www.googleapis.com/auth/chat.bot`
+ *  Only supported in 1:1 App DM spaces. Calls in other space types or using
+ *  user authentication will return an error.
+ *
+ *  @param parent Required. The resource name of the space to list threads from.
+ *    Format: `spaces/{space}`
+ *
+ *  @return GTLRHangoutsChatQuery_SpacesThreadsList
+ *
+ *  @note Automatic pagination will be done when @c shouldFetchNextPages is
+ *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
+ *        information.
+ */
++ (instancetype)queryWithParent:(NSString *)parent;
+
+@end
+
+/**
+ *  Updates a thread in a 1:1 App DM space. Supports the following types of
+ *  [authentication](https://developers.google.com/workspace/chat/authenticate-authorize):
+ *  - [App
+ *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-app)
+ *  with the authorization scope: - `https://www.googleapis.com/auth/chat.bot`
+ *  Only supported in 1:1 App DM spaces. Calls in other space types or using
+ *  user authentication will return an error.
+ *
+ *  Method: chat.spaces.threads.patch
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeHangoutsChatBot
+ */
+@interface GTLRHangoutsChatQuery_SpacesThreadsPatch : GTLRHangoutsChatQuery
+
+/**
+ *  Identifier. Resource name of the thread. Example:
+ *  `spaces/{space}/threads/{thread}`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Required. The list of fields to update. Specifying `*` or `thread_metadata`
+ *  replaces all `thread_metadata` fields, so the request must include both
+ *  `title` and `icon`. To update a single field, specify
+ *  `thread_metadata.title` or `thread_metadata.icon`. Currently supported field
+ *  paths: - `thread_metadata` - `thread_metadata.title` -
+ *  `thread_metadata.icon`
+ *
+ *  String format is a comma-separated list of fields.
+ */
+@property(nonatomic, copy, nullable) NSString *updateMask;
+
+/**
+ *  Fetches a @c GTLRHangoutsChat_Thread.
+ *
+ *  Updates a thread in a 1:1 App DM space. Supports the following types of
+ *  [authentication](https://developers.google.com/workspace/chat/authenticate-authorize):
+ *  - [App
+ *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-app)
+ *  with the authorization scope: - `https://www.googleapis.com/auth/chat.bot`
+ *  Only supported in 1:1 App DM spaces. Calls in other space types or using
+ *  user authentication will return an error.
+ *
+ *  @param object The @c GTLRHangoutsChat_Thread to include in the query.
+ *  @param name Identifier. Resource name of the thread. Example:
+ *    `spaces/{space}/threads/{thread}`
+ *
+ *  @return GTLRHangoutsChatQuery_SpacesThreadsPatch
+ */
++ (instancetype)queryWithObject:(GTLRHangoutsChat_Thread *)object
+                           name:(NSString *)name;
 
 @end
 
@@ -4495,6 +4948,66 @@ FOUNDATION_EXTERN NSString * const kGTLRHangoutsChatSpaceViewSpaceViewUnspecifie
  *  @return GTLRHangoutsChatQuery_UsersSpacesThreadsGetThreadReadState
  */
 + (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Updates a user's read state within a thread, used to identify read and
+ *  unread messages. For an example, see [Update a user's thread read
+ *  state](https://developers.google.com/workspace/chat/update-thread-read-state).
+ *  Requires [user
+ *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-user)
+ *  with the [authorization
+ *  scope](https://developers.google.com/workspace/chat/authenticate-authorize#chat-api-scopes):
+ *  - `https://www.googleapis.com/auth/chat.users.readstate`
+ *
+ *  Method: chat.users.spaces.threads.updateThreadReadState
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeHangoutsChatUsersReadstate
+ */
+@interface GTLRHangoutsChatQuery_UsersSpacesThreadsUpdateThreadReadState : GTLRHangoutsChatQuery
+
+/**
+ *  Resource name of the thread read state. Format:
+ *  `users/{user}/spaces/{space}/threads/{thread}/threadReadState`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Required. The field paths to update. Currently supported field paths: -
+ *  `last_read_time` When `last_read_time` is before the latest message create
+ *  time, the thread appears as unread in the UI. To mark the thread as read,
+ *  set `last_read_time` to a timestamp equal to or later than the latest
+ *  message create time. Future timestamps are coerced to the current request
+ *  time. Setting a negative timestamp (before `1970-01-01T00:00:00Z`) returns
+ *  an `INVALID_ARGUMENT` error.
+ *
+ *  String format is a comma-separated list of fields.
+ */
+@property(nonatomic, copy, nullable) NSString *updateMask;
+
+/**
+ *  Fetches a @c GTLRHangoutsChat_ThreadReadState.
+ *
+ *  Updates a user's read state within a thread, used to identify read and
+ *  unread messages. For an example, see [Update a user's thread read
+ *  state](https://developers.google.com/workspace/chat/update-thread-read-state).
+ *  Requires [user
+ *  authentication](https://developers.google.com/workspace/chat/authenticate-authorize-chat-user)
+ *  with the [authorization
+ *  scope](https://developers.google.com/workspace/chat/authenticate-authorize#chat-api-scopes):
+ *  - `https://www.googleapis.com/auth/chat.users.readstate`
+ *
+ *  @param object The @c GTLRHangoutsChat_ThreadReadState to include in the
+ *    query.
+ *  @param name Resource name of the thread read state. Format:
+ *    `users/{user}/spaces/{space}/threads/{thread}/threadReadState`
+ *
+ *  @return GTLRHangoutsChatQuery_UsersSpacesThreadsUpdateThreadReadState
+ */
++ (instancetype)queryWithObject:(GTLRHangoutsChat_ThreadReadState *)object
+                           name:(NSString *)name;
 
 @end
 

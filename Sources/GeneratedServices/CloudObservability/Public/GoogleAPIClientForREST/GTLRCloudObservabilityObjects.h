@@ -25,6 +25,8 @@
 @class GTLRCloudObservability_Operation;
 @class GTLRCloudObservability_Operation_Metadata;
 @class GTLRCloudObservability_Operation_Response;
+@class GTLRCloudObservability_RenderingOptions;
+@class GTLRCloudObservability_Report;
 @class GTLRCloudObservability_Status;
 @class GTLRCloudObservability_Status_Details_Item;
 @class GTLRCloudObservability_TraceScope;
@@ -36,6 +38,37 @@
 #pragma clang diagnostic ignored "-Wdocumentation"
 
 NS_ASSUME_NONNULL_BEGIN
+
+// ----------------------------------------------------------------------------
+// Constants - For some of the classes' properties below.
+
+// ----------------------------------------------------------------------------
+// GTLRCloudObservability_Report.reportType
+
+/**
+ *  Render the report as an HTML document.
+ *
+ *  Value: "HTML"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudObservability_Report_ReportType_Html;
+/**
+ *  Render the report to a PDF document.
+ *
+ *  Value: "PDF"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudObservability_Report_ReportType_Pdf;
+/**
+ *  Render the report to a PNG image.
+ *
+ *  Value: "PNG"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudObservability_Report_ReportType_Png;
+/**
+ *  Unspecified report type.
+ *
+ *  Value: "REPORT_TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudObservability_Report_ReportType_ReportTypeUnspecified;
 
 /**
  *  Bucket configuration for storing observability data.
@@ -327,6 +360,33 @@ NS_ASSUME_NONNULL_BEGIN
 
 
 /**
+ *  Response for listing Reports.
+ *
+ *  @note This class supports NSFastEnumeration and indexed subscripting over
+ *        its "reports" property. If returned as the result of a query, it
+ *        should support automatic pagination (when @c shouldFetchNextPages is
+ *        enabled).
+ */
+@interface GTLRCloudObservability_ListReportsResponse : GTLRCollectionObject
+
+/**
+ *  A token, which can be sent as `page_token` to retrieve the next page. If
+ *  this field is omitted, there are no subsequent pages.
+ */
+@property(nonatomic, copy, nullable) NSString *nextPageToken;
+
+/**
+ *  The list of reports.
+ *
+ *  @note This property is used to support NSFastEnumeration and indexed
+ *        subscripting on this class.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRCloudObservability_Report *> *reports;
+
+@end
+
+
+/**
  *  Response for listing TraceScopes.
  *
  *  @note This class supports NSFastEnumeration and indexed subscripting over
@@ -561,6 +621,137 @@ NS_ASSUME_NONNULL_BEGIN
 
 
 /**
+ *  Rendering options for the report.
+ */
+@interface GTLRCloudObservability_RenderingOptions : GTLRObject
+
+/**
+ *  Optional. Whether widgets within a collapsible group are expanded by
+ *  default.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *collapsibleGroupsExpanded;
+
+/**
+ *  Optional. Whether legends are included on widgets.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *legendsIncluded;
+
+@end
+
+
+/**
+ *  A Cloud Observability report configuration.
+ */
+@interface GTLRCloudObservability_Report : GTLRObject
+
+/** Output only. When the report was created. */
+@property(nonatomic, strong, nullable) GTLRDateTime *createTime;
+
+/**
+ *  Output only. The username of the user who created the report. This may be an
+ *  email or a formatted subject and identity pool identifier. The following are
+ *  examples: alice.smith\@example.com alice.smith\@example.com
+ *  (global/workforcePools/example-com-us-employees) my-workload
+ *  (projects/1234/locations/global/workloadIdentityPools/example-workload-pool)
+ *  This value may be empty if the creating user was deleted, or if the username
+ *  is otherwise unavailable.
+ */
+@property(nonatomic, copy, nullable) NSString *creatorUsername;
+
+/**
+ *  Required. The dashboard to render in the report. Note that dashboards are
+ *  snapshotted on report creation, so changes to the dashboard after report
+ *  creation will not be reflected in the report. For example:
+ *  //monitoring.googleapis.com/projects/my-project/dashboards/my-dashboard
+ */
+@property(nonatomic, copy, nullable) NSString *dashboard;
+
+/**
+ *  Optional. A description of the report. Useful for documenting how the report
+ *  is intended to be used.
+ *
+ *  Remapped to 'descriptionProperty' to avoid NSObject's 'description'.
+ */
+@property(nonatomic, copy, nullable) NSString *descriptionProperty;
+
+/**
+ *  Optional. The human readable name of the report. The maximum length is 63
+ *  characters.
+ */
+@property(nonatomic, copy, nullable) NSString *displayName;
+
+/**
+ *  Optional. This checksum is computed by the server based on the value of
+ *  other fields, and may be sent on update and delete requests to ensure the
+ *  client has an up-to-date value before proceeding.
+ */
+@property(nonatomic, copy, nullable) NSString *ETag;
+
+/** Output only. When the report was last successfully run. */
+@property(nonatomic, strong, nullable) GTLRDateTime *latestRunTime;
+
+/**
+ *  Identifier. The resource name of the report. Format:
+ *  projects/{project}/locations/{location}/reports/{report}
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/** Optional. The list of email addresses to receive the report. */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *recipientEmails;
+
+/** Optional. Rendering options for the report. */
+@property(nonatomic, strong, nullable) GTLRCloudObservability_RenderingOptions *renderingOptions;
+
+/**
+ *  Optional. The type of the report.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRCloudObservability_Report_ReportType_Html Render the report
+ *        as an HTML document. (Value: "HTML")
+ *    @arg @c kGTLRCloudObservability_Report_ReportType_Pdf Render the report to
+ *        a PDF document. (Value: "PDF")
+ *    @arg @c kGTLRCloudObservability_Report_ReportType_Png Render the report to
+ *        a PNG image. (Value: "PNG")
+ *    @arg @c kGTLRCloudObservability_Report_ReportType_ReportTypeUnspecified
+ *        Unspecified report type. (Value: "REPORT_TYPE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *reportType;
+
+/**
+ *  Optional. The associated cloud scheduling job, if this is a scheduled
+ *  report. For example:
+ *  cloudscheduler.googleapis.com/projects/my-project/locations/global/jobs/my-job
+ */
+@property(nonatomic, copy, nullable) NSString *schedulingJob;
+
+/**
+ *  Optional. The time window of the report data, ending at the time the report
+ *  is generated. If not specified, defaults to the last 7 days.
+ */
+@property(nonatomic, strong, nullable) GTLRDuration *timeWindow;
+
+/**
+ *  Output only. The username of the user who updated the report. This may be an
+ *  email or a formatted subject and identity pool identifier. The following are
+ *  examples: alice.smith\@example.com alice.smith\@example.com
+ *  (global/workforcePools/example-com-us-employees) my-workload
+ *  (projects/1234/locations/global/workloadIdentityPools/example-workload-pool)
+ *  This value may be empty if the updating user was deleted, or if the username
+ *  is otherwise unavailable.
+ */
+@property(nonatomic, copy, nullable) NSString *updaterUsername;
+
+/** Output only. When the report was last updated. */
+@property(nonatomic, strong, nullable) GTLRDateTime *updateTime;
+
+@end
+
+
+/**
  *  Request for reprovisioning a bucket, replaces configuration with that of the
  *  configured Observability settings.
  */
@@ -601,6 +792,13 @@ NS_ASSUME_NONNULL_BEGIN
  */
 @property(nonatomic, strong, nullable) GTLRDateTime *updateTime;
 
+@end
+
+
+/**
+ *  Request for sending a Report via email.
+ */
+@interface GTLRCloudObservability_SendReportRequest : GTLRObject
 @end
 
 

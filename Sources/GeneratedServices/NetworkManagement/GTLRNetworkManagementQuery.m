@@ -787,7 +787,7 @@ NSString * const kGTLRNetworkManagementMonitoringPointTypeVmware = @"VMWARE";
 
 @implementation GTLRNetworkManagementQuery_ProjectsLocationsNetworkMonitoringProvidersMonitoringPointsDownloadRecreateInstallScript
 
-@dynamic hostname, name;
+@dynamic cloudDeploymentType, hostname, name, privateConnectivityEnabled;
 
 + (instancetype)queryWithName:(NSString *)name {
   NSArray *pathParams = @[ @"name" ];

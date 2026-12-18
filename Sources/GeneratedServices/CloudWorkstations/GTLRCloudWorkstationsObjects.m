@@ -114,8 +114,8 @@ NSString * const kGTLRCloudWorkstations_WorkstationConfig_IdleAction_Suspend = @
 //
 
 @implementation GTLRCloudWorkstations_BoostConfig
-@dynamic accelerators, bootDiskSizeGb, enableNestedVirtualization, identifier,
-         machineType, poolSize;
+@dynamic accelerators, bootDiskSizeGb, enableAutomaticFailover,
+         enableNestedVirtualization, identifier, machineType, poolSize;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"identifier" : @"id" };
@@ -244,7 +244,8 @@ NSString * const kGTLRCloudWorkstations_WorkstationConfig_IdleAction_Suspend = @
 //
 
 @implementation GTLRCloudWorkstations_GceHyperdiskBalancedHighAvailability
-@dynamic archiveTimeout, maxSizeGb, reclaimPolicy, sizeGb, sourceSnapshot;
+@dynamic archiveTimeout, maxSizeGb, provisionedIops, provisionedThroughput,
+         reclaimPolicy, sizeGb, sourceSnapshot;
 @end
 
 
@@ -914,10 +915,11 @@ NSString * const kGTLRCloudWorkstations_WorkstationConfig_IdleAction_Suspend = @
 //
 
 @implementation GTLRCloudWorkstations_WorkstationCluster
-@dynamic annotations, conditions, controlPlaneIp, createTime, degraded,
-         deleteTime, displayName, domainConfig, ETag, gatewayConfig, labels,
-         name, network, privateClusterConfig, reconciling, subnetwork, tags,
-         uid, updateTime, workstationAuthorizationUrl, workstationLaunchUrl;
+@dynamic annotations, conditions, consoleBaseUrl, controlPlaneIp, createTime,
+         degraded, deleteTime, displayName, domainConfig, ETag, gatewayConfig,
+         labels, name, network, privateClusterConfig, reconciling, subnetwork,
+         tags, uid, updateTime, workstationAuthorizationUrl,
+         workstationLaunchUrl;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"ETag" : @"etag" };

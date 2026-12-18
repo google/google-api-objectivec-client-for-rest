@@ -1184,6 +1184,41 @@ FOUNDATION_EXTERN NSString * const kGTLRAgentRegistrySearchTypeSemantic;
 @end
 
 /**
+ *  Gets the customer-managed encryption key (CMEK) configuration for Skills in
+ *  a specific project and location.
+ *
+ *  Method: agentregistry.projects.locations.getSkillEncryptionSpec
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAgentRegistryCloudPlatform
+ *    @c kGTLRAuthScopeAgentRegistryCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeAgentRegistryReadOnly
+ *    @c kGTLRAuthScopeAgentRegistryReadWrite
+ */
+@interface GTLRAgentRegistryQuery_ProjectsLocationsGetSkillEncryptionSpec : GTLRAgentRegistryQuery
+
+/**
+ *  Required. The name of the SkillEncryptionSpec to retrieve. Format:
+ *  `projects/{project}/locations/{location}/skillEncryptionSpec`.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRAgentRegistry_SkillEncryptionSpec.
+ *
+ *  Gets the customer-managed encryption key (CMEK) configuration for Skills in
+ *  a specific project and location.
+ *
+ *  @param name Required. The name of the SkillEncryptionSpec to retrieve.
+ *    Format: `projects/{project}/locations/{location}/skillEncryptionSpec`.
+ *
+ *  @return GTLRAgentRegistryQuery_ProjectsLocationsGetSkillEncryptionSpec
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
  *  Lists information about the supported locations for this service. This
  *  method lists locations based on the resource scope provided in the
  *  ListLocationsRequest.name field: * **Global locations**: If `name` is empty,
@@ -1881,10 +1916,8 @@ FOUNDATION_EXTERN NSString * const kGTLRAgentRegistrySearchTypeSemantic;
 @end
 
 /**
- *  ========================================================================= #
- *  Skills Collection APIs Creates a Skill resource container, optionally
- *  publishing the initial SkillRevision inline in a single, atomic CRUD
- *  roundtrip.
+ *  Creates a Skill resource container, optionally publishing the initial
+ *  SkillRevision inline in a single, atomic CRUD roundtrip.
  *
  *  Method: agentregistry.projects.locations.skills.create
  *
@@ -1912,10 +1945,8 @@ FOUNDATION_EXTERN NSString * const kGTLRAgentRegistrySearchTypeSemantic;
 /**
  *  Fetches a @c GTLRAgentRegistry_Operation.
  *
- *  ========================================================================= #
- *  Skills Collection APIs Creates a Skill resource container, optionally
- *  publishing the initial SkillRevision inline in a single, atomic CRUD
- *  roundtrip.
+ *  Creates a Skill resource container, optionally publishing the initial
+ *  SkillRevision inline in a single, atomic CRUD roundtrip.
  *
  *  @param object The @c GTLRAgentRegistry_Skill to include in the query.
  *  @param parent Required. The project and location location to bootstrap.
@@ -2515,6 +2546,59 @@ FOUNDATION_EXTERN NSString * const kGTLRAgentRegistrySearchTypeSemantic;
  */
 + (instancetype)queryWithObject:(GTLRAgentRegistry_GoogleIamV1TestIamPermissionsRequest *)object
                        resource:(NSString *)resource;
+
+@end
+
+/**
+ *  Updates the customer-managed encryption key (CMEK) configuration for Skills
+ *  in a specific project and location. This method is only allowed when no
+ *  Skills exist in the target project and location. If any Skill already exists
+ *  in the location, the request fails with `FAILED_PRECONDITION`.
+ *
+ *  Method: agentregistry.projects.locations.updateSkillEncryptionSpec
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAgentRegistryCloudPlatform
+ *    @c kGTLRAuthScopeAgentRegistryCloudPlatformReadOnly
+ *    @c kGTLRAuthScopeAgentRegistryReadOnly
+ *    @c kGTLRAuthScopeAgentRegistryReadWrite
+ */
+@interface GTLRAgentRegistryQuery_ProjectsLocationsUpdateSkillEncryptionSpec : GTLRAgentRegistryQuery
+
+/**
+ *  Identifier. Resource name of the SkillEncryptionSpec. Format:
+ *  `projects/{project}/locations/{location}/skillEncryptionSpec`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Optional. Field mask is used to specify the fields to be overwritten in the
+ *  SkillEncryptionSpec resource by the update. The fields specified in the
+ *  update_mask are relative to the resource, not the full request. A field will
+ *  be overwritten if it is in the mask. If the user does not provide a mask
+ *  then all fields present in the request will be overwritten.
+ *
+ *  String format is a comma-separated list of fields.
+ */
+@property(nonatomic, copy, nullable) NSString *updateMask;
+
+/**
+ *  Fetches a @c GTLRAgentRegistry_Operation.
+ *
+ *  Updates the customer-managed encryption key (CMEK) configuration for Skills
+ *  in a specific project and location. This method is only allowed when no
+ *  Skills exist in the target project and location. If any Skill already exists
+ *  in the location, the request fails with `FAILED_PRECONDITION`.
+ *
+ *  @param object The @c GTLRAgentRegistry_SkillEncryptionSpec to include in the
+ *    query.
+ *  @param name Identifier. Resource name of the SkillEncryptionSpec. Format:
+ *    `projects/{project}/locations/{location}/skillEncryptionSpec`
+ *
+ *  @return GTLRAgentRegistryQuery_ProjectsLocationsUpdateSkillEncryptionSpec
+ */
++ (instancetype)queryWithObject:(GTLRAgentRegistry_SkillEncryptionSpec *)object
+                           name:(NSString *)name;
 
 @end
 

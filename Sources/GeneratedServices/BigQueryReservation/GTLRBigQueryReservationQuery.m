@@ -627,7 +627,7 @@
 
 @implementation GTLRBigQueryReservationQuery_ProjectsLocationsReservationsList
 
-@dynamic pageSize, pageToken, parent;
+@dynamic filter, pageSize, pageToken, parent;
 
 + (instancetype)queryWithParent:(NSString *)parent {
   NSArray *pathParams = @[ @"parent" ];

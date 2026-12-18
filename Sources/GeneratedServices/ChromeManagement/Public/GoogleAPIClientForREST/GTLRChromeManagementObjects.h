@@ -99,6 +99,7 @@
 @class GTLRChromeManagement_GoogleChromeManagementV1UsbPeripheralReport;
 @class GTLRChromeManagement_GoogleChromeManagementV1UserPrintReport;
 @class GTLRChromeManagement_GoogleChromeManagementV1UserRequestingExtensionDetails;
+@class GTLRChromeManagement_GoogleChromeManagementVersionsV1AnnualSubscriptionInfo;
 @class GTLRChromeManagement_GoogleChromeManagementVersionsV1AttestationCredential;
 @class GTLRChromeManagement_GoogleChromeManagementVersionsV1Browser;
 @class GTLRChromeManagement_GoogleChromeManagementVersionsV1BrowserUser;
@@ -130,8 +131,10 @@
 @class GTLRChromeManagement_GoogleChromeManagementVersionsV1GenericCaConnection;
 @class GTLRChromeManagement_GoogleChromeManagementVersionsV1GenericProfile;
 @class GTLRChromeManagement_GoogleChromeManagementVersionsV1GoogleSecOpsConfig;
+@class GTLRChromeManagement_GoogleChromeManagementVersionsV1LicenseCounts;
 @class GTLRChromeManagement_GoogleChromeManagementVersionsV1MipLabelConfig;
 @class GTLRChromeManagement_GoogleChromeManagementVersionsV1PaloAltoNetworksConfig;
+@class GTLRChromeManagement_GoogleChromeManagementVersionsV1PerpetualLicenseInfo;
 @class GTLRChromeManagement_GoogleChromeManagementVersionsV1Plugin;
 @class GTLRChromeManagement_GoogleChromeManagementVersionsV1Policy;
 @class GTLRChromeManagement_GoogleChromeManagementVersionsV1Profile;
@@ -3615,6 +3618,8 @@ FOUNDATION_EXTERN NSString * const kGTLRChromeManagement_GoogleChromeManagementV
 
 /**
  *  Output only. A link to an image that can be used as an icon for the product.
+ *  For Chrome Web Store items, the link is temporary and may stop working after
+ *  some time. Don't store it; get the app details again for a current link.
  */
 @property(nonatomic, copy, nullable) NSString *iconUri;
 
@@ -4254,6 +4259,8 @@ FOUNDATION_EXTERN NSString * const kGTLRChromeManagement_GoogleChromeManagementV
 
 /**
  *  Output only. A link to an image that can be used as an icon for the product.
+ *  The link is temporary and may stop working after some time. Don't store it;
+ *  request the data again for a current link.
  */
 @property(nonatomic, copy, nullable) NSString *iconUri;
 
@@ -8171,6 +8178,20 @@ FOUNDATION_EXTERN NSString * const kGTLRChromeManagement_GoogleChromeManagementV
 
 
 /**
+ *  Information for annually recurring subscriptions/licenses.
+ */
+@interface GTLRChromeManagement_GoogleChromeManagementVersionsV1AnnualSubscriptionInfo : GTLRObject
+
+/** Output only. License counts for this subscription. */
+@property(nonatomic, strong, nullable) GTLRChromeManagement_GoogleChromeManagementVersionsV1LicenseCounts *counts;
+
+/** Output only. The date when the current subscription period ends. */
+@property(nonatomic, strong, nullable) GTLRDateTime *subscriptionEndTime;
+
+@end
+
+
+/**
  *  Information of public key associated with a Chrome browser profile.
  */
 @interface GTLRChromeManagement_GoogleChromeManagementVersionsV1AttestationCredential : GTLRObject
@@ -9678,6 +9699,36 @@ FOUNDATION_EXTERN NSString * const kGTLRChromeManagement_GoogleChromeManagementV
 
 
 /**
+ *  Resource counts for a specific license type.
+ */
+@interface GTLRChromeManagement_GoogleChromeManagementVersionsV1LicenseCounts : GTLRObject
+
+/**
+ *  Output only. Total number of licenses currently assigned to users or
+ *  devices.
+ *
+ *  Uses NSNumber of longLongValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *assignedCount;
+
+/**
+ *  Output only. Total number of licenses purchased.
+ *
+ *  Uses NSNumber of longLongValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *totalPurchasedCount;
+
+/**
+ *  Output only. Total number of licenses available for assignment.
+ *
+ *  Uses NSNumber of longLongValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *unassignedCount;
+
+@end
+
+
+/**
  *  Response to ListChromeBrowserProfileCommands method.
  *
  *  @note This class supports NSFastEnumeration and indexed subscripting over
@@ -9904,6 +9955,38 @@ FOUNDATION_EXTERN NSString * const kGTLRChromeManagement_GoogleChromeManagementV
 
 /** Required. The reporting settings for the Palo Alto Networks config. */
 @property(nonatomic, strong, nullable) GTLRChromeManagement_GoogleChromeManagementVersionsV1ReportingSettings *reportingSettings;
+
+@end
+
+
+/**
+ *  Information for perpetual licenses.
+ */
+@interface GTLRChromeManagement_GoogleChromeManagementVersionsV1PerpetualLicenseInfo : GTLRObject
+
+/**
+ *  Output only. Number of standalone perpetual upgrades that were previously
+ *  enrolled and later unenrolled for RMA, warranty, or repair reasons, and are
+ *  only available to be reused on a same model device. Conditionally available
+ *  licenses are a subset of the Assigned total.
+ *
+ *  Uses NSNumber of longLongValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *conditionallyAvailableCount;
+
+/** Output only. License counts for the perpetual SKU. */
+@property(nonatomic, strong, nullable) GTLRChromeManagement_GoogleChromeManagementVersionsV1LicenseCounts *counts;
+
+/**
+ *  Output only. Number of perpetual upgrades that were purchased but are no
+ *  longer available for enrollment. These are perpetual upgrades that were
+ *  enrolled to a device that has since been retired, and the upgrade cannot be
+ *  transferred or re-used on a different device. Retired licenses are a subset
+ *  of the Assigned total.
+ *
+ *  Uses NSNumber of longLongValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *retiredCount;
 
 @end
 
@@ -10634,6 +10717,30 @@ FOUNDATION_EXTERN NSString * const kGTLRChromeManagement_GoogleChromeManagementV
  *  `type`.
  */
 @property(nonatomic, copy, nullable) NSString *value;
+
+@end
+
+
+/**
+ *  Singleton resource representing the subscription and license information for
+ *  a given customer.
+ */
+@interface GTLRChromeManagement_GoogleChromeManagementVersionsV1SubscriptionInfo : GTLRObject
+
+/** Output only. Details for Chrome Enterprise Upgrade Annual SKU. */
+@property(nonatomic, strong, nullable) GTLRChromeManagement_GoogleChromeManagementVersionsV1AnnualSubscriptionInfo *chromeEnterpriseUpgradeAnnual;
+
+/** Output only. Details for Chrome Ent/Edu Upgrade Perpetual SKU. */
+@property(nonatomic, strong, nullable) GTLRChromeManagement_GoogleChromeManagementVersionsV1PerpetualLicenseInfo *chromePerpetualUpgrade;
+
+/** Output only. Details for Kiosk & Signage Upgrade Annual SKU. */
+@property(nonatomic, strong, nullable) GTLRChromeManagement_GoogleChromeManagementVersionsV1AnnualSubscriptionInfo *kioskSignageUpgradeAnnual;
+
+/**
+ *  Identifier. The resource name of the customer subscription info. Format:
+ *  customers/{customer}/subscriptionInfo
+ */
+@property(nonatomic, copy, nullable) NSString *name;
 
 @end
 

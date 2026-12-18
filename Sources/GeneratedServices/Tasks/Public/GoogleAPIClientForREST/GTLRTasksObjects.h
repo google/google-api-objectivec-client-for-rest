@@ -15,6 +15,8 @@
 #endif
 
 @class GTLRTasks_AssignmentInfo;
+@class GTLRTasks_Date;
+@class GTLRTasks_Deadline;
 @class GTLRTasks_DriveResourceInfo;
 @class GTLRTasks_SpaceInfo;
 @class GTLRTasks_Task;
@@ -104,6 +106,57 @@ FOUNDATION_EXTERN NSString * const kGTLRTasks_AssignmentInfo_SurfaceType_Space;
 
 
 /**
+ *  Represents a whole or partial calendar date, such as a birthday. The time of
+ *  day and time zone are either specified elsewhere or are insignificant. The
+ *  date is relative to the Gregorian Calendar. This can represent one of the
+ *  following: * A full date, with non-zero year, month, and day values. * A
+ *  month and day, with a zero year (for example, an anniversary). * A year on
+ *  its own, with a zero month and a zero day. * A year and month, with a zero
+ *  day (for example, a credit card expiration date). Related types: *
+ *  google.type.TimeOfDay * google.type.DateTime * google.protobuf.Timestamp
+ */
+@interface GTLRTasks_Date : GTLRObject
+
+/**
+ *  Day of a month. Must be from 1 to 31 and valid for the year and month, or 0
+ *  to specify a year by itself or a year and month where the day isn't
+ *  significant.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *day;
+
+/**
+ *  Month of a year. Must be from 1 to 12, or 0 to specify a year without a
+ *  month and day.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *month;
+
+/**
+ *  Year of the date. Must be from 1 to 9999, or 0 to specify a date without a
+ *  year.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *year;
+
+@end
+
+
+/**
+ *  Deadline information for a task.
+ */
+@interface GTLRTasks_Deadline : GTLRObject
+
+/** Optional. The deadline date: a calendar date without a time zone. */
+@property(nonatomic, strong, nullable) GTLRTasks_Date *date;
+
+@end
+
+
+/**
  *  Information about the Drive resource where a task was assigned from (the
  *  document, sheet, etc.).
  */
@@ -115,7 +168,7 @@ FOUNDATION_EXTERN NSString * const kGTLRTasks_AssignmentInfo_SurfaceType_Space;
 /**
  *  Output only. Resource key required to access files shared via a shared link.
  *  Not required for all files. See also
- *  developers.google.com/drive/api/guides/resource-keys.
+ *  https://developers.google.com/drive/api/guides/resource-keys.
  */
 @property(nonatomic, copy, nullable) NSString *resourceKey;
 
@@ -137,7 +190,7 @@ FOUNDATION_EXTERN NSString * const kGTLRTasks_AssignmentInfo_SurfaceType_Space;
 
 
 /**
- *  GTLRTasks_Task
+ *  A task in a task list.
  */
 @interface GTLRTasks_Task : GTLRObject
 
@@ -150,29 +203,38 @@ FOUNDATION_EXTERN NSString * const kGTLRTasks_AssignmentInfo_SurfaceType_Space;
 @property(nonatomic, strong, nullable) GTLRTasks_AssignmentInfo *assignmentInfo;
 
 /**
- *  Completion date of the task (as a RFC 3339 timestamp). This field is omitted
- *  if the task has not been completed.
+ *  Optional. Completion date of the task (as a RFC 3339 timestamp). This field
+ *  is omitted if the task has not been completed.
  */
 @property(nonatomic, copy, nullable) NSString *completed;
 
 /**
- *  Flag indicating whether the task has been deleted. For assigned tasks this
- *  field is read-only. They can only be deleted by calling tasks.delete, in
- *  which case both the assigned task and the original task (in Docs or Chat
- *  Spaces) are deleted. To delete the assigned task only, navigate to the
- *  assignment surface and unassign the task from there. The default is False.
+ *  Optional. The date by which the task should be completed. Not permitted to
+ *  be set on recurring tasks. In `tasks.update`, omitting `deadline` leaves an
+ *  existing deadline unchanged; to clear it, pass an empty `deadline` object
+ *  (`{}`). Clearing or omitting it never fails.
+ */
+@property(nonatomic, strong, nullable) GTLRTasks_Deadline *deadline;
+
+/**
+ *  Optional. Flag indicating whether the task has been deleted. For assigned
+ *  tasks this field is read-only. They can only be deleted by calling
+ *  tasks.delete, in which case both the assigned task and the original task (in
+ *  Docs or Chat Spaces) are deleted. To delete the assigned task only, navigate
+ *  to the assignment surface and unassign the task from there. The default is
+ *  False.
  *
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *deleted;
 
 /**
- *  Scheduled date for the task (as an RFC 3339 timestamp). Optional. This
+ *  Optional. Scheduled date for the task (as an RFC 3339 timestamp). This
  *  represents the day that the task should be done, or that the task is visible
- *  on the calendar grid. It doesn't represent the deadline of the task. Only
- *  date information is recorded; the time portion of the timestamp is discarded
- *  when setting this field. It isn't possible to read or write the time that a
- *  task is scheduled for using the API.
+ *  on the calendar grid. It doesn't represent the deadline of the task; use
+ *  `deadline` for that. Only date information is recorded; the time portion of
+ *  the timestamp is discarded when setting this field. It isn't possible to
+ *  read or write the time that a task is scheduled for using the API.
  */
 @property(nonatomic, copy, nullable) NSString *due;
 
@@ -202,8 +264,8 @@ FOUNDATION_EXTERN NSString * const kGTLRTasks_AssignmentInfo_SurfaceType_Space;
 @property(nonatomic, strong, nullable) NSArray<GTLRTasks_Task_Links_Item *> *links;
 
 /**
- *  Notes describing the task. Tasks assigned from Google Docs cannot have
- *  notes. Optional. Maximum length allowed: 8192 characters.
+ *  Optional. Notes describing the task. Tasks assigned from Google Docs cannot
+ *  have notes. Maximum length allowed: 8192 characters.
  */
 @property(nonatomic, copy, nullable) NSString *notes;
 
@@ -231,10 +293,12 @@ FOUNDATION_EXTERN NSString * const kGTLRTasks_AssignmentInfo_SurfaceType_Space;
  */
 @property(nonatomic, copy, nullable) NSString *selfLink;
 
-/** Status of the task. This is either "needsAction" or "completed". */
+/**
+ *  Optional. Status of the task. This is either "needsAction" or "completed".
+ */
 @property(nonatomic, copy, nullable) NSString *status;
 
-/** Title of the task. Maximum length allowed: 1024 characters. */
+/** Optional. Title of the task. Maximum length allowed: 1024 characters. */
 @property(nonatomic, copy, nullable) NSString *title;
 
 /**
@@ -270,7 +334,7 @@ FOUNDATION_EXTERN NSString * const kGTLRTasks_AssignmentInfo_SurfaceType_Space;
 
 
 /**
- *  GTLRTasks_TaskList
+ *  A list of tasks.
  */
 @interface GTLRTasks_TaskList : GTLRObject
 
@@ -294,7 +358,9 @@ FOUNDATION_EXTERN NSString * const kGTLRTasks_AssignmentInfo_SurfaceType_Space;
  */
 @property(nonatomic, copy, nullable) NSString *selfLink;
 
-/** Title of the task list. Maximum length allowed: 1024 characters. */
+/**
+ *  Optional. Title of the task list. Maximum length allowed: 1024 characters.
+ */
 @property(nonatomic, copy, nullable) NSString *title;
 
 /**
@@ -307,7 +373,7 @@ FOUNDATION_EXTERN NSString * const kGTLRTasks_AssignmentInfo_SurfaceType_Space;
 
 
 /**
- *  GTLRTasks_TaskLists
+ *  A page of task lists.
  *
  *  @note This class supports NSFastEnumeration and indexed subscripting over
  *        its "items" property. If returned as the result of a query, it should
@@ -337,7 +403,7 @@ FOUNDATION_EXTERN NSString * const kGTLRTasks_AssignmentInfo_SurfaceType_Space;
 
 
 /**
- *  GTLRTasks_Tasks
+ *  A page of tasks.
  *
  *  @note This class supports NSFastEnumeration and indexed subscripting over
  *        its "items" property. If returned as the result of a query, it should

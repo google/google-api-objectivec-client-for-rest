@@ -314,7 +314,12 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudAlloyDBAdminViewInstanceViewUnspeci
 /** A token identifying a page of results the server should return. */
 @property(nonatomic, copy, nullable) NSString *pageToken;
 
-/** Required. Parent value for ListBackupsRequest */
+/**
+ *  Required. The name of the parent resource. For the required format, see the
+ *  comment on the `Backup.name` field. Additionally, you can perform an
+ *  aggregated list operation by specifying a value with the following format: *
+ *  `projects/{project}/locations/-`
+ */
 @property(nonatomic, copy, nullable) NSString *parent;
 
 /**
@@ -338,7 +343,10 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudAlloyDBAdminViewInstanceViewUnspeci
  *
  *  Lists Backups in a given project and location.
  *
- *  @param parent Required. Parent value for ListBackupsRequest
+ *  @param parent Required. The name of the parent resource. For the required
+ *    format, see the comment on the `Backup.name` field. Additionally, you can
+ *    perform an aggregated list operation by specifying a value with the
+ *    following format: * `projects/{project}/locations/-`
  *
  *  @return GTLRCloudAlloyDBAdminQuery_ProjectsLocationsBackupsList
  *

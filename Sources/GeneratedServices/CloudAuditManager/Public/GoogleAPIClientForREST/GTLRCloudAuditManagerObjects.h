@@ -55,6 +55,22 @@ NS_ASSUME_NONNULL_BEGIN
 // Constants - For some of the classes' properties below.
 
 // ----------------------------------------------------------------------------
+// GTLRCloudAuditManager_AuditReport.reportExportFormats
+
+/**
+ *  Portable Document Format (PDF).
+ *
+ *  Value: "REPORT_EXPORT_FORMAT_PDF"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudAuditManager_AuditReport_ReportExportFormats_ReportExportFormatPdf;
+/**
+ *  Default value. This value is unused.
+ *
+ *  Value: "REPORT_EXPORT_FORMAT_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudAuditManager_AuditReport_ReportExportFormats_ReportExportFormatUnspecified;
+
+// ----------------------------------------------------------------------------
 // GTLRCloudAuditManager_AuditReport.reportGenerationState
 
 /**
@@ -63,6 +79,14 @@ NS_ASSUME_NONNULL_BEGIN
  *  Value: "COMPLETED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRCloudAuditManager_AuditReport_ReportGenerationState_Completed;
+/**
+ *  The process completed and the mandatory report was generated, but an
+ *  optional additional report export (for example, PDF) failed. The operation
+ *  state is `OPERATION_STATE_DONE`.
+ *
+ *  Value: "DONE_WITH_ERRORS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudAuditManager_AuditReport_ReportGenerationState_DoneWithErrors;
 /**
  *  The process has failed. The operation state is `OPERATION_STATE_FAILED`.
  *
@@ -89,6 +113,22 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudAuditManager_AuditReport_ReportGene
  *  Value: "SUMMARY_UNKNOWN"
  */
 FOUNDATION_EXTERN NSString * const kGTLRCloudAuditManager_AuditReport_ReportGenerationState_SummaryUnknown;
+
+// ----------------------------------------------------------------------------
+// GTLRCloudAuditManager_AuditSchedule.reportExportFormats
+
+/**
+ *  Portable Document Format (PDF).
+ *
+ *  Value: "REPORT_EXPORT_FORMAT_PDF"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudAuditManager_AuditSchedule_ReportExportFormats_ReportExportFormatPdf;
+/**
+ *  Default value. This value is unused.
+ *
+ *  Value: "REPORT_EXPORT_FORMAT_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudAuditManager_AuditSchedule_ReportExportFormats_ReportExportFormatUnspecified;
 
 // ----------------------------------------------------------------------------
 // GTLRCloudAuditManager_AuditSchedule.reportFormat
@@ -313,6 +353,22 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudAuditManager_ControlDetails_Complia
 FOUNDATION_EXTERN NSString * const kGTLRCloudAuditManager_ControlDetails_ComplianceState_Violation;
 
 // ----------------------------------------------------------------------------
+// GTLRCloudAuditManager_GenerateAuditReportRequest.reportExportFormats
+
+/**
+ *  Portable Document Format (PDF).
+ *
+ *  Value: "REPORT_EXPORT_FORMAT_PDF"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudAuditManager_GenerateAuditReportRequest_ReportExportFormats_ReportExportFormatPdf;
+/**
+ *  Default value. This value is unused.
+ *
+ *  Value: "REPORT_EXPORT_FORMAT_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRCloudAuditManager_GenerateAuditReportRequest_ReportExportFormats_ReportExportFormatUnspecified;
+
+// ----------------------------------------------------------------------------
 // GTLRCloudAuditManager_GenerateAuditReportRequest.reportFormat
 
 /**
@@ -517,12 +573,22 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudAuditManager_ScheduleConfig_Frequen
 @property(nonatomic, copy, nullable) NSString *operationId;
 
 /**
+ *  Output only. Additional formats in which the audit report was requested to
+ *  be exported.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *reportExportFormats;
+
+/**
  *  Output only. State of audit report generation.
  *
  *  Likely values:
  *    @arg @c kGTLRCloudAuditManager_AuditReport_ReportGenerationState_Completed
  *        The process is completed. The operation state is
  *        `OPERATION_STATE_DONE`. (Value: "COMPLETED")
+ *    @arg @c kGTLRCloudAuditManager_AuditReport_ReportGenerationState_DoneWithErrors
+ *        The process completed and the mandatory report was generated, but an
+ *        optional additional report export (for example, PDF) failed. The
+ *        operation state is `OPERATION_STATE_DONE`. (Value: "DONE_WITH_ERRORS")
  *    @arg @c kGTLRCloudAuditManager_AuditReport_ReportGenerationState_Failed
  *        The process has failed. The operation state is
  *        `OPERATION_STATE_FAILED`. (Value: "FAILED")
@@ -580,7 +646,8 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudAuditManager_ScheduleConfig_Frequen
 /**
  *  An audit schedule, in one of the following formats: *
  *  `projects/{project}/locations/{location}/auditSchedules/{audit_schedule}` *
- *  `folders/{folder}/locations/{location}/auditSchedules/{audit_schedule}`
+ *  `folders/{folder}/locations/{location}/auditSchedules/{audit_schedule}` *
+ *  `organizations/{organization}/locations/{location}/auditSchedules/{audit_schedule}`
  */
 @interface GTLRCloudAuditManager_AuditSchedule : GTLRObject
 
@@ -626,6 +693,12 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudAuditManager_ScheduleConfig_Frequen
  *  [...]}}`
  */
 @property(nonatomic, strong, nullable) GTLRCloudAuditManager_AuditSchedule_ParameterOverrides *parameterOverrides;
+
+/**
+ *  Optional. Formats in which to export each scheduled audit report, in
+ *  addition to the ODF report. Each format can be listed only once.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *reportExportFormats;
 
 /**
  *  Required. Format for the audit report.
@@ -908,6 +981,37 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudAuditManager_ScheduleConfig_Frequen
 
 
 /**
+ *  The request message for DownloadCertifications.
+ */
+@interface GTLRCloudAuditManager_DownloadCertificationsRequest : GTLRObject
+
+/**
+ *  Required. The certification framework to download. Supported values:
+ *  `fedramp-20x-class-b`. Values are case-insensitive. Unsupported values
+ *  return an `INVALID_ARGUMENT` error.
+ */
+@property(nonatomic, copy, nullable) NSString *certificationFramework;
+
+@end
+
+
+/**
+ *  The response message for DownloadCertifications. The message includes the
+ *  signed URI for the Cloud Storage bucket that the compliance documents are
+ *  stored in.
+ */
+@interface GTLRCloudAuditManager_DownloadCertificationsResponse : GTLRObject
+
+/**
+ *  The URL for the ZIP file that includes the compliance documents of the
+ *  selected frameworks.
+ */
+@property(nonatomic, copy, nullable) NSString *signedUrl;
+
+@end
+
+
+/**
  *  Details about the bucket where you want to upload the audit report.
  */
 @interface GTLRCloudAuditManager_EligibleDestination : GTLRObject
@@ -1016,6 +1120,12 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudAuditManager_ScheduleConfig_Frequen
  *  [...]}}`
  */
 @property(nonatomic, strong, nullable) GTLRCloudAuditManager_GenerateAuditReportRequest_ParameterOverrides *parameterOverrides;
+
+/**
+ *  Optional. Formats in which to export the audit report, in addition to the
+ *  ODF report. Each format can be listed only once.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *reportExportFormats;
 
 /**
  *  Required. Format for the audit report.

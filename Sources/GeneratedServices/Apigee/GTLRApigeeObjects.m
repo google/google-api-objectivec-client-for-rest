@@ -34,6 +34,10 @@ NSString * const kGTLRApigee_GoogleCloudApigeeV1AnalyticsConfig_State_Disabling 
 NSString * const kGTLRApigee_GoogleCloudApigeeV1AnalyticsConfig_State_Enabled = @"ENABLED";
 NSString * const kGTLRApigee_GoogleCloudApigeeV1AnalyticsConfig_State_Enabling = @"ENABLING";
 
+// GTLRApigee_GoogleCloudApigeeV1ApiKeyBinding.targetField
+NSString * const kGTLRApigee_GoogleCloudApigeeV1ApiKeyBinding_TargetField_ApigeeConsumerKey = @"APIGEE_CONSUMER_KEY";
+NSString * const kGTLRApigee_GoogleCloudApigeeV1ApiKeyBinding_TargetField_TargetFieldUnspecified = @"TARGET_FIELD_UNSPECIFIED";
+
 // GTLRApigee_GoogleCloudApigeeV1ApimServiceExtension.state
 NSString * const kGTLRApigee_GoogleCloudApigeeV1ApimServiceExtension_State_Active = @"ACTIVE";
 NSString * const kGTLRApigee_GoogleCloudApigeeV1ApimServiceExtension_State_Creating = @"CREATING";
@@ -66,10 +70,19 @@ NSString * const kGTLRApigee_GoogleCloudApigeeV1AppGroupMonetizationConfig_Billi
 NSString * const kGTLRApigee_GoogleCloudApigeeV1AppGroupMonetizationConfig_BillingType_Postpaid = @"POSTPAID";
 NSString * const kGTLRApigee_GoogleCloudApigeeV1AppGroupMonetizationConfig_BillingType_Prepaid = @"PREPAID";
 
+// GTLRApigee_GoogleCloudApigeeV1AwsIamConfig.authModel
+NSString * const kGTLRApigee_GoogleCloudApigeeV1AwsIamConfig_AuthModel_AuthModelUnspecified = @"AUTH_MODEL_UNSPECIFIED";
+NSString * const kGTLRApigee_GoogleCloudApigeeV1AwsIamConfig_AuthModel_WorkloadIdentityFederation = @"WORKLOAD_IDENTITY_FEDERATION";
+
 // GTLRApigee_GoogleCloudApigeeV1BatchComputeSecurityAssessmentResultsRequestResourceArrayResource.type
 NSString * const kGTLRApigee_GoogleCloudApigeeV1BatchComputeSecurityAssessmentResultsRequestResourceArrayResource_Type_ApiHubDeployment = @"API_HUB_DEPLOYMENT";
 NSString * const kGTLRApigee_GoogleCloudApigeeV1BatchComputeSecurityAssessmentResultsRequestResourceArrayResource_Type_ApiProxy = @"API_PROXY";
 NSString * const kGTLRApigee_GoogleCloudApigeeV1BatchComputeSecurityAssessmentResultsRequestResourceArrayResource_Type_ResourceTypeUnspecified = @"RESOURCE_TYPE_UNSPECIFIED";
+
+// GTLRApigee_GoogleCloudApigeeV1Caching.keyStrategy
+NSString * const kGTLRApigee_GoogleCloudApigeeV1Caching_KeyStrategy_KeyStrategyUnspecified = @"KEY_STRATEGY_UNSPECIFIED";
+NSString * const kGTLRApigee_GoogleCloudApigeeV1Caching_KeyStrategy_PerProviderAndScope = @"PER_PROVIDER_AND_SCOPE";
+NSString * const kGTLRApigee_GoogleCloudApigeeV1Caching_KeyStrategy_SubjectAndAudience = @"SUBJECT_AND_AUDIENCE";
 
 // GTLRApigee_GoogleCloudApigeeV1CanaryEvaluation.state
 NSString * const kGTLRApigee_GoogleCloudApigeeV1CanaryEvaluation_State_Running = @"RUNNING";
@@ -81,6 +94,14 @@ NSString * const kGTLRApigee_GoogleCloudApigeeV1CanaryEvaluation_Verdict_Fail = 
 NSString * const kGTLRApigee_GoogleCloudApigeeV1CanaryEvaluation_Verdict_None = @"NONE";
 NSString * const kGTLRApigee_GoogleCloudApigeeV1CanaryEvaluation_Verdict_Pass = @"PASS";
 NSString * const kGTLRApigee_GoogleCloudApigeeV1CanaryEvaluation_Verdict_VerdictUnspecified = @"VERDICT_UNSPECIFIED";
+
+// GTLRApigee_GoogleCloudApigeeV1ClientAuth.method
+NSString * const kGTLRApigee_GoogleCloudApigeeV1ClientAuth_Method_ClientSecretBasic = @"CLIENT_SECRET_BASIC";
+NSString * const kGTLRApigee_GoogleCloudApigeeV1ClientAuth_Method_ClientSecretPost = @"CLIENT_SECRET_POST";
+NSString * const kGTLRApigee_GoogleCloudApigeeV1ClientAuth_Method_MethodUnspecified = @"METHOD_UNSPECIFIED";
+NSString * const kGTLRApigee_GoogleCloudApigeeV1ClientAuth_Method_PrivateKeyJwt = @"PRIVATE_KEY_JWT";
+NSString * const kGTLRApigee_GoogleCloudApigeeV1ClientAuth_Method_TlsClientAuth = @"TLS_CLIENT_AUTH";
+NSString * const kGTLRApigee_GoogleCloudApigeeV1ClientAuth_Method_WorkloadIdentityFederation = @"WORKLOAD_IDENTITY_FEDERATION";
 
 // GTLRApigee_GoogleCloudApigeeV1DataCollector.type
 NSString * const kGTLRApigee_GoogleCloudApigeeV1DataCollector_Type_Boolean = @"BOOLEAN";
@@ -97,6 +118,12 @@ NSString * const kGTLRApigee_GoogleCloudApigeeV1DataCollectorConfig_Type_Float =
 NSString * const kGTLRApigee_GoogleCloudApigeeV1DataCollectorConfig_Type_Integer = @"INTEGER";
 NSString * const kGTLRApigee_GoogleCloudApigeeV1DataCollectorConfig_Type_String = @"STRING";
 NSString * const kGTLRApigee_GoogleCloudApigeeV1DataCollectorConfig_Type_TypeUnspecified = @"TYPE_UNSPECIFIED";
+
+// GTLRApigee_GoogleCloudApigeeV1Delivery.type
+NSString * const kGTLRApigee_GoogleCloudApigeeV1Delivery_Type_Cookie = @"COOKIE";
+NSString * const kGTLRApigee_GoogleCloudApigeeV1Delivery_Type_Header = @"HEADER";
+NSString * const kGTLRApigee_GoogleCloudApigeeV1Delivery_Type_QueryParam = @"QUERY_PARAM";
+NSString * const kGTLRApigee_GoogleCloudApigeeV1Delivery_Type_TypeUnspecified = @"TYPE_UNSPECIFIED";
 
 // GTLRApigee_GoogleCloudApigeeV1Deployment.proxyDeploymentType
 NSString * const kGTLRApigee_GoogleCloudApigeeV1Deployment_ProxyDeploymentType_Extensible = @"EXTENSIBLE";
@@ -190,6 +217,11 @@ NSString * const kGTLRApigee_GoogleCloudApigeeV1Instance_State_Creating = @"CREA
 NSString * const kGTLRApigee_GoogleCloudApigeeV1Instance_State_Deleting = @"DELETING";
 NSString * const kGTLRApigee_GoogleCloudApigeeV1Instance_State_StateUnspecified = @"STATE_UNSPECIFIED";
 NSString * const kGTLRApigee_GoogleCloudApigeeV1Instance_State_Updating = @"UPDATING";
+
+// GTLRApigee_GoogleCloudApigeeV1JwtBearerAssertionConfig.subjectStrategy
+NSString * const kGTLRApigee_GoogleCloudApigeeV1JwtBearerAssertionConfig_SubjectStrategy_DynamicUser = @"DYNAMIC_USER";
+NSString * const kGTLRApigee_GoogleCloudApigeeV1JwtBearerAssertionConfig_SubjectStrategy_StaticServiceUser = @"STATIC_SERVICE_USER";
+NSString * const kGTLRApigee_GoogleCloudApigeeV1JwtBearerAssertionConfig_SubjectStrategy_SubjectStrategyUnspecified = @"SUBJECT_STRATEGY_UNSPECIFIED";
 
 // GTLRApigee_GoogleCloudApigeeV1MaintenanceUpdatePolicy.maintenanceChannel
 NSString * const kGTLRApigee_GoogleCloudApigeeV1MaintenanceUpdatePolicy_MaintenanceChannel_MaintenanceChannelUnspecified = @"MAINTENANCE_CHANNEL_UNSPECIFIED";
@@ -453,6 +485,18 @@ NSString * const kGTLRApigee_GoogleCloudApigeeV1SecurityProfileV2ProfileAssessme
 NSString * const kGTLRApigee_GoogleCloudApigeeV1SecurityProfileV2ProfileAssessmentConfigApiHubGatewayTypeArray_GatewayTypes_ApigeeX = @"APIGEE_X";
 NSString * const kGTLRApigee_GoogleCloudApigeeV1SecurityProfileV2ProfileAssessmentConfigApiHubGatewayTypeArray_GatewayTypes_ApiHubGatewayTypeUnspecified = @"API_HUB_GATEWAY_TYPE_UNSPECIFIED";
 
+// GTLRApigee_GoogleCloudApigeeV1SigningKey.algorithm
+NSString * const kGTLRApigee_GoogleCloudApigeeV1SigningKey_Algorithm_AlgorithmUnspecified = @"ALGORITHM_UNSPECIFIED";
+NSString * const kGTLRApigee_GoogleCloudApigeeV1SigningKey_Algorithm_Es256 = @"ES256";
+NSString * const kGTLRApigee_GoogleCloudApigeeV1SigningKey_Algorithm_Ps256 = @"PS256";
+NSString * const kGTLRApigee_GoogleCloudApigeeV1SigningKey_Algorithm_Rs256 = @"RS256";
+
+// GTLRApigee_GoogleCloudApigeeV1SubjectMappingTransform.type
+NSString * const kGTLRApigee_GoogleCloudApigeeV1SubjectMappingTransform_Type_None = @"NONE";
+NSString * const kGTLRApigee_GoogleCloudApigeeV1SubjectMappingTransform_Type_Regex = @"REGEX";
+NSString * const kGTLRApigee_GoogleCloudApigeeV1SubjectMappingTransform_Type_Template = @"TEMPLATE";
+NSString * const kGTLRApigee_GoogleCloudApigeeV1SubjectMappingTransform_Type_TypeUnspecified = @"TYPE_UNSPECIFIED";
+
 // GTLRApigee_GoogleCloudApigeeV1TargetServer.protocol
 NSString * const kGTLRApigee_GoogleCloudApigeeV1TargetServer_Protocol_ExternalCallout = @"EXTERNAL_CALLOUT";
 NSString * const kGTLRApigee_GoogleCloudApigeeV1TargetServer_Protocol_Grpc = @"GRPC";
@@ -468,6 +512,15 @@ NSString * const kGTLRApigee_GoogleCloudApigeeV1TargetServerConfig_Protocol_Grpc
 NSString * const kGTLRApigee_GoogleCloudApigeeV1TargetServerConfig_Protocol_Http = @"HTTP";
 NSString * const kGTLRApigee_GoogleCloudApigeeV1TargetServerConfig_Protocol_Http2 = @"HTTP2";
 NSString * const kGTLRApigee_GoogleCloudApigeeV1TargetServerConfig_Protocol_ProtocolUnspecified = @"PROTOCOL_UNSPECIFIED";
+
+// GTLRApigee_GoogleCloudApigeeV1TokenExchangeConfig.delegationMode
+NSString * const kGTLRApigee_GoogleCloudApigeeV1TokenExchangeConfig_DelegationMode_Delegation = @"DELEGATION";
+NSString * const kGTLRApigee_GoogleCloudApigeeV1TokenExchangeConfig_DelegationMode_DelegationModeUnspecified = @"DELEGATION_MODE_UNSPECIFIED";
+NSString * const kGTLRApigee_GoogleCloudApigeeV1TokenExchangeConfig_DelegationMode_Impersonation = @"IMPERSONATION";
+
+// GTLRApigee_GoogleCloudApigeeV1TokenExchangeConfig.exchangeProtocol
+NSString * const kGTLRApigee_GoogleCloudApigeeV1TokenExchangeConfig_ExchangeProtocol_ExchangeProtocolUnspecified = @"EXCHANGE_PROTOCOL_UNSPECIFIED";
+NSString * const kGTLRApigee_GoogleCloudApigeeV1TokenExchangeConfig_ExchangeProtocol_Rfc8693 = @"RFC8693";
 
 // GTLRApigee_GoogleCloudApigeeV1TraceConfig.exporter
 NSString * const kGTLRApigee_GoogleCloudApigeeV1TraceConfig_Exporter_CloudTrace = @"CLOUD_TRACE";
@@ -702,7 +755,7 @@ NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType_LogTypeUnspecifie
 //
 
 @implementation GTLRApigee_GoogleCloudApigeeV1AliasRevisionConfig
-@dynamic location, name, type;
+@dynamic certLocation, certRef, keyRef, location, name, type;
 @end
 
 
@@ -817,6 +870,16 @@ NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType_LogTypeUnspecifie
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRApigee_GoogleCloudApigeeV1ApiKeyBinding
+//
+
+@implementation GTLRApigee_GoogleCloudApigeeV1ApiKeyBinding
+@dynamic contextHydrationEnabled, sourceClaim, targetField;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRApigee_GoogleCloudApigeeV1ApimServiceExtension
 //
 
@@ -871,9 +934,10 @@ NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType_LogTypeUnspecifie
 @implementation GTLRApigee_GoogleCloudApigeeV1ApiProduct
 @dynamic apiResources, approvalType, attributes, createdAt, descriptionProperty,
          displayName, environments, graphqlOperationGroup, grpcOperationGroup,
-         lastModifiedAt, llmOperationGroup, llmQuota, llmQuotaInterval,
-         llmQuotaTimeUnit, name, operationGroup, payloadOperationGroup, proxies,
-         quota, quotaCounterScope, quotaInterval, quotaTimeUnit, scopes, space;
+         identityBindings, lastModifiedAt, llmOperationGroup, llmQuota,
+         llmQuotaInterval, llmQuotaTimeUnit, name, operationGroup,
+         payloadOperationGroup, proxies, quota, quotaCounterScope,
+         quotaInterval, quotaTimeUnit, scopes, space;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"descriptionProperty" : @"description" };
@@ -884,6 +948,7 @@ NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType_LogTypeUnspecifie
     @"apiResources" : [NSString class],
     @"attributes" : [GTLRApigee_GoogleCloudApigeeV1Attribute class],
     @"environments" : [NSString class],
+    @"identityBindings" : [GTLRApigee_GoogleCloudApigeeV1IdentityBinding class],
     @"proxies" : [NSString class],
     @"scopes" : [NSString class]
   };
@@ -955,9 +1020,10 @@ NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType_LogTypeUnspecifie
 @dynamic archive, basepaths, configurationVersion, contextInfo, createdAt,
          descriptionProperty, displayName, entityMetaDataAsProperties,
          hasExtensiblePolicy, integrationEndpoints, lastModifiedAt, mcp, name,
-         policies, proxies, proxyEndpoints, resourceFiles, resources, revision,
-         sharedFlows, spec, targetEndpoints, targets, targetServers, teams,
-         type;
+         policies, proxies, proxyEndpoints, resourceFiles,
+         resourceFileValidationErrorCount, resourceFileValidationErrors,
+         resources, revision, sharedFlows, spec, targetEndpoints, targets,
+         targetServers, teams, type;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"descriptionProperty" : @"description" };
@@ -970,6 +1036,7 @@ NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType_LogTypeUnspecifie
     @"policies" : [NSString class],
     @"proxies" : [NSString class],
     @"proxyEndpoints" : [NSString class],
+    @"resourceFileValidationErrors" : [GTLRApigee_GoogleRpcStatus class],
     @"resources" : [NSString class],
     @"sharedFlows" : [NSString class],
     @"targetEndpoints" : [NSString class],
@@ -1272,6 +1339,42 @@ NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType_LogTypeUnspecifie
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRApigee_GoogleCloudApigeeV1AuthProvider
+//
+
+@implementation GTLRApigee_GoogleCloudApigeeV1AuthProvider
+@dynamic awsIamConfig, caching, clientCredentialsConfig, createTime,
+         defaultScopes, delivery, descriptionProperty, displayName,
+         entraOboConfig, gatewayServiceAccount, gcpServiceAccount,
+         jwtBearerAssertionConfig, name, oidcVerifierConfig, staticSecretConfig,
+         tokenExchangeConfig, updateTime;
+
++ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
+  return @{ @"descriptionProperty" : @"description" };
+}
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"defaultScopes" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRApigee_GoogleCloudApigeeV1AwsIamConfig
+//
+
+@implementation GTLRApigee_GoogleCloudApigeeV1AwsIamConfig
+@dynamic audience, authModel, gcpServiceAccount, region, roleArn, service;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRApigee_GoogleCloudApigeeV1BatchComputeSecurityAssessmentResultsRequest
 //
 
@@ -1414,6 +1517,17 @@ NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType_LogTypeUnspecifie
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRApigee_GoogleCloudApigeeV1Caching
+//
+
+@implementation GTLRApigee_GoogleCloudApigeeV1Caching
+@dynamic keyStrategy, preemptiveRefreshDisabled, refreshThresholdPercent,
+         ttlBuffer;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRApigee_GoogleCloudApigeeV1CanaryEvaluation
 //
 
@@ -1477,11 +1591,96 @@ NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType_LogTypeUnspecifie
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRApigee_GoogleCloudApigeeV1ClaimMappings
+//
+
+@implementation GTLRApigee_GoogleCloudApigeeV1ClaimMappings
+@dynamic clientId, custom, displayName, groups, principal, scopes, team;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRApigee_GoogleCloudApigeeV1ClaimMappings_Custom
+//
+
+@implementation GTLRApigee_GoogleCloudApigeeV1ClaimMappings_Custom
+
++ (Class)classForAdditionalProperties {
+  return [NSString class];
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRApigee_GoogleCloudApigeeV1ClientAuth
+//
+
+@implementation GTLRApigee_GoogleCloudApigeeV1ClientAuth
+@dynamic audience, caCertificates, clientId, clientSecret, gcpServiceAccount,
+         method, signingKey, tlsClientCertificate, tlsClientKey;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"caCertificates" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRApigee_GoogleCloudApigeeV1ClientCredentialsConfig
+//
+
+@implementation GTLRApigee_GoogleCloudApigeeV1ClientCredentialsConfig
+@dynamic clientAuth, tokenEndpoint;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRApigee_GoogleCloudApigeeV1CommonNameConfig
 //
 
 @implementation GTLRApigee_GoogleCloudApigeeV1CommonNameConfig
 @dynamic matchWildCards, name;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRApigee_GoogleCloudApigeeV1ComputeAuthProvidersResponse
+//
+
+@implementation GTLRApigee_GoogleCloudApigeeV1ComputeAuthProvidersResponse
+@dynamic authProviders, ETag, readTime, unchanged;
+
++ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
+  return @{ @"ETag" : @"etag" };
+}
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"authProviders" : [GTLRApigee_GoogleCloudApigeeV1ComputeAuthProvidersResponseComputedAuthProvider class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRApigee_GoogleCloudApigeeV1ComputeAuthProvidersResponseComputedAuthProvider
+//
+
+@implementation GTLRApigee_GoogleCloudApigeeV1ComputeAuthProvidersResponseComputedAuthProvider
+@dynamic authProvider;
 @end
 
 
@@ -1798,6 +1997,16 @@ NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType_LogTypeUnspecifie
 
 @implementation GTLRApigee_GoogleCloudApigeeV1DeleteResponse
 @dynamic errorCode, gcpResource, message, requestId, status;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRApigee_GoogleCloudApigeeV1Delivery
+//
+
+@implementation GTLRApigee_GoogleCloudApigeeV1Delivery
+@dynamic incomingAuthHeaderPreserved, parameter, prefix, type;
 @end
 
 
@@ -2162,6 +2371,16 @@ NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType_LogTypeUnspecifie
 
 @implementation GTLRApigee_GoogleCloudApigeeV1EntityMetadata
 @dynamic createdAt, lastModifiedAt, subType;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRApigee_GoogleCloudApigeeV1EntraOboConfig
+//
+
+@implementation GTLRApigee_GoogleCloudApigeeV1EntraOboConfig
+@dynamic clientAuth, tenantId, tokenEndpoint;
 @end
 
 
@@ -2574,6 +2793,16 @@ NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType_LogTypeUnspecifie
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRApigee_GoogleCloudApigeeV1IdentityBinding
+//
+
+@implementation GTLRApigee_GoogleCloudApigeeV1IdentityBinding
+@dynamic authProvider, match;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRApigee_GoogleCloudApigeeV1IngressConfig
 //
 
@@ -2672,6 +2901,17 @@ NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType_LogTypeUnspecifie
 
 @implementation GTLRApigee_GoogleCloudApigeeV1IntegrationConfig
 @dynamic enabled;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRApigee_GoogleCloudApigeeV1JwtBearerAssertionConfig
+//
+
+@implementation GTLRApigee_GoogleCloudApigeeV1JwtBearerAssertionConfig
+@dynamic audience, clientAuth, issuer, signingKey, staticSubject,
+         subjectMapping, subjectStrategy, tokenEndpoint;
 @end
 
 
@@ -2984,6 +3224,28 @@ NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType_LogTypeUnspecifie
     @"queries" : [GTLRApigee_GoogleCloudApigeeV1AsyncQuery class]
   };
   return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRApigee_GoogleCloudApigeeV1ListAuthProvidersResponse
+//
+
+@implementation GTLRApigee_GoogleCloudApigeeV1ListAuthProvidersResponse
+@dynamic authProviders, nextPageToken;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"authProviders" : [GTLRApigee_GoogleCloudApigeeV1AuthProvider class]
+  };
+  return map;
+}
+
++ (NSString *)collectionItemsKey {
+  return @"authProviders";
 }
 
 @end
@@ -3862,6 +4124,26 @@ NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType_LogTypeUnspecifie
 
 @implementation GTLRApigee_GoogleCloudApigeeV1OASDocumentation
 @dynamic format, spec;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRApigee_GoogleCloudApigeeV1OidcVerifierConfig
+//
+
+@implementation GTLRApigee_GoogleCloudApigeeV1OidcVerifierConfig
+@dynamic apiKeyBinding, claimMappings, clockSkew, discoveryUri,
+         expectedAudiences, requiredIssuers;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"expectedAudiences" : [NSString class],
+    @"requiredIssuers" : [NSString class]
+  };
+  return map;
+}
+
 @end
 
 
@@ -5512,7 +5794,8 @@ NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType_LogTypeUnspecifie
 @implementation GTLRApigee_GoogleCloudApigeeV1SharedFlowRevision
 @dynamic configurationVersion, contextInfo, createdAt, descriptionProperty,
          displayName, entityMetaDataAsProperties, lastModifiedAt, name,
-         policies, resourceFiles, resources, revision, sharedFlows, type;
+         policies, resourceFiles, resourceFileValidationErrorCount,
+         resourceFileValidationErrors, resources, revision, sharedFlows, type;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"descriptionProperty" : @"description" };
@@ -5521,6 +5804,7 @@ NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType_LogTypeUnspecifie
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
     @"policies" : [NSString class],
+    @"resourceFileValidationErrors" : [GTLRApigee_GoogleRpcStatus class],
     @"resources" : [NSString class],
     @"sharedFlows" : [NSString class]
   };
@@ -5546,11 +5830,31 @@ NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType_LogTypeUnspecifie
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRApigee_GoogleCloudApigeeV1SigningKey
+//
+
+@implementation GTLRApigee_GoogleCloudApigeeV1SigningKey
+@dynamic algorithm, kmsKeyVersion, x5tS256;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRApigee_GoogleCloudApigeeV1Space
 //
 
 @implementation GTLRApigee_GoogleCloudApigeeV1Space
 @dynamic createTime, displayName, name, updateTime;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRApigee_GoogleCloudApigeeV1StaticSecretConfig
+//
+
+@implementation GTLRApigee_GoogleCloudApigeeV1StaticSecretConfig
+@dynamic secretVersion;
 @end
 
 
@@ -5608,6 +5912,34 @@ NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType_LogTypeUnspecifie
   return map;
 }
 
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRApigee_GoogleCloudApigeeV1SubjectMapping
+//
+
+@implementation GTLRApigee_GoogleCloudApigeeV1SubjectMapping
+@dynamic fallbackClaims, requestParam, sourceClaim, subjectTokenType, transform;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"fallbackClaims" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRApigee_GoogleCloudApigeeV1SubjectMappingTransform
+//
+
+@implementation GTLRApigee_GoogleCloudApigeeV1SubjectMappingTransform
+@dynamic pattern, replacement, templateValue, type;
 @end
 
 
@@ -5722,6 +6054,26 @@ NSString * const kGTLRApigee_GoogleIamV1AuditLogConfig_LogType_LogTypeUnspecifie
   NSDictionary<NSString *, Class> *map = @{
     @"ciphers" : [NSString class],
     @"protocols" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRApigee_GoogleCloudApigeeV1TokenExchangeConfig
+//
+
+@implementation GTLRApigee_GoogleCloudApigeeV1TokenExchangeConfig
+@dynamic actorServiceAccount, clientAuth, delegationMode, exchangeProtocol,
+         requestedTokenType, subjectMapping, targetAudience, targetResources,
+         tokenEndpoint;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"targetResources" : [NSString class]
   };
   return map;
 }

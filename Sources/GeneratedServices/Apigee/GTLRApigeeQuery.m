@@ -677,7 +677,8 @@ NSString * const kGTLRApigeeViewIngressConfigViewUnspecified = @"INGRESS_CONFIG_
 
 @implementation GTLRApigeeQuery_OrganizationsApisCreate
 
-@dynamic action, name, parent, space, validate;
+@dynamic action, name, parent, space,
+         treatResourceFileValidationErrorsAsWarnings, validate;
 
 + (instancetype)queryWithObject:(GTLRApigee_GoogleApiHttpBody *)object
                          parent:(NSString *)parent {
@@ -1113,7 +1114,7 @@ NSString * const kGTLRApigeeViewIngressConfigViewUnspecified = @"INGRESS_CONFIG_
 
 @implementation GTLRApigeeQuery_OrganizationsApisRevisionsUpdateApiProxyRevision
 
-@dynamic name, validate;
+@dynamic name, treatResourceFileValidationErrorsAsWarnings, validate;
 
 + (instancetype)queryWithObject:(GTLRApigee_GoogleApiHttpBody *)object
                            name:(NSString *)name {
@@ -7597,7 +7598,8 @@ NSString * const kGTLRApigeeViewIngressConfigViewUnspecified = @"INGRESS_CONFIG_
 
 @implementation GTLRApigeeQuery_OrganizationsSharedflowsCreate
 
-@dynamic action, name, parent, space;
+@dynamic action, name, parent, space,
+         treatResourceFileValidationErrorsAsWarnings;
 
 + (instancetype)queryWithObject:(GTLRApigee_GoogleApiHttpBody *)object
                          parent:(NSString *)parent {
@@ -7784,7 +7786,7 @@ NSString * const kGTLRApigeeViewIngressConfigViewUnspecified = @"INGRESS_CONFIG_
 
 @implementation GTLRApigeeQuery_OrganizationsSharedflowsRevisionsUpdateSharedFlowRevision
 
-@dynamic name, validate;
+@dynamic name, treatResourceFileValidationErrorsAsWarnings, validate;
 
 + (instancetype)queryWithObject:(GTLRApigee_GoogleApiHttpBody *)object
                            name:(NSString *)name {
@@ -8341,6 +8343,140 @@ NSString * const kGTLRApigeeViewIngressConfigViewUnspecified = @"INGRESS_CONFIG_
   query.name = name;
   query.expectedObjectClass = [GTLRApigee_GoogleCloudApigeeV1SecuritySettings class];
   query.loggingName = @"apigee.organizations.updateSecuritySettings";
+  return query;
+}
+
+@end
+
+@implementation GTLRApigeeQuery_ProjectsLocationsAuthProvidersCompute
+
+@dynamic ETag, parent;
+
++ (NSDictionary<NSString *, NSString *> *)parameterNameMap {
+  return @{ @"ETag" : @"etag" };
+}
+
++ (instancetype)queryWithParent:(NSString *)parent {
+  NSArray *pathParams = @[ @"parent" ];
+  NSString *pathURITemplate = @"v1/{+parent}/authProviders:compute";
+  GTLRApigeeQuery_ProjectsLocationsAuthProvidersCompute *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:nil
+                       pathParameterNames:pathParams];
+  query.parent = parent;
+  query.expectedObjectClass = [GTLRApigee_GoogleCloudApigeeV1ComputeAuthProvidersResponse class];
+  query.loggingName = @"apigee.projects.locations.authProviders.compute";
+  return query;
+}
+
+@end
+
+@implementation GTLRApigeeQuery_ProjectsLocationsAuthProvidersCreate
+
+@dynamic authProviderId, parent;
+
++ (instancetype)queryWithObject:(GTLRApigee_GoogleCloudApigeeV1AuthProvider *)object
+                         parent:(NSString *)parent {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[ @"parent" ];
+  NSString *pathURITemplate = @"v1/{+parent}/authProviders";
+  GTLRApigeeQuery_ProjectsLocationsAuthProvidersCreate *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"POST"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.parent = parent;
+  query.expectedObjectClass = [GTLRApigee_GoogleCloudApigeeV1AuthProvider class];
+  query.loggingName = @"apigee.projects.locations.authProviders.create";
+  return query;
+}
+
+@end
+
+@implementation GTLRApigeeQuery_ProjectsLocationsAuthProvidersDelete
+
+@dynamic name;
+
++ (instancetype)queryWithName:(NSString *)name {
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}";
+  GTLRApigeeQuery_ProjectsLocationsAuthProvidersDelete *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"DELETE"
+                       pathParameterNames:pathParams];
+  query.name = name;
+  query.expectedObjectClass = [GTLRApigee_GoogleProtobufEmpty class];
+  query.loggingName = @"apigee.projects.locations.authProviders.delete";
+  return query;
+}
+
+@end
+
+@implementation GTLRApigeeQuery_ProjectsLocationsAuthProvidersGet
+
+@dynamic name;
+
++ (instancetype)queryWithName:(NSString *)name {
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}";
+  GTLRApigeeQuery_ProjectsLocationsAuthProvidersGet *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:nil
+                       pathParameterNames:pathParams];
+  query.name = name;
+  query.expectedObjectClass = [GTLRApigee_GoogleCloudApigeeV1AuthProvider class];
+  query.loggingName = @"apigee.projects.locations.authProviders.get";
+  return query;
+}
+
+@end
+
+@implementation GTLRApigeeQuery_ProjectsLocationsAuthProvidersList
+
+@dynamic pageSize, pageToken, parent;
+
++ (instancetype)queryWithParent:(NSString *)parent {
+  NSArray *pathParams = @[ @"parent" ];
+  NSString *pathURITemplate = @"v1/{+parent}/authProviders";
+  GTLRApigeeQuery_ProjectsLocationsAuthProvidersList *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:nil
+                       pathParameterNames:pathParams];
+  query.parent = parent;
+  query.expectedObjectClass = [GTLRApigee_GoogleCloudApigeeV1ListAuthProvidersResponse class];
+  query.loggingName = @"apigee.projects.locations.authProviders.list";
+  return query;
+}
+
+@end
+
+@implementation GTLRApigeeQuery_ProjectsLocationsAuthProvidersPatch
+
+@dynamic name, updateMask;
+
++ (instancetype)queryWithObject:(GTLRApigee_GoogleCloudApigeeV1AuthProvider *)object
+                           name:(NSString *)name {
+  if (object == nil) {
+#if defined(DEBUG) && DEBUG
+    NSAssert(object != nil, @"Got a nil object");
+#endif
+    return nil;
+  }
+  NSArray *pathParams = @[ @"name" ];
+  NSString *pathURITemplate = @"v1/{+name}";
+  GTLRApigeeQuery_ProjectsLocationsAuthProvidersPatch *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:@"PATCH"
+                       pathParameterNames:pathParams];
+  query.bodyObject = object;
+  query.name = name;
+  query.expectedObjectClass = [GTLRApigee_GoogleCloudApigeeV1AuthProvider class];
+  query.loggingName = @"apigee.projects.locations.authProviders.patch";
   return query;
 }
 

@@ -12,9 +12,12 @@
 #import <GoogleAPIClientForREST/GTLRDeviceRun.h>
 
 // ----------------------------------------------------------------------------
-// Authorization scope
+// Authorization scopes
 
-NSString * const kGTLRAuthScopeDeviceRunCloudPlatform = @"https://www.googleapis.com/auth/cloud-platform";
+NSString * const kGTLRAuthScopeDeviceRunCloudPlatform          = @"https://www.googleapis.com/auth/cloud-platform";
+NSString * const kGTLRAuthScopeDeviceRunCloudPlatformReadOnly  = @"https://www.googleapis.com/auth/cloud-platform.read-only";
+NSString * const kGTLRAuthScopeDeviceRunDeveloperDevicePlatform = @"https://www.googleapis.com/auth/developer-device-platform";
+NSString * const kGTLRAuthScopeDeviceRunDeveloperDevicePlatformReadonly = @"https://www.googleapis.com/auth/developer-device-platform.readonly";
 
 // ----------------------------------------------------------------------------
 //   GTLRDeviceRunService

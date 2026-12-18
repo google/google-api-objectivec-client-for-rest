@@ -8230,7 +8230,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudSearch_UnmappedIdentity_ResolutionS
 
 
 /**
- *  The search API response. NEXT ID: 21
+ *  The search API response. NEXT ID: 22
  */
 @interface GTLRCloudSearch_SearchResponse : GTLRObject
 

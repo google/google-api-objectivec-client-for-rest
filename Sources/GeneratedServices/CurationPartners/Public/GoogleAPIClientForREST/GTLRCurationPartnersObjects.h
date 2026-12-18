@@ -497,7 +497,9 @@ FOUNDATION_EXTERN NSString * const kGTLRCurationPartners_Field_Dimension_MobileO
  */
 FOUNDATION_EXTERN NSString * const kGTLRCurationPartners_Field_Dimension_Month;
 /**
- *  The visibility of the package fee (e.g. disclosed or non-disclosed).
+ *  The visibility of the package fee (e.g. disclosed or non-disclosed). For
+ *  curation partners, this is only populated if they are the owner of the
+ *  package.
  *
  *  Value: "PACKAGE_FEE_VISIBILITY"
  */
@@ -1239,7 +1241,9 @@ FOUNDATION_EXTERN NSString * const kGTLRCurationPartners_ReportDefinition_Dimens
  */
 FOUNDATION_EXTERN NSString * const kGTLRCurationPartners_ReportDefinition_Dimensions_Month;
 /**
- *  The visibility of the package fee (e.g. disclosed or non-disclosed).
+ *  The visibility of the package fee (e.g. disclosed or non-disclosed). For
+ *  curation partners, this is only populated if they are the owner of the
+ *  package.
  *
  *  Value: "PACKAGE_FEE_VISIBILITY"
  */
@@ -2035,8 +2039,9 @@ FOUNDATION_EXTERN NSString * const kGTLRCurationPartners_VideoPlcmtTargeting_Vid
  *    @arg @c kGTLRCurationPartners_Field_Dimension_Month Month. (Value:
  *        "MONTH")
  *    @arg @c kGTLRCurationPartners_Field_Dimension_PackageFeeVisibility The
- *        visibility of the package fee (e.g. disclosed or non-disclosed).
- *        (Value: "PACKAGE_FEE_VISIBILITY")
+ *        visibility of the package fee (e.g. disclosed or non-disclosed). For
+ *        curation partners, this is only populated if they are the owner of the
+ *        package. (Value: "PACKAGE_FEE_VISIBILITY")
  *    @arg @c kGTLRCurationPartners_Field_Dimension_Platform Platform, e.g.
  *        "desktop" vs. "mobile". (Value: "PLATFORM")
  *    @arg @c kGTLRCurationPartners_Field_Dimension_PublisherDomain Publisher

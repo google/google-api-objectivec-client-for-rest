@@ -200,11 +200,12 @@ NSString * const kGTLRBlockchainNodeEngine_GethDetails_GarbageCollectionMode_Gar
 //
 
 @implementation GTLRBlockchainNodeEngine_ListOperationsResponse
-@dynamic nextPageToken, operations;
+@dynamic nextPageToken, operations, unreachable;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
-    @"operations" : [GTLRBlockchainNodeEngine_Operation class]
+    @"operations" : [GTLRBlockchainNodeEngine_Operation class],
+    @"unreachable" : [NSString class]
   };
   return map;
 }

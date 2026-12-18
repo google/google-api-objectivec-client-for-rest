@@ -23,7 +23,7 @@
 NS_ASSUME_NONNULL_BEGIN
 
 // ----------------------------------------------------------------------------
-// Authorization scope
+// Authorization scopes
 
 /**
  *  Authorization scope: See, edit, configure, and delete your Google Cloud data
@@ -32,6 +32,28 @@ NS_ASSUME_NONNULL_BEGIN
  *  Value "https://www.googleapis.com/auth/cloud-platform"
  */
 FOUNDATION_EXTERN NSString * const kGTLRAuthScopeDeviceRunCloudPlatform;
+/**
+ *  Authorization scope: View your data across Google Cloud services and see the
+ *  email address of your Google Account
+ *
+ *  Value "https://www.googleapis.com/auth/cloud-platform.read-only"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAuthScopeDeviceRunCloudPlatformReadOnly;
+/**
+ *  Authorization scope: See, edit, configure, and delete your Google Cloud
+ *  Developer Device Platform data and see the email address for your Google
+ *  Account
+ *
+ *  Value "https://www.googleapis.com/auth/developer-device-platform"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAuthScopeDeviceRunDeveloperDevicePlatform;
+/**
+ *  Authorization scope: See your Google Cloud Developer Device Platform data
+ *  and the email address of your Google Account
+ *
+ *  Value "https://www.googleapis.com/auth/developer-device-platform.readonly"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAuthScopeDeviceRunDeveloperDevicePlatformReadonly;
 
 // ----------------------------------------------------------------------------
 //   GTLRDeviceRunService

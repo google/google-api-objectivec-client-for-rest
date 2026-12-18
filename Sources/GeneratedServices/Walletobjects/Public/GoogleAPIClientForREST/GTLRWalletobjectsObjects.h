@@ -36,6 +36,8 @@
 @class GTLRWalletobjects_ClassTemplateInfo;
 @class GTLRWalletobjects_CompositeMedia;
 @class GTLRWalletobjects_ContentTypeInfo;
+@class GTLRWalletobjects_Date;
+@class GTLRWalletobjects_DatedMetric;
 @class GTLRWalletobjects_DateTime;
 @class GTLRWalletobjects_DetailsItemInfo;
 @class GTLRWalletobjects_DetailsTemplateOverride;
@@ -92,6 +94,7 @@
 @class GTLRWalletobjects_MediaRequestInfo;
 @class GTLRWalletobjects_MerchantLocation;
 @class GTLRWalletobjects_Message;
+@class GTLRWalletobjects_Metric;
 @class GTLRWalletobjects_ModifyLinkedOfferObjects;
 @class GTLRWalletobjects_ModuleViewConstraints;
 @class GTLRWalletobjects_Money;
@@ -3136,6 +3139,66 @@ FOUNDATION_EXTERN NSString * const kGTLRWalletobjects_TransitObject_TripType_Tri
 
 
 /**
+ *  Represents a whole or partial calendar date, such as a birthday. The time of
+ *  day and time zone are either specified elsewhere or are insignificant. The
+ *  date is relative to the Gregorian Calendar. This can represent one of the
+ *  following: * A full date, with non-zero year, month, and day values. * A
+ *  month and day, with a zero year (for example, an anniversary). * A year on
+ *  its own, with a zero month and a zero day. * A year and month, with a zero
+ *  day (for example, a credit card expiration date). Related types: *
+ *  google.type.TimeOfDay * google.type.DateTime * google.protobuf.Timestamp
+ */
+@interface GTLRWalletobjects_Date : GTLRObject
+
+/**
+ *  Day of a month. Must be from 1 to 31 and valid for the year and month, or 0
+ *  to specify a year by itself or a year and month where the day isn't
+ *  significant.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *day;
+
+/**
+ *  Month of a year. Must be from 1 to 12, or 0 to specify a year without a
+ *  month and day.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *month;
+
+/**
+ *  Year of the date. Must be from 1 to 9999, or 0 to specify a date without a
+ *  year.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *year;
+
+@end
+
+
+/**
+ *  The aggregated metrics over a single time window specified by the given
+ *  dates.
+ */
+@interface GTLRWalletobjects_DatedMetric : GTLRObject
+
+/** The end of the date range (exclusive) covered by the metric. */
+@property(nonatomic, strong, nullable) GTLRWalletobjects_Date *endDate;
+
+/**
+ *  The aggregated metrics from start_date (inclusive) to end_date (exclusive).
+ */
+@property(nonatomic, strong, nullable) GTLRWalletobjects_Metric *metric;
+
+/** The start of the date range (inclusive) covered by the metric. */
+@property(nonatomic, strong, nullable) GTLRWalletobjects_Date *startDate;
+
+@end
+
+
+/**
  *  GTLRWalletobjects_DateTime
  */
 @interface GTLRWalletobjects_DateTime : GTLRObject
@@ -3811,7 +3874,10 @@ FOUNDATION_EXTERN NSString * const kGTLRWalletobjects_TransitObject_TripType_Tri
 
 /**
  *  Required. The issuer name. Recommended maximum length is 20 characters to
- *  ensure full string is displayed on smaller screens.
+ *  ensure full string is displayed on smaller screens. Ignored if
+ *  `localizedIssuerName` is set, including when a patch request sets only this
+ *  field. To change the issuer name of a class that has `localizedIssuerName`,
+ *  update `localizedIssuerName` instead.
  */
 @property(nonatomic, copy, nullable) NSString *issuerName;
 
@@ -3829,7 +3895,8 @@ FOUNDATION_EXTERN NSString * const kGTLRWalletobjects_TransitObject_TripType_Tri
 
 /**
  *  Translated strings for the issuer_name. Recommended maximum length is 20
- *  characters to ensure full string is displayed on smaller screens.
+ *  characters to ensure full string is displayed on smaller screens. If set,
+ *  this field takes precedence over `issuerName`.
  */
 @property(nonatomic, strong, nullable) GTLRWalletobjects_LocalizedString *localizedIssuerName;
 
@@ -4676,7 +4743,10 @@ FOUNDATION_EXTERN NSString * const kGTLRWalletobjects_TransitObject_TripType_Tri
 
 /**
  *  Required. The issuer name. Recommended maximum length is 20 characters to
- *  ensure full string is displayed on smaller screens.
+ *  ensure full string is displayed on smaller screens. Ignored if
+ *  `localizedIssuerName` is set, including when a patch request sets only this
+ *  field. To change the issuer name of a class that has `localizedIssuerName`,
+ *  update `localizedIssuerName` instead.
  */
 @property(nonatomic, copy, nullable) NSString *issuerName;
 
@@ -4751,7 +4821,8 @@ FOUNDATION_EXTERN NSString * const kGTLRWalletobjects_TransitObject_TripType_Tri
 
 /**
  *  Translated strings for the issuer_name. Recommended maximum length is 20
- *  characters to ensure full string is displayed on smaller screens.
+ *  characters to ensure full string is displayed on smaller screens. If set,
+ *  this field takes precedence over `issuerName`.
  */
 @property(nonatomic, strong, nullable) GTLRWalletobjects_LocalizedString *localizedIssuerName;
 
@@ -5862,7 +5933,10 @@ FOUNDATION_EXTERN NSString * const kGTLRWalletobjects_TransitObject_TripType_Tri
 
 /**
  *  Required. The issuer name. Recommended maximum length is 20 characters to
- *  ensure full string is displayed on smaller screens.
+ *  ensure full string is displayed on smaller screens. Ignored if
+ *  `localizedIssuerName` is set, including when a patch request sets only this
+ *  field. To change the issuer name of a class that has `localizedIssuerName`,
+ *  update `localizedIssuerName` instead.
  */
 @property(nonatomic, copy, nullable) NSString *issuerName;
 
@@ -5886,7 +5960,8 @@ FOUNDATION_EXTERN NSString * const kGTLRWalletobjects_TransitObject_TripType_Tri
 
 /**
  *  Translated strings for the issuer_name. Recommended maximum length is 20
- *  characters to ensure full string is displayed on smaller screens.
+ *  characters to ensure full string is displayed on smaller screens. If set,
+ *  this field takes precedence over `issuerName`.
  */
 @property(nonatomic, strong, nullable) GTLRWalletobjects_LocalizedString *localizedIssuerName;
 
@@ -6915,7 +6990,10 @@ FOUNDATION_EXTERN NSString * const kGTLRWalletobjects_TransitObject_TripType_Tri
 
 /**
  *  Required. The issuer name. Recommended maximum length is 20 characters to
- *  ensure full string is displayed on smaller screens.
+ *  ensure full string is displayed on smaller screens. Ignored if
+ *  `localizedIssuerName` is set, including when a patch request sets only this
+ *  field. To change the issuer name of a class that has `localizedIssuerName`,
+ *  update `localizedIssuerName` instead.
  */
 @property(nonatomic, copy, nullable) NSString *issuerName;
 
@@ -6945,7 +7023,8 @@ FOUNDATION_EXTERN NSString * const kGTLRWalletobjects_TransitObject_TripType_Tri
 
 /**
  *  Translated strings for the issuer_name. Recommended maximum length is 20
- *  characters to ensure full string is displayed on smaller screens.
+ *  characters to ensure full string is displayed on smaller screens. If set,
+ *  this field takes precedence over `issuerName`.
  */
 @property(nonatomic, strong, nullable) GTLRWalletobjects_LocalizedString *localizedIssuerName;
 
@@ -7992,6 +8071,35 @@ FOUNDATION_EXTERN NSString * const kGTLRWalletobjects_TransitObject_TripType_Tri
 
 
 /**
+ *  The aggregated metrics over a single time window.
+ */
+@interface GTLRWalletobjects_Metric : GTLRObject
+
+/**
+ *  The number of objects created.
+ *
+ *  Uses NSNumber of longLongValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *objectsCreatedCount;
+
+/**
+ *  The number of passes saved.
+ *
+ *  Uses NSNumber of longLongValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *passesSavedCount;
+
+/**
+ *  The number of views of saved passes.
+ *
+ *  Uses NSNumber of longLongValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *passViewsCount;
+
+@end
+
+
+/**
  *  GTLRWalletobjects_ModifyLinkedOfferObjects
  */
 @interface GTLRWalletobjects_ModifyLinkedOfferObjects : GTLRObject
@@ -8213,7 +8321,10 @@ FOUNDATION_EXTERN NSString * const kGTLRWalletobjects_TransitObject_TripType_Tri
 
 /**
  *  Required. The issuer name. Recommended maximum length is 20 characters to
- *  ensure full string is displayed on smaller screens.
+ *  ensure full string is displayed on smaller screens. Ignored if
+ *  `localizedIssuerName` is set, including when a patch request sets only this
+ *  field. To change the issuer name of a class that has `localizedIssuerName`,
+ *  update `localizedIssuerName` instead.
  */
 @property(nonatomic, copy, nullable) NSString *issuerName;
 
@@ -8237,7 +8348,8 @@ FOUNDATION_EXTERN NSString * const kGTLRWalletobjects_TransitObject_TripType_Tri
 
 /**
  *  Translated strings for the issuer_name. Recommended maximum length is 20
- *  characters to ensure full string is displayed on smaller screens.
+ *  characters to ensure full string is displayed on smaller screens. If set,
+ *  this field takes precedence over `issuerName`.
  */
 @property(nonatomic, strong, nullable) GTLRWalletobjects_LocalizedString *localizedIssuerName;
 
@@ -8875,6 +8987,17 @@ FOUNDATION_EXTERN NSString * const kGTLRWalletobjects_TransitObject_TripType_Tri
 
 /** The cost of the ticket. */
 @property(nonatomic, strong, nullable) GTLRWalletobjects_TicketCost *ticketCost;
+
+@end
+
+
+/**
+ *  Response with the queried analytics.
+ */
+@interface GTLRWalletobjects_QueryAnalyticsResponse : GTLRObject
+
+/** The series of metrics over the requested date range. */
+@property(nonatomic, strong, nullable) NSArray<GTLRWalletobjects_DatedMetric *> *metrics;
 
 @end
 
@@ -9843,7 +9966,10 @@ FOUNDATION_EXTERN NSString * const kGTLRWalletobjects_TransitObject_TripType_Tri
 
 /**
  *  Required. The issuer name. Recommended maximum length is 20 characters to
- *  ensure full string is displayed on smaller screens.
+ *  ensure full string is displayed on smaller screens. Ignored if
+ *  `localizedIssuerName` is set, including when a patch request sets only this
+ *  field. To change the issuer name of a class that has `localizedIssuerName`,
+ *  update `localizedIssuerName` instead.
  */
 @property(nonatomic, copy, nullable) NSString *issuerName;
 
@@ -9862,7 +9988,8 @@ FOUNDATION_EXTERN NSString * const kGTLRWalletobjects_TransitObject_TripType_Tri
 
 /**
  *  Translated strings for the issuer_name. Recommended maximum length is 20
- *  characters to ensure full string is displayed on smaller screens.
+ *  characters to ensure full string is displayed on smaller screens. If set,
+ *  this field takes precedence over `issuerName`.
  */
 @property(nonatomic, strong, nullable) GTLRWalletobjects_LocalizedString *localizedIssuerName;
 

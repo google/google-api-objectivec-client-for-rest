@@ -709,6 +709,257 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServicesViewWasmPluginViewUnspeci
 @end
 
 /**
+ *  Creates a new `CdnEdgeExtension` resource in a given project and location.
+ *
+ *  Method: networkservices.projects.locations.cdnEdgeExtensions.create
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeNetworkServicesCloudPlatform
+ */
+@interface GTLRNetworkServicesQuery_ProjectsLocationsCdnEdgeExtensionsCreate : GTLRNetworkServicesQuery
+
+/**
+ *  Required. User-provided ID of the `CdnEdgeExtension` resource to be created.
+ */
+@property(nonatomic, copy, nullable) NSString *cdnEdgeExtensionId;
+
+/**
+ *  Required. The parent resource of the `CdnEdgeExtension` resource. Must be in
+ *  the format `projects/{project}/locations/{location}`.
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Optional. An ID to identify requests. Specify a unique request ID so that if
+ *  you must retry your request, the server can ignore the request if it has
+ *  already been completed. The server guarantees this behavior for at least 60
+ *  minutes after the first request. For example, consider a situation where you
+ *  make an initial request and the request times out. If you make the request
+ *  again with the same request ID, the server ignores the second request. This
+ *  prevents clients from accidentally creating duplicate commitments. The
+ *  request ID must be a valid UUID with the exception that the zero UUID isn't
+ *  supported (`00000000-0000-0000-0000-000000000000`).
+ */
+@property(nonatomic, copy, nullable) NSString *requestId;
+
+/**
+ *  Fetches a @c GTLRNetworkServices_Operation.
+ *
+ *  Creates a new `CdnEdgeExtension` resource in a given project and location.
+ *
+ *  @param object The @c GTLRNetworkServices_CdnEdgeExtension to include in the
+ *    query.
+ *  @param parent Required. The parent resource of the `CdnEdgeExtension`
+ *    resource. Must be in the format `projects/{project}/locations/{location}`.
+ *
+ *  @return GTLRNetworkServicesQuery_ProjectsLocationsCdnEdgeExtensionsCreate
+ */
++ (instancetype)queryWithObject:(GTLRNetworkServices_CdnEdgeExtension *)object
+                         parent:(NSString *)parent;
+
+@end
+
+/**
+ *  Deletes the specified `CdnEdgeExtension` resource.
+ *
+ *  Method: networkservices.projects.locations.cdnEdgeExtensions.delete
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeNetworkServicesCloudPlatform
+ */
+@interface GTLRNetworkServicesQuery_ProjectsLocationsCdnEdgeExtensionsDelete : GTLRNetworkServicesQuery
+
+/**
+ *  Required. The name of the `CdnEdgeExtension` resource to delete. Must be in
+ *  the format
+ *  `projects/{project}/locations/{location}/cdnEdgeExtensions/{cdn_edge_extension}`.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Optional. An ID to identify requests. Specify a unique request ID so that if
+ *  you must retry your request, the server can ignore the request if it has
+ *  already been completed. The server guarantees this behavior for at least 60
+ *  minutes after the first request. For example, consider a situation where you
+ *  make an initial request and the request times out. If you make the request
+ *  again with the same request ID, the server ignores the second request. This
+ *  prevents clients from accidentally creating duplicate commitments. The
+ *  request ID must be a valid UUID with the exception that the zero UUID isn't
+ *  supported (`00000000-0000-0000-0000-000000000000`).
+ */
+@property(nonatomic, copy, nullable) NSString *requestId;
+
+/**
+ *  Fetches a @c GTLRNetworkServices_Operation.
+ *
+ *  Deletes the specified `CdnEdgeExtension` resource.
+ *
+ *  @param name Required. The name of the `CdnEdgeExtension` resource to delete.
+ *    Must be in the format
+ *    `projects/{project}/locations/{location}/cdnEdgeExtensions/{cdn_edge_extension}`.
+ *
+ *  @return GTLRNetworkServicesQuery_ProjectsLocationsCdnEdgeExtensionsDelete
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Gets details of the specified `CdnEdgeExtension` resource.
+ *
+ *  Method: networkservices.projects.locations.cdnEdgeExtensions.get
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeNetworkServicesCloudPlatform
+ */
+@interface GTLRNetworkServicesQuery_ProjectsLocationsCdnEdgeExtensionsGet : GTLRNetworkServicesQuery
+
+/**
+ *  Required. The name of the `CdnEdgeExtension` resource to get. It must be in
+ *  the
+ *  `projects/{project}/locations/{location}/cdnEdgeExtensions/{cdn_edge_extension}`
+ *  format.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRNetworkServices_CdnEdgeExtension.
+ *
+ *  Gets details of the specified `CdnEdgeExtension` resource.
+ *
+ *  @param name Required. The name of the `CdnEdgeExtension` resource to get. It
+ *    must be in the
+ *    `projects/{project}/locations/{location}/cdnEdgeExtensions/{cdn_edge_extension}`
+ *    format.
+ *
+ *  @return GTLRNetworkServicesQuery_ProjectsLocationsCdnEdgeExtensionsGet
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Lists `CdnEdgeExtension` resources in a given project and location.
+ *
+ *  Method: networkservices.projects.locations.cdnEdgeExtensions.list
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeNetworkServicesCloudPlatform
+ */
+@interface GTLRNetworkServicesQuery_ProjectsLocationsCdnEdgeExtensionsList : GTLRNetworkServicesQuery
+
+/**
+ *  Optional. Specifies a filter expression that restricts the resources listed
+ *  in the response. The expression must be of the form ` `, where `` is a field
+ *  name (in `snake_case` or `camelCase`) and `` is one of `<`, `>`, `<=`, `>=`,
+ *  `!=`, `=`, or `:` (the `HAS` operator). Multiple expressions can be combined
+ *  using `AND`, `OR`, and `NOT`. For example, `extension_chains.name =
+ *  "my-chain"` or `labels.env = "prod"`.
+ */
+@property(nonatomic, copy, nullable) NSString *filter;
+
+/**
+ *  Optional. Comma-separated list of fields by which you can sort the results.
+ */
+@property(nonatomic, copy, nullable) NSString *orderBy;
+
+/**
+ *  Optional. Requested page size. The server might return fewer items than
+ *  requested. If unspecified, the server picks an appropriate default.
+ */
+@property(nonatomic, assign) NSInteger pageSize;
+
+/**
+ *  Optional. A token identifying a page of results that the server returns.
+ */
+@property(nonatomic, copy, nullable) NSString *pageToken;
+
+/**
+ *  Required. The project and location from which the `CdnEdgeExtension`
+ *  resources are listed. These values are specified in the following format:
+ *  `projects/{project}/locations/{location}`.
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c GTLRNetworkServices_ListCdnEdgeExtensionsResponse.
+ *
+ *  Lists `CdnEdgeExtension` resources in a given project and location.
+ *
+ *  @param parent Required. The project and location from which the
+ *    `CdnEdgeExtension` resources are listed. These values are specified in the
+ *    following format: `projects/{project}/locations/{location}`.
+ *
+ *  @return GTLRNetworkServicesQuery_ProjectsLocationsCdnEdgeExtensionsList
+ *
+ *  @note Automatic pagination will be done when @c shouldFetchNextPages is
+ *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
+ *        information.
+ */
++ (instancetype)queryWithParent:(NSString *)parent;
+
+@end
+
+/**
+ *  Updates the parameters of the specified `CdnEdgeExtension` resource.
+ *
+ *  Method: networkservices.projects.locations.cdnEdgeExtensions.patch
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeNetworkServicesCloudPlatform
+ */
+@interface GTLRNetworkServicesQuery_ProjectsLocationsCdnEdgeExtensionsPatch : GTLRNetworkServicesQuery
+
+/**
+ *  Required. Identifier. Name of the `CdnEdgeExtension` resource in the
+ *  following format:
+ *  `projects/{project}/locations/{location}/cdnEdgeExtensions/{cdn_edge_extension}`.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Optional. An ID to identify requests. Specify a unique request ID so that if
+ *  you must retry your request, the server can ignore the request if it has
+ *  already been completed. The server guarantees this behavior for at least 60
+ *  minutes after the first request. For example, consider a situation where you
+ *  make an initial request and the request times out. If you make the request
+ *  again with the same request ID, the server ignores the second request. This
+ *  prevents clients from accidentally creating duplicate commitments. The
+ *  request ID must be a valid UUID with the exception that the zero UUID isn't
+ *  supported (`00000000-0000-0000-0000-000000000000`).
+ */
+@property(nonatomic, copy, nullable) NSString *requestId;
+
+/**
+ *  Optional. Used to specify the fields to be overwritten in the
+ *  `CdnEdgeExtension` resource by the update. The fields specified in the
+ *  `update_mask` are relative to the resource, not the full request. A field is
+ *  overwritten if it is in the mask. If the user does not specify a mask, then
+ *  all fields are overwritten.
+ *
+ *  String format is a comma-separated list of fields.
+ */
+@property(nonatomic, copy, nullable) NSString *updateMask;
+
+/**
+ *  Fetches a @c GTLRNetworkServices_Operation.
+ *
+ *  Updates the parameters of the specified `CdnEdgeExtension` resource.
+ *
+ *  @param object The @c GTLRNetworkServices_CdnEdgeExtension to include in the
+ *    query.
+ *  @param name Required. Identifier. Name of the `CdnEdgeExtension` resource in
+ *    the following format:
+ *    `projects/{project}/locations/{location}/cdnEdgeExtensions/{cdn_edge_extension}`.
+ *
+ *  @return GTLRNetworkServicesQuery_ProjectsLocationsCdnEdgeExtensionsPatch
+ */
++ (instancetype)queryWithObject:(GTLRNetworkServices_CdnEdgeExtension *)object
+                           name:(NSString *)name;
+
+@end
+
+/**
  *  Gets the access control policy for a resource. Returns an empty policy if
  *  the resource exists and does not have a policy set.
  *
@@ -1349,11 +1600,11 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServicesViewWasmPluginViewUnspeci
  */
 @interface GTLRNetworkServicesQuery_ProjectsLocationsExtensionBindingsDelete : GTLRNetworkServicesQuery
 
-/** Optional. The etag of the ExtensionBinding to delete. */
+/** Optional. The ETag of the `ExtensionBinding` to delete. */
 @property(nonatomic, copy, nullable) NSString *ETag;
 
 /**
- *  Required. A name of the `ExtensionBinding` resource to delete. Must be in
+ *  Required. The name of the `ExtensionBinding` resource to delete. Must be in
  *  the format
  *  `projects/{project}/locations/{location}/extensionBindings/{extension_binding}`.
  */
@@ -1364,7 +1615,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServicesViewWasmPluginViewUnspeci
  *
  *  Deletes the specified `ExtensionBinding` resource.
  *
- *  @param name Required. A name of the `ExtensionBinding` resource to delete.
+ *  @param name Required. The name of the `ExtensionBinding` resource to delete.
  *    Must be in the format
  *    `projects/{project}/locations/{location}/extensionBindings/{extension_binding}`.
  *
@@ -1385,7 +1636,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServicesViewWasmPluginViewUnspeci
 @interface GTLRNetworkServicesQuery_ProjectsLocationsExtensionBindingsGet : GTLRNetworkServicesQuery
 
 /**
- *  Required. A name of the `ExtensionBinding` resource to get. Must be in the
+ *  Required. The name of the `ExtensionBinding` resource to get. Must be in the
  *  format
  *  `projects/{project}/locations/{location}/extensionBindings/{extension_binding}`.
  */
@@ -1396,8 +1647,8 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServicesViewWasmPluginViewUnspeci
  *
  *  Gets details of the specified `ExtensionBinding` resource.
  *
- *  @param name Required. A name of the `ExtensionBinding` resource to get. Must
- *    be in the format
+ *  @param name Required. The name of the `ExtensionBinding` resource to get.
+ *    Must be in the format
  *    `projects/{project}/locations/{location}/extensionBindings/{extension_binding}`.
  *
  *  @return GTLRNetworkServicesQuery_ProjectsLocationsExtensionBindingsGet
@@ -1422,7 +1673,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServicesViewWasmPluginViewUnspeci
 @property(nonatomic, assign) NSInteger pageSize;
 
 /**
- *  Optional. The value returned by the last `ListExtensionBindingsResponse`
+ *  Optional. The value returned by the last `ListExtensionBindingsResponse`.
  *  Indicates that this is a continuation of a prior `ListExtensionBindings`
  *  call, and that the system should return the next page of data.
  */
@@ -1473,9 +1724,9 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServicesViewWasmPluginViewUnspeci
 /**
  *  Optional. Field mask is used to specify the fields to be overwritten in the
  *  `ExtensionBinding` resource by the update. The fields specified in the
- *  update_mask are relative to the resource, not the full request. A field will
- *  be overwritten if it is in the mask. If the user does not provide a mask
- *  then all fields will be overwritten.
+ *  `update_mask` are relative to the resource, not the full request. A field is
+ *  overwritten if it is in the mask. If the user does not provide a mask then
+ *  all fields are overwritten.
  *
  *  String format is a comma-separated list of fields.
  */
@@ -3921,7 +4172,9 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServicesViewWasmPluginViewUnspeci
  */
 @property(nonatomic, copy, nullable) NSString *parent;
 
-/** Required. Short name of the `ProducerExtension` resource to be created. */
+/**
+ *  Required. The short name of the `ProducerExtension` resource to be created.
+ */
 @property(nonatomic, copy, nullable) NSString *producerExtensionId;
 
 /**
@@ -3951,12 +4204,12 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServicesViewWasmPluginViewUnspeci
  */
 @interface GTLRNetworkServicesQuery_ProjectsLocationsProducerExtensionsDelete : GTLRNetworkServicesQuery
 
-/** Optional. The etag of the ProducerExtension to delete. */
+/** Optional. The ETag of the `ProducerExtension` to delete. */
 @property(nonatomic, copy, nullable) NSString *ETag;
 
 /**
- *  Required. A name of the `ProducerExtension` resource to delete. Must be in
- *  the format
+ *  Required. The name of the `ProducerExtension` resource to delete. It must be
+ *  in this format:
  *  `projects/{project}/locations/{location}/producerExtensions/{producer_extension}`.
  */
 @property(nonatomic, copy, nullable) NSString *name;
@@ -3966,8 +4219,8 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServicesViewWasmPluginViewUnspeci
  *
  *  Deletes the specified `ProducerExtension` resource.
  *
- *  @param name Required. A name of the `ProducerExtension` resource to delete.
- *    Must be in the format
+ *  @param name Required. The name of the `ProducerExtension` resource to
+ *    delete. It must be in this format:
  *    `projects/{project}/locations/{location}/producerExtensions/{producer_extension}`.
  *
  *  @return GTLRNetworkServicesQuery_ProjectsLocationsProducerExtensionsDelete
@@ -3987,8 +4240,8 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServicesViewWasmPluginViewUnspeci
 @interface GTLRNetworkServicesQuery_ProjectsLocationsProducerExtensionsGet : GTLRNetworkServicesQuery
 
 /**
- *  Required. A name of the `ProducerExtension` resource to get. Must be in the
- *  format
+ *  Required. The name of the `ProducerExtension` resource to get. It must be in
+ *  this format:
  *  `projects/{project}/locations/{location}/producerExtensions/{producer_extension}`.
  */
 @property(nonatomic, copy, nullable) NSString *name;
@@ -3998,8 +4251,8 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServicesViewWasmPluginViewUnspeci
  *
  *  Gets details of the specified `ProducerExtension` resource.
  *
- *  @param name Required. A name of the `ProducerExtension` resource to get.
- *    Must be in the format
+ *  @param name Required. The name of the `ProducerExtension` resource to get.
+ *    It must be in this format:
  *    `projects/{project}/locations/{location}/producerExtensions/{producer_extension}`.
  *
  *  @return GTLRNetworkServicesQuery_ProjectsLocationsProducerExtensionsGet
@@ -4025,15 +4278,15 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServicesViewWasmPluginViewUnspeci
 @property(nonatomic, assign) NSInteger pageSize;
 
 /**
- *  Optional. The value returned by the last `ListProducerExtensionsResponse`
- *  Indicates that this is a continuation of a prior `ListProducerExtensions`
+ *  Optional. The value returned by the last `ListProducerExtensionsResponse`.
+ *  It indicates that this is a continuation of a prior `ListProducerExtensions`
  *  call, and that the system should return the next page of data.
  */
 @property(nonatomic, copy, nullable) NSString *pageToken;
 
 /**
  *  Required. The project and location from which the `ProducerExtension`
- *  resources should be listed, specified in the format
+ *  resources should be listed, specified in this format:
  *  `projects/{project}/locations/{location}`.
  */
 @property(nonatomic, copy, nullable) NSString *parent;
@@ -4044,7 +4297,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServicesViewWasmPluginViewUnspeci
  *  Lists `ProducerExtension` resources in a given project and location.
  *
  *  @param parent Required. The project and location from which the
- *    `ProducerExtension` resources should be listed, specified in the format
+ *    `ProducerExtension` resources should be listed, specified in this format:
  *    `projects/{project}/locations/{location}`.
  *
  *  @return GTLRNetworkServicesQuery_ProjectsLocationsProducerExtensionsList
@@ -4663,6 +4916,218 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServicesViewWasmPluginViewUnspeci
 @end
 
 /**
+ *  Creates a new TelemetryPolicy in a given project and location.
+ *
+ *  Method: networkservices.projects.locations.telemetryPolicies.create
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeNetworkServicesCloudPlatform
+ */
+@interface GTLRNetworkServicesQuery_ProjectsLocationsTelemetryPoliciesCreate : GTLRNetworkServicesQuery
+
+/**
+ *  Required. The parent resource where this policy will be created. Must be in
+ *  the format `projects/{project}/locations/{location}`.
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Required. The ID to use for the telemetry policy, which will become the
+ *  final component of the telemetry policy's resource name. This value must be
+ *  4-63 characters long, and match the regular expression
+ *  `[a-z]([-a-z0-9]{2,61}[a-z0-9])`.
+ */
+@property(nonatomic, copy, nullable) NSString *telemetryPolicyId;
+
+/**
+ *  Fetches a @c GTLRNetworkServices_Operation.
+ *
+ *  Creates a new TelemetryPolicy in a given project and location.
+ *
+ *  @param object The @c GTLRNetworkServices_TelemetryPolicy to include in the
+ *    query.
+ *  @param parent Required. The parent resource where this policy will be
+ *    created. Must be in the format `projects/{project}/locations/{location}`.
+ *
+ *  @return GTLRNetworkServicesQuery_ProjectsLocationsTelemetryPoliciesCreate
+ */
++ (instancetype)queryWithObject:(GTLRNetworkServices_TelemetryPolicy *)object
+                         parent:(NSString *)parent;
+
+@end
+
+/**
+ *  Deletes a single TelemetryPolicy.
+ *
+ *  Method: networkservices.projects.locations.telemetryPolicies.delete
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeNetworkServicesCloudPlatform
+ */
+@interface GTLRNetworkServicesQuery_ProjectsLocationsTelemetryPoliciesDelete : GTLRNetworkServicesQuery
+
+/**
+ *  Optional. The etag of the TelemetryPolicy. If this is provided, it must
+ *  match the server's etag.
+ */
+@property(nonatomic, copy, nullable) NSString *ETag;
+
+/**
+ *  Required. A name of the TelemetryPolicy to delete. Must be in the format
+ *  `projects/{project}/locations/{location}/telemetryPolicies/{telemetry_policy}`.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRNetworkServices_Operation.
+ *
+ *  Deletes a single TelemetryPolicy.
+ *
+ *  @param name Required. A name of the TelemetryPolicy to delete. Must be in
+ *    the format
+ *    `projects/{project}/locations/{location}/telemetryPolicies/{telemetry_policy}`.
+ *
+ *  @return GTLRNetworkServicesQuery_ProjectsLocationsTelemetryPoliciesDelete
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Gets details of a single TelemetryPolicy.
+ *
+ *  Method: networkservices.projects.locations.telemetryPolicies.get
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeNetworkServicesCloudPlatform
+ */
+@interface GTLRNetworkServicesQuery_ProjectsLocationsTelemetryPoliciesGet : GTLRNetworkServicesQuery
+
+/**
+ *  Required. A name of the TelemetryPolicy to get. Must be in the format
+ *  `projects/{project}/locations/{location}/telemetryPolicies/{telemetry_policy}`.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Fetches a @c GTLRNetworkServices_TelemetryPolicy.
+ *
+ *  Gets details of a single TelemetryPolicy.
+ *
+ *  @param name Required. A name of the TelemetryPolicy to get. Must be in the
+ *    format
+ *    `projects/{project}/locations/{location}/telemetryPolicies/{telemetry_policy}`.
+ *
+ *  @return GTLRNetworkServicesQuery_ProjectsLocationsTelemetryPoliciesGet
+ */
++ (instancetype)queryWithName:(NSString *)name;
+
+@end
+
+/**
+ *  Lists TelemetryPolicies in a given project and location.
+ *
+ *  Method: networkservices.projects.locations.telemetryPolicies.list
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeNetworkServicesCloudPlatform
+ */
+@interface GTLRNetworkServicesQuery_ProjectsLocationsTelemetryPoliciesList : GTLRNetworkServicesQuery
+
+/**
+ *  Optional. The maximum number of policies to return. The service may return
+ *  fewer than this value. If unspecified, at most 50 policies will be returned.
+ *  The maximum value is 1000; values above 1000 will be coerced to 1000.
+ */
+@property(nonatomic, assign) NSInteger pageSize;
+
+/**
+ *  Optional. A page token, received from a previous `ListTelemetryPolicies`
+ *  call. Provide this to retrieve the subsequent page.
+ */
+@property(nonatomic, copy, nullable) NSString *pageToken;
+
+/**
+ *  Required. The project and location from which the TelemetryPolicies should
+ *  be listed, specified in the format
+ *  `projects/{project}/locations/{location}`.
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c GTLRNetworkServices_ListTelemetryPoliciesResponse.
+ *
+ *  Lists TelemetryPolicies in a given project and location.
+ *
+ *  @param parent Required. The project and location from which the
+ *    TelemetryPolicies should be listed, specified in the format
+ *    `projects/{project}/locations/{location}`.
+ *
+ *  @return GTLRNetworkServicesQuery_ProjectsLocationsTelemetryPoliciesList
+ *
+ *  @note Automatic pagination will be done when @c shouldFetchNextPages is
+ *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
+ *        information.
+ */
++ (instancetype)queryWithParent:(NSString *)parent;
+
+@end
+
+/**
+ *  Updates the parameters of a single TelemetryPolicy.
+ *
+ *  Method: networkservices.projects.locations.telemetryPolicies.patch
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeNetworkServicesCloudPlatform
+ */
+@interface GTLRNetworkServicesQuery_ProjectsLocationsTelemetryPoliciesPatch : GTLRNetworkServicesQuery
+
+/**
+ *  Optional. If set to true, and the telemetry policy is not found, a new
+ *  telemetry policy will be created. In this situation, `update_mask` is
+ *  ignored.
+ */
+@property(nonatomic, assign) BOOL allowMissing;
+
+/**
+ *  Identifier. Represents the resource name of the policy. Format:
+ *  `projects/{project}/locations/{location}/telemetryPolicies/{telemetry_policy}`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Optional. Field mask is used to specify the fields to be overwritten in the
+ *  TelemetryPolicy resource by the update. The fields specified in the
+ *  update_mask are relative to the resource, not the full request. A field will
+ *  be overwritten if it is in the mask. If the `update_mask` is not provided,
+ *  the service will treat it as an implied field mask equivalent to all fields
+ *  provided in the request message. This means that only the fields populated
+ *  in the `telemetry_policy` field will be updated. The special value `*` can
+ *  be used to indicate full replacement.
+ *
+ *  String format is a comma-separated list of fields.
+ */
+@property(nonatomic, copy, nullable) NSString *updateMask;
+
+/**
+ *  Fetches a @c GTLRNetworkServices_Operation.
+ *
+ *  Updates the parameters of a single TelemetryPolicy.
+ *
+ *  @param object The @c GTLRNetworkServices_TelemetryPolicy to include in the
+ *    query.
+ *  @param name Identifier. Represents the resource name of the policy. Format:
+ *    `projects/{project}/locations/{location}/telemetryPolicies/{telemetry_policy}`
+ *
+ *  @return GTLRNetworkServicesQuery_ProjectsLocationsTelemetryPoliciesPatch
+ */
++ (instancetype)queryWithObject:(GTLRNetworkServices_TelemetryPolicy *)object
+                           name:(NSString *)name;
+
+@end
+
+/**
  *  Creates a new TlsRoute in a given project and location.
  *
  *  Method: networkservices.projects.locations.tlsRoutes.create
@@ -4934,7 +5399,7 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServicesViewWasmPluginViewUnspeci
 @property(nonatomic, copy, nullable) NSString *name;
 
 /**
- *  Determines how much data must be returned in the response. See
+ *  Optional. Determines how much data must be returned in the response. See
  *  [AIP-157](https://google.aip.dev/157).
  *
  *  Likely values:
@@ -4977,16 +5442,16 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServicesViewWasmPluginViewUnspeci
 @interface GTLRNetworkServicesQuery_ProjectsLocationsWasmPluginsList : GTLRNetworkServicesQuery
 
 /**
- *  Maximum number of `WasmPlugin` resources to return per call. If not
- *  specified, at most 50 `WasmPlugin` resources are returned. The maximum value
- *  is 1000; values above 1000 are coerced to 1000.
+ *  Optional. Maximum number of `WasmPlugin` resources to return per call. If
+ *  not specified, at most 50 `WasmPlugin` resources are returned. The maximum
+ *  value is 1000; values above 1000 are coerced to 1000.
  */
 @property(nonatomic, assign) NSInteger pageSize;
 
 /**
- *  The value returned by the last `ListWasmPluginsResponse` call. Indicates
- *  that this is a continuation of a prior `ListWasmPlugins` call, and that the
- *  next page of data is to be returned.
+ *  Optional. The value returned by the last `ListWasmPluginsResponse` call.
+ *  Indicates that this is a continuation of a prior `ListWasmPlugins` call, and
+ *  that the next page of data is to be returned.
  */
 @property(nonatomic, copy, nullable) NSString *pageToken;
 
@@ -5178,16 +5643,17 @@ FOUNDATION_EXTERN NSString * const kGTLRNetworkServicesViewWasmPluginViewUnspeci
 @interface GTLRNetworkServicesQuery_ProjectsLocationsWasmPluginsVersionsList : GTLRNetworkServicesQuery
 
 /**
- *  Maximum number of `WasmPluginVersion` resources to return per call. If not
- *  specified, at most 50 `WasmPluginVersion` resources are returned. The
- *  maximum value is 1000; values above 1000 are coerced to 1000.
+ *  Optional. Maximum number of `WasmPluginVersion` resources to return per
+ *  call. If not specified, at most 50 `WasmPluginVersion` resources are
+ *  returned. The maximum value is 1000; values above 1000 are coerced to 1000.
  */
 @property(nonatomic, assign) NSInteger pageSize;
 
 /**
- *  The value returned by the last `ListWasmPluginVersionsResponse` call.
- *  Indicates that this is a continuation of a prior `ListWasmPluginVersions`
- *  call, and that the next page of data is to be returned.
+ *  Optional. The value returned by the last `ListWasmPluginVersionsResponse`
+ *  call. Indicates that this is a continuation of a prior
+ *  `ListWasmPluginVersions` call, and that the next page of data is to be
+ *  returned.
  */
 @property(nonatomic, copy, nullable) NSString *pageToken;
 

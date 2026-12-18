@@ -131,6 +131,42 @@ NSString * const kGTLRCloudComposer_TaskLogsRetentionConfig_StorageMode_TaskLogs
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRCloudComposer_AirflowRbacBinding
+//
+
+@implementation GTLRCloudComposer_AirflowRbacBinding
+@dynamic members, role;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"members" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCloudComposer_AirflowRbacConfig
+//
+
+@implementation GTLRCloudComposer_AirflowRbacConfig
+@dynamic bindings;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"bindings" : [GTLRCloudComposer_AirflowRbacBinding class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRCloudComposer_AllowedIpRange
 //
 
@@ -354,8 +390,8 @@ NSString * const kGTLRCloudComposer_TaskLogsRetentionConfig_StorageMode_TaskLogs
          dataRetentionConfig, encryptionConfig, environmentSize, gkeCluster,
          maintenanceWindow, masterAuthorizedNetworksConfig, nodeConfig,
          nodeCount, privateEnvironmentConfig, recoveryConfig, resilienceMode,
-         softwareConfig, webServerConfig, webServerNetworkAccessControl,
-         workloadsConfig;
+         scheduledHibernationConfig, softwareConfig, userWorkloadsConfig,
+         webServerConfig, webServerNetworkAccessControl, workloadsConfig;
 @end
 
 
@@ -605,8 +641,9 @@ NSString * const kGTLRCloudComposer_TaskLogsRetentionConfig_StorageMode_TaskLogs
 //
 
 @implementation GTLRCloudComposer_LoadSnapshotRequest
-@dynamic skipAirflowOverridesSetting, skipEnvironmentVariablesSetting,
-         skipGcsDataCopying, skipPypiPackagesInstallation, snapshotPath;
+@dynamic skipAirflowOverridesSetting, skipAirflowRbacConfigSetting,
+         skipEnvironmentVariablesSetting, skipGcsDataCopying,
+         skipPypiPackagesInstallation, snapshotPath;
 @end
 
 
@@ -829,6 +866,25 @@ NSString * const kGTLRCloudComposer_TaskLogsRetentionConfig_StorageMode_TaskLogs
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRCloudComposer_ScheduledHibernationConfig
+//
+
+@implementation GTLRCloudComposer_ScheduledHibernationConfig
+@dynamic enabled, hibernationSchedules, resumptionSchedules, timeZone;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"hibernationSchedules" : [NSString class],
+    @"resumptionSchedules" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRCloudComposer_ScheduledSnapshotsConfig
 //
 
@@ -853,7 +909,7 @@ NSString * const kGTLRCloudComposer_TaskLogsRetentionConfig_StorageMode_TaskLogs
 //
 
 @implementation GTLRCloudComposer_SoftwareConfig
-@dynamic airflowConfigOverrides, auditLogsReplicationMode,
+@dynamic airflowConfigOverrides, airflowRbacConfig, auditLogsReplicationMode,
          cloudDataLineageIntegration, envVariables, imageVersion,
          imageVersionRollbackTargets, pypiPackages, pythonVersion,
          schedulerCount, webServerPluginsMode;
@@ -1002,6 +1058,24 @@ NSString * const kGTLRCloudComposer_TaskLogsRetentionConfig_StorageMode_TaskLogs
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRCloudComposer_UserWorkloadsConfig
+//
+
+@implementation GTLRCloudComposer_UserWorkloadsConfig
+@dynamic serviceAccounts;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"serviceAccounts" : [GTLRCloudComposer_UserWorkloadsServiceAccount class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRCloudComposer_UserWorkloadsConfigMap
 //
 
@@ -1045,6 +1119,16 @@ NSString * const kGTLRCloudComposer_TaskLogsRetentionConfig_StorageMode_TaskLogs
   return [NSString class];
 }
 
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCloudComposer_UserWorkloadsServiceAccount
+//
+
+@implementation GTLRCloudComposer_UserWorkloadsServiceAccount
+@dynamic googleServiceAccount, kubernetesServiceAccount;
 @end
 
 

@@ -18,6 +18,7 @@
 @class GTLRSQLAdmin_AcquireSsrsLeaseContext;
 @class GTLRSQLAdmin_AdvancedMachineFeatures;
 @class GTLRSQLAdmin_ApiWarning;
+@class GTLRSQLAdmin_AutoReencryptConfig;
 @class GTLRSQLAdmin_AvailableDatabaseVersion;
 @class GTLRSQLAdmin_Backup;
 @class GTLRSQLAdmin_BackupConfiguration;
@@ -34,6 +35,8 @@
 @class GTLRSQLAdmin_ConnectionPoolConfig;
 @class GTLRSQLAdmin_ConnectionPoolFlags;
 @class GTLRSQLAdmin_ConnectPoolNodeConfig;
+@class GTLRSQLAdmin_CustomerManagedCertificate;
+@class GTLRSQLAdmin_CustomerManagedCertificateConfig;
 @class GTLRSQLAdmin_Database;
 @class GTLRSQLAdmin_DatabaseFlags;
 @class GTLRSQLAdmin_DatabaseInstance;
@@ -49,6 +52,7 @@
 @class GTLRSQLAdmin_DeploymentTasks;
 @class GTLRSQLAdmin_DiskEncryptionConfiguration;
 @class GTLRSQLAdmin_DiskEncryptionStatus;
+@class GTLRSQLAdmin_DNSEntry;
 @class GTLRSQLAdmin_DnsNameMapping;
 @class GTLRSQLAdmin_ExportContext;
 @class GTLRSQLAdmin_ExportContext_BakExportOptions;
@@ -69,6 +73,8 @@
 @class GTLRSQLAdmin_ImportContext_SqlImportOptions;
 @class GTLRSQLAdmin_ImportContext_SqlImportOptions_PostgresImportOptions;
 @class GTLRSQLAdmin_ImportContext_TdeImportOptions;
+@class GTLRSQLAdmin_InitialUser;
+@class GTLRSQLAdmin_InitialUsersConfig;
 @class GTLRSQLAdmin_InsightsConfig;
 @class GTLRSQLAdmin_InstanceReference;
 @class GTLRSQLAdmin_Interval;
@@ -93,6 +99,7 @@
 @class GTLRSQLAdmin_PreCheckResponse;
 @class GTLRSQLAdmin_PscAutoConnectionConfig;
 @class GTLRSQLAdmin_PscConfig;
+@class GTLRSQLAdmin_PscDnsReconcileNetworkingRequest;
 @class GTLRSQLAdmin_QueryResult;
 @class GTLRSQLAdmin_ReadPoolAutoScaleConfig;
 @class GTLRSQLAdmin_ReplicaConfiguration;
@@ -116,7 +123,9 @@
 @class GTLRSQLAdmin_SqlServerAuditConfig;
 @class GTLRSQLAdmin_SqlServerDatabaseDetails;
 @class GTLRSQLAdmin_SqlServerEntraIdConfig;
+@class GTLRSQLAdmin_SqlServerPasswordValidationPolicy;
 @class GTLRSQLAdmin_SqlServerUserDetails;
+@class GTLRSQLAdmin_SqlServerUserPasswordPolicy;
 @class GTLRSQLAdmin_SqlSubOperationType;
 @class GTLRSQLAdmin_SslCert;
 @class GTLRSQLAdmin_SslCertDetail;
@@ -135,6 +144,8 @@
 @class GTLRSQLAdmin_UserPasswordValidationPolicy;
 @class GTLRSQLAdmin_Value;
 @class GTLRSQLAdmin_WorkloadCapture;
+@class GTLRSQLAdmin_WorkloadCaptureConfig;
+@class GTLRSQLAdmin_WorkloadReplayConfig;
 
 // Generated comments include content from the discovery document; avoid them
 // causing warnings since clang's checks are some what arbitrary.
@@ -183,6 +194,22 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_ApiWarning_Code_RegionUnreachab
  *  Value: "SQL_API_WARNING_CODE_UNSPECIFIED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_ApiWarning_Code_SqlApiWarningCodeUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRSQLAdmin_AutoReencryptConfig.resources
+
+/**
+ *  The instance's disks and replication-log storage.
+ *
+ *  Value: "INSTANCE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_AutoReencryptConfig_Resources_Instance;
+/**
+ *  Must not be used. Requests that include this value are rejected.
+ *
+ *  Value: "RESOURCE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_AutoReencryptConfig_Resources_ResourceUnspecified;
 
 // ----------------------------------------------------------------------------
 // GTLRSQLAdmin_Backup.backupKind
@@ -1659,6 +1686,62 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_ConnectSettings_ServerCaMode_Go
 FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_ConnectSettings_ServerCaMode_GoogleManagedInternalCa;
 
 // ----------------------------------------------------------------------------
+// GTLRSQLAdmin_CustomerManagedCertificate.certificateType
+
+/**
+ *  The x509 PEM-encoded certificate used by the client to authenticate against
+ *  the source database server.
+ *
+ *  Value: "CERTIFICATE_TYPE_PEER_CLIENT_CERTIFICATE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_CustomerManagedCertificate_CertificateType_CertificateTypePeerClientCertificate;
+/**
+ *  The unencrypted PKCS#1 or PKCS#8 PEM-encoded private key associated with the
+ *  Client Certificate.
+ *
+ *  Value: "CERTIFICATE_TYPE_PEER_CLIENT_KEY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_CustomerManagedCertificate_CertificateType_CertificateTypePeerClientKey;
+/**
+ *  The x509 PEM-encoded certificate of the CA that signed the source database
+ *  server's certificate.
+ *
+ *  Value: "CERTIFICATE_TYPE_PEER_SERVER_CA"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_CustomerManagedCertificate_CertificateType_CertificateTypePeerServerCa;
+/**
+ *  Unspecified certificate type.
+ *
+ *  Value: "CERTIFICATE_TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_CustomerManagedCertificate_CertificateType_CertificateTypeUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRSQLAdmin_CustomerManagedCertificateConfig.intent
+
+/**
+ *  Unspecified intent.
+ *
+ *  Value: "INTENT_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_CustomerManagedCertificateConfig_Intent_IntentUnspecified;
+/**
+ *  Configures customer-managed certificates for built-in PostgreSQL native
+ *  replication to achieve mTLS authentication. Supported for Cloud SQL for
+ *  PostgreSQL 10 and later.
+ *
+ *  Value: "NATIVE_REPLICATION"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_CustomerManagedCertificateConfig_Intent_NativeReplication;
+/**
+ *  Configures customer-managed certificates for pg_logical extension to achieve
+ *  mTLS authentication.
+ *
+ *  Value: "PG_LOGICAL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_CustomerManagedCertificateConfig_Intent_PgLogical;
+
+// ----------------------------------------------------------------------------
 // GTLRSQLAdmin_DatabaseInstance.backendType
 
 /**
@@ -2923,6 +3006,68 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_ImportContext_BakImportOptions_
 FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_ImportContext_BakImportOptions_BakType_Tlog;
 
 // ----------------------------------------------------------------------------
+// GTLRSQLAdmin_InitialUser.type
+
+/**
+ *  Active Directory user. Not supported for initial user creation.
+ *
+ *  Value: "ACTIVE_DIRECTORY_USER"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_InitialUser_Type_ActiveDirectoryUser;
+/**
+ *  The database's built-in user type. Not supported for initial user creation.
+ *
+ *  Value: "BUILT_IN"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_InitialUser_Type_BuiltIn;
+/**
+ *  Cloud IAM group.
+ *
+ *  Value: "CLOUD_IAM_GROUP"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_InitialUser_Type_CloudIamGroup;
+/**
+ *  Login for a service account that belongs to the Cloud IAM group. Not
+ *  supported for initial user creation.
+ *
+ *  Value: "CLOUD_IAM_GROUP_SERVICE_ACCOUNT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_InitialUser_Type_CloudIamGroupServiceAccount;
+/**
+ *  Login for a user that belongs to the Cloud IAM group. Not supported for
+ *  initial user creation.
+ *
+ *  Value: "CLOUD_IAM_GROUP_USER"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_InitialUser_Type_CloudIamGroupUser;
+/**
+ *  Cloud IAM service account. For PostgreSQL, omit the .gserviceaccount.com
+ *  suffix. MySQL will truncate the \@ and domain when it stores the user.
+ *
+ *  Value: "CLOUD_IAM_SERVICE_ACCOUNT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_InitialUser_Type_CloudIamServiceAccount;
+/**
+ *  Cloud IAM user. MySQL will truncate the \@ and domain when it stores the
+ *  user.
+ *
+ *  Value: "CLOUD_IAM_USER"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_InitialUser_Type_CloudIamUser;
+/**
+ *  Cloud IAM workforce identity.
+ *
+ *  Value: "CLOUD_IAM_WORKFORCE_IDENTITY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_InitialUser_Type_CloudIamWorkforceIdentity;
+/**
+ *  Microsoft Entra ID user. Not supported for initial user creation.
+ *
+ *  Value: "ENTRAID_USER"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_InitialUser_Type_EntraidUser;
+
+// ----------------------------------------------------------------------------
 // GTLRSQLAdmin_IpConfiguration.serverCaMode
 
 /**
@@ -3331,6 +3476,13 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_Operation_OperationType_PreChec
  *  Value: "PROMOTE_REPLICA"
  */
 FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_Operation_OperationType_PromoteReplica;
+/**
+ *  Reconciles network infrastructure (e.g. Private Service Connect, Automated
+ *  DNS Records).
+ *
+ *  Value: "RECONCILE_NETWORKING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_Operation_OperationType_ReconcileNetworking;
 /**
  *  Reconfigures old primary after a promote replica operation. Effect of a
  *  promote operation to the old primary is executed in this operation,
@@ -4124,6 +4276,30 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_Settings_ConnectorEnforcement_N
 FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_Settings_ConnectorEnforcement_Required;
 
 // ----------------------------------------------------------------------------
+// GTLRSQLAdmin_Settings.connectTunnelAccess
+
+/**
+ *  Unspecified, effectively the same as `DISABLED`.
+ *
+ *  Value: "CONNECT_TUNNEL_ACCESS_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_Settings_ConnectTunnelAccess_ConnectTunnelAccessUnspecified;
+/**
+ *  Disallow connecting to the instance using the managed connect tunnel.
+ *
+ *  Value: "DISABLED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_Settings_ConnectTunnelAccess_Disabled;
+/**
+ *  Allow connecting to the instance using the managed connect tunnel. This
+ *  allows authorized users to connect to the instance through the managed
+ *  connect tunnel without configuring network peering or authorized networks.
+ *
+ *  Value: "ENABLED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_Settings_ConnectTunnelAccess_Enabled;
+
+// ----------------------------------------------------------------------------
 // GTLRSQLAdmin_Settings.dataApiAccess
 
 /**
@@ -4209,6 +4385,44 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_Settings_Edition_Enterprise;
  *  Value: "ENTERPRISE_PLUS"
  */
 FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_Settings_Edition_EnterprisePlus;
+
+// ----------------------------------------------------------------------------
+// GTLRSQLAdmin_Settings.msdtcRpcAuthMode
+
+/**
+ *  Allows only mutually authenticated RPC calls. The caller and the receiver
+ *  each verify the other's identity, typically with Active Directory machine
+ *  accounts and Kerberos service principal names (SPNs). This is equivalent to
+ *  the Mutual Authentication Required setting for MSDTC on Windows.
+ *
+ *  Value: "ALLOW_ONLY_SECURE_RPC_CALLS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_Settings_MsdtcRpcAuthMode_AllowOnlySecureRpcCalls;
+/**
+ *  Authenticates the caller to the receiver, but the receiver doesn't
+ *  authenticate itself back to the caller. This is equivalent to the Incoming
+ *  Caller Authentication Required setting for MSDTC on Windows.
+ *
+ *  Value: "FALLBACK_TO_UNSECURE_RPC_IF_NECESSARY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_Settings_MsdtcRpcAuthMode_FallbackToUnsecureRpcIfNecessary;
+/**
+ *  Unspecified RPC authentication mode.
+ *
+ *  Value: "MSDTC_RPC_AUTH_MODE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_Settings_MsdtcRpcAuthMode_MsdtcRpcAuthModeUnspecified;
+/**
+ *  Turns off RPC authentication. MSDTC accepts RPC calls without verifying the
+ *  identity of the caller, so any client that can reach the instance can send
+ *  MSDTC RPC calls to it. Use this mode only on a trusted network, and use VPC
+ *  firewall rules to limit which clients can reach TCP ports 135 and 51999 on
+ *  the instance. This is equivalent to the No Authentication Required setting
+ *  for MSDTC on Windows.
+ *
+ *  Value: "TURN_OFF_RPC_SECURITY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_Settings_MsdtcRpcAuthMode_TurnOffRpcSecurity;
 
 // ----------------------------------------------------------------------------
 // GTLRSQLAdmin_Settings.pricingPlan
@@ -5001,6 +5215,12 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_User_IamStatus_Inactive;
 // GTLRSQLAdmin_User.type
 
 /**
+ *  Active Directory user.
+ *
+ *  Value: "ACTIVE_DIRECTORY_USER"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_User_Type_ActiveDirectoryUser;
+/**
  *  The database's built-in user type.
  *
  *  Value: "BUILT_IN"
@@ -5050,6 +5270,29 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_User_Type_CloudIamWorkforceIden
 FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_User_Type_EntraidUser;
 
 // ----------------------------------------------------------------------------
+// GTLRSQLAdmin_WorkloadCapture.captureMode
+
+/**
+ *  Records the workload and simultaneously replays it on a live replay
+ *  instance.
+ *
+ *  Value: "CAPTURE_AND_LIVE_REPLAY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_CaptureMode_CaptureAndLiveReplay;
+/**
+ *  Records and stores the workload without live replay.
+ *
+ *  Value: "CAPTURE_ONLY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_CaptureMode_CaptureOnly;
+/**
+ *  Default value. This value is unused.
+ *
+ *  Value: "WORKLOAD_CAPTURE_MODE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_CaptureMode_WorkloadCaptureModeUnspecified;
+
+// ----------------------------------------------------------------------------
 // GTLRSQLAdmin_WorkloadCapture.workloadCaptureState
 
 /**
@@ -5085,6 +5328,125 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCapture
  *  Value: "TERMINATED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCaptureState_Terminated;
+
+// ----------------------------------------------------------------------------
+// GTLRSQLAdmin_WorkloadCaptureConfig.captureMode
+
+/**
+ *  Captures the workload and simultaneously replays it on a live replay
+ *  instance.
+ *
+ *  Value: "CAPTURE_AND_LIVE_REPLAY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCaptureConfig_CaptureMode_CaptureAndLiveReplay;
+/**
+ *  Default value. This value is unused.
+ *
+ *  Value: "CAPTURE_MODE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCaptureConfig_CaptureMode_CaptureModeUnspecified;
+/**
+ *  Captures the workload on the primary instance without live replay.
+ *
+ *  Value: "CAPTURE_ONLY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCaptureConfig_CaptureMode_CaptureOnly;
+
+// ----------------------------------------------------------------------------
+// GTLRSQLAdmin_WorkloadCaptureConfig.state
+
+/**
+ *  Workload capture completed successfully. Cloud SQL sets this state when you
+ *  explicitly stop the capture.
+ *
+ *  Value: "COMPLETED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCaptureConfig_State_Completed;
+/**
+ *  Workload capture failed.
+ *
+ *  Value: "FAILED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCaptureConfig_State_Failed;
+/**
+ *  Workload capture is currently running.
+ *
+ *  Value: "RUNNING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCaptureConfig_State_Running;
+/**
+ *  Default value. This value is unused.
+ *
+ *  Value: "STATE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCaptureConfig_State_StateUnspecified;
+/**
+ *  Workload capture was terminated automatically. Cloud SQL sets this state
+ *  when it automatically stops the capture because of a conflicting operation
+ *  or because the capture reached its maximum duration.
+ *
+ *  Value: "TERMINATED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCaptureConfig_State_Terminated;
+
+// ----------------------------------------------------------------------------
+// GTLRSQLAdmin_WorkloadReplayConfig.replayMode
+
+/**
+ *  Live workload replay mode.
+ *
+ *  Value: "LIVE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadReplayConfig_ReplayMode_Live;
+/**
+ *  Offline (delayed) workload replay mode.
+ *
+ *  Value: "OFFLINE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadReplayConfig_ReplayMode_Offline;
+/**
+ *  Default value. This value is unused.
+ *
+ *  Value: "REPLAY_MODE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadReplayConfig_ReplayMode_ReplayModeUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRSQLAdmin_WorkloadReplayConfig.state
+
+/**
+ *  Workload replay completed successfully. Cloud SQL sets this state when all
+ *  captured workload files finish replaying or when you explicitly stop the
+ *  replay.
+ *
+ *  Value: "COMPLETED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadReplayConfig_State_Completed;
+/**
+ *  Workload replay failed.
+ *
+ *  Value: "FAILED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadReplayConfig_State_Failed;
+/**
+ *  Workload replay is currently running.
+ *
+ *  Value: "RUNNING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadReplayConfig_State_Running;
+/**
+ *  Default value. This value is unused.
+ *
+ *  Value: "STATE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadReplayConfig_State_StateUnspecified;
+/**
+ *  Workload replay was terminated automatically. Cloud SQL sets this state when
+ *  it automatically stops the replay because of a conflicting operation.
+ *
+ *  Value: "TERMINATED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadReplayConfig_State_Terminated;
 
 /**
  *  An entry for an Access Control list.
@@ -5184,6 +5546,22 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCapture
 
 /** The region name for REGION_UNREACHABLE warning. */
 @property(nonatomic, copy, nullable) NSString *region;
+
+@end
+
+
+/**
+ *  Configuration for automatic CMEK re-encryption when the primary version of
+ *  the instance's Cloud KMS key rotates.
+ */
+@interface GTLRSQLAdmin_AutoReencryptConfig : GTLRObject
+
+/**
+ *  Optional. The resources to re-encrypt automatically when the key rotates. An
+ *  empty list disables automatic re-encryption. Duplicates are rejected. Order
+ *  is not significant.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *resources;
 
 @end
 
@@ -6647,6 +7025,95 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCapture
 
 
 /**
+ *  A single certificate or key in a customer managed certificate bundle.
+ */
+@interface GTLRSQLAdmin_CustomerManagedCertificate : GTLRObject
+
+/**
+ *  Required. The certificate type.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRSQLAdmin_CustomerManagedCertificate_CertificateType_CertificateTypePeerClientCertificate
+ *        The x509 PEM-encoded certificate used by the client to authenticate
+ *        against the source database server. (Value:
+ *        "CERTIFICATE_TYPE_PEER_CLIENT_CERTIFICATE")
+ *    @arg @c kGTLRSQLAdmin_CustomerManagedCertificate_CertificateType_CertificateTypePeerClientKey
+ *        The unencrypted PKCS#1 or PKCS#8 PEM-encoded private key associated
+ *        with the Client Certificate. (Value:
+ *        "CERTIFICATE_TYPE_PEER_CLIENT_KEY")
+ *    @arg @c kGTLRSQLAdmin_CustomerManagedCertificate_CertificateType_CertificateTypePeerServerCa
+ *        The x509 PEM-encoded certificate of the CA that signed the source
+ *        database server's certificate. (Value:
+ *        "CERTIFICATE_TYPE_PEER_SERVER_CA")
+ *    @arg @c kGTLRSQLAdmin_CustomerManagedCertificate_CertificateType_CertificateTypeUnspecified
+ *        Unspecified certificate type. (Value: "CERTIFICATE_TYPE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *certificateType;
+
+/**
+ *  Required. Input only. The PEM-encoded certificate or key content in base64
+ *  format.
+ *
+ *  Contains encoded binary data; GTLRBase64 can encode/decode (probably
+ *  web-safe format).
+ */
+@property(nonatomic, copy, nullable) NSString *content;
+
+/**
+ *  Output only. File path of the PEM-encoded certificate or key content on the
+ *  database virtual machine. This path can be used by database extensions or
+ *  plugins (for example, to configure `pglogical` in PostgreSQL) that need to
+ *  reference the certificate or key file directly on the VM's filesystem, ex:
+ *  certs/c1/server-ca.pem
+ */
+@property(nonatomic, copy, nullable) NSString *filePath;
+
+@end
+
+
+/**
+ *  Customer managed certificate SSL configuration.
+ */
+@interface GTLRSQLAdmin_CustomerManagedCertificateConfig : GTLRObject
+
+/**
+ *  Output only. The name of the customer managed certificate configuration.
+ *  This name will be used to identify a certificate bundle.
+ */
+@property(nonatomic, copy, nullable) NSString *bundle;
+
+/**
+ *  Required. The server CA certificate, client key and client certificate. You
+ *  can specify up to 3 certificates in a bundle.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRSQLAdmin_CustomerManagedCertificate *> *customerManagedCertificates;
+
+/**
+ *  Required. The intent for this customer managed certificate configuration.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRSQLAdmin_CustomerManagedCertificateConfig_Intent_IntentUnspecified
+ *        Unspecified intent. (Value: "INTENT_UNSPECIFIED")
+ *    @arg @c kGTLRSQLAdmin_CustomerManagedCertificateConfig_Intent_NativeReplication
+ *        Configures customer-managed certificates for built-in PostgreSQL
+ *        native replication to achieve mTLS authentication. Supported for Cloud
+ *        SQL for PostgreSQL 10 and later. (Value: "NATIVE_REPLICATION")
+ *    @arg @c kGTLRSQLAdmin_CustomerManagedCertificateConfig_Intent_PgLogical
+ *        Configures customer-managed certificates for pg_logical extension to
+ *        achieve mTLS authentication. (Value: "PG_LOGICAL")
+ */
+@property(nonatomic, copy, nullable) NSString *intent;
+
+/**
+ *  DNS name associated with the primary instance in a replication topology.
+ *  This is needed to insert a DNS entry in a replica VM.
+ */
+@property(nonatomic, strong, nullable) GTLRSQLAdmin_DNSEntry *primaryDnsRecord;
+
+@end
+
+
+/**
  *  Represents a SQL database on the Cloud SQL instance.
  */
 @interface GTLRSQLAdmin_Database : GTLRObject
@@ -7232,6 +7699,19 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCapture
 @property(nonatomic, strong, nullable) NSArray<GTLRSQLAdmin_AvailableDatabaseVersion *> *upgradableDatabaseVersions;
 
 /**
+ *  Output only. The workload capture configuration for this instance. This
+ *  field is set only when an active workload capture is present on the
+ *  instance.
+ */
+@property(nonatomic, strong, nullable) GTLRSQLAdmin_WorkloadCaptureConfig *workloadCaptureConfig;
+
+/**
+ *  Output only. The workload replay configuration for this instance. This field
+ *  is set only for workload replay instances.
+ */
+@property(nonatomic, strong, nullable) GTLRSQLAdmin_WorkloadReplayConfig *workloadReplayConfig;
+
+/**
  *  Output only. The dns name of the primary instance in a replication group.
  */
 @property(nonatomic, copy, nullable) NSString *writeEndpoint;
@@ -7540,6 +8020,14 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCapture
 @interface GTLRSQLAdmin_DiskEncryptionConfiguration : GTLRObject
 
 /**
+ *  Optional. Automatic CMEK re-encryption configuration. If not set on create,
+ *  the server applies the default (`[INSTANCE]` for CMEK instances). If not set
+ *  on update, the current value is kept. Set it with an empty `resources` list
+ *  to opt out.
+ */
+@property(nonatomic, strong, nullable) GTLRSQLAdmin_AutoReencryptConfig *autoReencryptConfig;
+
+/**
  *  Optional. Whether to enforce CMEK log encryption at source. When enforced,
  *  transaction logs are encrypted prior to being uploaded to Cloud Storage. If
  *  not enforced, then CMEK logs are encrypted by the Cloud Storage service.
@@ -7575,6 +8063,20 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCapture
 
 /** KMS key version used to encrypt the Cloud SQL instance resource */
 @property(nonatomic, copy, nullable) NSString *kmsKeyVersionName;
+
+@end
+
+
+/**
+ *  DNS Entry for the primary instance in a replication topology.
+ */
+@interface GTLRSQLAdmin_DNSEntry : GTLRObject
+
+/** Required. The DNS name. */
+@property(nonatomic, copy, nullable) NSString *dns;
+
+/** Required. The IP address. */
+@property(nonatomic, copy, nullable) NSString *ipv4Address;
 
 @end
 
@@ -7703,6 +8205,61 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCapture
  *  `projects/{project}/locations/{location}/secrets/{secret}/versions/{secret_version}`.
  *  Used together with the `user` field. The secret resource name will not be
  *  stored.
+ */
+@property(nonatomic, copy, nullable) NSString *passwordSecretVersion;
+
+/**
+ *  Optional. The maximum number of rows returned per SQL statement.
+ *
+ *  Uses NSNumber of longLongValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *rowLimit;
+
+/**
+ *  Required. SQL statements to run on the database. It can be a single
+ *  statement or a sequence of statements separated by semicolons.
+ */
+@property(nonatomic, copy, nullable) NSString *sqlStatement;
+
+/**
+ *  Optional. The name of an existing database user to connect to the database.
+ *  When `auto_iam_authn` is set to true, this field is ignored and the API
+ *  caller's IAM user is used.
+ */
+@property(nonatomic, copy, nullable) NSString *user;
+
+@end
+
+
+/**
+ *  The request payload used to execute SQL statements in read-only mode.
+ */
+@interface GTLRSQLAdmin_ExecuteSqlReadOnlyPayload : GTLRObject
+
+/**
+ *  Optional. When set to true, the API caller identity associated with the
+ *  request is used for database authentication. The API caller must be an IAM
+ *  user in the database.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *autoIamAuthn;
+
+/**
+ *  Optional. Name of the database on which the statement will be executed. For
+ *  Postgres and SQL Server it's required, for MySQL it's optional.
+ */
+@property(nonatomic, copy, nullable) NSString *database;
+
+/**
+ *  Optional. The resource name of the Secret Manager secret holding the
+ *  password for the user to log into the database. The secret should be created
+ *  using the regional endpoint (for API) or from the Regional Secrets page (for
+ *  UI), and stored in the same region as the Cloud SQL instance. The expected
+ *  resource name format is
+ *  `projects/{project}/locations/{location}/secrets/{secret}/versions/{secret_version}`.
+ *  This field is used together with the `user` field. The secret resource name
+ *  will not be stored.
  */
 @property(nonatomic, copy, nullable) NSString *passwordSecretVersion;
 
@@ -8277,7 +8834,10 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCapture
  */
 @property(nonatomic, strong, nullable) GTLRDateTime *readTime;
 
-/** Optional. If set, it will contain the cert valid duration. */
+/**
+ *  Optional. The valid duration of the certificate. The maximum duration is 25
+ *  hours.
+ */
 @property(nonatomic, strong, nullable) GTLRDuration *validDuration;
 
 @end
@@ -8568,6 +9128,70 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCapture
  *  Uses NSNumber of boolValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *ifExists;
+
+@end
+
+
+/**
+ *  Configuration for an IAM user created during instance creation.
+ */
+@interface GTLRSQLAdmin_InitialUser : GTLRObject
+
+/** Required. The name of the user in the Cloud SQL instance. */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Optional. The database roles to be assigned to the user. If empty, will
+ *  grant role `cloudsqlsuperuser`.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *roles;
+
+/**
+ *  Required. The user type. Cannot be BUILT_IN.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRSQLAdmin_InitialUser_Type_ActiveDirectoryUser Active
+ *        Directory user. Not supported for initial user creation. (Value:
+ *        "ACTIVE_DIRECTORY_USER")
+ *    @arg @c kGTLRSQLAdmin_InitialUser_Type_BuiltIn The database's built-in
+ *        user type. Not supported for initial user creation. (Value:
+ *        "BUILT_IN")
+ *    @arg @c kGTLRSQLAdmin_InitialUser_Type_CloudIamGroup Cloud IAM group.
+ *        (Value: "CLOUD_IAM_GROUP")
+ *    @arg @c kGTLRSQLAdmin_InitialUser_Type_CloudIamGroupServiceAccount Login
+ *        for a service account that belongs to the Cloud IAM group. Not
+ *        supported for initial user creation. (Value:
+ *        "CLOUD_IAM_GROUP_SERVICE_ACCOUNT")
+ *    @arg @c kGTLRSQLAdmin_InitialUser_Type_CloudIamGroupUser Login for a user
+ *        that belongs to the Cloud IAM group. Not supported for initial user
+ *        creation. (Value: "CLOUD_IAM_GROUP_USER")
+ *    @arg @c kGTLRSQLAdmin_InitialUser_Type_CloudIamServiceAccount Cloud IAM
+ *        service account. For PostgreSQL, omit the .gserviceaccount.com suffix.
+ *        MySQL will truncate the \@ and domain when it stores the user. (Value:
+ *        "CLOUD_IAM_SERVICE_ACCOUNT")
+ *    @arg @c kGTLRSQLAdmin_InitialUser_Type_CloudIamUser Cloud IAM user. MySQL
+ *        will truncate the \@ and domain when it stores the user. (Value:
+ *        "CLOUD_IAM_USER")
+ *    @arg @c kGTLRSQLAdmin_InitialUser_Type_CloudIamWorkforceIdentity Cloud IAM
+ *        workforce identity. (Value: "CLOUD_IAM_WORKFORCE_IDENTITY")
+ *    @arg @c kGTLRSQLAdmin_InitialUser_Type_EntraidUser Microsoft Entra ID
+ *        user. Not supported for initial user creation. (Value: "ENTRAID_USER")
+ */
+@property(nonatomic, copy, nullable) NSString *type;
+
+@end
+
+
+/**
+ *  Configuration for users created during instance creation.
+ */
+@interface GTLRSQLAdmin_InitialUsersConfig : GTLRObject
+
+/**
+ *  Optional. List of IAM users to be created during instance creation. A
+ *  maximum of 5 users are allowed.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRSQLAdmin_InitialUser *> *initialUsers;
 
 @end
 
@@ -9007,10 +9631,10 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCapture
 @property(nonatomic, strong, nullable) NSNumber *ipv4Enabled;
 
 /**
- *  The resource link for the VPC network from which the Cloud SQL instance is
- *  accessible for private IP. For example,
- *  `/projects/myProject/global/networks/default`. This setting can be updated,
- *  but it cannot be removed after it is set.
+ *  The resource name for the VPC network that your Cloud SQL instance uses for
+ *  private IP connectivity. For example:
+ *  `projects/myProject/global/networks/default`. After you set this field, you
+ *  can update it, but you can't remove it.
  */
 @property(nonatomic, copy, nullable) NSString *privateNetwork;
 
@@ -9223,6 +9847,21 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCapture
  *  results.
  */
 @property(nonatomic, copy, nullable) NSString *nextPageToken;
+
+@end
+
+
+/**
+ *  Response message for SqlSslCertsService.ListCustomerManagedCertificates.
+ */
+@interface GTLRSQLAdmin_ListCustomerManagedCertificatesResponse : GTLRObject
+
+/**
+ *  Required. List of customer managed SSL configurations for the instance.
+ *  Note: Sensitive private keys (e.g., PEER_CLIENT_KEY) are redacted in this
+ *  response.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRSQLAdmin_CustomerManagedCertificateConfig *> *customerManagedCertificates;
 
 @end
 
@@ -9658,6 +10297,9 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCapture
  *        "PRE_CHECK_MAJOR_VERSION_UPGRADE")
  *    @arg @c kGTLRSQLAdmin_Operation_OperationType_PromoteReplica Promotes a
  *        Cloud SQL replica instance. (Value: "PROMOTE_REPLICA")
+ *    @arg @c kGTLRSQLAdmin_Operation_OperationType_ReconcileNetworking
+ *        Reconciles network infrastructure (e.g. Private Service Connect,
+ *        Automated DNS Records). (Value: "RECONCILE_NETWORKING")
  *    @arg @c kGTLRSQLAdmin_Operation_OperationType_ReconfigureOldPrimary
  *        Reconfigures old primary after a promote replica operation. Effect of
  *        a promote operation to the old primary is executed in this operation,
@@ -10185,9 +10827,9 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCapture
 @property(nonatomic, copy, nullable) NSString *preferredZone;
 
 /**
- *  Optional. The resource link for the VPC network from which the Cloud SQL
- *  instance is accessible for private IP. For example,
- *  `/projects/myProject/global/networks/default`.
+ *  Optional. The resource name for the VPC network that your Cloud SQL instance
+ *  uses for private IP connectivity. For example:
+ *  `projects/myProject/global/networks/default`.
  */
 @property(nonatomic, copy, nullable) NSString *privateNetwork;
 
@@ -10642,6 +11284,36 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCapture
 
 
 /**
+ *  Request parameters specific to PSC DNS networking reconciliation.
+ */
+@interface GTLRSQLAdmin_PscDnsReconcileNetworkingRequest : GTLRObject
+
+/**
+ *  Optional. Set `true` to force the reset and reapplication of Private Service
+ *  Connect connectivity infrastructure if standard reconciliation does not
+ *  resolve automated DNS issues. This operation might cause a brief disruption
+ *  in network connectivity for connected VPC networks while settings are
+ *  reapplied. Use this option only when standard reconciliation fails to
+ *  resolve networking issues (for example, if connectivity resources are stuck
+ *  in an updating or creating state).
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *force;
+
+/**
+ *  Optional. List of specific consumer VPC networks to reconcile. They must be
+ *  specified as full resource names (e.g.,
+ *  "projects/my-consumer-project/global/networks/prod-vpc"). If empty,
+ *  recreates Write Endpoints for all the consumer networks associated with this
+ *  instance.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *networks;
+
+@end
+
+
+/**
  *  QueryResult contains the result of executing a single SQL statement.
  */
 @interface GTLRSQLAdmin_QueryResult : GTLRObject
@@ -11066,6 +11738,27 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCapture
 @property(nonatomic, copy, nullable) NSString *connectorEnforcement;
 
 /**
+ *  Optional. Controls whether to allow connecting to the instance using the
+ *  managed connect tunnel. When `ENABLED`, authorized users can connect to the
+ *  instance through the managed connect tunnel. When `DISABLED` (the default),
+ *  connections through the managed connect tunnel are rejected.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRSQLAdmin_Settings_ConnectTunnelAccess_ConnectTunnelAccessUnspecified
+ *        Unspecified, effectively the same as `DISABLED`. (Value:
+ *        "CONNECT_TUNNEL_ACCESS_UNSPECIFIED")
+ *    @arg @c kGTLRSQLAdmin_Settings_ConnectTunnelAccess_Disabled Disallow
+ *        connecting to the instance using the managed connect tunnel. (Value:
+ *        "DISABLED")
+ *    @arg @c kGTLRSQLAdmin_Settings_ConnectTunnelAccess_Enabled Allow
+ *        connecting to the instance using the managed connect tunnel. This
+ *        allows authorized users to connect to the instance through the managed
+ *        connect tunnel without configuring network peering or authorized
+ *        networks. (Value: "ENABLED")
+ */
+@property(nonatomic, copy, nullable) NSString *connectTunnelAccess;
+
+/**
  *  Configuration specific to read replica instances. Indicates whether database
  *  flags for crash-safe replication are enabled. This property was only
  *  applicable to First Generation instances.
@@ -11201,6 +11894,12 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCapture
 /** Optional. The final backup configuration for the instance. */
 @property(nonatomic, strong, nullable) GTLRSQLAdmin_FinalBackupConfig *finalBackupConfig;
 
+/**
+ *  Optional. Input only. Users to be created on the instance during instance
+ *  creation.
+ */
+@property(nonatomic, strong, nullable) GTLRSQLAdmin_InitialUsersConfig *initialUsersConfig;
+
 /** Insights configuration, for now relevant only for Postgres. */
 @property(nonatomic, strong, nullable) GTLRSQLAdmin_InsightsConfig *insightsConfig;
 
@@ -11229,8 +11928,48 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCapture
 @property(nonatomic, strong, nullable) GTLRSQLAdmin_MaintenanceWindow *maintenanceWindow;
 
 /**
+ *  Optional. Whether Microsoft Distributed Transaction Coordinator (MSDTC) is
+ *  enabled for the instance. MSDTC is supported only for Cloud SQL for SQL
+ *  Server instances that use private services access, with public IP and
+ *  Private Service Connect disabled.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *msdtcEnabled;
+
+/**
+ *  Optional. The RPC authentication mode for Microsoft Distributed Transaction
+ *  Coordinator (MSDTC). Takes effect only when `msdtc_enabled` is `true`.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRSQLAdmin_Settings_MsdtcRpcAuthMode_AllowOnlySecureRpcCalls
+ *        Allows only mutually authenticated RPC calls. The caller and the
+ *        receiver each verify the other's identity, typically with Active
+ *        Directory machine accounts and Kerberos service principal names
+ *        (SPNs). This is equivalent to the Mutual Authentication Required
+ *        setting for MSDTC on Windows. (Value: "ALLOW_ONLY_SECURE_RPC_CALLS")
+ *    @arg @c kGTLRSQLAdmin_Settings_MsdtcRpcAuthMode_FallbackToUnsecureRpcIfNecessary
+ *        Authenticates the caller to the receiver, but the receiver doesn't
+ *        authenticate itself back to the caller. This is equivalent to the
+ *        Incoming Caller Authentication Required setting for MSDTC on Windows.
+ *        (Value: "FALLBACK_TO_UNSECURE_RPC_IF_NECESSARY")
+ *    @arg @c kGTLRSQLAdmin_Settings_MsdtcRpcAuthMode_MsdtcRpcAuthModeUnspecified
+ *        Unspecified RPC authentication mode. (Value:
+ *        "MSDTC_RPC_AUTH_MODE_UNSPECIFIED")
+ *    @arg @c kGTLRSQLAdmin_Settings_MsdtcRpcAuthMode_TurnOffRpcSecurity Turns
+ *        off RPC authentication. MSDTC accepts RPC calls without verifying the
+ *        identity of the caller, so any client that can reach the instance can
+ *        send MSDTC RPC calls to it. Use this mode only on a trusted network,
+ *        and use VPC firewall rules to limit which clients can reach TCP ports
+ *        135 and 51999 on the instance. This is equivalent to the No
+ *        Authentication Required setting for MSDTC on Windows. (Value:
+ *        "TURN_OFF_RPC_SECURITY")
+ */
+@property(nonatomic, copy, nullable) NSString *msdtcRpcAuthMode;
+
+/**
  *  The local user password validation policy of the instance for PostgreSQL and
- *  MySQL.
+ *  MySQL. For SQL Server, see `sql_server_password_validation_policy`.
  */
 @property(nonatomic, strong, nullable) GTLRSQLAdmin_PasswordValidationPolicy *passwordValidationPolicy;
 
@@ -11308,6 +12047,12 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCapture
 
 /** SQL Server specific audit configuration. */
 @property(nonatomic, strong, nullable) GTLRSQLAdmin_SqlServerAuditConfig *sqlServerAuditConfig;
+
+/**
+ *  Optional. Instance-level password validation policy configuration for SQL
+ *  Server local logins.
+ */
+@property(nonatomic, strong, nullable) GTLRSQLAdmin_SqlServerPasswordValidationPolicy *sqlServerPasswordValidationPolicy;
 
 /**
  *  Configuration to increase storage size automatically. The default value is
@@ -11712,6 +12457,36 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCapture
 
 
 /**
+ *  Execute SQL statements response. Execute SQL statements in read-only mode
+ *  response.
+ */
+@interface GTLRSQLAdmin_SqlInstancesExecuteSqlReadOnlyResponse : GTLRObject
+
+/**
+ *  A list of notices and warnings generated during query execution. For
+ *  PostgreSQL, this includes all notices and warnings. For MySQL, this includes
+ *  warnings generated by the last executed statement. To retrieve all warnings
+ *  for a multi-statement query, `SHOW WARNINGS` must be executed after each
+ *  statement.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRSQLAdmin_Message *> *messages;
+
+/**
+ *  The additional metadata information regarding the execution of the SQL
+ *  statements.
+ */
+@property(nonatomic, strong, nullable) GTLRSQLAdmin_Metadata *metadata;
+
+/** The list of results after executing all the SQL statements. */
+@property(nonatomic, strong, nullable) NSArray<GTLRSQLAdmin_QueryResult *> *results;
+
+/** Contains the error from the database if the SQL execution failed. */
+@property(nonatomic, strong, nullable) GTLRSQLAdmin_Status *status;
+
+@end
+
+
+/**
  *  GTLRSQLAdmin_SqlInstancesExecuteSqlResponse
  */
 @interface GTLRSQLAdmin_SqlInstancesExecuteSqlResponse : GTLRObject
@@ -11776,6 +12551,24 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCapture
 
 /** Timestamp, identifies the latest recovery time of the source instance. */
 @property(nonatomic, strong, nullable) GTLRDateTime *latestRecoveryTime;
+
+@end
+
+
+/**
+ *  Request message for SqlInstancesService.ReconcileNetworking.
+ */
+@interface GTLRSQLAdmin_SqlInstancesReconcileNetworkingRequest : GTLRObject
+
+/** Optional. Region of the Cloud SQL instance. */
+@property(nonatomic, copy, nullable) NSString *location;
+
+/**
+ *  Request to recreate Private Service Connect DNS write endpoints and
+ *  reconcile Private Service Connect connectivity infrastructure for the
+ *  instance.
+ */
+@property(nonatomic, strong, nullable) GTLRSQLAdmin_PscDnsReconcileNetworkingRequest *pscDns;
 
 @end
 
@@ -12110,6 +12903,72 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCapture
 
 
 /**
+ *  Represents instance-level password validation policy configurations for SQL
+ *  Server local logins.
+ */
+@interface GTLRSQLAdmin_SqlServerPasswordValidationPolicy : GTLRObject
+
+/**
+ *  Optional. Enables password policy enforcement for SQL Server logins created
+ *  via Cloud SQL APIs. When set to `true`, Cloud SQL enforces default password
+ *  policy rules when creating or altering logins via the Control Plane: -
+ *  Minimum length of 8 characters (can be overridden by
+ *  `password_minimum_length`). - Character complexity (password must contain
+ *  characters from at least 3 of 4 categories: uppercase, lowercase, numbers,
+ *  and special characters). - Password must not contain the SQL Server login
+ *  name. Setting this flag to `true` also allows configuring custom password
+ *  policy rules on the instance (such as history length, minimum age, and
+ *  maximum age). Note: Password policies are already enforced by default for
+ *  logins created directly within SQL Server T-SQL. Setting this flag to `true`
+ *  will also enable password policy enforcement for logins created via Cloud
+ *  SQL APIs.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *enablePasswordPolicy;
+
+/**
+ *  Optional. Specifies the number of previously used passwords that cannot be
+ *  reused when creating or updating a password for a local login. Allowed
+ *  values range from 1 to 24. If set to `null`, password history validation is
+ *  disabled for the instance. Requires `enable_password_policy` to be `true`.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *passwordHistoryLength;
+
+/**
+ *  Optional. Specifies the maximum duration that a password remains valid
+ *  before it expires for a local login. Allowed values range from 1 to 999 days
+ *  (must be a whole number of days; sub-day values are not supported). If set
+ *  to `null`, password expiration validation is disabled for the instance.
+ *  Requires `enable_password_policy` to be `true`.
+ */
+@property(nonatomic, strong, nullable) GTLRDuration *passwordMaximumAge;
+
+/**
+ *  Optional. Specifies the minimum duration that must pass before a password
+ *  can be changed for a local login. Allowed values range from 1 to 999 days
+ *  (must be a whole number of days; sub-day values are not supported). If set
+ *  to `null`, minimum age validation is disabled for the instance. Requires
+ *  `enable_password_policy` to be `true`.
+ */
+@property(nonatomic, strong, nullable) GTLRDuration *passwordMinimumAge;
+
+/**
+ *  Optional. Specifies the minimum number of characters required for passwords
+ *  on local logins. Allowed values range from 8 to 14 for SQL Server 2022, and
+ *  8 to 128 for SQL Server 2025. If unspecified, defaults to 8. Requires
+ *  `enable_password_policy` to be `true`.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *passwordMinimumLength;
+
+@end
+
+
+/**
  *  Represents a Sql Server user on the Cloud SQL instance.
  */
 @interface GTLRSQLAdmin_SqlServerUserDetails : GTLRObject
@@ -12121,8 +12980,47 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCapture
  */
 @property(nonatomic, strong, nullable) NSNumber *disabled;
 
+/**
+ *  Optional. Lists the password policy boolean flags for this user. This
+ *  includes flags to enable or disable password policy and password expiration
+ *  rules configured on the Cloud SQL for SQL Server instance.
+ */
+@property(nonatomic, strong, nullable) GTLRSQLAdmin_SqlServerUserPasswordPolicy *passwordPolicy;
+
 /** Indicates the server roles for this user. */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *serverRoles;
+
+@end
+
+
+/**
+ *  Represents password policy boolean flags for a SQL Server login that control
+ *  whether instance-level password policy and expiration rules apply to this
+ *  user.
+ */
+@interface GTLRSQLAdmin_SqlServerUserPasswordPolicy : GTLRObject
+
+/**
+ *  Optional. Indicates whether the SQL Server `CHECK_EXPIRATION` policy is
+ *  enforced for this login. If set to `true`, the login follows the password
+ *  expiration rules configured on the instance, and the password periodically
+ *  expires, requiring the user to change it to maintain access. If set to
+ *  `false`, expiration rules are ignored for this login.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *checkExpiry;
+
+/**
+ *  Optional. Indicates whether the SQL Server `CHECK_POLICY` policy is enforced
+ *  for this login. If set to `true`, the login follows the custom password
+ *  policy configured on the instance (or the default policy if no custom policy
+ *  is configured). If set to `false`, password policy rules are ignored for
+ *  this login.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *checkPolicy;
 
 @end
 
@@ -12347,6 +13245,12 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCapture
 @property(nonatomic, copy, nullable) NSString *replayInstance;
 
 /**
+ *  Output only. The name of the source Cloud SQL instance where the workload
+ *  was captured, excluding the project ID (for example, `my-source-instance`).
+ */
+@property(nonatomic, copy, nullable) NSString *sourceInstance;
+
+/**
  *  Output only. The ID of the workload to start executing on the replay
  *  instance. Each workload capture generates a unique ID in the format
  *  `workload-` (for example, `workload-1786046400`). Use this ID to start
@@ -12562,6 +13466,36 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCapture
 
 
 /**
+ *  Request message for SqlSslCertsService.UpdateCustomerManagedCertificate.
+ */
+@interface GTLRSQLAdmin_UpdateCustomerManagedCertificateRequest : GTLRObject
+
+/**
+ *  Optional. If set to true, and the customer managed certificate bundle
+ *  configuration is not found, a new customer managed certificate bundle
+ *  configuration will be created. In this situation, `update_mask` is ignored.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *allowMissing;
+
+/**
+ *  Required. The customer managed certificate bundle SSL configuration to
+ *  update.
+ */
+@property(nonatomic, strong, nullable) GTLRSQLAdmin_CustomerManagedCertificateConfig *customerManagedCertificateConfig;
+
+/**
+ *  Optional. The list of fields to be updated.
+ *
+ *  String format is a comma-separated list of fields.
+ */
+@property(nonatomic, copy, nullable) NSString *updateMask;
+
+@end
+
+
+/**
  *  A Cloud SQL user resource.
  */
 @interface GTLRSQLAdmin_User : GTLRObject
@@ -12662,6 +13596,8 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCapture
  *  login. The default is the database's built-in user type.
  *
  *  Likely values:
+ *    @arg @c kGTLRSQLAdmin_User_Type_ActiveDirectoryUser Active Directory user.
+ *        (Value: "ACTIVE_DIRECTORY_USER")
  *    @arg @c kGTLRSQLAdmin_User_Type_BuiltIn The database's built-in user type.
  *        (Value: "BUILT_IN")
  *    @arg @c kGTLRSQLAdmin_User_Type_CloudIamGroup Cloud IAM group. Not used
@@ -12776,8 +13712,26 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCapture
 /** Output only. The base backup ID associated with the workload capture. */
 @property(nonatomic, copy, nullable) NSString *backupId;
 
+/**
+ *  Output only. The capture mode of the workload capture.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRSQLAdmin_WorkloadCapture_CaptureMode_CaptureAndLiveReplay
+ *        Records the workload and simultaneously replays it on a live replay
+ *        instance. (Value: "CAPTURE_AND_LIVE_REPLAY")
+ *    @arg @c kGTLRSQLAdmin_WorkloadCapture_CaptureMode_CaptureOnly Records and
+ *        stores the workload without live replay. (Value: "CAPTURE_ONLY")
+ *    @arg @c kGTLRSQLAdmin_WorkloadCapture_CaptureMode_WorkloadCaptureModeUnspecified
+ *        Default value. This value is unused. (Value:
+ *        "WORKLOAD_CAPTURE_MODE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *captureMode;
+
 /** Output only. The end time of the workload capture. */
 @property(nonatomic, strong, nullable) GTLRDateTime *endTime;
+
+/** Output only. The maximum duration for this workload capture. */
+@property(nonatomic, strong, nullable) GTLRDuration *maxCaptureDuration;
 
 /**
  *  Output only. The name of the replay instance, if live replay was enabled.
@@ -12817,6 +13771,82 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCapture
  *        "TERMINATED")
  */
 @property(nonatomic, copy, nullable) NSString *workloadCaptureState;
+
+/** Output only. The ID of the captured workload. */
+@property(nonatomic, copy, nullable) NSString *workloadId;
+
+@end
+
+
+/**
+ *  The workload capture configuration for a Cloud SQL primary instance.
+ */
+@interface GTLRSQLAdmin_WorkloadCaptureConfig : GTLRObject
+
+/** Output only. The base backup ID associated with the workload capture. */
+@property(nonatomic, copy, nullable) NSString *backupId;
+
+/**
+ *  Output only. The mode of the workload capture.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRSQLAdmin_WorkloadCaptureConfig_CaptureMode_CaptureAndLiveReplay
+ *        Captures the workload and simultaneously replays it on a live replay
+ *        instance. (Value: "CAPTURE_AND_LIVE_REPLAY")
+ *    @arg @c kGTLRSQLAdmin_WorkloadCaptureConfig_CaptureMode_CaptureModeUnspecified
+ *        Default value. This value is unused. (Value:
+ *        "CAPTURE_MODE_UNSPECIFIED")
+ *    @arg @c kGTLRSQLAdmin_WorkloadCaptureConfig_CaptureMode_CaptureOnly
+ *        Captures the workload on the primary instance without live replay.
+ *        (Value: "CAPTURE_ONLY")
+ */
+@property(nonatomic, copy, nullable) NSString *captureMode;
+
+/**
+ *  Output only. The end time of the workload capture. This field is unset while
+ *  the capture is running.
+ */
+@property(nonatomic, strong, nullable) GTLRDateTime *endTime;
+
+/** Output only. The maximum duration for this workload capture. */
+@property(nonatomic, strong, nullable) GTLRDuration *maxCaptureDuration;
+
+/**
+ *  Output only. The name of the replay instance, excluding the project ID, if
+ *  live replay is enabled.
+ */
+@property(nonatomic, copy, nullable) NSString *replayInstance;
+
+/**
+ *  Output only. The retention period in days for the captured workload.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *retentionDays;
+
+/** Output only. The start time of the workload capture. */
+@property(nonatomic, strong, nullable) GTLRDateTime *startTime;
+
+/**
+ *  Output only. The state of the workload capture.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRSQLAdmin_WorkloadCaptureConfig_State_Completed Workload
+ *        capture completed successfully. Cloud SQL sets this state when you
+ *        explicitly stop the capture. (Value: "COMPLETED")
+ *    @arg @c kGTLRSQLAdmin_WorkloadCaptureConfig_State_Failed Workload capture
+ *        failed. (Value: "FAILED")
+ *    @arg @c kGTLRSQLAdmin_WorkloadCaptureConfig_State_Running Workload capture
+ *        is currently running. (Value: "RUNNING")
+ *    @arg @c kGTLRSQLAdmin_WorkloadCaptureConfig_State_StateUnspecified Default
+ *        value. This value is unused. (Value: "STATE_UNSPECIFIED")
+ *    @arg @c kGTLRSQLAdmin_WorkloadCaptureConfig_State_Terminated Workload
+ *        capture was terminated automatically. Cloud SQL sets this state when
+ *        it automatically stops the capture because of a conflicting operation
+ *        or because the capture reached its maximum duration. (Value:
+ *        "TERMINATED")
+ */
+@property(nonatomic, copy, nullable) NSString *state;
 
 /** Output only. The ID of the captured workload. */
 @property(nonatomic, copy, nullable) NSString *workloadId;
@@ -12884,6 +13914,67 @@ FOUNDATION_EXTERN NSString * const kGTLRSQLAdmin_WorkloadCapture_WorkloadCapture
 
 /** Optional. Contains details about the stop workload capture operation. */
 @property(nonatomic, strong, nullable) GTLRSQLAdmin_StopWorkloadCaptureContext *stopWorkloadCaptureContext;
+
+@end
+
+
+/**
+ *  The workload replay configuration for a Cloud SQL replay instance.
+ */
+@interface GTLRSQLAdmin_WorkloadReplayConfig : GTLRObject
+
+/**
+ *  Output only. The end time of the workload replay. This field is unset while
+ *  the replay is running.
+ */
+@property(nonatomic, strong, nullable) GTLRDateTime *endTime;
+
+/**
+ *  Output only. The mode of the workload replay.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRSQLAdmin_WorkloadReplayConfig_ReplayMode_Live Live workload
+ *        replay mode. (Value: "LIVE")
+ *    @arg @c kGTLRSQLAdmin_WorkloadReplayConfig_ReplayMode_Offline Offline
+ *        (delayed) workload replay mode. (Value: "OFFLINE")
+ *    @arg @c kGTLRSQLAdmin_WorkloadReplayConfig_ReplayMode_ReplayModeUnspecified
+ *        Default value. This value is unused. (Value:
+ *        "REPLAY_MODE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *replayMode;
+
+/**
+ *  Output only. The name of the source instance, excluding the project ID,
+ *  where the workload was captured.
+ */
+@property(nonatomic, copy, nullable) NSString *sourceInstance;
+
+/** Output only. The start time of the workload replay. */
+@property(nonatomic, strong, nullable) GTLRDateTime *startTime;
+
+/**
+ *  Output only. The state of the workload replay.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRSQLAdmin_WorkloadReplayConfig_State_Completed Workload replay
+ *        completed successfully. Cloud SQL sets this state when all captured
+ *        workload files finish replaying or when you explicitly stop the
+ *        replay. (Value: "COMPLETED")
+ *    @arg @c kGTLRSQLAdmin_WorkloadReplayConfig_State_Failed Workload replay
+ *        failed. (Value: "FAILED")
+ *    @arg @c kGTLRSQLAdmin_WorkloadReplayConfig_State_Running Workload replay
+ *        is currently running. (Value: "RUNNING")
+ *    @arg @c kGTLRSQLAdmin_WorkloadReplayConfig_State_StateUnspecified Default
+ *        value. This value is unused. (Value: "STATE_UNSPECIFIED")
+ *    @arg @c kGTLRSQLAdmin_WorkloadReplayConfig_State_Terminated Workload
+ *        replay was terminated automatically. Cloud SQL sets this state when it
+ *        automatically stops the replay because of a conflicting operation.
+ *        (Value: "TERMINATED")
+ */
+@property(nonatomic, copy, nullable) NSString *state;
+
+/** Output only. The ID of the captured workload being replayed. */
+@property(nonatomic, copy, nullable) NSString *workloadId;
 
 @end
 

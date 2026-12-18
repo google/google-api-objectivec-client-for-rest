@@ -2045,7 +2045,7 @@ NSString * const kGTLRBackupdr_WeekDayOfMonth_WeekOfMonth_WeekOfMonthUnspecified
 
 @implementation GTLRBackupdr_InitializeServiceRequest
 @dynamic backupPlanLocation, cloudSqlInstanceInitializationConfig, requestId,
-         resourceType, validateOnly;
+         resourceType, serviceAgentOnly, validateOnly;
 @end
 
 

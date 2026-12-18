@@ -44,6 +44,41 @@ NSString * const kGTLRCCAIPlatform_InstanceConfig_InstanceSize_StandardXlarge = 
 NSString * const kGTLRCCAIPlatform_InstanceConfig_InstanceSize_TimeLimitedTrialSmall = @"TIME_LIMITED_TRIAL_SMALL";
 NSString * const kGTLRCCAIPlatform_InstanceConfig_InstanceSize_TrialSmall = @"TRIAL_SMALL";
 
+// GTLRCCAIPlatform_PhoneNumber.assignmentState
+NSString * const kGTLRCCAIPlatform_PhoneNumber_AssignmentState_AssignmentStateAssigned = @"ASSIGNMENT_STATE_ASSIGNED";
+NSString * const kGTLRCCAIPlatform_PhoneNumber_AssignmentState_AssignmentStateCoolingOff = @"ASSIGNMENT_STATE_COOLING_OFF";
+NSString * const kGTLRCCAIPlatform_PhoneNumber_AssignmentState_AssignmentStatePortingIn = @"ASSIGNMENT_STATE_PORTING_IN";
+NSString * const kGTLRCCAIPlatform_PhoneNumber_AssignmentState_AssignmentStateReleased = @"ASSIGNMENT_STATE_RELEASED";
+NSString * const kGTLRCCAIPlatform_PhoneNumber_AssignmentState_AssignmentStateUnassigned = @"ASSIGNMENT_STATE_UNASSIGNED";
+NSString * const kGTLRCCAIPlatform_PhoneNumber_AssignmentState_AssignmentStateUnspecified = @"ASSIGNMENT_STATE_UNSPECIFIED";
+
+// GTLRCCAIPlatform_PhoneNumber.carrier
+NSString * const kGTLRCCAIPlatform_PhoneNumber_Carrier_CarrierGtp = @"CARRIER_GTP";
+NSString * const kGTLRCCAIPlatform_PhoneNumber_Carrier_CarrierTelnyx = @"CARRIER_TELNYX";
+NSString * const kGTLRCCAIPlatform_PhoneNumber_Carrier_CarrierTwilio = @"CARRIER_TWILIO";
+NSString * const kGTLRCCAIPlatform_PhoneNumber_Carrier_CarrierUnspecified = @"CARRIER_UNSPECIFIED";
+NSString * const kGTLRCCAIPlatform_PhoneNumber_Carrier_CarrierVonage = @"CARRIER_VONAGE";
+
+// GTLRCCAIPlatform_PhoneNumber.complianceState
+NSString * const kGTLRCCAIPlatform_PhoneNumber_ComplianceState_ComplianceStateLegacyVerified = @"COMPLIANCE_STATE_LEGACY_VERIFIED";
+NSString * const kGTLRCCAIPlatform_PhoneNumber_ComplianceState_ComplianceStatePending = @"COMPLIANCE_STATE_PENDING";
+NSString * const kGTLRCCAIPlatform_PhoneNumber_ComplianceState_ComplianceStateRejected = @"COMPLIANCE_STATE_REJECTED";
+NSString * const kGTLRCCAIPlatform_PhoneNumber_ComplianceState_ComplianceStateUnspecified = @"COMPLIANCE_STATE_UNSPECIFIED";
+NSString * const kGTLRCCAIPlatform_PhoneNumber_ComplianceState_ComplianceStateVerified = @"COMPLIANCE_STATE_VERIFIED";
+
+// GTLRCCAIPlatform_PhoneNumber.numberType
+NSString * const kGTLRCCAIPlatform_PhoneNumber_NumberType_NumberTypeLocal = @"NUMBER_TYPE_LOCAL";
+NSString * const kGTLRCCAIPlatform_PhoneNumber_NumberType_NumberTypeMobile = @"NUMBER_TYPE_MOBILE";
+NSString * const kGTLRCCAIPlatform_PhoneNumber_NumberType_NumberTypeNational = @"NUMBER_TYPE_NATIONAL";
+NSString * const kGTLRCCAIPlatform_PhoneNumber_NumberType_NumberTypeTollFree = @"NUMBER_TYPE_TOLL_FREE";
+NSString * const kGTLRCCAIPlatform_PhoneNumber_NumberType_NumberTypeUnspecified = @"NUMBER_TYPE_UNSPECIFIED";
+
+// GTLRCCAIPlatform_PhoneNumber.smsState
+NSString * const kGTLRCCAIPlatform_PhoneNumber_SmsState_SmsStateDisabled = @"SMS_STATE_DISABLED";
+NSString * const kGTLRCCAIPlatform_PhoneNumber_SmsState_SmsStateEnabled = @"SMS_STATE_ENABLED";
+NSString * const kGTLRCCAIPlatform_PhoneNumber_SmsState_SmsStatePendingRegistration = @"SMS_STATE_PENDING_REGISTRATION";
+NSString * const kGTLRCCAIPlatform_PhoneNumber_SmsState_SmsStateUnspecified = @"SMS_STATE_UNSPECIFIED";
+
 // GTLRCCAIPlatform_Quota.contactCenterInstanceSize
 NSString * const kGTLRCCAIPlatform_Quota_ContactCenterInstanceSize_DevSmall = @"DEV_SMALL";
 NSString * const kGTLRCCAIPlatform_Quota_ContactCenterInstanceSize_InstanceSizeUnspecified = @"INSTANCE_SIZE_UNSPECIFIED";
@@ -430,6 +465,28 @@ NSString * const kGTLRCCAIPlatform_WeeklySchedule_Days_Wednesday = @"WEDNESDAY";
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRCCAIPlatform_ListPhoneNumbersResponse
+//
+
+@implementation GTLRCCAIPlatform_ListPhoneNumbersResponse
+@dynamic nextPageToken, phoneNumbers;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"phoneNumbers" : [GTLRCCAIPlatform_PhoneNumber class]
+  };
+  return map;
+}
+
++ (NSString *)collectionItemsKey {
+  return @"phoneNumbers";
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRCCAIPlatform_Location
 //
 
@@ -521,6 +578,18 @@ NSString * const kGTLRCCAIPlatform_WeeklySchedule_Days_Wednesday = @"WEDNESDAY";
 @implementation GTLRCCAIPlatform_OperationMetadata
 @dynamic apiVersion, contactCenter, createTime, endTime, requestedCancellation,
          statusMessage, target, verb;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRCCAIPlatform_PhoneNumber
+//
+
+@implementation GTLRCCAIPlatform_PhoneNumber
+@dynamic assignmentState, carrier, complianceState, countryCode, createTime,
+         numberType, phoneNumber, regulatoryBundleId, smsState, updateTime,
+         voiceEnabled;
 @end
 
 

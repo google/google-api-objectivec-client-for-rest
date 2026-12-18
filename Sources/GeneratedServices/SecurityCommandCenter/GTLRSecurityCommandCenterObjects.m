@@ -197,6 +197,11 @@ NSString * const kGTLRSecurityCommandCenter_EventThreatDetectionCustomModule_Ena
 NSString * const kGTLRSecurityCommandCenter_EventThreatDetectionCustomModule_EnablementState_EnablementStateUnspecified = @"ENABLEMENT_STATE_UNSPECIFIED";
 NSString * const kGTLRSecurityCommandCenter_EventThreatDetectionCustomModule_EnablementState_Inherited = @"INHERITED";
 
+// GTLRSecurityCommandCenter_ExternalExposure.firewallDirection
+NSString * const kGTLRSecurityCommandCenter_ExternalExposure_FirewallDirection_FirewallDirectionEgress = @"FIREWALL_DIRECTION_EGRESS";
+NSString * const kGTLRSecurityCommandCenter_ExternalExposure_FirewallDirection_FirewallDirectionIngress = @"FIREWALL_DIRECTION_INGRESS";
+NSString * const kGTLRSecurityCommandCenter_ExternalExposure_FirewallDirection_FirewallDirectionUnspecified = @"FIREWALL_DIRECTION_UNSPECIFIED";
+
 // GTLRSecurityCommandCenter_File.fileLoadState
 NSString * const kGTLRSecurityCommandCenter_File_FileLoadState_FileLoadStateUnspecified = @"FILE_LOAD_STATE_UNSPECIFIED";
 NSString * const kGTLRSecurityCommandCenter_File_FileLoadState_LoadedByProcess = @"LOADED_BY_PROCESS";
@@ -504,6 +509,11 @@ NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Discovere
 NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2DiscoveredWorkload_WorkloadType_McpServer = @"MCP_SERVER";
 NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2DiscoveredWorkload_WorkloadType_WorkloadTypeUnspecified = @"WORKLOAD_TYPE_UNSPECIFIED";
 
+// GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2ExternalExposure.firewallDirection
+NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2ExternalExposure_FirewallDirection_FirewallDirectionEgress = @"FIREWALL_DIRECTION_EGRESS";
+NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2ExternalExposure_FirewallDirection_FirewallDirectionIngress = @"FIREWALL_DIRECTION_INGRESS";
+NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2ExternalExposure_FirewallDirection_FirewallDirectionUnspecified = @"FIREWALL_DIRECTION_UNSPECIFIED";
+
 // GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2File.fileLoadState
 NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2File_FileLoadState_FileLoadStateUnspecified = @"FILE_LOAD_STATE_UNSPECIFIED";
 NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2File_FileLoadState_LoadedByProcess = @"LOADED_BY_PROCESS";
@@ -677,6 +687,7 @@ NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2MitreAtta
 NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2MitreAttack_AdditionalTechniques_CloudGroups = @"CLOUD_GROUPS";
 NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2MitreAttack_AdditionalTechniques_CloudInfrastructureDiscovery = @"CLOUD_INFRASTRUCTURE_DISCOVERY";
 NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2MitreAttack_AdditionalTechniques_CloudServiceDiscovery = @"CLOUD_SERVICE_DISCOVERY";
+NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2MitreAttack_AdditionalTechniques_CloudStorageObjectDiscovery = @"CLOUD_STORAGE_OBJECT_DISCOVERY";
 NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2MitreAttack_AdditionalTechniques_CommandAndScriptingInterpreter = @"COMMAND_AND_SCRIPTING_INTERPRETER";
 NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2MitreAttack_AdditionalTechniques_CommandObfuscation = @"COMMAND_OBFUSCATION";
 NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2MitreAttack_AdditionalTechniques_CompileAfterDelivery = @"COMPILE_AFTER_DELIVERY";
@@ -835,6 +846,7 @@ NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2MitreAtta
 NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2MitreAttack_PrimaryTechniques_CloudGroups = @"CLOUD_GROUPS";
 NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2MitreAttack_PrimaryTechniques_CloudInfrastructureDiscovery = @"CLOUD_INFRASTRUCTURE_DISCOVERY";
 NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2MitreAttack_PrimaryTechniques_CloudServiceDiscovery = @"CLOUD_SERVICE_DISCOVERY";
+NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2MitreAttack_PrimaryTechniques_CloudStorageObjectDiscovery = @"CLOUD_STORAGE_OBJECT_DISCOVERY";
 NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2MitreAttack_PrimaryTechniques_CommandAndScriptingInterpreter = @"COMMAND_AND_SCRIPTING_INTERPRETER";
 NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2MitreAttack_PrimaryTechniques_CommandObfuscation = @"COMMAND_OBFUSCATION";
 NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2MitreAttack_PrimaryTechniques_CompileAfterDelivery = @"COMPILE_AFTER_DELIVERY";
@@ -1013,6 +1025,19 @@ NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Role_Kind
 NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Role_Kind_KindUnspecified = @"KIND_UNSPECIFIED";
 NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Role_Kind_Role = @"ROLE";
 
+// GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo.evidence
+NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo_Evidence_RuntimeEvidenceUnspecified = @"RUNTIME_EVIDENCE_UNSPECIFIED";
+NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo_Evidence_VulnerableClassOrScriptLoaded = @"VULNERABLE_CLASS_OR_SCRIPT_LOADED";
+NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo_Evidence_VulnerableFunctionExecuted = @"VULNERABLE_FUNCTION_EXECUTED";
+NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo_Evidence_VulnerablePackageLoaded = @"VULNERABLE_PACKAGE_LOADED";
+NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo_Evidence_VulnerablePackageNotLoaded = @"VULNERABLE_PACKAGE_NOT_LOADED";
+
+// GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo.impact
+NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo_Impact_ActiveImpact = @"ACTIVE_IMPACT";
+NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo_Impact_NoImpact = @"NO_IMPACT";
+NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo_Impact_PotentialImpact = @"POTENTIAL_IMPACT";
+NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo_Impact_RuntimeImpactUnspecified = @"RUNTIME_IMPACT_UNSPECIFIED";
+
 // GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2SecretStatus.validity
 NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2SecretStatus_Validity_SecretValidityFailed = @"SECRET_VALIDITY_FAILED";
 NSString * const kGTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2SecretStatus_Validity_SecretValidityInvalid = @"SECRET_VALIDITY_INVALID";
@@ -1128,6 +1153,7 @@ NSString * const kGTLRSecurityCommandCenter_MitreAttack_AdditionalTechniques_Clo
 NSString * const kGTLRSecurityCommandCenter_MitreAttack_AdditionalTechniques_CloudGroups = @"CLOUD_GROUPS";
 NSString * const kGTLRSecurityCommandCenter_MitreAttack_AdditionalTechniques_CloudInfrastructureDiscovery = @"CLOUD_INFRASTRUCTURE_DISCOVERY";
 NSString * const kGTLRSecurityCommandCenter_MitreAttack_AdditionalTechniques_CloudServiceDiscovery = @"CLOUD_SERVICE_DISCOVERY";
+NSString * const kGTLRSecurityCommandCenter_MitreAttack_AdditionalTechniques_CloudStorageObjectDiscovery = @"CLOUD_STORAGE_OBJECT_DISCOVERY";
 NSString * const kGTLRSecurityCommandCenter_MitreAttack_AdditionalTechniques_CommandAndScriptingInterpreter = @"COMMAND_AND_SCRIPTING_INTERPRETER";
 NSString * const kGTLRSecurityCommandCenter_MitreAttack_AdditionalTechniques_CommandObfuscation = @"COMMAND_OBFUSCATION";
 NSString * const kGTLRSecurityCommandCenter_MitreAttack_AdditionalTechniques_CompileAfterDelivery = @"COMPILE_AFTER_DELIVERY";
@@ -1286,6 +1312,7 @@ NSString * const kGTLRSecurityCommandCenter_MitreAttack_PrimaryTechniques_CloudA
 NSString * const kGTLRSecurityCommandCenter_MitreAttack_PrimaryTechniques_CloudGroups = @"CLOUD_GROUPS";
 NSString * const kGTLRSecurityCommandCenter_MitreAttack_PrimaryTechniques_CloudInfrastructureDiscovery = @"CLOUD_INFRASTRUCTURE_DISCOVERY";
 NSString * const kGTLRSecurityCommandCenter_MitreAttack_PrimaryTechniques_CloudServiceDiscovery = @"CLOUD_SERVICE_DISCOVERY";
+NSString * const kGTLRSecurityCommandCenter_MitreAttack_PrimaryTechniques_CloudStorageObjectDiscovery = @"CLOUD_STORAGE_OBJECT_DISCOVERY";
 NSString * const kGTLRSecurityCommandCenter_MitreAttack_PrimaryTechniques_CommandAndScriptingInterpreter = @"COMMAND_AND_SCRIPTING_INTERPRETER";
 NSString * const kGTLRSecurityCommandCenter_MitreAttack_PrimaryTechniques_CommandObfuscation = @"COMMAND_OBFUSCATION";
 NSString * const kGTLRSecurityCommandCenter_MitreAttack_PrimaryTechniques_CompileAfterDelivery = @"COMPILE_AFTER_DELIVERY";
@@ -1432,6 +1459,19 @@ NSString * const kGTLRSecurityCommandCenter_Role_Kind_ClusterRole = @"CLUSTER_RO
 NSString * const kGTLRSecurityCommandCenter_Role_Kind_KindUnspecified = @"KIND_UNSPECIFIED";
 NSString * const kGTLRSecurityCommandCenter_Role_Kind_Role     = @"ROLE";
 
+// GTLRSecurityCommandCenter_RuntimeInfo.evidence
+NSString * const kGTLRSecurityCommandCenter_RuntimeInfo_Evidence_RuntimeEvidenceUnspecified = @"RUNTIME_EVIDENCE_UNSPECIFIED";
+NSString * const kGTLRSecurityCommandCenter_RuntimeInfo_Evidence_VulnerableClassOrScriptLoaded = @"VULNERABLE_CLASS_OR_SCRIPT_LOADED";
+NSString * const kGTLRSecurityCommandCenter_RuntimeInfo_Evidence_VulnerableFunctionExecuted = @"VULNERABLE_FUNCTION_EXECUTED";
+NSString * const kGTLRSecurityCommandCenter_RuntimeInfo_Evidence_VulnerablePackageLoaded = @"VULNERABLE_PACKAGE_LOADED";
+NSString * const kGTLRSecurityCommandCenter_RuntimeInfo_Evidence_VulnerablePackageNotLoaded = @"VULNERABLE_PACKAGE_NOT_LOADED";
+
+// GTLRSecurityCommandCenter_RuntimeInfo.impact
+NSString * const kGTLRSecurityCommandCenter_RuntimeInfo_Impact_ActiveImpact = @"ACTIVE_IMPACT";
+NSString * const kGTLRSecurityCommandCenter_RuntimeInfo_Impact_NoImpact = @"NO_IMPACT";
+NSString * const kGTLRSecurityCommandCenter_RuntimeInfo_Impact_PotentialImpact = @"POTENTIAL_IMPACT";
+NSString * const kGTLRSecurityCommandCenter_RuntimeInfo_Impact_RuntimeImpactUnspecified = @"RUNTIME_IMPACT_UNSPECIFIED";
+
 // GTLRSecurityCommandCenter_SecretStatus.validity
 NSString * const kGTLRSecurityCommandCenter_SecretStatus_Validity_SecretValidityFailed = @"SECRET_VALIDITY_FAILED";
 NSString * const kGTLRSecurityCommandCenter_SecretStatus_Validity_SecretValidityInvalid = @"SECRET_VALIDITY_INVALID";
@@ -1533,7 +1573,7 @@ NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnapshot_CloudProvider_
 //
 
 @implementation GTLRSecurityCommandCenter_AdcApplication
-@dynamic attributes, name;
+@dynamic attributes, name, targetResource;
 @end
 
 
@@ -1543,7 +1583,7 @@ NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnapshot_CloudProvider_
 //
 
 @implementation GTLRSecurityCommandCenter_AdcApplicationTemplateRevision
-@dynamic name;
+@dynamic name, targetResource;
 @end
 
 
@@ -1553,7 +1593,7 @@ NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnapshot_CloudProvider_
 //
 
 @implementation GTLRSecurityCommandCenter_AdcSharedTemplateRevision
-@dynamic name;
+@dynamic name, targetResource;
 @end
 
 
@@ -2443,6 +2483,24 @@ NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnapshot_CloudProvider_
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRSecurityCommandCenter_Dataproc
+//
+
+@implementation GTLRSecurityCommandCenter_Dataproc
+@dynamic clusters;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"clusters" : [GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1DataprocCluster class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRSecurityCommandCenter_DataRetentionDeletionEvent
 //
 
@@ -2697,16 +2755,23 @@ NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnapshot_CloudProvider_
 //
 
 @implementation GTLRSecurityCommandCenter_ExternalExposure
-@dynamic backendBucket, backendService, exposedApplication, exposedEndpoint,
-         exposedService, forwardingRule, hostnameUri, httpResponse,
-         instanceGroup, internalBackendService, loadBalancerFirewallPolicy,
-         networkEndpointGroup, networkIngressFirewallPolicy,
+@dynamic backendBucket, backendService, detector, exposedApplication,
+         exposedEndpoint, exposedService, firewallDirection,
+         firewallPolicyPriority, firewallPriority, firewallRuleType,
+         firewallSecureTargetTags, firewallServiceAccount, firewallSourceRanges,
+         firewallTargetTags, firewallTargetType, forwardingRule, hostnameUri,
+         httpResponse, iapEnabled, instanceGroup, internalBackendService,
+         loadBalancerFirewallPolicy, loadBalancerType, networkEndpointGroup,
+         networkEndpointGroupType, networkIngressFirewallPolicy,
          networkPathInsightsGenerationTime, privateIpAddress, privatePort,
          pscNetworkAttachment, pscServiceAttachment, publicIpAddress,
          publicPort, serviceFirewallPolicy;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
+    @"firewallSecureTargetTags" : [NSString class],
+    @"firewallSourceRanges" : [NSString class],
+    @"firewallTargetTags" : [NSString class],
     @"httpResponse" : [GTLRSecurityCommandCenter_HttpResponse class]
   };
   return map;
@@ -2756,16 +2821,16 @@ NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnapshot_CloudProvider_
          chokepoint, cloudArmor, cloudDlpDataProfile, cloudDlpInspection,
          cloudRun, complianceDetails, compliances, connections, contacts,
          containers, createTime, dataAccessEvents, database, dataFlowEvents,
-         dataRetentionDeletionEvents, descriptionProperty, discoveredWorkload,
-         disk, eventTime, exfiltration, externalExposure, externalSystems,
-         externalUri, files, findingClass, groupMemberships, iamBindings,
-         iamDetails, indicator, ipRules, job, kernelRootkit, kubernetes,
-         loadBalancers, logEntries, mitreAttack, moduleName, mute, muteInfo,
-         muteInitiator, muteUpdateTime, name, networks, nextSteps, notebook,
-         orgPolicies, parent, parentDisplayName, policyViolationSummary,
-         processes, resourceName, secret, securityMarks, securityPosture,
-         severity, sourceProperties, state, toxicCombination, vertexAi,
-         vulnerability;
+         dataproc, dataRetentionDeletionEvents, descriptionProperty,
+         discoveredWorkload, disk, eventTime, exfiltration, externalExposure,
+         externalSystems, externalUri, files, findingClass, groupMemberships,
+         iamBindings, iamDetails, indicator, ipRules, job, kernelRootkit,
+         kubernetes, loadBalancers, logEntries, mitreAttack, moduleName, mute,
+         muteInfo, muteInitiator, muteUpdateTime, name, networks, nextSteps,
+         notebook, orgPolicies, parent, parentDisplayName,
+         policyViolationSummary, processes, resourceName, secret, securityMarks,
+         securityPosture, severity, sourceProperties, state, toxicCombination,
+         vertexAi, vulnerability;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"descriptionProperty" : @"description" };
@@ -3005,6 +3070,16 @@ NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnapshot_CloudProvider_
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1DataprocCluster
+//
+
+@implementation GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1DataprocCluster
+@dynamic name;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1EffectiveSecurityHealthAnalyticsCustomModule
 //
 
@@ -3058,6 +3133,16 @@ NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnapshot_CloudProvider_
 
 @implementation GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1IamRolePermission
 @dynamic name, role;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1KubernetesCluster
+//
+
+@implementation GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1KubernetesCluster
+@dynamic name;
 @end
 
 
@@ -3409,7 +3494,7 @@ NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnapshot_CloudProvider_
 //
 
 @implementation GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2AdcApplication
-@dynamic attributes, name;
+@dynamic attributes, name, targetResource;
 @end
 
 
@@ -3419,7 +3504,7 @@ NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnapshot_CloudProvider_
 //
 
 @implementation GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2AdcApplicationTemplateRevision
-@dynamic name;
+@dynamic name, targetResource;
 @end
 
 
@@ -3429,7 +3514,7 @@ NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnapshot_CloudProvider_
 //
 
 @implementation GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2AdcSharedTemplateRevision
-@dynamic name;
+@dynamic name, targetResource;
 @end
 
 
@@ -4088,6 +4173,34 @@ NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnapshot_CloudProvider_
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Dataproc
+//
+
+@implementation GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Dataproc
+@dynamic clusters;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"clusters" : [GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2DataprocCluster class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2DataprocCluster
+//
+
+@implementation GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2DataprocCluster
+@dynamic name;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2DataRetentionDeletionEvent
 //
 
@@ -4239,16 +4352,23 @@ NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnapshot_CloudProvider_
 //
 
 @implementation GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2ExternalExposure
-@dynamic backendBucket, backendService, exposedApplication, exposedEndpoint,
-         exposedService, forwardingRule, hostnameUri, httpResponse,
-         instanceGroup, internalBackendService, loadBalancerFirewallPolicy,
-         networkEndpointGroup, networkIngressFirewallPolicy,
+@dynamic backendBucket, backendService, detector, exposedApplication,
+         exposedEndpoint, exposedService, firewallDirection,
+         firewallPolicyPriority, firewallPriority, firewallRuleType,
+         firewallSecureTargetTags, firewallServiceAccount, firewallSourceRanges,
+         firewallTargetTags, firewallTargetType, forwardingRule, hostnameUri,
+         httpResponse, iapEnabled, instanceGroup, internalBackendService,
+         loadBalancerFirewallPolicy, loadBalancerType, networkEndpointGroup,
+         networkEndpointGroupType, networkIngressFirewallPolicy,
          networkPathInsightsGenerationTime, privateIpAddress, privatePort,
          pscNetworkAttachment, pscServiceAttachment, publicIpAddress,
          publicPort, serviceFirewallPolicy;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
+    @"firewallSecureTargetTags" : [NSString class],
+    @"firewallSourceRanges" : [NSString class],
+    @"firewallTargetTags" : [NSString class],
     @"httpResponse" : [GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2HttpResponse class]
   };
   return map;
@@ -4318,13 +4438,13 @@ NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnapshot_CloudProvider_
          chokepoint, cloudArmor, cloudDlpDataProfile, cloudDlpInspection,
          cloudRun, complianceDetails, compliances, connections, contacts,
          containers, createTime, cryptoKeyName, dataAccessEvents, database,
-         dataFlowEvents, dataRetentionDeletionEvents, descriptionProperty,
-         discoveredWorkload, disk, eventTime, exfiltration, externalExposure,
-         externalSystems, externalUri, files, findingClass, groupMemberships,
-         iamBindings, iamDetails, indicator, ipRules, job, kernelRootkit,
-         kubernetes, loadBalancers, logEntries, mitreAttack, moduleName, mute,
-         muteInfo, muteInitiator, muteUpdateTime, name, networks, nextSteps,
-         notebook, orgPolicies, parent, parentDisplayName,
+         dataFlowEvents, dataproc, dataRetentionDeletionEvents,
+         descriptionProperty, discoveredWorkload, disk, eventTime, exfiltration,
+         externalExposure, externalSystems, externalUri, files, findingClass,
+         groupMemberships, iamBindings, iamDetails, indicator, ipRules, job,
+         kernelRootkit, kubernetes, loadBalancers, logEntries, mitreAttack,
+         moduleName, mute, muteInfo, muteInitiator, muteUpdateTime, name,
+         networks, nextSteps, notebook, orgPolicies, parent, parentDisplayName,
          policyViolationSummary, processes, resourceName, secret, securityMarks,
          securityPosture, severity, sourceProperties, state, toxicCombination,
          vertexAi, vulnerability;
@@ -4886,12 +5006,14 @@ NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnapshot_CloudProvider_
 //
 
 @implementation GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Kubernetes
-@dynamic accessReviews, bindings, nodePools, nodes, objects, pods, roles;
+@dynamic accessReviews, bindings, clusters, nodePools, nodes, objects, pods,
+         roles;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
     @"accessReviews" : [GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2AccessReview class],
     @"bindings" : [GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Binding class],
+    @"clusters" : [GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2KubernetesCluster class],
     @"nodePools" : [GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2NodePool class],
     @"nodes" : [GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Node class],
     @"objects" : [GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Object class],
@@ -4901,6 +5023,16 @@ NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnapshot_CloudProvider_
   return map;
 }
 
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2KubernetesCluster
+//
+
+@implementation GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2KubernetesCluster
+@dynamic name;
 @end
 
 
@@ -5383,6 +5515,16 @@ NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnapshot_CloudProvider_
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo
+//
+
+@implementation GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2RuntimeInfo
+@dynamic evidence, firstObservedTime, impact, lastObservedTime;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Secret
 //
 
@@ -5604,7 +5746,7 @@ NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnapshot_CloudProvider_
 
 @implementation GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV2Vulnerability
 @dynamic cve, cwes, fixedPackage, offendingPackage, providerRiskScore,
-         reachable, securityBulletin;
+         reachable, runtimeInfo, securityBulletin;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
@@ -5863,12 +6005,14 @@ NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnapshot_CloudProvider_
 //
 
 @implementation GTLRSecurityCommandCenter_Kubernetes
-@dynamic accessReviews, bindings, nodePools, nodes, objects, pods, roles;
+@dynamic accessReviews, bindings, clusters, nodePools, nodes, objects, pods,
+         roles;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
     @"accessReviews" : [GTLRSecurityCommandCenter_AccessReview class],
     @"bindings" : [GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1Binding class],
+    @"clusters" : [GTLRSecurityCommandCenter_GoogleCloudSecuritycenterV1KubernetesCluster class],
     @"nodePools" : [GTLRSecurityCommandCenter_NodePool class],
     @"nodes" : [GTLRSecurityCommandCenter_Node class],
     @"objects" : [GTLRSecurityCommandCenter_Object class],
@@ -6744,6 +6888,16 @@ NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnapshot_CloudProvider_
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRSecurityCommandCenter_RuntimeInfo
+//
+
+@implementation GTLRSecurityCommandCenter_RuntimeInfo
+@dynamic evidence, firstObservedTime, impact, lastObservedTime;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRSecurityCommandCenter_Secret
 //
 
@@ -7210,7 +7364,7 @@ NSString * const kGTLRSecurityCommandCenter_VulnerabilitySnapshot_CloudProvider_
 
 @implementation GTLRSecurityCommandCenter_Vulnerability
 @dynamic cve, cwes, fixedPackage, offendingPackage, providerRiskScore,
-         reachable, securityBulletin;
+         reachable, runtimeInfo, securityBulletin;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{

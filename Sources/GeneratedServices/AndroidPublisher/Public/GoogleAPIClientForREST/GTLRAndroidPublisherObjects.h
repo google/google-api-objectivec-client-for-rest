@@ -77,6 +77,7 @@
 @class GTLRAndroidPublisher_DeferralContext;
 @class GTLRAndroidPublisher_DeferredItemRemoval;
 @class GTLRAndroidPublisher_DeferredItemReplacement;
+@class GTLRAndroidPublisher_DefiniteTransition;
 @class GTLRAndroidPublisher_DeleteOneTimeProductOfferRequest;
 @class GTLRAndroidPublisher_DeleteOneTimeProductRequest;
 @class GTLRAndroidPublisher_DeletePurchaseOptionRequest;
@@ -84,6 +85,7 @@
 @class GTLRAndroidPublisher_DeveloperComment;
 @class GTLRAndroidPublisher_DeveloperDetails;
 @class GTLRAndroidPublisher_DeveloperInitiatedCancellation;
+@class GTLRAndroidPublisher_DeveloperTargetedOffer;
 @class GTLRAndroidPublisher_DeviceCompatibilityRequirements;
 @class GTLRAndroidPublisher_DeviceFeature;
 @class GTLRAndroidPublisher_DeviceFeatureTargeting;
@@ -191,6 +193,7 @@
 @class GTLRAndroidPublisher_PartialRefundEvent;
 @class GTLRAndroidPublisher_PausedStateContext;
 @class GTLRAndroidPublisher_PendingCancellation;
+@class GTLRAndroidPublisher_PlanTransitionDetails;
 @class GTLRAndroidPublisher_PointsDetails;
 @class GTLRAndroidPublisher_PolicyBooleanResponse;
 @class GTLRAndroidPublisher_PolicyDocumentResponse;
@@ -237,6 +240,8 @@
 @class GTLRAndroidPublisher_RentOfferDetails;
 @class GTLRAndroidPublisher_ReplacementCancellation;
 @class GTLRAndroidPublisher_RestrictedPaymentCountries;
+@class GTLRAndroidPublisher_RetentionPerUserTargetingRule;
+@class GTLRAndroidPublisher_RetentionTargetingRule;
 @class GTLRAndroidPublisher_Review;
 @class GTLRAndroidPublisher_ReviewReplyResult;
 @class GTLRAndroidPublisher_RevocationContext;
@@ -276,6 +281,7 @@
 @class GTLRAndroidPublisher_TargetingRuleScopeAnySubscriptionInApp;
 @class GTLRAndroidPublisher_TargetingRuleScopeThisSubscription;
 @class GTLRAndroidPublisher_TargetingUpdate;
+@class GTLRAndroidPublisher_TentativeTransition;
 @class GTLRAndroidPublisher_TestPurchase;
 @class GTLRAndroidPublisher_TestPurchaseContext;
 @class GTLRAndroidPublisher_TextureCompressionFormat;
@@ -285,6 +291,8 @@
 @class GTLRAndroidPublisher_Track;
 @class GTLRAndroidPublisher_TrackRelease;
 @class GTLRAndroidPublisher_TrackTargetedCountry;
+@class GTLRAndroidPublisher_TransitionInfo;
+@class GTLRAndroidPublisher_TransitionTargetConfig;
 @class GTLRAndroidPublisher_UpdateBasePlanStateRequest;
 @class GTLRAndroidPublisher_UpdateOneTimeProductOfferRequest;
 @class GTLRAndroidPublisher_UpdateOneTimeProductOfferStateRequest;
@@ -1417,7 +1425,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAndroidPublisher_Image_AiGeneratedState_
  */
 FOUNDATION_EXTERN NSString * const kGTLRAndroidPublisher_Image_AiGeneratedState_AiGeneratedStateNotAiGenerated;
 /**
- *  Catch-all for unrecognized enum values. See go/protodosdonts.
+ *  Unspecified AI generated state.
  *
  *  Value: "aiGeneratedStateUnspecified"
  */
@@ -2535,6 +2543,13 @@ FOUNDATION_EXTERN NSString * const kGTLRAndroidPublisher_ReleaseSummary_ReleaseL
  */
 FOUNDATION_EXTERN NSString * const kGTLRAndroidPublisher_ReleaseSummary_ReleaseLifecycleState_ReleaseLifecycleStatePublished;
 /**
+ *  Queued to be sent for review once the release in review gets a review
+ *  decision.
+ *
+ *  Value: "RELEASE_LIFECYCLE_STATE_QUEUED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAndroidPublisher_ReleaseSummary_ReleaseLifecycleState_ReleaseLifecycleStateQueued;
+/**
  *  Not specified.
  *
  *  Value: "RELEASE_LIFECYCLE_STATE_UNSPECIFIED"
@@ -3026,6 +3041,41 @@ FOUNDATION_EXTERN NSString * const kGTLRAndroidPublisher_TrackRelease_Status_InP
  *  Value: "statusUnspecified"
  */
 FOUNDATION_EXTERN NSString * const kGTLRAndroidPublisher_TrackRelease_Status_StatusUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRAndroidPublisher_TransitionInfo.transitionState
+
+/**
+ *  The transition was canceled.
+ *
+ *  Value: "CANCELED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAndroidPublisher_TransitionInfo_TransitionState_Canceled;
+/**
+ *  The transition has been completed.
+ *
+ *  Value: "COMPLETED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAndroidPublisher_TransitionInfo_TransitionState_Completed;
+/**
+ *  The transition process has been initiated and the initial transition
+ *  notification has been sent to the user.
+ *
+ *  Value: "IN_PROGRESS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAndroidPublisher_TransitionInfo_TransitionState_InProgress;
+/**
+ *  The transition is scheduled to start in the future.
+ *
+ *  Value: "SCHEDULED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAndroidPublisher_TransitionInfo_TransitionState_Scheduled;
+/**
+ *  Unspecified transition state.
+ *
+ *  Value: "TRANSITION_STATE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAndroidPublisher_TransitionInfo_TransitionState_TransitionStateUnspecified;
 
 // ----------------------------------------------------------------------------
 // GTLRAndroidPublisher_UpdateAppStoreHostedAppPublishStatusRequest.publishState
@@ -3537,6 +3587,27 @@ FOUNDATION_EXTERN NSString * const kGTLRAndroidPublisher_UsesConfiguration_Requi
 /** Required. The parent subscription (ID) of the base plan to activate. */
 @property(nonatomic, copy, nullable) NSString *productId;
 
+@end
+
+
+/**
+ *  Request to activate targeting for a specific offer.
+ */
+@interface GTLRAndroidPublisher_ActivateOfferTargetingRequest : GTLRObject
+
+/**
+ *  Required. The specific discounted offer ID to target for base item.
+ *  Required.
+ */
+@property(nonatomic, copy, nullable) NSString *offerId;
+
+@end
+
+
+/**
+ *  Response for ActivateOfferTargeting.
+ */
+@interface GTLRAndroidPublisher_ActivateOfferTargetingResponse : GTLRObject
 @end
 
 
@@ -4327,6 +4398,13 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) GTLRAndroidPublisher_InstallmentPlan *installmentDetails;
 
 /**
+ *  The information of the associated plan transition. Will be present only if
+ *  this plan has a transition plan associated with it and will only include the
+ *  latest transition details associated with the item.
+ */
+@property(nonatomic, strong, nullable) GTLRAndroidPublisher_PlanTransitionDetails *planTransitionDetails;
+
+/**
  *  The information of the last price change for the item since subscription
  *  signup.
  */
@@ -4417,6 +4495,12 @@ GTLR_DEPRECATED
  *        state. (Value: "STATE_UNSPECIFIED")
  */
 @property(nonatomic, copy, nullable) NSString *state;
+
+/**
+ *  Transition target base plan information when this base plan has a transition
+ *  plan.
+ */
+@property(nonatomic, strong, nullable) GTLRAndroidPublisher_TransitionTargetConfig *transitionTargetConfig;
 
 @end
 
@@ -4933,6 +5017,12 @@ GTLR_DEPRECATED
  */
 @property(nonatomic, copy, nullable) NSString *cancellationType;
 
+/**
+ *  Optional. The ETag representing the subscription state. If provided, the
+ *  cancellation will only proceed if it matches the current server state.
+ */
+@property(nonatomic, copy, nullable) NSString *ETag;
+
 @end
 
 
@@ -4985,6 +5075,34 @@ GTLR_DEPRECATED
 /** Required. The parent purchase option (ID) of the offer to cancel. */
 @property(nonatomic, copy, nullable) NSString *purchaseOptionId;
 
+@end
+
+
+/**
+ *  Request for the purchases.subscriptionsv2.cancelplantransition API.
+ */
+@interface GTLRAndroidPublisher_CancelPlanTransitionRequest : GTLRObject
+
+/**
+ *  If set, the API will fail if the etag does not match the latest etag for
+ *  this subscription. The etag is retrieved from purchases.subscriptionsv2.get:
+ *  https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.subscriptionsv2/get
+ */
+@property(nonatomic, copy, nullable) NSString *ETag;
+
+/**
+ *  Required. The subscription product (for example, 'premium_plan') for which
+ *  an in process plan transition should be canceled.
+ */
+@property(nonatomic, copy, nullable) NSString *productId;
+
+@end
+
+
+/**
+ *  Response for the purchases.subscriptionsv2.cancelplantransition API.
+ */
+@interface GTLRAndroidPublisher_CancelPlanTransitionResponse : GTLRObject
 @end
 
 
@@ -5109,6 +5227,12 @@ GTLR_DEPRECATED
 
 /** The date when the app was first released. */
 @property(nonatomic, strong, nullable) GTLRAndroidPublisher_Date *firstReleaseDate;
+
+/**
+ *  The date when the app was first released in the United States. Empty if the
+ *  release date in the United States is unavailable.
+ */
+@property(nonatomic, strong, nullable) GTLRAndroidPublisher_Date *firstReleaseDateInTheUnitedStates;
 
 /**
  *  Whether the app has ads.
@@ -5692,6 +5816,27 @@ GTLR_DEPRECATED
 
 
 /**
+ *  Request to deactivate targeting for a specific offer.
+ */
+@interface GTLRAndroidPublisher_DeactivateOfferTargetingRequest : GTLRObject
+
+/**
+ *  Required. The specific discounted offer ID to target for base item.
+ *  Required.
+ */
+@property(nonatomic, copy, nullable) NSString *offerId;
+
+@end
+
+
+/**
+ *  Response for DeactivateOfferTargeting.
+ */
+@interface GTLRAndroidPublisher_DeactivateOfferTargetingResponse : GTLRObject
+@end
+
+
+/**
  *  Request message for DeactivateOneTimeProductOffer.
  */
 @interface GTLRAndroidPublisher_DeactivateOneTimeProductOfferRequest : GTLRObject
@@ -5882,6 +6027,13 @@ GTLR_DEPRECATED
 /** The new expiry time for each subscription items. */
 @property(nonatomic, strong, nullable) NSArray<GTLRAndroidPublisher_ItemExpiryTimeDetails *> *itemExpiryTimeDetails;
 
+@end
+
+
+/**
+ *  Used to indicate that the plan transition is definite.
+ */
+@interface GTLRAndroidPublisher_DefiniteTransition : GTLRObject
 @end
 
 
@@ -6103,6 +6255,20 @@ GTLR_DEPRECATED
  *  Information specific to cancellations initiated by developers.
  */
 @interface GTLRAndroidPublisher_DeveloperInitiatedCancellation : GTLRObject
+@end
+
+
+/**
+ *  Information about a developer-targeted offer for a subscription line item.
+ */
+@interface GTLRAndroidPublisher_DeveloperTargetedOffer : GTLRObject
+
+/** Optional. Time at which the offer targeting was activated. */
+@property(nonatomic, strong, nullable) GTLRDateTime *activateTime;
+
+/** Optional. The developer-created offer ID targeted for the subscription. */
+@property(nonatomic, copy, nullable) NSString *offerId;
+
 @end
 
 
@@ -7342,8 +7508,7 @@ GTLR_DEPRECATED
  *        The content is not generated by AI. (Value:
  *        "aiGeneratedStateNotAiGenerated")
  *    @arg @c kGTLRAndroidPublisher_Image_AiGeneratedState_AiGeneratedStateUnspecified
- *        Catch-all for unrecognized enum values. See go/protodosdonts. (Value:
- *        "aiGeneratedStateUnspecified")
+ *        Unspecified AI generated state. (Value: "aiGeneratedStateUnspecified")
  */
 @property(nonatomic, copy, nullable) NSString *aiGeneratedState;
 
@@ -7449,7 +7614,7 @@ GTLR_DEPRECATED
 
 /**
  *  Prices per buyer region. None of these can be zero, as in-app products are
- *  never free. Map key is region code, as defined by ISO 3166-2.
+ *  never free. Map key is region code, as defined by ISO 3166-1 alpha-2.
  */
 @property(nonatomic, strong, nullable) GTLRAndroidPublisher_InAppProduct_Prices *prices;
 
@@ -7520,7 +7685,7 @@ GTLR_DEPRECATED
 
 /**
  *  Prices per buyer region. None of these can be zero, as in-app products are
- *  never free. Map key is region code, as defined by ISO 3166-2.
+ *  never free. Map key is region code, as defined by ISO 3166-1 alpha-2.
  *
  *  @note This class is documented as having more properties of
  *        GTLRAndroidPublisher_Price. Use @c -additionalJSONKeys and @c
@@ -8199,7 +8364,8 @@ GTLR_DEPRECATED
 
 /**
  *  Response listing all releases for a given track that are either ready to be
- *  sent for review, in review, approved, not approved or available.
+ *  sent for review, queued for review, in review, approved, not approved or
+ *  available.
  */
 @interface GTLRAndroidPublisher_ListReleaseSummariesResponse : GTLRObject
 
@@ -9008,7 +9174,7 @@ GTLR_DEPRECATED
 
 /**
  *  Required. Region code this configuration applies to, as defined by ISO
- *  3166-2, e.g., "US".
+ *  3166-1 alpha-2, e.g., "US".
  */
 @property(nonatomic, copy, nullable) NSString *regionCode;
 
@@ -9202,7 +9368,7 @@ GTLR_DEPRECATED
 
 /**
  *  Required. Region code this configuration applies to, as defined by ISO
- *  3166-2, e.g., "US".
+ *  3166-1 alpha-2, e.g., "US".
  */
 @property(nonatomic, copy, nullable) NSString *regionCode;
 
@@ -9765,6 +9931,35 @@ GTLR_DEPRECATED
  *  finished all committed payments.
  */
 @interface GTLRAndroidPublisher_PendingCancellation : GTLRObject
+@end
+
+
+/**
+ *  Information related to a plan transition.
+ */
+@interface GTLRAndroidPublisher_PlanTransitionDetails : GTLRObject
+
+/** [Required] The base plan ID to which this plan would be transitioned. */
+@property(nonatomic, copy, nullable) NSString *basePlanId;
+
+/**
+ *  The offer ID. Only present for discounted offers. This is only set if the
+ *  target plan is not a base plan.
+ */
+@property(nonatomic, copy, nullable) NSString *offerId;
+
+/**
+ *  [Required] The product ID to which this plan would be transitioned, (for
+ *  example, 'monthly001').
+ */
+@property(nonatomic, copy, nullable) NSString *productId;
+
+/**
+ *  Additional info about the scheduled plan transition. Will be present only if
+ *  a plan transition has been scheduled.
+ */
+@property(nonatomic, strong, nullable) GTLRAndroidPublisher_TransitionInfo *transitionInfo;
+
 @end
 
 
@@ -10649,7 +10844,7 @@ GTLR_DEPRECATED
 
 /**
  *  Required. Region code this configuration applies to, as defined by ISO
- *  3166-2, e.g. "US".
+ *  3166-1 alpha-2, e.g. "US".
  */
 @property(nonatomic, copy, nullable) NSString *regionCode;
 
@@ -10692,7 +10887,7 @@ GTLR_DEPRECATED
 
 /**
  *  Required. Region code this configuration applies to, as defined by ISO
- *  3166-2, e.g. "US".
+ *  3166-1 alpha-2, e.g. "US".
  */
 @property(nonatomic, copy, nullable) NSString *regionCode;
 
@@ -10726,8 +10921,8 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *productAgeRatingTier;
 
 /**
- *  Region code this configuration applies to, as defined by ISO 3166-2, e.g.
- *  "US".
+ *  Region code this configuration applies to, as defined by ISO 3166-1 alpha-2,
+ *  e.g. "US".
  */
 @property(nonatomic, copy, nullable) NSString *regionCode;
 
@@ -10750,7 +10945,7 @@ GTLR_DEPRECATED
 
 /**
  *  Required. Immutable. Region code this configuration applies to, as defined
- *  by ISO 3166-2, e.g. "US".
+ *  by ISO 3166-1 alpha-2, e.g. "US".
  */
 @property(nonatomic, copy, nullable) NSString *regionCode;
 
@@ -10823,7 +11018,7 @@ GTLR_DEPRECATED
 
 /**
  *  Required. Region code this configuration applies to, as defined by ISO
- *  3166-2, e.g. "US".
+ *  3166-1 alpha-2, e.g. "US".
  */
 @property(nonatomic, copy, nullable) NSString *regionCode;
 
@@ -11025,6 +11220,9 @@ GTLR_DEPRECATED
  *        Available to users on the track. This includes fully- or
  *        partially-rolled out releases and any halted release that can be
  *        resumed. (Value: "RELEASE_LIFECYCLE_STATE_PUBLISHED")
+ *    @arg @c kGTLRAndroidPublisher_ReleaseSummary_ReleaseLifecycleState_ReleaseLifecycleStateQueued
+ *        Queued to be sent for review once the release in review gets a review
+ *        decision. (Value: "RELEASE_LIFECYCLE_STATE_QUEUED")
  *    @arg @c kGTLRAndroidPublisher_ReleaseSummary_ReleaseLifecycleState_ReleaseLifecycleStateUnspecified
  *        Not specified. (Value: "RELEASE_LIFECYCLE_STATE_UNSPECIFIED")
  */
@@ -11140,9 +11338,56 @@ GTLR_DEPRECATED
 
 /**
  *  Required. Region codes to impose payment restrictions on, as defined by ISO
- *  3166-2, e.g. "US".
+ *  3166-1 alpha-2, e.g. "US".
  */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *regionCodes;
+
+@end
+
+
+/**
+ *  Represents a targeting rule for retaining existing users via Developer API.
+ */
+@interface GTLRAndroidPublisher_RetentionPerUserTargetingRule : GTLRObject
+@end
+
+
+/**
+ *  Represents a targeting rule for retaining existing users.
+ */
+@interface GTLRAndroidPublisher_RetentionTargetingRule : GTLRObject
+
+/**
+ *  Optional. Whether this offer can be claimed multiple times by a user. If set
+ *  to false, a user who has ever subscribed to this offer will never be
+ *  eligible for it again. If set to true, a user may become eligible again
+ *  after the duration specified in `min_offer_cooldown_duration` has passed
+ *  since the end of the previous retention offer's discount period. Defaults to
+ *  false if not specified.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *allowMultipleClaims;
+
+/**
+ *  Optional. The minimum duration a user must have been a paid subscriber to be
+ *  eligible, specified in ISO 8601 format. If not specified, no minimum
+ *  subscription time is considered for this rule.
+ */
+@property(nonatomic, copy, nullable) NSString *minDuration;
+
+/**
+ *  Optional. The minimum duration that must pass after the previous retention
+ *  offer's discount period ends before the user is eligible again. Specified in
+ *  ISO 8601 format. Applicable only if allow_multiple_claims is true.
+ */
+@property(nonatomic, copy, nullable) NSString *minOfferCooldownDuration;
+
+/**
+ *  Optional. The scope of subscriptions this rule considers. Only allows "this
+ *  subscription".
+ */
+@property(nonatomic, strong, nullable) GTLRAndroidPublisher_TargetingRuleScope *scope;
 
 @end
 
@@ -11224,6 +11469,12 @@ GTLR_DEPRECATED
  *  Revocation context of the purchases.subscriptionsv2.revoke API.
  */
 @interface GTLRAndroidPublisher_RevocationContext : GTLRObject
+
+/**
+ *  Optional. The ETag representing the subscription state. If provided, the
+ *  revocation will only proceed if it matches the current server state.
+ */
+@property(nonatomic, copy, nullable) NSString *ETag;
 
 /**
  *  Optional. Used when users should be refunded the full amount of latest
@@ -11380,6 +11631,57 @@ GTLR_DEPRECATED
  *  Response for SafetyLabelsUpdate rpc.
  */
 @interface GTLRAndroidPublisher_SafetyLabelsUpdateResponse : GTLRObject
+@end
+
+
+/**
+ *  Request for the purchases.subscriptionsv2.schedulePlanTransition API.
+ */
+@interface GTLRAndroidPublisher_SchedulePlanTransitionRequest : GTLRObject
+
+/**
+ *  When using this mode, the user's transition to the new plan is definite, and
+ *  cannot be canceled.
+ */
+@property(nonatomic, strong, nullable) GTLRAndroidPublisher_DefiniteTransition *definiteTransition;
+
+/**
+ *  Required. The earliest time at which the plan transition may take effect.
+ *  The actual transition will take place at the time of renewal on or after
+ *  this time.
+ */
+@property(nonatomic, strong, nullable) GTLRDateTime *earliestTransitionEffectiveTime;
+
+/**
+ *  If set, the API will fail if the etag does not match the latest etag for
+ *  this subscription. The etag is retrieved from purchases.subscriptionsv2.get:
+ *  https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.subscriptionsv2/get
+ */
+@property(nonatomic, copy, nullable) NSString *ETag;
+
+/**
+ *  Required. The subscription product (for example, 'premium_plan') for which
+ *  the transition must be scheduled.
+ */
+@property(nonatomic, copy, nullable) NSString *productId;
+
+/**
+ *  When using this mode, the user's transition to the new plan is tentative,
+ *  and can be canceled.
+ */
+@property(nonatomic, strong, nullable) GTLRAndroidPublisher_TentativeTransition *tentativeTransition;
+
+@end
+
+
+/**
+ *  Response for the purchases.subscriptionsv2.schedulePlanTransition API.
+ */
+@interface GTLRAndroidPublisher_SchedulePlanTransitionResponse : GTLRObject
+
+/** The plan transition details of the subscription item. */
+@property(nonatomic, strong, nullable) GTLRAndroidPublisher_PlanTransitionDetails *planTransitionDetails;
+
 @end
 
 
@@ -11819,6 +12121,12 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *basePlanId;
 
 /**
+ *  Optional. The timestamp when this subscription offer ceases to be available
+ *  regardless of the state of the offer. If unset, the offer has no end date.
+ */
+@property(nonatomic, strong, nullable) GTLRDateTime *endTime;
+
+/**
  *  Required. Immutable. Unique ID of this subscription offer. Must be unique
  *  within the base plan.
  */
@@ -11857,6 +12165,13 @@ GTLR_DEPRECATED
  *  least one entry.
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRAndroidPublisher_RegionalSubscriptionOfferConfig *> *regionalConfigs;
+
+/**
+ *  Optional. The timestamp when this subscription offer becomes available to
+ *  eligible users. Optional. If unset, it becomes active depending on the state
+ *  of the offer.
+ */
+@property(nonatomic, strong, nullable) GTLRDateTime *startTime;
 
 /**
  *  Output only. The current state of this offer. Can be changed using Activate
@@ -11929,6 +12244,12 @@ GTLR_DEPRECATED
 /** Offer targeting rule for new user acquisition. */
 @property(nonatomic, strong, nullable) GTLRAndroidPublisher_AcquisitionTargetingRule *acquisitionRule;
 
+/** Offer targeting rule for retaining existing users via Developer API. */
+@property(nonatomic, strong, nullable) GTLRAndroidPublisher_RetentionPerUserTargetingRule *retentionPerUserRule;
+
+/** Offer targeting rule for retaining existing users. */
+@property(nonatomic, strong, nullable) GTLRAndroidPublisher_RetentionTargetingRule *retentionRule;
+
 /** Offer targeting rule for upgrading users' existing plans. */
 @property(nonatomic, strong, nullable) GTLRAndroidPublisher_UpgradeTargetingRule *upgradeRule;
 
@@ -11948,6 +12269,12 @@ GTLR_DEPRECATED
 
 /** Information for deferred item replacement. */
 @property(nonatomic, strong, nullable) GTLRAndroidPublisher_DeferredItemReplacement *deferredItemReplacement;
+
+/**
+ *  Optional. Details of developer-targeted offers registered for this line
+ *  item.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRAndroidPublisher_DeveloperTargetedOffer *> *developerTargetedOffers;
 
 /**
  *  Time at which the subscription expired or will expire unless the access is
@@ -12439,6 +12766,13 @@ GTLR_DEPRECATED
 
 
 /**
+ *  Used to indicate that the plan transition is tentative.
+ */
+@interface GTLRAndroidPublisher_TentativeTransition : GTLRObject
+@end
+
+
+/**
  *  The testers of an app. The resource for TestersService. Note: while it is
  *  possible in the Play Console UI to add testers via email lists, email lists
  *  are not supported by this resource.
@@ -12774,6 +13108,59 @@ GTLR_DEPRECATED
 
 /** The country that can be targeted, as a two-letter CLDR code. */
 @property(nonatomic, copy, nullable) NSString *countryCode;
+
+@end
+
+
+/**
+ *  Information related to a scheduled plan transition.
+ */
+@interface GTLRAndroidPublisher_TransitionInfo : GTLRObject
+
+/**
+ *  The current expected time at which the plan may be transitioned. This is
+ *  subject to change (to a future time) due to cases where the renewal time
+ *  shifts like pause and account hold.
+ */
+@property(nonatomic, strong, nullable) GTLRDateTime *expectedTransitionTime;
+
+/** The default base plan price to which the plan will be transitioned. */
+@property(nonatomic, strong, nullable) GTLRAndroidPublisher_Money *price;
+
+/**
+ *  Output only. [Required] The current state of the transition.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAndroidPublisher_TransitionInfo_TransitionState_Canceled The
+ *        transition was canceled. (Value: "CANCELED")
+ *    @arg @c kGTLRAndroidPublisher_TransitionInfo_TransitionState_Completed The
+ *        transition has been completed. (Value: "COMPLETED")
+ *    @arg @c kGTLRAndroidPublisher_TransitionInfo_TransitionState_InProgress
+ *        The transition process has been initiated and the initial transition
+ *        notification has been sent to the user. (Value: "IN_PROGRESS")
+ *    @arg @c kGTLRAndroidPublisher_TransitionInfo_TransitionState_Scheduled The
+ *        transition is scheduled to start in the future. (Value: "SCHEDULED")
+ *    @arg @c kGTLRAndroidPublisher_TransitionInfo_TransitionState_TransitionStateUnspecified
+ *        Unspecified transition state. (Value: "TRANSITION_STATE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *transitionState;
+
+@end
+
+
+/**
+ *  Configuration for a transition target base plan.
+ */
+@interface GTLRAndroidPublisher_TransitionTargetConfig : GTLRObject
+
+/** Required. The ID of the transition target base plan. */
+@property(nonatomic, copy, nullable) NSString *basePlanId;
+
+/**
+ *  Required. The ID of the parent subscription this transition target base plan
+ *  belongs to.
+ */
+@property(nonatomic, copy, nullable) NSString *productId;
 
 @end
 

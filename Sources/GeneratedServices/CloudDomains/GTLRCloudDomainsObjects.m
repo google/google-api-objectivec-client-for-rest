@@ -432,11 +432,11 @@ NSString * const kGTLRCloudDomains_TransferParameters_TransferLockState_Unlocked
 //
 
 @implementation GTLRCloudDomains_GeoPolicy
-@dynamic enableFencing, item;
+@dynamic enableFencing, items, kind;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
-    @"item" : [GTLRCloudDomains_GeoPolicyItem class]
+    @"items" : [GTLRCloudDomains_GeoPolicyItem class]
   };
   return map;
 }
@@ -450,12 +450,12 @@ NSString * const kGTLRCloudDomains_TransferParameters_TransferLockState_Unlocked
 //
 
 @implementation GTLRCloudDomains_GeoPolicyItem
-@dynamic healthCheckedTargets, location, rrdata, signatureRrdata;
+@dynamic healthCheckedTargets, kind, location, rrdatas, signatureRrdatas;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
-    @"rrdata" : [NSString class],
-    @"signatureRrdata" : [NSString class]
+    @"rrdatas" : [NSString class],
+    @"signatureRrdatas" : [NSString class]
   };
   return map;
 }
@@ -507,12 +507,12 @@ NSString * const kGTLRCloudDomains_TransferParameters_TransferLockState_Unlocked
 //
 
 @implementation GTLRCloudDomains_HealthCheckTargets
-@dynamic externalEndpoints, internalLoadBalancer;
+@dynamic externalEndpoints, internalLoadBalancers;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
     @"externalEndpoints" : [NSString class],
-    @"internalLoadBalancer" : [GTLRCloudDomains_LoadBalancerTarget class]
+    @"internalLoadBalancers" : [GTLRCloudDomains_LoadBalancerTarget class]
   };
   return map;
 }
@@ -627,8 +627,8 @@ NSString * const kGTLRCloudDomains_TransferParameters_TransferLockState_Unlocked
 //
 
 @implementation GTLRCloudDomains_LoadBalancerTarget
-@dynamic ipAddress, ipProtocol, loadBalancerType, networkUrl, port, project,
-         region;
+@dynamic ipAddress, ipProtocol, kind, loadBalancerType, networkUrl, port,
+         project, region;
 @end
 
 
@@ -788,7 +788,7 @@ NSString * const kGTLRCloudDomains_TransferParameters_TransferLockState_Unlocked
 //
 
 @implementation GTLRCloudDomains_PrimaryBackupPolicy
-@dynamic backupGeoTargets, primaryTargets, trickleTraffic;
+@dynamic backupGeoTargets, kind, primaryTargets, trickleTraffic;
 @end
 
 
@@ -892,12 +892,12 @@ NSString * const kGTLRCloudDomains_TransferParameters_TransferLockState_Unlocked
 //
 
 @implementation GTLRCloudDomains_ResourceRecordSet
-@dynamic name, routingPolicy, rrdata, signatureRrdata, ttl, type;
+@dynamic kind, name, routingPolicy, rrdatas, signatureRrdatas, ttl, type;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
-    @"rrdata" : [NSString class],
-    @"signatureRrdata" : [NSString class]
+    @"rrdatas" : [NSString class],
+    @"signatureRrdatas" : [NSString class]
   };
   return map;
 }
@@ -994,7 +994,7 @@ NSString * const kGTLRCloudDomains_TransferParameters_TransferLockState_Unlocked
 //
 
 @implementation GTLRCloudDomains_RRSetRoutingPolicy
-@dynamic geo, geoPolicy, healthCheck, primaryBackup, wrr, wrrPolicy;
+@dynamic geo, geoPolicy, healthCheck, kind, primaryBackup, wrr, wrrPolicy;
 @end
 
 
@@ -1139,11 +1139,11 @@ NSString * const kGTLRCloudDomains_TransferParameters_TransferLockState_Unlocked
 //
 
 @implementation GTLRCloudDomains_WrrPolicy
-@dynamic item;
+@dynamic items, kind;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
-    @"item" : [GTLRCloudDomains_WrrPolicyItem class]
+    @"items" : [GTLRCloudDomains_WrrPolicyItem class]
   };
   return map;
 }
@@ -1157,12 +1157,12 @@ NSString * const kGTLRCloudDomains_TransferParameters_TransferLockState_Unlocked
 //
 
 @implementation GTLRCloudDomains_WrrPolicyItem
-@dynamic healthCheckedTargets, rrdata, signatureRrdata, weight;
+@dynamic healthCheckedTargets, kind, rrdatas, signatureRrdatas, weight;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
-    @"rrdata" : [NSString class],
-    @"signatureRrdata" : [NSString class]
+    @"rrdatas" : [NSString class],
+    @"signatureRrdatas" : [NSString class]
   };
   return map;
 }

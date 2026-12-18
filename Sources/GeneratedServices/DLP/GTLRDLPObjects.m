@@ -38,6 +38,17 @@ NSString * const kGTLRDLP_GooglePrivacyDlpV2AdjustByMatchingInfoTypes_MinLikelih
 NSString * const kGTLRDLP_GooglePrivacyDlpV2AdjustByMatchingInfoTypes_MinLikelihood_VeryLikely = @"VERY_LIKELY";
 NSString * const kGTLRDLP_GooglePrivacyDlpV2AdjustByMatchingInfoTypes_MinLikelihood_VeryUnlikely = @"VERY_UNLIKELY";
 
+// GTLRDLP_GooglePrivacyDlpV2AlloyDBSchemaModifiedCadence.frequency
+NSString * const kGTLRDLP_GooglePrivacyDlpV2AlloyDBSchemaModifiedCadence_Frequency_UpdateFrequencyDaily = @"UPDATE_FREQUENCY_DAILY";
+NSString * const kGTLRDLP_GooglePrivacyDlpV2AlloyDBSchemaModifiedCadence_Frequency_UpdateFrequencyMonthly = @"UPDATE_FREQUENCY_MONTHLY";
+NSString * const kGTLRDLP_GooglePrivacyDlpV2AlloyDBSchemaModifiedCadence_Frequency_UpdateFrequencyNever = @"UPDATE_FREQUENCY_NEVER";
+NSString * const kGTLRDLP_GooglePrivacyDlpV2AlloyDBSchemaModifiedCadence_Frequency_UpdateFrequencyUnspecified = @"UPDATE_FREQUENCY_UNSPECIFIED";
+
+// GTLRDLP_GooglePrivacyDlpV2AlloyDBSchemaModifiedCadence.types
+NSString * const kGTLRDLP_GooglePrivacyDlpV2AlloyDBSchemaModifiedCadence_Types_NewColumns = @"NEW_COLUMNS";
+NSString * const kGTLRDLP_GooglePrivacyDlpV2AlloyDBSchemaModifiedCadence_Types_RemovedColumns = @"REMOVED_COLUMNS";
+NSString * const kGTLRDLP_GooglePrivacyDlpV2AlloyDBSchemaModifiedCadence_Types_SqlSchemaModificationUnspecified = @"SQL_SCHEMA_MODIFICATION_UNSPECIFIED";
+
 // GTLRDLP_GooglePrivacyDlpV2AmazonS3BucketConditions.bucketTypes
 NSString * const kGTLRDLP_GooglePrivacyDlpV2AmazonS3BucketConditions_BucketTypes_TypeAllSupported = @"TYPE_ALL_SUPPORTED";
 NSString * const kGTLRDLP_GooglePrivacyDlpV2AmazonS3BucketConditions_BucketTypes_TypeGeneralPurpose = @"TYPE_GENERAL_PURPOSE";
@@ -239,6 +250,17 @@ NSString * const kGTLRDLP_GooglePrivacyDlpV2Deidentify_FileTypesToTransform_Powe
 NSString * const kGTLRDLP_GooglePrivacyDlpV2Deidentify_FileTypesToTransform_TextFile = @"TEXT_FILE";
 NSString * const kGTLRDLP_GooglePrivacyDlpV2Deidentify_FileTypesToTransform_Tsv = @"TSV";
 NSString * const kGTLRDLP_GooglePrivacyDlpV2Deidentify_FileTypesToTransform_Word = @"WORD";
+
+// GTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBConditions.types
+NSString * const kGTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBConditions_Types_DatabaseResourceTypeAllSupportedTypes = @"DATABASE_RESOURCE_TYPE_ALL_SUPPORTED_TYPES";
+NSString * const kGTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBConditions_Types_DatabaseResourceTypeTable = @"DATABASE_RESOURCE_TYPE_TABLE";
+NSString * const kGTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBConditions_Types_DatabaseResourceTypeUnspecified = @"DATABASE_RESOURCE_TYPE_UNSPECIFIED";
+
+// GTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBGenerationCadence.refreshFrequency
+NSString * const kGTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBGenerationCadence_RefreshFrequency_UpdateFrequencyDaily = @"UPDATE_FREQUENCY_DAILY";
+NSString * const kGTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBGenerationCadence_RefreshFrequency_UpdateFrequencyMonthly = @"UPDATE_FREQUENCY_MONTHLY";
+NSString * const kGTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBGenerationCadence_RefreshFrequency_UpdateFrequencyNever = @"UPDATE_FREQUENCY_NEVER";
+NSString * const kGTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBGenerationCadence_RefreshFrequency_UpdateFrequencyUnspecified = @"UPDATE_FREQUENCY_UNSPECIFIED";
 
 // GTLRDLP_GooglePrivacyDlpV2DiscoveryBigQueryConditions.typeCollection
 NSString * const kGTLRDLP_GooglePrivacyDlpV2DiscoveryBigQueryConditions_TypeCollection_BigQueryCollectionAllTypes = @"BIG_QUERY_COLLECTION_ALL_TYPES";
@@ -810,6 +832,63 @@ NSString * const kGTLRDLP_GooglePrivacyDlpV2Value_DayOfWeekValue_Wednesday = @"W
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRDLP_GooglePrivacyDlpV2AlloyDBDatabaseResourceReference
+//
+
+@implementation GTLRDLP_GooglePrivacyDlpV2AlloyDBDatabaseResourceReference
+@dynamic cluster, clusterLocation, database, databaseResource, projectId;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRDLP_GooglePrivacyDlpV2AlloyDBDiscoveryTarget
+//
+
+@implementation GTLRDLP_GooglePrivacyDlpV2AlloyDBDiscoveryTarget
+@dynamic conditions, disabled, filter, generationCadence;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRDLP_GooglePrivacyDlpV2AlloyDBIamCredential
+//
+
+@implementation GTLRDLP_GooglePrivacyDlpV2AlloyDBIamCredential
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRDLP_GooglePrivacyDlpV2AlloyDBProperties
+//
+
+@implementation GTLRDLP_GooglePrivacyDlpV2AlloyDBProperties
+@dynamic alloydbIam, clusterName, preferredInstance, usernamePassword;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRDLP_GooglePrivacyDlpV2AlloyDBSchemaModifiedCadence
+//
+
+@implementation GTLRDLP_GooglePrivacyDlpV2AlloyDBSchemaModifiedCadence
+@dynamic frequency, types;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"types" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRDLP_GooglePrivacyDlpV2AllText
 //
 
@@ -1375,7 +1454,7 @@ NSString * const kGTLRDLP_GooglePrivacyDlpV2Value_DayOfWeekValue_Wednesday = @"W
 //
 
 @implementation GTLRDLP_GooglePrivacyDlpV2Connection
-@dynamic cloudSql, errors, name, state;
+@dynamic alloydb, cloudSql, errors, name, state;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
@@ -1674,7 +1753,7 @@ NSString * const kGTLRDLP_GooglePrivacyDlpV2Value_DayOfWeekValue_Wednesday = @"W
 //
 
 @implementation GTLRDLP_GooglePrivacyDlpV2DatabaseResourceRegex
-@dynamic databaseRegex, databaseResourceNameRegex, instanceRegex,
+@dynamic clusterRegex, databaseRegex, databaseResourceNameRegex, instanceRegex,
          projectIdRegex;
 @end
 
@@ -2062,6 +2141,45 @@ NSString * const kGTLRDLP_GooglePrivacyDlpV2Value_DayOfWeekValue_Wednesday = @"W
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBConditions
+//
+
+@implementation GTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBConditions
+@dynamic types;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"types" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBFilter
+//
+
+@implementation GTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBFilter
+@dynamic collection, databaseResourceReference, others;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBGenerationCadence
+//
+
+@implementation GTLRDLP_GooglePrivacyDlpV2DiscoveryAlloyDBGenerationCadence
+@dynamic inspectTemplateModifiedCadence, refreshFrequency,
+         schemaModifiedCadence;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRDLP_GooglePrivacyDlpV2DiscoveryBigQueryConditions
 //
 
@@ -2295,8 +2413,8 @@ NSString * const kGTLRDLP_GooglePrivacyDlpV2Value_DayOfWeekValue_Wednesday = @"W
 //
 
 @implementation GTLRDLP_GooglePrivacyDlpV2DiscoveryTarget
-@dynamic bigQueryTarget, cloudSqlTarget, cloudStorageTarget, otherCloudTarget,
-         secretsTarget, vertexDatasetTarget;
+@dynamic alloydbTarget, bigQueryTarget, cloudSqlTarget, cloudStorageTarget,
+         otherCloudTarget, secretsTarget, vertexDatasetTarget;
 @end
 
 
@@ -5112,16 +5230,18 @@ NSString * const kGTLRDLP_GooglePrivacyDlpV2Value_DayOfWeekValue_Wednesday = @"W
 //
 
 @implementation GTLRDLP_GooglePrivacyDlpV2TableDataProfile
-@dynamic configSnapshot, createTime, dataRiskLevel, datasetId, datasetLocation,
-         datasetProjectId, dataSourceType, domains, encryptionStatus,
-         expirationTime, failedColumnCount, fullResource, lastModifiedTime,
-         name, otherInfoTypes, predictedInfoTypes, profileLastGenerated,
+@dynamic cluster, configSnapshot, createTime, databaseId, dataRiskLevel,
+         datasetId, datasetLocation, datasetProjectId, dataSourceType,
+         dataStorageLocations, domains, encryptionStatus, expirationTime,
+         failedColumnCount, fullResource, lastModifiedTime, name,
+         otherInfoTypes, predictedInfoTypes, profileLastGenerated,
          profileStatus, projectDataProfile, relatedResources, resourceLabels,
          resourceVisibility, rowCount, sampleFindingsTable, scannedColumnCount,
-         sensitivityScore, state, tableId, tableSizeBytes, tags;
+         schemaId, sensitivityScore, state, tableId, tableSizeBytes, tags;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
+    @"dataStorageLocations" : [NSString class],
     @"domains" : [GTLRDLP_GooglePrivacyDlpV2Domain class],
     @"otherInfoTypes" : [GTLRDLP_GooglePrivacyDlpV2OtherInfoTypeSummary class],
     @"predictedInfoTypes" : [GTLRDLP_GooglePrivacyDlpV2InfoTypeSummary class],

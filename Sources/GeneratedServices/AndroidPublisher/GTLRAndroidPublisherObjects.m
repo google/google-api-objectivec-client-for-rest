@@ -476,6 +476,7 @@ NSString * const kGTLRAndroidPublisher_ReleaseSummary_ReleaseLifecycleState_Rele
 NSString * const kGTLRAndroidPublisher_ReleaseSummary_ReleaseLifecycleState_ReleaseLifecycleStateNotApproved = @"RELEASE_LIFECYCLE_STATE_NOT_APPROVED";
 NSString * const kGTLRAndroidPublisher_ReleaseSummary_ReleaseLifecycleState_ReleaseLifecycleStateNotSentForReview = @"RELEASE_LIFECYCLE_STATE_NOT_SENT_FOR_REVIEW";
 NSString * const kGTLRAndroidPublisher_ReleaseSummary_ReleaseLifecycleState_ReleaseLifecycleStatePublished = @"RELEASE_LIFECYCLE_STATE_PUBLISHED";
+NSString * const kGTLRAndroidPublisher_ReleaseSummary_ReleaseLifecycleState_ReleaseLifecycleStateQueued = @"RELEASE_LIFECYCLE_STATE_QUEUED";
 NSString * const kGTLRAndroidPublisher_ReleaseSummary_ReleaseLifecycleState_ReleaseLifecycleStateUnspecified = @"RELEASE_LIFECYCLE_STATE_UNSPECIFIED";
 
 // GTLRAndroidPublisher_RotateAppSigningKeyRequest.keyRotationReason
@@ -576,6 +577,13 @@ NSString * const kGTLRAndroidPublisher_TrackRelease_Status_Draft = @"draft";
 NSString * const kGTLRAndroidPublisher_TrackRelease_Status_Halted = @"halted";
 NSString * const kGTLRAndroidPublisher_TrackRelease_Status_InProgress = @"inProgress";
 NSString * const kGTLRAndroidPublisher_TrackRelease_Status_StatusUnspecified = @"statusUnspecified";
+
+// GTLRAndroidPublisher_TransitionInfo.transitionState
+NSString * const kGTLRAndroidPublisher_TransitionInfo_TransitionState_Canceled = @"CANCELED";
+NSString * const kGTLRAndroidPublisher_TransitionInfo_TransitionState_Completed = @"COMPLETED";
+NSString * const kGTLRAndroidPublisher_TransitionInfo_TransitionState_InProgress = @"IN_PROGRESS";
+NSString * const kGTLRAndroidPublisher_TransitionInfo_TransitionState_Scheduled = @"SCHEDULED";
+NSString * const kGTLRAndroidPublisher_TransitionInfo_TransitionState_TransitionStateUnspecified = @"TRANSITION_STATE_UNSPECIFIED";
 
 // GTLRAndroidPublisher_UpdateAppStoreHostedAppPublishStatusRequest.publishState
 NSString * const kGTLRAndroidPublisher_UpdateAppStoreHostedAppPublishStatusRequest_PublishState_AppStoreAppPublishStatePublished = @"APP_STORE_APP_PUBLISH_STATE_PUBLISHED";
@@ -708,6 +716,25 @@ NSString * const kGTLRAndroidPublisher_UsesConfiguration_RequiredTouchscreenType
 
 @implementation GTLRAndroidPublisher_ActivateBasePlanRequest
 @dynamic basePlanId, latencyTolerance, packageName, productId;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAndroidPublisher_ActivateOfferTargetingRequest
+//
+
+@implementation GTLRAndroidPublisher_ActivateOfferTargetingRequest
+@dynamic offerId;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAndroidPublisher_ActivateOfferTargetingResponse
+//
+
+@implementation GTLRAndroidPublisher_ActivateOfferTargetingResponse
 @end
 
 
@@ -1115,8 +1142,8 @@ NSString * const kGTLRAndroidPublisher_UsesConfiguration_RequiredTouchscreenType
 //
 
 @implementation GTLRAndroidPublisher_AutoRenewingPlan
-@dynamic autoRenewEnabled, installmentDetails, priceChangeDetails,
-         priceStepUpConsentDetails, recurringPrice;
+@dynamic autoRenewEnabled, installmentDetails, planTransitionDetails,
+         priceChangeDetails, priceStepUpConsentDetails, recurringPrice;
 @end
 
 
@@ -1137,7 +1164,7 @@ NSString * const kGTLRAndroidPublisher_UsesConfiguration_RequiredTouchscreenType
 @implementation GTLRAndroidPublisher_BasePlan
 @dynamic autoRenewingBasePlanType, basePlanId, installmentsBasePlanType,
          offerTags, otherRegionsConfig, prepaidBasePlanType, regionalConfigs,
-         state;
+         state, transitionTargetConfig;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
@@ -1742,7 +1769,12 @@ NSString * const kGTLRAndroidPublisher_UsesConfiguration_RequiredTouchscreenType
 //
 
 @implementation GTLRAndroidPublisher_CancellationContext
-@dynamic cancellationType;
+@dynamic cancellationType, ETag;
+
++ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
+  return @{ @"ETag" : @"etag" };
+}
+
 @end
 
 
@@ -1763,6 +1795,30 @@ NSString * const kGTLRAndroidPublisher_UsesConfiguration_RequiredTouchscreenType
 
 @implementation GTLRAndroidPublisher_CancelOneTimeProductOfferRequest
 @dynamic latencyTolerance, offerId, packageName, productId, purchaseOptionId;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAndroidPublisher_CancelPlanTransitionRequest
+//
+
+@implementation GTLRAndroidPublisher_CancelPlanTransitionRequest
+@dynamic ETag, productId;
+
++ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
+  return @{ @"ETag" : @"etag" };
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAndroidPublisher_CancelPlanTransitionResponse
+//
+
+@implementation GTLRAndroidPublisher_CancelPlanTransitionResponse
 @end
 
 
@@ -1804,10 +1860,11 @@ NSString * const kGTLRAndroidPublisher_UsesConfiguration_RequiredTouchscreenType
 @dynamic activeVersionNames, appCategory, appContactInformation, appSubcategory,
          deliveryToken, developerDetails, deviceCompatibilityRequirements,
          excludedDevicesByIdentifier, excludedDevicesBySelector,
-         firstReleaseDate, hasInAppAds, hasInAppPurchases, iarcCertificateId,
-         isAdultOnlyAudience, lastPublishTime, localizedStoreListings,
-         packageName, permissions, permissionsSdk23, priceInTheUnitedStates,
-         privacyPolicyUrl, salePriceInTheUnitedStates;
+         firstReleaseDate, firstReleaseDateInTheUnitedStates, hasInAppAds,
+         hasInAppPurchases, iarcCertificateId, isAdultOnlyAudience,
+         lastPublishTime, localizedStoreListings, packageName, permissions,
+         permissionsSdk23, priceInTheUnitedStates, privacyPolicyUrl,
+         salePriceInTheUnitedStates;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
@@ -2056,6 +2113,25 @@ NSString * const kGTLRAndroidPublisher_UsesConfiguration_RequiredTouchscreenType
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAndroidPublisher_DeactivateOfferTargetingRequest
+//
+
+@implementation GTLRAndroidPublisher_DeactivateOfferTargetingRequest
+@dynamic offerId;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAndroidPublisher_DeactivateOfferTargetingResponse
+//
+
+@implementation GTLRAndroidPublisher_DeactivateOfferTargetingResponse
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAndroidPublisher_DeactivateOneTimeProductOfferRequest
 //
 
@@ -2143,6 +2219,15 @@ NSString * const kGTLRAndroidPublisher_UsesConfiguration_RequiredTouchscreenType
   return map;
 }
 
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAndroidPublisher_DefiniteTransition
+//
+
+@implementation GTLRAndroidPublisher_DefiniteTransition
 @end
 
 
@@ -2240,6 +2325,16 @@ NSString * const kGTLRAndroidPublisher_UsesConfiguration_RequiredTouchscreenType
 //
 
 @implementation GTLRAndroidPublisher_DeveloperInitiatedCancellation
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAndroidPublisher_DeveloperTargetedOffer
+//
+
+@implementation GTLRAndroidPublisher_DeveloperTargetedOffer
+@dynamic activateTime, offerId;
 @end
 
 
@@ -4064,6 +4159,16 @@ NSString * const kGTLRAndroidPublisher_UsesConfiguration_RequiredTouchscreenType
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAndroidPublisher_PlanTransitionDetails
+//
+
+@implementation GTLRAndroidPublisher_PlanTransitionDetails
+@dynamic basePlanId, offerId, productId, transitionInfo;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAndroidPublisher_PointsDetails
 //
 
@@ -4667,6 +4772,25 @@ NSString * const kGTLRAndroidPublisher_UsesConfiguration_RequiredTouchscreenType
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAndroidPublisher_RetentionPerUserTargetingRule
+//
+
+@implementation GTLRAndroidPublisher_RetentionPerUserTargetingRule
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAndroidPublisher_RetentionTargetingRule
+//
+
+@implementation GTLRAndroidPublisher_RetentionTargetingRule
+@dynamic allowMultipleClaims, minDuration, minOfferCooldownDuration, scope;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAndroidPublisher_Review
 //
 
@@ -4737,7 +4861,12 @@ NSString * const kGTLRAndroidPublisher_UsesConfiguration_RequiredTouchscreenType
 //
 
 @implementation GTLRAndroidPublisher_RevocationContext
-@dynamic fullRefund, itemBasedRefund, proratedRefund;
+@dynamic ETag, fullRefund, itemBasedRefund, proratedRefund;
+
++ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
+  return @{ @"ETag" : @"etag" };
+}
+
 @end
 
 
@@ -4834,6 +4963,32 @@ NSString * const kGTLRAndroidPublisher_UsesConfiguration_RequiredTouchscreenType
 //
 
 @implementation GTLRAndroidPublisher_SafetyLabelsUpdateResponse
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAndroidPublisher_SchedulePlanTransitionRequest
+//
+
+@implementation GTLRAndroidPublisher_SchedulePlanTransitionRequest
+@dynamic definiteTransition, earliestTransitionEffectiveTime, ETag, productId,
+         tentativeTransition;
+
++ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
+  return @{ @"ETag" : @"etag" };
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAndroidPublisher_SchedulePlanTransitionResponse
+//
+
+@implementation GTLRAndroidPublisher_SchedulePlanTransitionResponse
+@dynamic planTransitionDetails;
 @end
 
 
@@ -5069,8 +5224,9 @@ NSString * const kGTLRAndroidPublisher_UsesConfiguration_RequiredTouchscreenType
 //
 
 @implementation GTLRAndroidPublisher_SubscriptionOffer
-@dynamic basePlanId, offerId, offerTags, otherRegionsConfig, packageName,
-         phases, productId, regionalConfigs, state, targeting;
+@dynamic basePlanId, endTime, offerId, offerTags, otherRegionsConfig,
+         packageName, phases, productId, regionalConfigs, startTime, state,
+         targeting;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
@@ -5108,7 +5264,7 @@ NSString * const kGTLRAndroidPublisher_UsesConfiguration_RequiredTouchscreenType
 //
 
 @implementation GTLRAndroidPublisher_SubscriptionOfferTargeting
-@dynamic acquisitionRule, upgradeRule;
+@dynamic acquisitionRule, retentionPerUserRule, retentionRule, upgradeRule;
 @end
 
 
@@ -5119,8 +5275,17 @@ NSString * const kGTLRAndroidPublisher_UsesConfiguration_RequiredTouchscreenType
 
 @implementation GTLRAndroidPublisher_SubscriptionPurchaseLineItem
 @dynamic autoRenewingPlan, deferredItemRemoval, deferredItemReplacement,
-         expiryTime, itemReplacement, latestSuccessfulOrderId, offerDetails,
-         offerPhase, prepaidPlan, productId, signupPromotion;
+         developerTargetedOffers, expiryTime, itemReplacement,
+         latestSuccessfulOrderId, offerDetails, offerPhase, prepaidPlan,
+         productId, signupPromotion;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"developerTargetedOffers" : [GTLRAndroidPublisher_DeveloperTargetedOffer class]
+  };
+  return map;
+}
+
 @end
 
 
@@ -5346,6 +5511,15 @@ NSString * const kGTLRAndroidPublisher_UsesConfiguration_RequiredTouchscreenType
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRAndroidPublisher_TentativeTransition
+//
+
+@implementation GTLRAndroidPublisher_TentativeTransition
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRAndroidPublisher_Testers
 //
 
@@ -5527,6 +5701,26 @@ NSString * const kGTLRAndroidPublisher_UsesConfiguration_RequiredTouchscreenType
 
 @implementation GTLRAndroidPublisher_TrackTargetedCountry
 @dynamic countryCode;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAndroidPublisher_TransitionInfo
+//
+
+@implementation GTLRAndroidPublisher_TransitionInfo
+@dynamic expectedTransitionTime, price, transitionState;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRAndroidPublisher_TransitionTargetConfig
+//
+
+@implementation GTLRAndroidPublisher_TransitionTargetConfig
+@dynamic basePlanId, productId;
 @end
 
 

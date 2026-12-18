@@ -79,6 +79,7 @@
 @class GTLRDataproc_ExecutorSummary_Resources;
 @class GTLRDataproc_Expr;
 @class GTLRDataproc_FallbackReason;
+@class GTLRDataproc_FieldVisibility;
 @class GTLRDataproc_FlexibleInstanceGroupConfig;
 @class GTLRDataproc_FlinkJob;
 @class GTLRDataproc_FlinkJob_Properties;
@@ -124,6 +125,7 @@
 @class GTLRDataproc_JupyterConfig;
 @class GTLRDataproc_KerberosConfig;
 @class GTLRDataproc_KubernetesClusterConfig;
+@class GTLRDataproc_KubernetesJobOperationMetadata_Labels;
 @class GTLRDataproc_KubernetesSoftwareConfig;
 @class GTLRDataproc_KubernetesSoftwareConfig_ComponentVersion;
 @class GTLRDataproc_KubernetesSoftwareConfig_Properties;
@@ -864,12 +866,12 @@ FOUNDATION_EXTERN NSString * const kGTLRDataproc_FlexibleInstanceGroupConfig_Har
  *  approximately 8GB of memory per vCPU (e.g. high-memory machine types) and
  *  higher-tier disk configurations (e.g. higher IOPS and throughput).Candidate
  *  machine types include n4-highmem, n4d-highmem, n2-highmem, and n2d-highmem
- *  (Rank 0), and c4-highmem and c4d-highmem (Rank 1) (for requested core counts
- *  2, 4, 8, 16, 32). n4, n4d, c4, and c4d use Hyperdisk Balanced with
- *  provisioned storage, whereas n2 and n2d use SSD persistent disks.Warning:
- *  The specific machine families and types selected for this hardware class are
- *  subject to change. Users should not take a dependency on the underlying
- *  machine type selection.
+ *  (Rank 0), and c4-highmem, c4d-highmem, and c2d-highmem (Rank 1) (for
+ *  requested core counts 2, 4, 8, 16, 32). n4, n4d, c4, and c4d use Hyperdisk
+ *  Balanced with provisioned storage, whereas n2, n2d, and c2d use SSD
+ *  persistent disks.Warning: The specific machine families and types selected
+ *  for this hardware class are subject to change. Users should not take a
+ *  dependency on the underlying machine type selection.
  *
  *  Value: "PERFORMANCE"
  */
@@ -878,11 +880,11 @@ FOUNDATION_EXTERN NSString * const kGTLRDataproc_FlexibleInstanceGroupConfig_Har
  *  Standard hardware class. Provides a balanced compute configuration with
  *  approximately 4GB of memory per vCPU and standard disk storage
  *  tiers.Candidate machine types include n4-standard, n4d-standard,
- *  n2-standard, and n2d-standard (Rank 0), and c4-standard and c4d-standard
- *  (Rank 1) (for requested core counts 2, 4, 8, 16, 32).Warning: The specific
- *  machine families and types selected for this hardware class are subject to
- *  change. Users should not take a dependency on the underlying machine type
- *  selection.
+ *  n2-standard, and n2d-standard (Rank 0), and c4-standard, c4d-standard, and
+ *  c2d-standard (Rank 1) (for requested core counts 2, 4, 8, 16, 32).Warning:
+ *  The specific machine families and types selected for this hardware class are
+ *  subject to change. Users should not take a dependency on the underlying
+ *  machine type selection.
  *
  *  Value: "STANDARD"
  */
@@ -1134,6 +1136,34 @@ FOUNDATION_EXTERN NSString * const kGTLRDataproc_JupyterConfig_Kernel_Python;
 FOUNDATION_EXTERN NSString * const kGTLRDataproc_JupyterConfig_Kernel_Scala;
 
 // ----------------------------------------------------------------------------
+// GTLRDataproc_KubernetesJobOperationMetadata.operationType
+
+/**
+ *  Create KubernetesJob operation type.
+ *
+ *  Value: "CREATE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDataproc_KubernetesJobOperationMetadata_OperationType_Create;
+/**
+ *  Delete KubernetesJob operation type.
+ *
+ *  Value: "DELETE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDataproc_KubernetesJobOperationMetadata_OperationType_Delete;
+/**
+ *  KubernetesJob operation type is unknown.
+ *
+ *  Value: "KUBERNETES_JOB_OPERATION_TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDataproc_KubernetesJobOperationMetadata_OperationType_KubernetesJobOperationTypeUnspecified;
+/**
+ *  Update KubernetesJob operation type.
+ *
+ *  Value: "UPDATE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDataproc_KubernetesJobOperationMetadata_OperationType_Update;
+
+// ----------------------------------------------------------------------------
 // GTLRDataproc_LoggingConfig_DriverLogLevels.driverLogLevel
 
 /**
@@ -1190,6 +1220,30 @@ FOUNDATION_EXTERN NSString * const kGTLRDataproc_LoggingConfig_DriverLogLevels_D
  *  Value: "WARN"
  */
 FOUNDATION_EXTERN NSString * const kGTLRDataproc_LoggingConfig_DriverLogLevels_DriverLogLevel_Warn;
+
+// ----------------------------------------------------------------------------
+// GTLRDataproc_McpToolVisibility.visibilityEnforcementStrategy
+
+/**
+ *  The principal must satisfy both API-level tool-level) visibility
+ *  restrictions.
+ *
+ *  Value: "COMBINE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDataproc_McpToolVisibility_VisibilityEnforcementStrategy_Combine;
+/**
+ *  Bypasses the API-level visibility restrictions check; access is determined
+ *  solely by the tool-level visibility restrictions.
+ *
+ *  Value: "OVERRIDE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDataproc_McpToolVisibility_VisibilityEnforcementStrategy_Override;
+/**
+ *  Default. Equivalent to COMBINE.
+ *
+ *  Value: "VISIBILITY_ENFORCEMENT_STRATEGY_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRDataproc_McpToolVisibility_VisibilityEnforcementStrategy_VisibilityEnforcementStrategyUnspecified;
 
 // ----------------------------------------------------------------------------
 // GTLRDataproc_Metric.metricSource
@@ -1255,7 +1309,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDataproc_Metric_MetricSource_Yarn;
 // GTLRDataproc_MultiZoneConfig.targetShape
 
 /**
- *  Instances may exist in any Zones within the Region.
+ *  Instances may exist in any zone within the region.
  *
  *  Value: "ANY"
  */
@@ -2680,7 +2734,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDataproc_YarnApplication_State_Submitted
 @property(nonatomic, strong, nullable) GTLRDataproc_AutoscalingPolicy_Labels *labels;
 
 /**
- *  Output only. The "resource name" of the autoscaling policy, as described in
+ *  Identifier. The "resource name" of the autoscaling policy, as described in
  *  https://cloud.google.com/apis/design/resource_names. For
  *  projects.regions.autoscalingPolicies, the resource name of the policy has
  *  the following format:
@@ -2876,7 +2930,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDataproc_YarnApplication_State_Submitted
  */
 @property(nonatomic, strong, nullable) GTLRDataproc_Batch_Labels *labels;
 
-/** Output only. The resource name of the batch. */
+/** Identifier. The resource name of the batch. */
 @property(nonatomic, copy, nullable) NSString *name;
 
 /**
@@ -4191,8 +4245,8 @@ FOUNDATION_EXTERN NSString * const kGTLRDataproc_YarnApplication_State_Submitted
  *  This field cannot be set on a batch workload. Minimum value is 10 minutes;
  *  maximum value is 14 days (see JSON representation of Duration
  *  (https://developers.google.com/protocol-buffers/docs/proto3#json)). Defaults
- *  to 1 hour if not set. If both ttl and idle_ttl are specified for an
- *  interactive session, the conditions are treated as OR conditions: the
+ *  to 1 hour if not set. For an interactive session, both ttl and idle_ttl
+ *  (including their default values when omitted) apply as OR conditions: the
  *  workload will be terminated when it has been idle for idle_ttl or when ttl
  *  has been exceeded, whichever occurs first.
  */
@@ -4234,19 +4288,22 @@ FOUNDATION_EXTERN NSString * const kGTLRDataproc_YarnApplication_State_Submitted
 @property(nonatomic, copy, nullable) NSString *subnetworkUri;
 
 /**
- *  Optional. The duration after which the workload will be terminated,
+ *  Optional. The duration after which the workload will be terminated, measured
+ *  from workload creation (including provisioning and any queue wait time),
  *  specified as the JSON representation for Duration
  *  (https://protobuf.dev/programming-guides/proto3/#json). When the workload
  *  exceeds this duration, it will be unconditionally terminated without waiting
- *  for ongoing work to finish. If ttl is not specified for a batch workload,
- *  the workload will be allowed to run until it exits naturally (or run forever
- *  without exiting). If ttl is not specified for an interactive session, it
- *  defaults to 24 hours. If ttl is not specified for a batch that uses 2.1+
- *  runtime version, it defaults to 4 hours. Minimum value is 10 minutes;
- *  maximum value is 14 days. If both ttl and idle_ttl are specified (for an
- *  interactive session), the conditions are treated as OR conditions: the
- *  workload will be terminated when it has been idle for idle_ttl or when ttl
- *  has been exceeded, whichever occurs first.
+ *  for ongoing work to finish. If ttl is not specified for an interactive
+ *  session, it defaults to 1 hour for 4.0+ runtime versions, or 24 hours for
+ *  earlier runtime versions. If ttl is not specified for a batch workload, it
+ *  defaults to 1 hour for 4.0+ runtime versions, or 4 hours for earlier runtime
+ *  versions (except Spark 1.0, 1.1, and 2.0 runtime versions, where the
+ *  workload is allowed to run until it exits naturally, or run forever without
+ *  exiting). Minimum value is 10 minutes; maximum value is 14 days. For an
+ *  interactive session, both ttl and idle_ttl (including their default values
+ *  when omitted) apply as OR conditions: the workload will be terminated when
+ *  it has been idle for idle_ttl or when ttl has been exceeded, whichever
+ *  occurs first.
  */
 @property(nonatomic, strong, nullable) GTLRDuration *ttl;
 
@@ -4831,6 +4888,21 @@ FOUNDATION_EXTERN NSString * const kGTLRDataproc_YarnApplication_State_Submitted
 
 
 /**
+ *  Visibility rules for individual tool parameters (fields). This allows
+ *  producers to hide specific fields in tools/list and tools/call.
+ */
+@interface GTLRDataproc_FieldVisibility : GTLRObject
+
+/** The visibility restriction labels for this field (comma-separated). */
+@property(nonatomic, copy, nullable) NSString *restriction;
+
+/** The name of the parameter in the input_schema or output_schema. */
+@property(nonatomic, copy, nullable) NSString *selector;
+
+@end
+
+
+/**
  *  The configuration for High Obtainability (HO) flexible instance groups.
  *  Flexible instance group configs serve as the single source of truth for
  *  desired state.
@@ -4866,19 +4938,19 @@ FOUNDATION_EXTERN NSString * const kGTLRDataproc_YarnApplication_State_Submitted
  *        with approximately 8GB of memory per vCPU (e.g. high-memory machine
  *        types) and higher-tier disk configurations (e.g. higher IOPS and
  *        throughput).Candidate machine types include n4-highmem, n4d-highmem,
- *        n2-highmem, and n2d-highmem (Rank 0), and c4-highmem and c4d-highmem
- *        (Rank 1) (for requested core counts 2, 4, 8, 16, 32). n4, n4d, c4, and
- *        c4d use Hyperdisk Balanced with provisioned storage, whereas n2 and
- *        n2d use SSD persistent disks.Warning: The specific machine families
- *        and types selected for this hardware class are subject to change.
- *        Users should not take a dependency on the underlying machine type
- *        selection. (Value: "PERFORMANCE")
+ *        n2-highmem, and n2d-highmem (Rank 0), and c4-highmem, c4d-highmem, and
+ *        c2d-highmem (Rank 1) (for requested core counts 2, 4, 8, 16, 32). n4,
+ *        n4d, c4, and c4d use Hyperdisk Balanced with provisioned storage,
+ *        whereas n2, n2d, and c2d use SSD persistent disks.Warning: The
+ *        specific machine families and types selected for this hardware class
+ *        are subject to change. Users should not take a dependency on the
+ *        underlying machine type selection. (Value: "PERFORMANCE")
  *    @arg @c kGTLRDataproc_FlexibleInstanceGroupConfig_HardwareClass_Standard
  *        Standard hardware class. Provides a balanced compute configuration
  *        with approximately 4GB of memory per vCPU and standard disk storage
  *        tiers.Candidate machine types include n4-standard, n4d-standard,
- *        n2-standard, and n2d-standard (Rank 0), and c4-standard and
- *        c4d-standard (Rank 1) (for requested core counts 2, 4, 8, 16,
+ *        n2-standard, and n2d-standard (Rank 0), and c4-standard, c4d-standard,
+ *        and c2d-standard (Rank 1) (for requested core counts 2, 4, 8, 16,
  *        32).Warning: The specific machine families and types selected for this
  *        hardware class are subject to change. Users should not take a
  *        dependency on the underlying machine type selection. (Value:
@@ -6711,6 +6783,67 @@ FOUNDATION_EXTERN NSString * const kGTLRDataproc_YarnApplication_State_Submitted
 
 
 /**
+ *  Metadata describing the KubernetesJob operation.
+ */
+@interface GTLRDataproc_KubernetesJobOperationMetadata : GTLRObject
+
+/** Output only. The time when the operation was created. */
+@property(nonatomic, strong, nullable) GTLRDateTime *createTime;
+
+/**
+ *  Output only. Short description of the operation.
+ *
+ *  Remapped to 'descriptionProperty' to avoid NSObject's 'description'.
+ */
+@property(nonatomic, copy, nullable) NSString *descriptionProperty;
+
+/** Output only. The time when the operation finished. */
+@property(nonatomic, strong, nullable) GTLRDateTime *doneTime;
+
+/** Output only. Name of the kubernetes job for the operation. */
+@property(nonatomic, copy, nullable) NSString *kubernetesJob;
+
+/** Output only. KubernetesJob UUID for the operation. */
+@property(nonatomic, copy, nullable) NSString *kubernetesJobUuid;
+
+/** Output only. Labels associated with the operation. */
+@property(nonatomic, strong, nullable) GTLRDataproc_KubernetesJobOperationMetadata_Labels *labels;
+
+/**
+ *  Output only. The operation type.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRDataproc_KubernetesJobOperationMetadata_OperationType_Create
+ *        Create KubernetesJob operation type. (Value: "CREATE")
+ *    @arg @c kGTLRDataproc_KubernetesJobOperationMetadata_OperationType_Delete
+ *        Delete KubernetesJob operation type. (Value: "DELETE")
+ *    @arg @c kGTLRDataproc_KubernetesJobOperationMetadata_OperationType_KubernetesJobOperationTypeUnspecified
+ *        KubernetesJob operation type is unknown. (Value:
+ *        "KUBERNETES_JOB_OPERATION_TYPE_UNSPECIFIED")
+ *    @arg @c kGTLRDataproc_KubernetesJobOperationMetadata_OperationType_Update
+ *        Update KubernetesJob operation type. (Value: "UPDATE")
+ */
+@property(nonatomic, copy, nullable) NSString *operationType;
+
+/** Output only. Warnings encountered during operation execution. */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *warnings;
+
+@end
+
+
+/**
+ *  Output only. Labels associated with the operation.
+ *
+ *  @note This class is documented as having more properties of NSString. Use @c
+ *        -additionalJSONKeys and @c -additionalPropertyForName: to get the list
+ *        of properties and then fetch them; or @c -additionalProperties to
+ *        fetch them all at once.
+ */
+@interface GTLRDataproc_KubernetesJobOperationMetadata_Labels : GTLRObject
+@end
+
+
+/**
  *  The software configuration for this Dataproc cluster running on Kubernetes.
  */
 @interface GTLRDataproc_KubernetesSoftwareConfig : GTLRObject
@@ -7175,6 +7308,43 @@ FOUNDATION_EXTERN NSString * const kGTLRDataproc_YarnApplication_State_Submitted
 
 
 /**
+ *  Profile describing the visibility restriction of an MCP tool. Key:
+ *  "google.com/tool.profiles/visibility.restriction"
+ */
+@interface GTLRDataproc_McpToolVisibility : GTLRObject
+
+/** A list of field-level visibility restrictions. */
+@property(nonatomic, strong, nullable) NSArray<GTLRDataproc_FieldVisibility *> *fieldVisibility;
+
+/**
+ *  The strategy used to enforce visibility restrictions. DO NOT USE. This field
+ *  is not yet implemented.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRDataproc_McpToolVisibility_VisibilityEnforcementStrategy_Combine
+ *        The principal must satisfy both API-level tool-level) visibility
+ *        restrictions. (Value: "COMBINE")
+ *    @arg @c kGTLRDataproc_McpToolVisibility_VisibilityEnforcementStrategy_Override
+ *        Bypasses the API-level visibility restrictions check; access is
+ *        determined solely by the tool-level visibility restrictions. (Value:
+ *        "OVERRIDE")
+ *    @arg @c kGTLRDataproc_McpToolVisibility_VisibilityEnforcementStrategy_VisibilityEnforcementStrategyUnspecified
+ *        Default. Equivalent to COMBINE. (Value:
+ *        "VISIBILITY_ENFORCEMENT_STRATEGY_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *visibilityEnforcementStrategy;
+
+/**
+ *  The visibility restriction labels for the tool itself (e.g.,
+ *  "PRODUCER_DEFINED_PREVIEW"). Multiple labels can be provided as a
+ *  comma-separated string.
+ */
+@property(nonatomic, copy, nullable) NSString *visibilityRestriction;
+
+@end
+
+
+/**
  *  GTLRDataproc_MemoryMetrics
  */
 @interface GTLRDataproc_MemoryMetrics : GTLRObject
@@ -7305,7 +7475,7 @@ FOUNDATION_EXTERN NSString * const kGTLRDataproc_YarnApplication_State_Submitted
  *
  *  Likely values:
  *    @arg @c kGTLRDataproc_MultiZoneConfig_TargetShape_Any Instances may exist
- *        in any Zones within the Region. (Value: "ANY")
+ *        in any zone within the region. (Value: "ANY")
  *    @arg @c kGTLRDataproc_MultiZoneConfig_TargetShape_TargetShapeUnspecified
  *        Target shape is unspecified. Setting this will cause error. (Value:
  *        "TARGET_SHAPE_UNSPECIFIED")
@@ -13154,7 +13324,7 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) GTLRDataproc_WorkflowTemplate_Labels *labels;
 
 /**
- *  Output only. The resource name of the workflow template, as described in
+ *  Identifier. The resource name of the workflow template, as described in
  *  https://cloud.google.com/apis/design/resource_names. For
  *  projects.regions.workflowTemplates, the resource name of the template has
  *  the following format:

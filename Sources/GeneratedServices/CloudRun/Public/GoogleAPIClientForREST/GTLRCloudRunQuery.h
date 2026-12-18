@@ -598,8 +598,8 @@ NS_ASSUME_NONNULL_BEGIN
 @end
 
 /**
- *  Returns permissions that a caller has on the specified Project. There are no
- *  permissions required for making this API call.
+ *  Returns permissions that a caller has on the specified Instance. There are
+ *  no permissions required for making this API call.
  *
  *  Method: run.projects.locations.instances.testIamPermissions
  *
@@ -620,8 +620,8 @@ NS_ASSUME_NONNULL_BEGIN
 /**
  *  Fetches a @c GTLRCloudRun_GoogleIamV1TestIamPermissionsResponse.
  *
- *  Returns permissions that a caller has on the specified Project. There are no
- *  permissions required for making this API call.
+ *  Returns permissions that a caller has on the specified Instance. There are
+ *  no permissions required for making this API call.
  *
  *  @param object The @c GTLRCloudRun_GoogleIamV1TestIamPermissionsRequest to
  *    include in the query.

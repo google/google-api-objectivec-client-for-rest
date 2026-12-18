@@ -760,7 +760,7 @@ NS_ASSUME_NONNULL_BEGIN
 @property(nonatomic, assign) BOOL allowMissing;
 
 /**
- *  Output only. Name of the `Automation`. Format is
+ *  Identifier. Name of the `Automation`. Format is
  *  `projects/{project}/locations/{location}/deliveryPipelines/{delivery_pipeline}/automations/{automation}`.
  */
 @property(nonatomic, copy, nullable) NSString *name;
@@ -802,7 +802,7 @@ NS_ASSUME_NONNULL_BEGIN
  *  Updates the parameters of a single Automation resource.
  *
  *  @param object The @c GTLRCloudDeploy_Automation to include in the query.
- *  @param name Output only. Name of the `Automation`. Format is
+ *  @param name Identifier. Name of the `Automation`. Format is
  *    `projects/{project}/locations/{location}/deliveryPipelines/{delivery_pipeline}/automations/{automation}`.
  *
  *  @return GTLRCloudDeployQuery_ProjectsLocationsDeliveryPipelinesAutomationsPatch

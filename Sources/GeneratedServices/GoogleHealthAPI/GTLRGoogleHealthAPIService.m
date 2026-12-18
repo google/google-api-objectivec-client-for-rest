@@ -27,12 +27,16 @@ NSString * const kGTLRAuthScopeGoogleHealthAPIGooglehealthLoggedSymptomsWriteonl
 NSString * const kGTLRAuthScopeGoogleHealthAPIGooglehealthMindfulnessReadonly = @"https://www.googleapis.com/auth/googlehealth.mindfulness.readonly";
 NSString * const kGTLRAuthScopeGoogleHealthAPIGooglehealthMindfulnessWriteonly = @"https://www.googleapis.com/auth/googlehealth.mindfulness.writeonly";
 NSString * const kGTLRAuthScopeGoogleHealthAPIGooglehealthNutritionWriteonly = @"https://www.googleapis.com/auth/googlehealth.nutrition.writeonly";
+NSString * const kGTLRAuthScopeGoogleHealthAPIGooglehealthPregnancyReadonly = @"https://www.googleapis.com/auth/googlehealth.pregnancy.readonly";
+NSString * const kGTLRAuthScopeGoogleHealthAPIGooglehealthPregnancyWriteonly = @"https://www.googleapis.com/auth/googlehealth.pregnancy.writeonly";
 NSString * const kGTLRAuthScopeGoogleHealthAPIGooglehealthProfileReadonly = @"https://www.googleapis.com/auth/googlehealth.profile.readonly";
 NSString * const kGTLRAuthScopeGoogleHealthAPIGooglehealthProfileWriteonly = @"https://www.googleapis.com/auth/googlehealth.profile.writeonly";
 NSString * const kGTLRAuthScopeGoogleHealthAPIGooglehealthReproductiveHealthReadonly = @"https://www.googleapis.com/auth/googlehealth.reproductive_health.readonly";
 NSString * const kGTLRAuthScopeGoogleHealthAPIGooglehealthReproductiveHealthWriteonly = @"https://www.googleapis.com/auth/googlehealth.reproductive_health.writeonly";
 NSString * const kGTLRAuthScopeGoogleHealthAPIGooglehealthSettingsReadonly = @"https://www.googleapis.com/auth/googlehealth.settings.readonly";
 NSString * const kGTLRAuthScopeGoogleHealthAPIGooglehealthSettingsWriteonly = @"https://www.googleapis.com/auth/googlehealth.settings.writeonly";
+NSString * const kGTLRAuthScopeGoogleHealthAPIGooglehealthSexualHealthReadonly = @"https://www.googleapis.com/auth/googlehealth.sexual_health.readonly";
+NSString * const kGTLRAuthScopeGoogleHealthAPIGooglehealthSexualHealthWriteonly = @"https://www.googleapis.com/auth/googlehealth.sexual_health.writeonly";
 NSString * const kGTLRAuthScopeGoogleHealthAPIGooglehealthSleepReadonly = @"https://www.googleapis.com/auth/googlehealth.sleep.readonly";
 NSString * const kGTLRAuthScopeGoogleHealthAPIGooglehealthSleepWriteonly = @"https://www.googleapis.com/auth/googlehealth.sleep.writeonly";
 

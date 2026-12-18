@@ -125,6 +125,25 @@
 
 @end
 
+@implementation GTLRCCAIPlatformQuery_ProjectsLocationsContactCentersPhoneNumbersList
+
+@dynamic pageSize, pageToken, parent;
+
++ (instancetype)queryWithParent:(NSString *)parent {
+  NSArray *pathParams = @[ @"parent" ];
+  NSString *pathURITemplate = @"v1alpha1/{+parent}/phoneNumbers";
+  GTLRCCAIPlatformQuery_ProjectsLocationsContactCentersPhoneNumbersList *query =
+    [[self alloc] initWithPathURITemplate:pathURITemplate
+                               HTTPMethod:nil
+                       pathParameterNames:pathParams];
+  query.parent = parent;
+  query.expectedObjectClass = [GTLRCCAIPlatform_ListPhoneNumbersResponse class];
+  query.loggingName = @"contactcenteraiplatform.projects.locations.contactCenters.phoneNumbers.list";
+  return query;
+}
+
+@end
+
 @implementation GTLRCCAIPlatformQuery_ProjectsLocationsGenerateShifts
 
 @dynamic parent;

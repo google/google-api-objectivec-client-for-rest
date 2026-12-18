@@ -4708,8 +4708,9 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudAlloyDBAdmin_WeeklySchedule_DaysOfW
 @property(nonatomic, strong, nullable) GTLRDuration *backupWindow;
 
 /**
- *  Whether automated automated backups are enabled. If not set, defaults to
- *  true.
+ *  Whether automated backups are enabled. Automated backups are disabled by
+ *  default; if not set, defaults to false. Must be explicitly set to true to
+ *  enable automated backups.
  *
  *  Uses NSNumber of boolValue.
  */
@@ -5235,11 +5236,13 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudAlloyDBAdmin_WeeklySchedule_DaysOfW
 @property(nonatomic, strong, nullable) GTLRCloudAlloyDBAdmin_Cluster_Annotations *annotations;
 
 /**
- *  The automated backup policy for this cluster. If no policy is provided then
- *  the default policy will be used. If backups are supported for the cluster,
- *  the default policy takes one backup a day, has a backup window of 1 hour,
- *  and retains backups for 14 days. For more information on the defaults,
- *  consult the documentation for the message type.
+ *  The automated backup policy for this cluster. Automated backups are disabled
+ *  by default and must be explicitly enabled by setting `enabled` to true. If
+ *  no policy is provided then the default policy (with `enabled` set to false)
+ *  will be used. When enabled with default settings on a supported cluster, the
+ *  policy takes one backup a day, has a backup window of 1 hour, and retains
+ *  backups for 14 days. For more information on the defaults, consult the
+ *  documentation for the message type.
  */
 @property(nonatomic, strong, nullable) GTLRCloudAlloyDBAdmin_AutomatedBackupPolicy *automatedBackupPolicy;
 
@@ -7273,7 +7276,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudAlloyDBAdmin_WeeklySchedule_DaysOfW
 
 /**
  *  Number of query execution plans captured by Insights per minute for all
- *  queries combined. The default value is 200. Any integer between 0 to 200 is
+ *  queries combined. The default value is 20. Any integer between 0 to 200 is
  *  considered valid.
  *
  *  Uses NSNumber of intValue.
@@ -11147,15 +11150,18 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudAlloyDBAdmin_WeeklySchedule_DaysOfW
 @interface GTLRCloudAlloyDBAdmin_WeeklySchedule : GTLRObject
 
 /**
- *  The days of the week to perform a backup. If this field is left empty, the
- *  default of every day of the week is used.
+ *  The days of the week to perform a backup. At least one day of the week is
+ *  required when automated backups are enabled and `weekly_schedule` is set.
+ *  Every day of the week is used by default only when `weekly_schedule` is
+ *  omitted.
  */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *daysOfWeek;
 
 /**
  *  The times during the day to start a backup. The start times are assumed to
- *  be in UTC and to be an exact hour (e.g., 04:00:00). If no start times are
- *  provided, a single fixed start time is chosen arbitrarily.
+ *  be in UTC and to be an exact hour (e.g., 04:00:00). At least one start time
+ *  is required when automated backups are enabled and `weekly_schedule` is set.
+ *  An arbitrary start time is chosen only when `weekly_schedule` is omitted.
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRCloudAlloyDBAdmin_GoogleTypeTimeOfDay *> *startTimes;
 

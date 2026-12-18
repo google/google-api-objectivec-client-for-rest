@@ -2306,6 +2306,16 @@ NSString * const kGTLRChromeManagement_GoogleChromeManagementVersionsV1UrlVisits
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRChromeManagement_GoogleChromeManagementVersionsV1AnnualSubscriptionInfo
+//
+
+@implementation GTLRChromeManagement_GoogleChromeManagementVersionsV1AnnualSubscriptionInfo
+@dynamic counts, subscriptionEndTime;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRChromeManagement_GoogleChromeManagementVersionsV1AttestationCredential
 //
 
@@ -2785,6 +2795,16 @@ NSString * const kGTLRChromeManagement_GoogleChromeManagementVersionsV1UrlVisits
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRChromeManagement_GoogleChromeManagementVersionsV1LicenseCounts
+//
+
+@implementation GTLRChromeManagement_GoogleChromeManagementVersionsV1LicenseCounts
+@dynamic assignedCount, totalPurchasedCount, unassignedCount;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRChromeManagement_GoogleChromeManagementVersionsV1ListChromeBrowserProfileCommandsResponse
 //
 
@@ -2965,6 +2985,16 @@ NSString * const kGTLRChromeManagement_GoogleChromeManagementVersionsV1UrlVisits
 
 @implementation GTLRChromeManagement_GoogleChromeManagementVersionsV1PaloAltoNetworksConfig
 @dynamic apiKey, host, reportingSettings;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRChromeManagement_GoogleChromeManagementVersionsV1PerpetualLicenseInfo
+//
+
+@implementation GTLRChromeManagement_GoogleChromeManagementVersionsV1PerpetualLicenseInfo
+@dynamic conditionallyAvailableCount, counts, retiredCount;
 @end
 
 
@@ -3355,6 +3385,17 @@ NSString * const kGTLRChromeManagement_GoogleChromeManagementVersionsV1UrlVisits
 
 @implementation GTLRChromeManagement_GoogleChromeManagementVersionsV1SubjectAltName
 @dynamic type, value;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRChromeManagement_GoogleChromeManagementVersionsV1SubscriptionInfo
+//
+
+@implementation GTLRChromeManagement_GoogleChromeManagementVersionsV1SubscriptionInfo
+@dynamic chromeEnterpriseUpgradeAnnual, chromePerpetualUpgrade,
+         kioskSignageUpgradeAnnual, name;
 @end
 
 

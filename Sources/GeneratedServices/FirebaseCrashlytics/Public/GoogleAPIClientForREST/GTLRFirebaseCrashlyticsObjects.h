@@ -4,8 +4,11 @@
 // API:
 //   Firebase Crashlytics API (firebasecrashlytics/v1alpha)
 // Description:
-//   This service provides an API for mobile app developers to request deletion
-//   of user's crash reports.
+//   Provides programmatic access to Firebase Crashlytics reports, issues,
+//   retained events, notes, alert policies, and user crash report deletion.
+//   Mirrors Firebase console operational views (up to 90 days of retention);
+//   for complete event-level exports and reconciliation, use the Crashlytics
+//   BigQuery export.
 // Documentation:
 //   https://firebase.google.com/docs/crashlytics
 
@@ -131,6 +134,30 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlytics_GenerateAlertPolicyR
  *  Value: "ALERT_TYPE_UNSPECIFIED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlytics_GenerateAlertPolicyRequest_AlertType_AlertTypeUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRFirebaseCrashlytics_GenerateAlertPolicyRequest.channelFormat
+
+/**
+ *  Unspecified format. Defaults to EMAIL behavior.
+ *
+ *  Value: "CHANNEL_FORMAT_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlytics_GenerateAlertPolicyRequest_ChannelFormat_ChannelFormatUnspecified;
+/**
+ *  Format for email notifications (including email-based integrations such as
+ *  PagerDuty). Renders a rich HTML template in the requested `language`.
+ *
+ *  Value: "EMAIL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlytics_GenerateAlertPolicyRequest_ChannelFormat_Email;
+/**
+ *  Format for external integration channels that do not render HTML, such as
+ *  Slack and Jira. Always uses en-US and renders a concise Markdown template.
+ *
+ *  Value: "INTEGRATION"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlytics_GenerateAlertPolicyRequest_ChannelFormat_Integration;
 
 // ----------------------------------------------------------------------------
 // GTLRFirebaseCrashlytics_GenerateAlertPolicyRequest.language
@@ -343,7 +370,11 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlytics_Thread_ThreadState_T
  */
 @interface GTLRFirebaseCrashlytics_BatchGetEventsResponse : GTLRObject
 
-/** The list of retrieved events. */
+/**
+ *  The list of retrieved events. Requested event IDs that do not exist for the
+ *  parent app (including IDs belonging to another app), or that lack retained
+ *  details, are expired, or were deleted, are omitted.
+ */
 @property(nonatomic, strong, nullable) NSArray<GTLRFirebaseCrashlytics_Event *> *events;
 
 @end
@@ -595,6 +626,12 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlytics_Thread_ThreadState_T
 
 /** Crashlytics SDK version. */
 @property(nonatomic, copy, nullable) NSString *crashlyticsSdkVersion;
+
+/**
+ *  Output only. Mobile only. Unique identifier for the Crashlytics device
+ *  session.
+ */
+@property(nonatomic, copy, nullable) NSString *crashlyticsSessionId;
 
 /** Custom keys set by the developer during the session. */
 @property(nonatomic, strong, nullable) GTLRFirebaseCrashlytics_Event_CustomKeys *customKeys;
@@ -883,7 +920,30 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlytics_Thread_ThreadState_T
 @property(nonatomic, copy, nullable) NSString *alertType;
 
 /**
- *  Optional. Language to use for the alert policy. Defaults to USER_PREFERENCE.
+ *  Optional. Channel format to generate the alert policy for. `EMAIL` renders a
+ *  rich HTML template (using `language`, defaulting to the requester's language
+ *  preference), and `INTEGRATION` always uses en-US with a concise Markdown
+ *  template. Defaults to EMAIL behavior when unspecified.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRFirebaseCrashlytics_GenerateAlertPolicyRequest_ChannelFormat_ChannelFormatUnspecified
+ *        Unspecified format. Defaults to EMAIL behavior. (Value:
+ *        "CHANNEL_FORMAT_UNSPECIFIED")
+ *    @arg @c kGTLRFirebaseCrashlytics_GenerateAlertPolicyRequest_ChannelFormat_Email
+ *        Format for email notifications (including email-based integrations
+ *        such as PagerDuty). Renders a rich HTML template in the requested
+ *        `language`. (Value: "EMAIL")
+ *    @arg @c kGTLRFirebaseCrashlytics_GenerateAlertPolicyRequest_ChannelFormat_Integration
+ *        Format for external integration channels that do not render HTML, such
+ *        as Slack and Jira. Always uses en-US and renders a concise Markdown
+ *        template. (Value: "INTEGRATION")
+ */
+@property(nonatomic, copy, nullable) NSString *channelFormat;
+
+/**
+ *  Optional. Language to use for the alert policy. Defaults to USER_PREFERENCE
+ *  for `EMAIL` policies (can be set to `EN_US` for shared email channels such
+ *  as PagerDuty email integrations). `INTEGRATION` policies always use `en-US`.
  *
  *  Likely values:
  *    @arg @c kGTLRFirebaseCrashlytics_GenerateAlertPolicyRequest_Language_EnUs
@@ -1179,7 +1239,9 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlytics_Thread_ThreadState_T
 @interface GTLRFirebaseCrashlytics_ListEventsResponse : GTLRCollectionObject
 
 /**
- *  Returns one element per event, in descending order the by event timestamp.
+ *  Returns one element per retained event, in descending order by event
+ *  timestamp. On mobile apps, high-volume issues return a representative sample
+ *  of retained events rather than every processed event.
  *
  *  @note This property is used to support NSFastEnumeration and indexed
  *        subscripting on this class.
@@ -1398,7 +1460,10 @@ FOUNDATION_EXTERN NSString * const kGTLRFirebaseCrashlytics_Thread_ThreadState_T
  *  of a query over an application's events. The events may be filtered by
  *  various criteria defined in the filters proto. The result will consist of a
  *  number of paginated groups, of a type relevant to the report such as issues
- *  or device models.
+ *  or device models. On mobile apps, `events_count` is an exact count across
+ *  all processed events matching the filters, while distinct user and session
+ *  counts (`impacted_users_count`, `total_users_count`,
+ *  `impacted_sessions_count`, and `total_sessions_count`) are approximate.
  *
  *  @note This class supports NSFastEnumeration and indexed subscripting over
  *        its "groups" property. If returned as the result of a query, it should

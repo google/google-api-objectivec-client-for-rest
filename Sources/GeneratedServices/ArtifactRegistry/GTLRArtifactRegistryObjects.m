@@ -1497,7 +1497,7 @@ NSString * const kGTLRArtifactRegistry_YumArtifact_PackageType_Source = @"SOURCE
 @implementation GTLRArtifactRegistry_Repository
 @dynamic cleanupPolicies, cleanupPolicyDryRun, createTime, descriptionProperty,
          disallowUnspecifiedMode, dockerConfig, format, kmsKeyName, labels,
-         mavenConfig, mode, name, platformLogsConfig, registryUri,
+         mavenConfig, maxSizeBytes, mode, name, platformLogsConfig, registryUri,
          remoteRepositoryConfig, satisfiesPzi, satisfiesPzs, sizeBytes,
          updateTime, virtualRepositoryConfig, vulnerabilityScanningConfig;
 

@@ -22,7 +22,7 @@
 NS_ASSUME_NONNULL_BEGIN
 
 // ----------------------------------------------------------------------------
-// Authorization scopes
+// Authorization scope
 
 /**
  *  Authorization scope: See, edit, configure, and delete your Google Cloud data
@@ -31,13 +31,6 @@ NS_ASSUME_NONNULL_BEGIN
  *  Value "https://www.googleapis.com/auth/cloud-platform"
  */
 FOUNDATION_EXTERN NSString * const kGTLRAuthScopeDeepReviewCloudPlatform;
-/**
- *  Authorization scope: See, edit, create, and delete only the specific Google
- *  Drive files you use with this app
- *
- *  Value "https://www.googleapis.com/auth/drive.file"
- */
-FOUNDATION_EXTERN NSString * const kGTLRAuthScopeDeepReviewDriveFile;
 
 // ----------------------------------------------------------------------------
 //   GTLRDeepReviewService

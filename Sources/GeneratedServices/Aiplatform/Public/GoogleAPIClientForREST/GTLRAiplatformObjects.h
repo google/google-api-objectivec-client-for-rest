@@ -57,6 +57,9 @@
 @class GTLRAiplatform_GenaiVertexV1AntigravityAgentConfig;
 @class GTLRAiplatform_GenaiVertexV1ArgumentsDelta;
 @class GTLRAiplatform_GenaiVertexV1AudioContent;
+@class GTLRAiplatform_GenaiVertexV1AudioContentAudioMediaProcessing;
+@class GTLRAiplatform_GenaiVertexV1AudioContentAudioStaticMediaProcessing;
+@class GTLRAiplatform_GenaiVertexV1AudioData;
 @class GTLRAiplatform_GenaiVertexV1AudioDelta;
 @class GTLRAiplatform_GenaiVertexV1AudioResponseFormat;
 @class GTLRAiplatform_GenaiVertexV1CodeExecution;
@@ -74,8 +77,28 @@
 @class GTLRAiplatform_GenaiVertexV1ComputerUse;
 @class GTLRAiplatform_GenaiVertexV1Content;
 @class GTLRAiplatform_GenaiVertexV1ContentList;
+@class GTLRAiplatform_GenaiVertexV1CreateDecisionRequest_Questions;
+@class GTLRAiplatform_GenaiVertexV1CreateDecisionRequestChoiceQuestion;
+@class GTLRAiplatform_GenaiVertexV1CreateDecisionRequestChoiceQuestion_Criteria;
+@class GTLRAiplatform_GenaiVertexV1CreateDecisionRequestNoulQuestion;
+@class GTLRAiplatform_GenaiVertexV1CreateDecisionRequestNoulQuestionCriteria;
+@class GTLRAiplatform_GenaiVertexV1CreateDecisionRequestQuestion;
+@class GTLRAiplatform_GenaiVertexV1CreateDecisionRequestScoreQuestion;
+@class GTLRAiplatform_GenaiVertexV1CreateDecisionResponse_Answers;
+@class GTLRAiplatform_GenaiVertexV1CreateDecisionResponseAnswer;
+@class GTLRAiplatform_GenaiVertexV1CreateDecisionResponseChoiceAnswer;
+@class GTLRAiplatform_GenaiVertexV1CreateDecisionResponseChoiceAnswer_Probabilities;
+@class GTLRAiplatform_GenaiVertexV1CreateDecisionResponseNoulAnswer;
+@class GTLRAiplatform_GenaiVertexV1CreateDecisionResponsePromptFeedback;
+@class GTLRAiplatform_GenaiVertexV1CreateDecisionResponseScoreAnswer;
+@class GTLRAiplatform_GenaiVertexV1CreateDecisionResponseScoreAnswer_Legend;
+@class GTLRAiplatform_GenaiVertexV1CreateDecisionResponseScoreAnswer_Probabilities;
 @class GTLRAiplatform_GenaiVertexV1DeepResearchAgentConfig;
 @class GTLRAiplatform_GenaiVertexV1DocumentContent;
+@class GTLRAiplatform_GenaiVertexV1DocumentContentDocumentMediaProcessing;
+@class GTLRAiplatform_GenaiVertexV1DocumentContentDocumentStaticMediaProcessing;
+@class GTLRAiplatform_GenaiVertexV1DocumentContentPageProcessingOptions;
+@class GTLRAiplatform_GenaiVertexV1DocumentContentSpreadsheetProcessingOptions;
 @class GTLRAiplatform_GenaiVertexV1DocumentDelta;
 @class GTLRAiplatform_GenaiVertexV1DynamicAgentConfig;
 @class GTLRAiplatform_GenaiVertexV1Error;
@@ -158,6 +181,7 @@
 @class GTLRAiplatform_GenaiVertexV1SafetySetting;
 @class GTLRAiplatform_GenaiVertexV1ServerToolCallDelta;
 @class GTLRAiplatform_GenaiVertexV1ServerToolResultDelta;
+@class GTLRAiplatform_GenaiVertexV1SmartTranscriptionMode;
 @class GTLRAiplatform_GenaiVertexV1SpeakerConfig;
 @class GTLRAiplatform_GenaiVertexV1SpeechAnnotation;
 @class GTLRAiplatform_GenaiVertexV1SpeechConfig;
@@ -181,6 +205,7 @@
 @class GTLRAiplatform_GenaiVertexV1ToolChoiceConfig;
 @class GTLRAiplatform_GenaiVertexV1ToolResultStep;
 @class GTLRAiplatform_GenaiVertexV1TranscriptionConfig;
+@class GTLRAiplatform_GenaiVertexV1TranscriptionMode;
 @class GTLRAiplatform_GenaiVertexV1UrlCitation;
 @class GTLRAiplatform_GenaiVertexV1UrlContext;
 @class GTLRAiplatform_GenaiVertexV1UrlContextCallContentUrlContextCallArguments;
@@ -193,6 +218,7 @@
 @class GTLRAiplatform_GenaiVertexV1UrlContextResultStepUrlContextResultItem;
 @class GTLRAiplatform_GenaiVertexV1UserInputStep;
 @class GTLRAiplatform_GenaiVertexV1Value;
+@class GTLRAiplatform_GenaiVertexV1VerbatimTranscriptionMode;
 @class GTLRAiplatform_GenaiVertexV1VertexAISearchConfig;
 @class GTLRAiplatform_GenaiVertexV1VideoConfig;
 @class GTLRAiplatform_GenaiVertexV1VideoContent;
@@ -200,12 +226,16 @@
 @class GTLRAiplatform_GenaiVertexV1VideoContentStaticMediaProcessing;
 @class GTLRAiplatform_GenaiVertexV1VideoDelta;
 @class GTLRAiplatform_GenaiVertexV1VideoResponseFormat;
+@class GTLRAiplatform_GenaiVertexV1Voice;
+@class GTLRAiplatform_GenaiVertexV1VoicePromptedVoice;
+@class GTLRAiplatform_GenaiVertexV1VoiceReplicatedVoice;
 @class GTLRAiplatform_GenaiVertexV1WordInfo;
 @class GTLRAiplatform_GoogleApiHttpBody;
 @class GTLRAiplatform_GoogleApiHttpBody_Extensions_Item;
 @class GTLRAiplatform_GoogleCloudAiplatformV1ActiveLearningConfig;
 @class GTLRAiplatform_GoogleCloudAiplatformV1Agent;
 @class GTLRAiplatform_GoogleCloudAiplatformV1Agent_Metadata;
+@class GTLRAiplatform_GoogleCloudAiplatformV1AgentAnomalyDetectionScope;
 @class GTLRAiplatform_GoogleCloudAiplatformV1AgentConfig;
 @class GTLRAiplatform_GoogleCloudAiplatformV1AgentData;
 @class GTLRAiplatform_GoogleCloudAiplatformV1AgentData_Agents;
@@ -214,14 +244,22 @@
 @class GTLRAiplatform_GoogleCloudAiplatformV1AgentIdentity;
 @class GTLRAiplatform_GoogleCloudAiplatformV1AgentMemoryConfig;
 @class GTLRAiplatform_GoogleCloudAiplatformV1AgentModelConfig;
+@class GTLRAiplatform_GoogleCloudAiplatformV1AgentResource;
 @class GTLRAiplatform_GoogleCloudAiplatformV1AgentResponseCustomization;
 @class GTLRAiplatform_GoogleCloudAiplatformV1AgentStatus;
 @class GTLRAiplatform_GoogleCloudAiplatformV1AgentStatusSuspensionReason;
 @class GTLRAiplatform_GoogleCloudAiplatformV1AgentTool;
 @class GTLRAiplatform_GoogleCloudAiplatformV1AgentTool_Headers;
+@class GTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate;
+@class GTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_Severities;
 @class GTLRAiplatform_GoogleCloudAiplatformV1AggregationOutput;
 @class GTLRAiplatform_GoogleCloudAiplatformV1AggregationResult;
 @class GTLRAiplatform_GoogleCloudAiplatformV1AllowedTeammates;
+@class GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedInvocation;
+@class GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession;
+@class GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_Severities;
+@class GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary;
+@class GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary_DetectorDisplayNames;
 @class GTLRAiplatform_GoogleCloudAiplatformV1Annotation;
 @class GTLRAiplatform_GoogleCloudAiplatformV1Annotation_Labels;
 @class GTLRAiplatform_GoogleCloudAiplatformV1ApiAuth;
@@ -229,7 +267,10 @@
 @class GTLRAiplatform_GoogleCloudAiplatformV1Artifact;
 @class GTLRAiplatform_GoogleCloudAiplatformV1Artifact_Labels;
 @class GTLRAiplatform_GoogleCloudAiplatformV1Artifact_Metadata;
+@class GTLRAiplatform_GoogleCloudAiplatformV1Assessment;
+@class GTLRAiplatform_GoogleCloudAiplatformV1AssessmentDetectorFinding;
 @class GTLRAiplatform_GoogleCloudAiplatformV1Attribution;
+@class GTLRAiplatform_GoogleCloudAiplatformV1AudioMetadata;
 @class GTLRAiplatform_GoogleCloudAiplatformV1AudioResponseFormat;
 @class GTLRAiplatform_GoogleCloudAiplatformV1AudioTranscription;
 @class GTLRAiplatform_GoogleCloudAiplatformV1AudioTranscriptionConfig;
@@ -324,6 +365,13 @@
 @class GTLRAiplatform_GoogleCloudAiplatformV1CsvSource;
 @class GTLRAiplatform_GoogleCloudAiplatformV1CustomCodeExecutionResult;
 @class GTLRAiplatform_GoogleCloudAiplatformV1CustomCodeExecutionSpec;
+@class GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfig;
+@class GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigAnomalyAnalysis;
+@class GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilter;
+@class GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField;
+@class GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterFieldQualifiers;
+@class GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation;
+@class GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterValue;
 @class GTLRAiplatform_GoogleCloudAiplatformV1CustomJob;
 @class GTLRAiplatform_GoogleCloudAiplatformV1CustomJob_Labels;
 @class GTLRAiplatform_GoogleCloudAiplatformV1CustomJob_WebAccessUris;
@@ -364,12 +412,17 @@
 @class GTLRAiplatform_GoogleCloudAiplatformV1DeployRequestEndpointConfig_Labels;
 @class GTLRAiplatform_GoogleCloudAiplatformV1DeployRequestModelConfig;
 @class GTLRAiplatform_GoogleCloudAiplatformV1DestinationFeatureSetting;
+@class GTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResult;
+@class GTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest;
+@class GTLRAiplatform_GoogleCloudAiplatformV1Detector;
 @class GTLRAiplatform_GoogleCloudAiplatformV1DirectUploadSource;
 @class GTLRAiplatform_GoogleCloudAiplatformV1DiskSpec;
 @class GTLRAiplatform_GoogleCloudAiplatformV1DnsPeeringConfig;
+@class GTLRAiplatform_GoogleCloudAiplatformV1DocumentMediaMetadata;
 @class GTLRAiplatform_GoogleCloudAiplatformV1DoubleArray;
 @class GTLRAiplatform_GoogleCloudAiplatformV1DynamicRetrievalConfig;
 @class GTLRAiplatform_GoogleCloudAiplatformV1EmbedContentRequest;
+@class GTLRAiplatform_GoogleCloudAiplatformV1EmbedContentRequest_Labels;
 @class GTLRAiplatform_GoogleCloudAiplatformV1EmbedContentRequestEmbedContentConfig;
 @class GTLRAiplatform_GoogleCloudAiplatformV1EmbedContentResponseEmbedding;
 @class GTLRAiplatform_GoogleCloudAiplatformV1EncryptionSpec;
@@ -447,6 +500,7 @@
 @class GTLRAiplatform_GoogleCloudAiplatformV1EvaluationRunMetricRubricGenerationSpec;
 @class GTLRAiplatform_GoogleCloudAiplatformV1EvaluationSet;
 @class GTLRAiplatform_GoogleCloudAiplatformV1EvaluationSet_AgentConfigs;
+@class GTLRAiplatform_GoogleCloudAiplatformV1EvaluationSet_Labels;
 @class GTLRAiplatform_GoogleCloudAiplatformV1Event;
 @class GTLRAiplatform_GoogleCloudAiplatformV1Event_Labels;
 @class GTLRAiplatform_GoogleCloudAiplatformV1EventActions;
@@ -571,7 +625,9 @@
 @class GTLRAiplatform_GoogleCloudAiplatformV1FunctionResponse_Response;
 @class GTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseBlob;
 @class GTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseFileData;
+@class GTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseMediaResolution;
 @class GTLRAiplatform_GoogleCloudAiplatformV1FunctionResponsePart;
+@class GTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseVideoMetadata;
 @class GTLRAiplatform_GoogleCloudAiplatformV1GatewayConfig;
 @class GTLRAiplatform_GoogleCloudAiplatformV1GcsDestination;
 @class GTLRAiplatform_GoogleCloudAiplatformV1GcsSource;
@@ -630,6 +686,7 @@
 @class GTLRAiplatform_GoogleCloudAiplatformV1IdMatcher;
 @class GTLRAiplatform_GoogleCloudAiplatformV1ImageConfig;
 @class GTLRAiplatform_GoogleCloudAiplatformV1ImageConfigImageOutputOptions;
+@class GTLRAiplatform_GoogleCloudAiplatformV1ImageMetadata;
 @class GTLRAiplatform_GoogleCloudAiplatformV1ImageResponseFormat;
 @class GTLRAiplatform_GoogleCloudAiplatformV1ImportDataConfig;
 @class GTLRAiplatform_GoogleCloudAiplatformV1ImportDataConfig_AnnotationLabels;
@@ -669,6 +726,8 @@
 @class GTLRAiplatform_GoogleCloudAiplatformV1KeepAliveProbe;
 @class GTLRAiplatform_GoogleCloudAiplatformV1KeepAliveProbeHttpGet;
 @class GTLRAiplatform_GoogleCloudAiplatformV1LargeModelReference;
+@class GTLRAiplatform_GoogleCloudAiplatformV1ListAnalyzedSessionsResponseViewSummary;
+@class GTLRAiplatform_GoogleCloudAiplatformV1ListAnalyzedSessionsResponseViewSummary_Severities;
 @class GTLRAiplatform_GoogleCloudAiplatformV1LLMBasedMetricSpec;
 @class GTLRAiplatform_GoogleCloudAiplatformV1LLMBasedMetricSpec_AdditionalConfig;
 @class GTLRAiplatform_GoogleCloudAiplatformV1LogprobsResult;
@@ -773,6 +832,7 @@
 @class GTLRAiplatform_GoogleCloudAiplatformV1ModelOriginalModelInfo;
 @class GTLRAiplatform_GoogleCloudAiplatformV1ModelSourceInfo;
 @class GTLRAiplatform_GoogleCloudAiplatformV1ModelVersionCheckpoint;
+@class GTLRAiplatform_GoogleCloudAiplatformV1MonitoredAgent;
 @class GTLRAiplatform_GoogleCloudAiplatformV1MultiSpeakerVoiceConfig;
 @class GTLRAiplatform_GoogleCloudAiplatformV1NasJob;
 @class GTLRAiplatform_GoogleCloudAiplatformV1NasJob_Labels;
@@ -849,6 +909,10 @@
 @class GTLRAiplatform_GoogleCloudAiplatformV1Part;
 @class GTLRAiplatform_GoogleCloudAiplatformV1PartialArg;
 @class GTLRAiplatform_GoogleCloudAiplatformV1PartMediaResolution;
+@class GTLRAiplatform_GoogleCloudAiplatformV1PartToolCall;
+@class GTLRAiplatform_GoogleCloudAiplatformV1PartToolCall_Args;
+@class GTLRAiplatform_GoogleCloudAiplatformV1PartToolResponse;
+@class GTLRAiplatform_GoogleCloudAiplatformV1PartToolResponse_Response;
 @class GTLRAiplatform_GoogleCloudAiplatformV1PersistentDiskSpec;
 @class GTLRAiplatform_GoogleCloudAiplatformV1PersistentResource;
 @class GTLRAiplatform_GoogleCloudAiplatformV1PersistentResource_Labels;
@@ -1216,6 +1280,7 @@
 @class GTLRAiplatform_GoogleCloudAiplatformV1SpeculativeDecodingSpecNgramSpeculation;
 @class GTLRAiplatform_GoogleCloudAiplatformV1SpeechConfig;
 @class GTLRAiplatform_GoogleCloudAiplatformV1SpeechMetadata;
+@class GTLRAiplatform_GoogleCloudAiplatformV1SpreadsheetMetadata;
 @class GTLRAiplatform_GoogleCloudAiplatformV1StratifiedSplit;
 @class GTLRAiplatform_GoogleCloudAiplatformV1StreamQueryReasoningEngineRequest_Input;
 @class GTLRAiplatform_GoogleCloudAiplatformV1StringArray;
@@ -1285,6 +1350,9 @@
 @class GTLRAiplatform_GoogleCloudAiplatformV1TokensInfo;
 @class GTLRAiplatform_GoogleCloudAiplatformV1Tool;
 @class GTLRAiplatform_GoogleCloudAiplatformV1ToolCall;
+@class GTLRAiplatform_GoogleCloudAiplatformV1ToolCallRule;
+@class GTLRAiplatform_GoogleCloudAiplatformV1ToolCallRule_ToolDefinition;
+@class GTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration;
 @class GTLRAiplatform_GoogleCloudAiplatformV1ToolCallValidInput;
 @class GTLRAiplatform_GoogleCloudAiplatformV1ToolCallValidInstance;
 @class GTLRAiplatform_GoogleCloudAiplatformV1ToolCallValidMetricValue;
@@ -1672,6 +1740,22 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1AllowedTools_Mod
 FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1AllowedTools_Mode_Validated;
 
 // ----------------------------------------------------------------------------
+// GTLRAiplatform_GenaiVertexV1AudioContent.processingType
+
+/**
+ *  Default. Uses model-specific processing.
+ *
+ *  Value: "PROCESSING_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1AudioContent_ProcessingType_ProcessingUnspecified;
+/**
+ *  All audio placed in context.
+ *
+ *  Value: "STATIC"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1AudioContent_ProcessingType_Static;
+
+// ----------------------------------------------------------------------------
 // GTLRAiplatform_GenaiVertexV1AudioDelta.mimeType
 
 /**
@@ -1970,6 +2054,46 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1ComputerUse_Envi
 FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1ComputerUse_Environment_Mobile;
 
 // ----------------------------------------------------------------------------
+// GTLRAiplatform_GenaiVertexV1CreateDecisionResponsePromptFeedback.blockReason
+
+/**
+ *  Prompt was blocked due to terms from the terminology blocklist.
+ *
+ *  Value: "BLOCKLIST"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1CreateDecisionResponsePromptFeedback_BlockReason_Blocklist;
+/**
+ *  Default value. This value is unused.
+ *
+ *  Value: "BLOCK_REASON_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1CreateDecisionResponsePromptFeedback_BlockReason_BlockReasonUnspecified;
+/**
+ *  Prompt was blocked due to unsafe image content.
+ *
+ *  Value: "IMAGE_SAFETY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1CreateDecisionResponsePromptFeedback_BlockReason_ImageSafety;
+/**
+ *  Prompt was blocked due to unknown reasons.
+ *
+ *  Value: "OTHER"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1CreateDecisionResponsePromptFeedback_BlockReason_Other;
+/**
+ *  Prompt was blocked due to prohibited content.
+ *
+ *  Value: "PROHIBITED_CONTENT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1CreateDecisionResponsePromptFeedback_BlockReason_ProhibitedContent;
+/**
+ *  Prompt was blocked due to safety reasons.
+ *
+ *  Value: "SAFETY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1CreateDecisionResponsePromptFeedback_BlockReason_Safety;
+
+// ----------------------------------------------------------------------------
 // GTLRAiplatform_GenaiVertexV1DeepResearchAgentConfig.thinkingSummaries
 
 /**
@@ -2014,6 +2138,106 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1DeepResearchAgen
 FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1DeepResearchAgentConfig_Visualization_Unspecified;
 
 // ----------------------------------------------------------------------------
+// GTLRAiplatform_GenaiVertexV1DocumentContent.processingType
+
+/**
+ *  Default. Uses model-specific processing.
+ *
+ *  Value: "PROCESSING_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1DocumentContent_ProcessingType_ProcessingUnspecified;
+/**
+ *  All extracted pages placed in context.
+ *
+ *  Value: "STATIC"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1DocumentContent_ProcessingType_Static;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GenaiVertexV1DocumentContent.resolution
+
+/**
+ *  High resolution.
+ *
+ *  Value: "HIGH"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1DocumentContent_Resolution_High;
+/**
+ *  Low resolution.
+ *
+ *  Value: "LOW"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1DocumentContent_Resolution_Low;
+/**
+ *  Default value. This value is unused.
+ *
+ *  Value: "MEDIA_RESOLUTION_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1DocumentContent_Resolution_MediaResolutionUnspecified;
+/**
+ *  Medium resolution.
+ *
+ *  Value: "MEDIUM"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1DocumentContent_Resolution_Medium;
+/**
+ *  Ultra high resolution.
+ *
+ *  Value: "ULTRA_HIGH"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1DocumentContent_Resolution_UltraHigh;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GenaiVertexV1DocumentContentPageProcessingOptions.contentLayers
+
+/**
+ *  Default to PAGE_IMAGE when page options are configured.
+ *
+ *  Value: "CONTENT_LAYER_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1DocumentContentPageProcessingOptions_ContentLayers_ContentLayerUnspecified;
+/**
+ *  A rendered image of the page.
+ *
+ *  Value: "PAGE_IMAGE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1DocumentContentPageProcessingOptions_ContentLayers_PageImage;
+/**
+ *  The text of the page.
+ *
+ *  Value: "PAGE_TEXT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1DocumentContentPageProcessingOptions_ContentLayers_PageText;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GenaiVertexV1DocumentContentSpreadsheetProcessingOptions.contentLayers
+
+/**
+ *  Default to [DATA, FORMULAS] when spreadsheet options are configured.
+ *
+ *  Value: "CONTENT_LAYER_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1DocumentContentSpreadsheetProcessingOptions_ContentLayers_ContentLayerUnspecified;
+/**
+ *  Cell values, merges, and formats.
+ *
+ *  Value: "DATA"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1DocumentContentSpreadsheetProcessingOptions_ContentLayers_Data;
+/**
+ *  Formula expressions and their computed results.
+ *
+ *  Value: "FORMULAS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1DocumentContentSpreadsheetProcessingOptions_ContentLayers_Formulas;
+/**
+ *  A rendered image of the sheet.
+ *
+ *  Value: "VISUAL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1DocumentContentSpreadsheetProcessingOptions_ContentLayers_Visual;
+
+// ----------------------------------------------------------------------------
 // GTLRAiplatform_GenaiVertexV1DocumentDelta.mimeType
 
 /**
@@ -2023,13 +2247,73 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1DeepResearchAgen
  */
 FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypeCsv;
 /**
+ *  DOC document format
+ *
+ *  Value: "TYPE_DOC"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypeDoc;
+/**
+ *  DOCX document format
+ *
+ *  Value: "TYPE_DOCX"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypeDocx;
+/**
+ *  DOTX document template format
+ *
+ *  Value: "TYPE_DOTX"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypeDotx;
+/**
+ *  ODP presentation format
+ *
+ *  Value: "TYPE_ODP"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypeOdp;
+/**
+ *  ODS spreadsheet format
+ *
+ *  Value: "TYPE_ODS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypeOds;
+/**
+ *  ODT document format
+ *
+ *  Value: "TYPE_ODT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypeOdt;
+/**
  *  PDF document format
  *
  *  Value: "TYPE_PDF"
  */
 FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypePdf;
+/**
+ *  PPT presentation format
+ *
+ *  Value: "TYPE_PPT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypePpt;
+/**
+ *  PPTX presentation format
+ *
+ *  Value: "TYPE_PPTX"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypePptx;
 /** Value: "TYPE_UNSPECIFIED" */
 FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypeUnspecified;
+/**
+ *  XLS spreadsheet format
+ *
+ *  Value: "TYPE_XLS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypeXls;
+/**
+ *  XLSX spreadsheet format
+ *
+ *  Value: "TYPE_XLSX"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypeXlsx;
 
 // ----------------------------------------------------------------------------
 // GTLRAiplatform_GenaiVertexV1GenerationConfig.thinkingLevel
@@ -2064,6 +2348,12 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1GenerationConfig
  *  Value: "THINKING_LEVEL_UNSPECIFIED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1GenerationConfig_ThinkingLevel_ThinkingLevelUnspecified;
+/**
+ *  Extra high thinking level, above `high`.
+ *
+ *  Value: "THINKING_LEVEL_XHIGH"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1GenerationConfig_ThinkingLevel_ThinkingLevelXhigh;
 
 // ----------------------------------------------------------------------------
 // GTLRAiplatform_GenaiVertexV1GenerationConfig.thinkingSummaries
@@ -2891,6 +3181,28 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1TextResponseForm
 FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1TextResponseFormat_MimeType_TypeUnspecified;
 
 // ----------------------------------------------------------------------------
+// GTLRAiplatform_GenaiVertexV1TranscriptionConfig.modeEnum
+
+/**
+ *  Unspecified transcription mode.
+ *
+ *  Value: "MODE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1TranscriptionConfig_ModeEnum_ModeUnspecified;
+/**
+ *  Smart transcription mode.
+ *
+ *  Value: "SMART"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1TranscriptionConfig_ModeEnum_Smart;
+/**
+ *  Verbatim transcription mode.
+ *
+ *  Value: "VERBATIM"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1TranscriptionConfig_ModeEnum_Verbatim;
+
+// ----------------------------------------------------------------------------
 // GTLRAiplatform_GenaiVertexV1UrlContextResultContentUrlContextResult.status
 
 /**
@@ -3051,6 +3363,34 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1VideoContent_Res
  *  Value: "ULTRA_HIGH"
  */
 FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1VideoContent_Resolution_UltraHigh;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GenaiVertexV1VideoContentStaticMediaProcessing.contentLayers
+
+/**
+ *  Audio of the video.
+ *
+ *  Value: "AUDIO"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1VideoContentStaticMediaProcessing_ContentLayers_Audio;
+/**
+ *  Default behavior, FRAMES + AUDIO.
+ *
+ *  Value: "CONTENT_LAYER_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1VideoContentStaticMediaProcessing_ContentLayers_ContentLayerUnspecified;
+/**
+ *  Frames of the video.
+ *
+ *  Value: "FRAMES"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1VideoContentStaticMediaProcessing_ContentLayers_Frames;
+/**
+ *  Transcript of the audio track.
+ *
+ *  Value: "TRANSCRIPT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1VideoContentStaticMediaProcessing_ContentLayers_Transcript;
 
 // ----------------------------------------------------------------------------
 // GTLRAiplatform_GenaiVertexV1VideoDelta.mimeType
@@ -3231,6 +3571,178 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1VideoResponseFor
 FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1VideoResponseFormat_Resolution_ResolutionUnspecified;
 
 // ----------------------------------------------------------------------------
+// GTLRAiplatform_GenaiVertexV1Voice.pitch
+
+/**
+ *  Higher pitch voice.
+ *
+ *  Value: "PITCH_HIGH"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1Voice_Pitch_PitchHigh;
+/**
+ *  Lower pitch voice.
+ *
+ *  Value: "PITCH_LOW"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1Voice_Pitch_PitchLow;
+/**
+ *  Medium pitch voice.
+ *
+ *  Value: "PITCH_MEDIUM"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1Voice_Pitch_PitchMedium;
+/**
+ *  Pitch is unspecified.
+ *
+ *  Value: "PITCH_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1Voice_Pitch_PitchUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GenaiVertexV1Voice.type
+
+/**
+ *  A built-in system voice from Google's voice catalog (e.g., `Puck`,
+ *  `Charon`). Returned in responses; cannot be specified as the type when
+ *  creating a voice.
+ *
+ *  Value: "VOICE_TYPE_PREBUILT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1Voice_Type_VoiceTypePrebuilt;
+/**
+ *  A custom voice generated from a natural-language text prompt (optionally
+ *  editing or remixing a `base_voice`).
+ *
+ *  Value: "VOICE_TYPE_PROMPTED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1Voice_Type_VoiceTypePrompted;
+/**
+ *  A custom voice replicated from a reference audio sample and speaker consent
+ *  recording.
+ *
+ *  Value: "VOICE_TYPE_REPLICATED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1Voice_Type_VoiceTypeReplicated;
+/**
+ *  Default value. This value is unused and must not be specified.
+ *
+ *  Value: "VOICE_TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GenaiVertexV1Voice_Type_VoiceTypeUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1AgentAnomalyDetectionScope.state
+
+/**
+ *  The scope is active and usable.
+ *
+ *  Value: "ACTIVE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentAnomalyDetectionScope_State_Active;
+/**
+ *  The scope is being created and is not yet usable.
+ *
+ *  Value: "CREATING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentAnomalyDetectionScope_State_Creating;
+/**
+ *  The scope is being deleted.
+ *
+ *  Value: "DELETING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentAnomalyDetectionScope_State_Deleting;
+/**
+ *  Creation or deletion failed. The scope is not usable and must be deleted
+ *  before a new scope can be created in the same region.
+ *
+ *  Value: "FAILED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentAnomalyDetectionScope_State_Failed;
+/**
+ *  The default value. This value is unused.
+ *
+ *  Value: "STATE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentAnomalyDetectionScope_State_StateUnspecified;
+/**
+ *  The scope is being updated.
+ *
+ *  Value: "UPDATING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentAnomalyDetectionScope_State_Updating;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1AgentResource.agentFramework
+
+/**
+ *  The agent is built with the Agent Development Kit (ADK).
+ *
+ *  Value: "ADK"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentResource_AgentFramework_Adk;
+/**
+ *  The default value, used when the framework is unspecified.
+ *
+ *  Value: "AGENT_FRAMEWORK_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentResource_AgentFramework_AgentFrameworkUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1AgentResource.agentType
+
+/**
+ *  The agent runs on a runtime that no other value represents, such as a
+ *  self-hosted or on-premises environment.
+ *
+ *  Value: "AGENT_TYPE_OTHER"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentResource_AgentType_AgentTypeOther;
+/**
+ *  The default value, used when the runtime type is unspecified.
+ *
+ *  Value: "AGENT_TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentResource_AgentType_AgentTypeUnspecified;
+/**
+ *  The agent runs on Amazon Web Services (AWS), such as on AWS Lambda.
+ *
+ *  Value: "AWS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentResource_AgentType_Aws;
+/**
+ *  The agent runs on Microsoft Azure, such as on Azure Kubernetes Service (AKS)
+ *  or as a Microsoft Foundry hosted agent.
+ *
+ *  Value: "AZURE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentResource_AgentType_Azure;
+/**
+ *  The agent runs as a Google Cloud Run service.
+ *
+ *  Value: "CLOUD_RUN_SERVICE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentResource_AgentType_CloudRunService;
+/**
+ *  The agent runs on a Compute Engine instance.
+ *
+ *  Value: "GCE_INSTANCE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentResource_AgentType_GceInstance;
+/**
+ *  The agent runs as a workload on Google Kubernetes Engine.
+ *
+ *  Value: "GKE_WORKLOAD"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentResource_AgentType_GkeWorkload;
+/**
+ *  The agent runs on the Gemini Enterprise Agent Platform Agent Runtime
+ *  (Reasoning Engine).
+ *
+ *  Value: "REASONING_ENGINE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentResource_AgentType_ReasoningEngine;
+
+// ----------------------------------------------------------------------------
 // GTLRAiplatform_GoogleCloudAiplatformV1AgentStatus.state
 
 /**
@@ -3251,6 +3763,13 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentS
  *  Value: "DELETED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentStatus_State_Deleted;
+/**
+ *  The agent has been created and is awaiting post-creation provisioning before
+ *  becoming active.
+ *
+ *  Value: "PROVISIONING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentStatus_State_Provisioning;
 /**
  *  Unspecified agent state.
  *
@@ -3291,6 +3810,89 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentS
  *  Value: "USER_INITIATED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AgentStatusSuspensionReason_Reason_UserInitiated;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate.agentStatus
+
+/**
+ *  The agent is successfully enabled and active.
+ *
+ *  Value: "ACTIVE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentStatus_Active;
+/**
+ *  The agent is disabled.
+ *
+ *  Value: "DISABLED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentStatus_Disabled;
+/**
+ *  The default value. This value is used if the state is omitted.
+ *
+ *  Value: "ENABLEMENT_STATE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentStatus_EnablementStateUnspecified;
+/**
+ *  The agent is in the process of being enabled.
+ *
+ *  Value: "ENABLING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentStatus_Enabling;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate.agentType
+
+/**
+ *  The agent runs on a runtime that no other value represents, such as a
+ *  self-hosted or on-premises environment.
+ *
+ *  Value: "AGENT_TYPE_OTHER"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentType_AgentTypeOther;
+/**
+ *  The default value, used when the runtime type is unspecified.
+ *
+ *  Value: "AGENT_TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentType_AgentTypeUnspecified;
+/**
+ *  The agent runs on Amazon Web Services (AWS), such as on AWS Lambda.
+ *
+ *  Value: "AWS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentType_Aws;
+/**
+ *  The agent runs on Microsoft Azure, such as on Azure Kubernetes Service (AKS)
+ *  or as a Microsoft Foundry hosted agent.
+ *
+ *  Value: "AZURE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentType_Azure;
+/**
+ *  The agent runs as a Google Cloud Run service.
+ *
+ *  Value: "CLOUD_RUN_SERVICE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentType_CloudRunService;
+/**
+ *  The agent runs on a Compute Engine instance.
+ *
+ *  Value: "GCE_INSTANCE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentType_GceInstance;
+/**
+ *  The agent runs as a workload on Google Kubernetes Engine.
+ *
+ *  Value: "GKE_WORKLOAD"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentType_GkeWorkload;
+/**
+ *  The agent runs on the Gemini Enterprise Agent Platform Agent Runtime
+ *  (Reasoning Engine).
+ *
+ *  Value: "REASONING_ENGINE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentType_ReasoningEngine;
 
 // ----------------------------------------------------------------------------
 // GTLRAiplatform_GoogleCloudAiplatformV1AggregationResult.aggregationMetric
@@ -3363,6 +3965,179 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1Aggreg
 FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AggregationResult_AggregationMetric_Variance;
 
 // ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedInvocation.invocationState
+
+/**
+ *  The invocation is anomalous.
+ *
+ *  Value: "INVOCATION_STATE_ANOMALOUS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedInvocation_InvocationState_InvocationStateAnomalous;
+/**
+ *  The invocation is not anomalous.
+ *
+ *  Value: "INVOCATION_STATE_NOT_ANOMALOUS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedInvocation_InvocationState_InvocationStateNotAnomalous;
+/**
+ *  Unspecified state.
+ *
+ *  Value: "INVOCATION_STATE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedInvocation_InvocationState_InvocationStateUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession.agentState
+
+/**
+ *  The agent is successfully enabled and active.
+ *
+ *  Value: "ACTIVE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentState_Active;
+/**
+ *  The agent is disabled.
+ *
+ *  Value: "DISABLED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentState_Disabled;
+/**
+ *  The default value. This value is used if the state is omitted.
+ *
+ *  Value: "ENABLEMENT_STATE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentState_EnablementStateUnspecified;
+/**
+ *  The agent is in the process of being enabled.
+ *
+ *  Value: "ENABLING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentState_Enabling;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession.agentType
+
+/**
+ *  The agent runs on a runtime that no other value represents, such as a
+ *  self-hosted or on-premises environment.
+ *
+ *  Value: "AGENT_TYPE_OTHER"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentType_AgentTypeOther;
+/**
+ *  The default value, used when the runtime type is unspecified.
+ *
+ *  Value: "AGENT_TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentType_AgentTypeUnspecified;
+/**
+ *  The agent runs on Amazon Web Services (AWS), such as on AWS Lambda.
+ *
+ *  Value: "AWS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentType_Aws;
+/**
+ *  The agent runs on Microsoft Azure, such as on Azure Kubernetes Service (AKS)
+ *  or as a Microsoft Foundry hosted agent.
+ *
+ *  Value: "AZURE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentType_Azure;
+/**
+ *  The agent runs as a Google Cloud Run service.
+ *
+ *  Value: "CLOUD_RUN_SERVICE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentType_CloudRunService;
+/**
+ *  The agent runs on a Compute Engine instance.
+ *
+ *  Value: "GCE_INSTANCE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentType_GceInstance;
+/**
+ *  The agent runs as a workload on Google Kubernetes Engine.
+ *
+ *  Value: "GKE_WORKLOAD"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentType_GkeWorkload;
+/**
+ *  The agent runs on the Gemini Enterprise Agent Platform Agent Runtime
+ *  (Reasoning Engine).
+ *
+ *  Value: "REASONING_ENGINE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentType_ReasoningEngine;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession.sessionState
+
+/**
+ *  The session has been analyzed and at least one anomaly was flagged.
+ *
+ *  Value: "SESSION_STATE_FLAGGED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_SessionState_SessionStateFlagged;
+/**
+ *  The session was analyzed by the LLM judge, which did not flag any anomalies.
+ *
+ *  Value: "SESSION_STATE_LLM_UNFLAGGED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_SessionState_SessionStateLlmUnflagged;
+/**
+ *  The session has been analyzed and no anomalies were flagged.
+ *
+ *  Value: "SESSION_STATE_NOT_FLAGGED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_SessionState_SessionStateNotFlagged;
+/**
+ *  The session has not yet been analyzed.
+ *
+ *  Value: "SESSION_STATE_UNANALYZED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_SessionState_SessionStateUnanalyzed;
+/**
+ *  The session state is unspecified.
+ *
+ *  Value: "SESSION_STATE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_SessionState_SessionStateUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary.severityLevel
+
+/**
+ *  Critical severity.
+ *
+ *  Value: "SEVERITY_CRITICAL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary_SeverityLevel_SeverityCritical;
+/**
+ *  High severity.
+ *
+ *  Value: "SEVERITY_HIGH"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary_SeverityLevel_SeverityHigh;
+/**
+ *  Low severity.
+ *
+ *  Value: "SEVERITY_LOW"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary_SeverityLevel_SeverityLow;
+/**
+ *  Medium severity.
+ *
+ *  Value: "SEVERITY_MEDIUM"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary_SeverityLevel_SeverityMedium;
+/**
+ *  Unspecified severity.
+ *
+ *  Value: "SEVERITY_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary_SeverityLevel_SeverityUnspecified;
+
+// ----------------------------------------------------------------------------
 // GTLRAiplatform_GoogleCloudAiplatformV1Artifact.state
 
 /**
@@ -3385,6 +4160,40 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1Artifa
  *  Value: "STATE_UNSPECIFIED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1Artifact_State_StateUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1AssessmentDetectorFinding.severity
+
+/**
+ *  Critical severity.
+ *
+ *  Value: "SEVERITY_CRITICAL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AssessmentDetectorFinding_Severity_SeverityCritical;
+/**
+ *  High severity.
+ *
+ *  Value: "SEVERITY_HIGH"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AssessmentDetectorFinding_Severity_SeverityHigh;
+/**
+ *  Low severity.
+ *
+ *  Value: "SEVERITY_LOW"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AssessmentDetectorFinding_Severity_SeverityLow;
+/**
+ *  Medium severity.
+ *
+ *  Value: "SEVERITY_MEDIUM"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AssessmentDetectorFinding_Severity_SeverityMedium;
+/**
+ *  Unspecified severity.
+ *
+ *  Value: "SEVERITY_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1AssessmentDetectorFinding_Severity_SeverityUnspecified;
 
 // ----------------------------------------------------------------------------
 // GTLRAiplatform_GoogleCloudAiplatformV1AudioResponseFormat.delivery
@@ -4013,6 +4822,178 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1Create
 FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CreateEndpointOperationMetadata_DeploymentStage_SuccessfullyDeployed;
 
 // ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilter.dataType
+
+/**
+ *  Compare as booleans.
+ *
+ *  Value: "BOOL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilter_DataType_Bool;
+/**
+ *  Unspecified data type.
+ *
+ *  Value: "DATA_TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilter_DataType_DataTypeUnspecified;
+/**
+ *  Compare as numbers.
+ *
+ *  Value: "NUMBER"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilter_DataType_Number;
+/**
+ *  Compare as strings.
+ *
+ *  Value: "STRING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilter_DataType_String;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField.type
+
+/**
+ *  The agent the session ran against, in the format of AgentResource.agent.
+ *
+ *  Value: "AGENT_ID"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_AgentId;
+/**
+ *  The number of errors recorded anywhere in the session.
+ *
+ *  Value: "ERROR_COUNT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_ErrorCount;
+/**
+ *  The length in characters of a final model response in the session.
+ *
+ *  Value: "LLM_RESPONSE_LENGTH_CHARS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_LlmResponseLengthChars;
+/**
+ *  The text of a final model response in the session.
+ *
+ *  Value: "LLM_RESPONSE_TEXT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_LlmResponseText;
+/**
+ *  The number of model-response turns in the session.
+ *
+ *  Value: "LLM_RESPONSE_TURN_COUNT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_LlmResponseTurnCount;
+/**
+ *  The value of a named argument to a named tool call. Requires
+ *  `qualifiers.tool_name` and `qualifiers.tool_parameter_name`, and
+ *  `data_type`.
+ *
+ *  Value: "TOOL_CALL_ARGS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_ToolCallArgs;
+/**
+ *  The number of calls to a given tool in the session. Requires
+ *  `qualifiers.tool_name`.
+ *
+ *  Value: "TOOL_CALL_COUNT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_ToolCallCount;
+/**
+ *  The response returned by a named tool call. Requires `qualifiers.tool_name`
+ *  and `data_type`.
+ *
+ *  Value: "TOOL_CALL_RESPONSE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_ToolCallResponse;
+/**
+ *  Unspecified field type.
+ *
+ *  Value: "TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_TypeUnspecified;
+/**
+ *  The length in characters of a user prompt in the session.
+ *
+ *  Value: "USER_PROMPT_LENGTH_CHARS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_UserPromptLengthChars;
+/**
+ *  The text of a user prompt in the session.
+ *
+ *  Value: "USER_PROMPT_TEXT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_UserPromptText;
+/**
+ *  The number of user-prompt turns in the session.
+ *
+ *  Value: "USER_PROMPT_TURN_COUNT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_UserPromptTurnCount;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation.type
+
+/**
+ *  The field contains the value as a substring.
+ *
+ *  Value: "CONTAINS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation_Type_Contains;
+/**
+ *  The field equals the value.
+ *
+ *  Value: "EQUALS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation_Type_Equals;
+/**
+ *  The field is greater than the value.
+ *
+ *  Value: "GREATER_THAN"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation_Type_GreaterThan;
+/**
+ *  The field is greater than or equal to the value.
+ *
+ *  Value: "GREATER_THAN_OR_EQUALS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation_Type_GreaterThanOrEquals;
+/**
+ *  The field is less than the value.
+ *
+ *  Value: "LESS_THAN"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation_Type_LessThan;
+/**
+ *  The field is less than or equal to the value.
+ *
+ *  Value: "LESS_THAN_OR_EQUALS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation_Type_LessThanOrEquals;
+/**
+ *  The field matches the value interpreted as an RE2 regular expression.
+ *
+ *  Value: "MATCH_REGEX"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation_Type_MatchRegex;
+/**
+ *  The field does not contain the value as a substring.
+ *
+ *  Value: "NOT_CONTAINS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation_Type_NotContains;
+/**
+ *  The field does not equal the value.
+ *
+ *  Value: "NOT_EQUALS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation_Type_NotEquals;
+/**
+ *  Unspecified operation.
+ *
+ *  Value: "TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation_Type_TypeUnspecified;
+
+// ----------------------------------------------------------------------------
 // GTLRAiplatform_GoogleCloudAiplatformV1CustomJob.state
 
 /**
@@ -4253,6 +5234,324 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1Deploy
  *  Value: "SUCCESSFULLY_DEPLOYED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DeployModelOperationMetadata_DeploymentStage_SuccessfullyDeployed;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponse.aiGeneratedLikelihood
+
+/**
+ *  Default unspecified likelihood.
+ *
+ *  Value: "AI_GENERATED_LIKELIHOOD_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponse_AiGeneratedLikelihood_AiGeneratedLikelihoodUnspecified;
+/**
+ *  High likelihood that the content is AI-generated or AI-modified.
+ *
+ *  Value: "HIGH"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponse_AiGeneratedLikelihood_High;
+/**
+ *  Low likelihood that the content is AI-generated or AI-modified.
+ *
+ *  Value: "LOW"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponse_AiGeneratedLikelihood_Low;
+/**
+ *  Medium likelihood that the content is AI-generated or AI-modified.
+ *
+ *  Value: "MEDIUM"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponse_AiGeneratedLikelihood_Medium;
+/**
+ *  Very high likelihood that the content is AI-generated or AI-modified.
+ *
+ *  Value: "VERY_HIGH"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponse_AiGeneratedLikelihood_VeryHigh;
+/**
+ *  Very low likelihood that the content is AI-generated or AI-modified.
+ *
+ *  Value: "VERY_LOW"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponse_AiGeneratedLikelihood_VeryLow;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResult.outcome
+
+/**
+ *  C2PA manifest was found but failed cryptographic or structural validation.
+ *
+ *  Value: "INVALID_MANIFEST"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResult_Outcome_InvalidManifest;
+/**
+ *  No C2PA Content Credentials manifest found in the media.
+ *
+ *  Value: "NOT_DETECTED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResult_Outcome_NotDetected;
+/**
+ *  Default unspecified outcome.
+ *
+ *  Value: "OUTCOME_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResult_Outcome_OutcomeUnspecified;
+/**
+ *  Media format is not supported for C2PA extraction.
+ *
+ *  Value: "UNSUPPORTED_FORMAT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResult_Outcome_UnsupportedFormat;
+/**
+ *  Valid C2PA Content Credentials manifest detected and verified.
+ *
+ *  Value: "VALID_MANIFEST"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResult_Outcome_ValidManifest;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest.actions
+
+/**
+ *  Default unspecified action.
+ *
+ *  Value: "ACTION_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_ActionUnspecified;
+/**
+ *  Adjusted color using GenAI tools.
+ *
+ *  Value: "ADJUSTED_COLOR_USING_GENAI_TOOLS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_AdjustedColorUsingGenaiTools;
+/**
+ *  Adjusted color using non-GenAI tools.
+ *
+ *  Value: "ADJUSTED_COLOR_USING_NON_GENAI_TOOLS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_AdjustedColorUsingNonGenaiTools;
+/**
+ *  Adjusted color using tools possibly powered by GenAI.
+ *
+ *  Value: "ADJUSTED_COLOR_USING_TOOLS_POSSIBLY_POWERED_BY_GENAI"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_AdjustedColorUsingToolsPossiblyPoweredByGenai;
+/**
+ *  Changed orientation.
+ *
+ *  Value: "CHANGED_ORIENTATION"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_ChangedOrientation;
+/**
+ *  Cropped using GenAI tools.
+ *
+ *  Value: "CROPPED_USING_GENAI_TOOLS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_CroppedUsingGenaiTools;
+/**
+ *  Cropped using non-GenAI tools.
+ *
+ *  Value: "CROPPED_USING_NON_GENAI_TOOLS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_CroppedUsingNonGenaiTools;
+/**
+ *  Cropped using tools possibly powered by GenAI.
+ *
+ *  Value: "CROPPED_USING_TOOLS_POSSIBLY_POWERED_BY_GENAI"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_CroppedUsingToolsPossiblyPoweredByGenai;
+/**
+ *  Deleted content using GenAI tools.
+ *
+ *  Value: "DELETED_CONTENT_USING_GENAI_TOOLS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_DeletedContentUsingGenaiTools;
+/**
+ *  Deleted content using non-GenAI tools.
+ *
+ *  Value: "DELETED_CONTENT_USING_NON_GENAI_TOOLS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_DeletedContentUsingNonGenaiTools;
+/**
+ *  Deleted content using tools possibly powered by GenAI.
+ *
+ *  Value: "DELETED_CONTENT_USING_TOOLS_POSSIBLY_POWERED_BY_GENAI"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_DeletedContentUsingToolsPossiblyPoweredByGenai;
+/**
+ *  Edited metadata.
+ *
+ *  Value: "EDITED_METADATA"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_EditedMetadata;
+/**
+ *  Edited using GenAI tools.
+ *
+ *  Value: "EDITED_USING_GENAI_TOOLS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_EditedUsingGenaiTools;
+/**
+ *  Edited using non-GenAI tools.
+ *
+ *  Value: "EDITED_USING_NON_GENAI_TOOLS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_EditedUsingNonGenaiTools;
+/**
+ *  Edited using tools possibly powered by GenAI.
+ *
+ *  Value: "EDITED_USING_TOOLS_POSSIBLY_POWERED_BY_GENAI"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_EditedUsingToolsPossiblyPoweredByGenai;
+/**
+ *  Enhanced without changing content.
+ *
+ *  Value: "ENHANCED_WITHOUT_CHANGING_CONTENT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_EnhancedWithoutChangingContent;
+/**
+ *  Removed sensitive metadata.
+ *
+ *  Value: "REMOVED_SENSITIVE_METADATA"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_RemovedSensitiveMetadata;
+/**
+ *  Stylized using filters possibly powered by GenAI.
+ *
+ *  Value: "STYLIZED_USING_FILTERS_POSSIBLY_POWERED_BY_GENAI"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_StylizedUsingFiltersPossiblyPoweredByGenai;
+/**
+ *  Stylized using GenAI filters.
+ *
+ *  Value: "STYLIZED_USING_GENAI_FILTERS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_StylizedUsingGenaiFilters;
+/**
+ *  Stylized using non-GenAI filters.
+ *
+ *  Value: "STYLIZED_USING_NON_GENAI_FILTERS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_Actions_StylizedUsingNonGenaiFilters;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest.creationTypes
+
+/**
+ *  Blank file.
+ *
+ *  Value: "BLANK_FILE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_CreationTypes_BlankFile;
+/**
+ *  Composition which may contain GenAI content.
+ *
+ *  Value: "COMPOSITION_WHICH_MAY_CONTAIN_GENAI_CONTENT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_CreationTypes_CompositionWhichMayContainGenaiContent;
+/**
+ *  Default unspecified creation type.
+ *
+ *  Value: "CREATION_TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_CreationTypes_CreationTypeUnspecified;
+/**
+ *  Digital art which may contain GenAI content.
+ *
+ *  Value: "DIGITAL_ART_WHICH_MAY_CONTAIN_GENAI_CONTENT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_CreationTypes_DigitalArtWhichMayContainGenaiContent;
+/**
+ *  Fully GenAI creation.
+ *
+ *  Value: "FULLY_GENAI_CREATION"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_CreationTypes_FullyGenaiCreation;
+/**
+ *  Media of unknown provenance.
+ *
+ *  Value: "MEDIA_OF_UNKNOWN_PROVENANCE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_CreationTypes_MediaOfUnknownProvenance;
+/**
+ *  Non-GenAI digital creation.
+ *
+ *  Value: "NON_GENAI_DIGITAL_CREATION"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_CreationTypes_NonGenaiDigitalCreation;
+/**
+ *  Partly GenAI creation.
+ *
+ *  Value: "PARTLY_GENAI_CREATION"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_CreationTypes_PartlyGenaiCreation;
+/**
+ *  Real-life capture (e.g., camera or microphone).
+ *
+ *  Value: "REAL_LIFE_CAPTURE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_CreationTypes_RealLifeCapture;
+/**
+ *  Real-life capture with in-line non-GenAI enhancements.
+ *
+ *  Value: "REAL_LIFE_CAPTURE_WITH_IN_LINE_NON_GENAI_ENHANCEMENTS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_CreationTypes_RealLifeCaptureWithInLineNonGenaiEnhancements;
+/**
+ *  Real-life stitched capture (e.g., panorama).
+ *
+ *  Value: "REAL_LIFE_STITCHED_CAPTURE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_CreationTypes_RealLifeStitchedCapture;
+/**
+ *  Screen capture which may contain GenAI content.
+ *
+ *  Value: "SCREEN_CAPTURE_WHICH_MAY_CONTAIN_GENAI_CONTENT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest_CreationTypes_ScreenCaptureWhichMayContainGenaiContent;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1Detector.state
+
+/**
+ *  The detector is active and scanning.
+ *
+ *  Value: "ACTIVE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1Detector_State_Active;
+/**
+ *  The detector is turned off.
+ *
+ *  Value: "DISABLED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1Detector_State_Disabled;
+/**
+ *  Unspecified state.
+ *
+ *  Value: "STATE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1Detector_State_StateUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1DocumentMediaMetadata.contentLayers
+
+/**
+ *  Default value.
+ *
+ *  Value: "CONTENT_LAYER_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DocumentMediaMetadata_ContentLayers_ContentLayerUnspecified;
+/**
+ *  Rendered page images.
+ *
+ *  Value: "PAGE_IMAGE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DocumentMediaMetadata_ContentLayers_PageImage;
+/**
+ *  Extracted page text.
+ *
+ *  Value: "PAGE_TEXT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1DocumentMediaMetadata_ContentLayers_PageText;
 
 // ----------------------------------------------------------------------------
 // GTLRAiplatform_GoogleCloudAiplatformV1DynamicRetrievalConfig.mode
@@ -5403,6 +6702,34 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1Functi
 FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionDeclaration_Behavior_Unspecified;
 
 // ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1FunctionDeclaration.interimResponse
+
+/**
+ *  Uses the model's default behavior.
+ *
+ *  Value: "AUTO"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionDeclaration_InterimResponse_Auto;
+/**
+ *  The model calls the function without an interim response.
+ *
+ *  Value: "DISABLED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionDeclaration_InterimResponse_Disabled;
+/**
+ *  The model gives an interim response before calling the function.
+ *
+ *  Value: "ENABLED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionDeclaration_InterimResponse_Enabled;
+/**
+ *  Defaults to `AUTO`.
+ *
+ *  Value: "INTERIM_RESPONSE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionDeclaration_InterimResponse_InterimResponseUnspecified;
+
+// ----------------------------------------------------------------------------
 // GTLRAiplatform_GoogleCloudAiplatformV1FunctionResponse.scheduling
 
 /**
@@ -5432,6 +6759,92 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1Functi
  *  Value: "WHEN_IDLE"
  */
 FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponse_Scheduling_WhenIdle;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseMediaResolution.level
+
+/**
+ *  Media resolution set to high.
+ *
+ *  Value: "MEDIA_RESOLUTION_HIGH"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseMediaResolution_Level_MediaResolutionHigh;
+/**
+ *  Media resolution set to low.
+ *
+ *  Value: "MEDIA_RESOLUTION_LOW"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseMediaResolution_Level_MediaResolutionLow;
+/**
+ *  Media resolution set to medium.
+ *
+ *  Value: "MEDIA_RESOLUTION_MEDIUM"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseMediaResolution_Level_MediaResolutionMedium;
+/**
+ *  Media resolution set to ultra high. This is for image only.
+ *
+ *  Value: "MEDIA_RESOLUTION_ULTRA_HIGH"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseMediaResolution_Level_MediaResolutionUltraHigh;
+/**
+ *  Media resolution has not been set.
+ *
+ *  Value: "MEDIA_RESOLUTION_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseMediaResolution_Level_MediaResolutionUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1FunctionResponsePart.mediaProcessing
+
+/**
+ *  Model-driven dynamic navigation. The model dynamically navigates the media.
+ *  This is recommended for most use cases.
+ *
+ *  Value: "AGENTIC"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponsePart_MediaProcessing_Agentic;
+/**
+ *  Default value. The model uses its specific default processing strategy.
+ *
+ *  Value: "MEDIA_PROCESSING_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponsePart_MediaProcessing_MediaProcessingUnspecified;
+/**
+ *  Fixed-rate frame extraction. The model extracts frames at a fixed rate and
+ *  places all of them into the context.
+ *
+ *  Value: "STATIC"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponsePart_MediaProcessing_Static;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseVideoMetadata.contentLayers
+
+/**
+ *  Extract audio track.
+ *
+ *  Value: "AUDIO"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseVideoMetadata_ContentLayers_Audio;
+/**
+ *  Default value.
+ *
+ *  Value: "CONTENT_LAYER_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseVideoMetadata_ContentLayers_ContentLayerUnspecified;
+/**
+ *  Extract video frames.
+ *
+ *  Value: "FRAMES"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseVideoMetadata_ContentLayers_Frames;
+/**
+ *  Extract audio transcript.
+ *
+ *  Value: "TRANSCRIPT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseVideoMetadata_ContentLayers_Transcript;
 
 // ----------------------------------------------------------------------------
 // GTLRAiplatform_GoogleCloudAiplatformV1GatewayConfig.state
@@ -5723,6 +7136,12 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1Genera
  *  Value: "THINKING_LEVEL_UNSPECIFIED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1GenerationConfigThinkingConfig_ThinkingLevel_ThinkingLevelUnspecified;
+/**
+ *  XHIGH thinking level.
+ *
+ *  Value: "XHIGH"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1GenerationConfigThinkingConfig_ThinkingLevel_Xhigh;
 
 // ----------------------------------------------------------------------------
 // GTLRAiplatform_GoogleCloudAiplatformV1GoogleDriveSourceResourceId.resourceType
@@ -5825,6 +7244,39 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1Hyperp
 FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1HyperparameterTuningJob_State_JobStateUpdating;
 
 // ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1ImageConfig.background
+
+/**
+ *  The model automatically decides whether the background is transparent or
+ *  opaque based on the prompt. Supported when the output MIME type is
+ *  `image/png`, `image/jpeg`, or unset (when unset, transparent images are
+ *  returned as `image/png` and opaque images as `image/jpeg`).
+ *
+ *  Value: "AUTO"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageConfig_Background_Auto;
+/**
+ *  Default value. Treated as `AUTO`.
+ *
+ *  Value: "BACKGROUND_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageConfig_Background_BackgroundUnspecified;
+/**
+ *  Generates an image with an opaque background.
+ *
+ *  Value: "OPAQUE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageConfig_Background_Opaque;
+/**
+ *  Generates an image with a transparent background. Supported when the output
+ *  MIME type is `image/png` or unset (unset returns `image/png`); fails with
+ *  `INVALID_ARGUMENT` when the output MIME type is `image/jpeg`.
+ *
+ *  Value: "TRANSPARENT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageConfig_Background_Transparent;
+
+// ----------------------------------------------------------------------------
 // GTLRAiplatform_GoogleCloudAiplatformV1ImageConfig.personGeneration
 
 /**
@@ -5876,6 +7328,53 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageC
  *  Value: "PROMINENT_PEOPLE_UNSPECIFIED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageConfig_ProminentPeople_ProminentPeopleUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1ImageConfig.task
+
+/**
+ *  Generates an image as separate SVG layers.
+ *
+ *  Value: "SVG_LAYERING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageConfig_Task_SvgLayering;
+/**
+ *  The model decides what to do from the prompt and input images.
+ *
+ *  Value: "TASK_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageConfig_Task_TaskUnspecified;
+/**
+ *  Upscales the input images to `image_size` without changing their content.
+ *  Returns one image per input image, in input order.
+ *
+ *  Value: "UPSCALE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageConfig_Task_Upscale;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1ImageMetadata.referenceType
+
+/**
+ *  The image to edit; the mask is applied to it. At most one per turn. If no
+ *  image is marked, the model selects the image to edit.
+ *
+ *  Value: "BASE_IMAGE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageMetadata_ReferenceType_BaseImage;
+/**
+ *  A mask over the base image. White pixels mark the area to edit. Exactly one
+ *  per masked edit; must match the base image's size.
+ *
+ *  Value: "MASK"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageMetadata_ReferenceType_Mask;
+/**
+ *  Default value. No masked-editing role is assigned to the image.
+ *
+ *  Value: "REFERENCE_TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageMetadata_ReferenceType_ReferenceTypeUnspecified;
 
 // ----------------------------------------------------------------------------
 // GTLRAiplatform_GoogleCloudAiplatformV1ImageResponseFormat.aspectRatio
@@ -6036,6 +7535,12 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageR
  *  Value: "IMAGE_JPEG"
  */
 FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageResponseFormat_MimeType_ImageJpeg;
+/**
+ *  PNG image format.
+ *
+ *  Value: "IMAGE_PNG"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ImageResponseFormat_MimeType_ImagePng;
 /**
  *  Default value. This value is unused.
  *
@@ -6880,6 +8385,34 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ModelS
 FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ModelSourceInfo_SourceType_ModelSourceTypeUnspecified;
 
 // ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1MonitoredAgent.state
+
+/**
+ *  The agent is successfully enabled and active.
+ *
+ *  Value: "ACTIVE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1MonitoredAgent_State_Active;
+/**
+ *  The agent is disabled.
+ *
+ *  Value: "DISABLED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1MonitoredAgent_State_Disabled;
+/**
+ *  The default value. This value is used if the state is omitted.
+ *
+ *  Value: "ENABLEMENT_STATE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1MonitoredAgent_State_EnablementStateUnspecified;
+/**
+ *  The agent is in the process of being enabled.
+ *
+ *  Value: "ENABLING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1MonitoredAgent_State_Enabling;
+
+// ----------------------------------------------------------------------------
 // GTLRAiplatform_GoogleCloudAiplatformV1NasJob.state
 
 /**
@@ -7659,6 +9192,30 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1Pairwi
 FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PairwiseSummarizationQualityResult_PairwiseChoice_Tie;
 
 // ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1Part.mediaProcessing
+
+/**
+ *  Model-driven dynamic navigation. The model dynamically navigates the media.
+ *  This is recommended for most use cases.
+ *
+ *  Value: "AGENTIC"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1Part_MediaProcessing_Agentic;
+/**
+ *  Default value. The model uses its specific default processing strategy.
+ *
+ *  Value: "MEDIA_PROCESSING_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1Part_MediaProcessing_MediaProcessingUnspecified;
+/**
+ *  Fixed-rate frame extraction. The model extracts frames at a fixed rate and
+ *  places all of them into the context.
+ *
+ *  Value: "STATIC"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1Part_MediaProcessing_Static;
+
+// ----------------------------------------------------------------------------
 // GTLRAiplatform_GoogleCloudAiplatformV1PartialArg.nullValue
 
 /**
@@ -7701,6 +9258,86 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartMe
  *  Value: "MEDIA_RESOLUTION_UNSPECIFIED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartMediaResolution_Level_MediaResolutionUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1PartToolCall.toolType
+
+/**
+ *  Google maps tool, maps to Tool.google_maps.
+ *
+ *  Value: "GOOGLE_MAPS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartToolCall_ToolType_GoogleMaps;
+/**
+ *  Image search tool, maps to Tool.google_search.search_types.image_search.
+ *
+ *  Value: "GOOGLE_SEARCH_IMAGE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartToolCall_ToolType_GoogleSearchImage;
+/**
+ *  Google search tool, maps to Tool.google_search.search_types.web_search.
+ *
+ *  Value: "GOOGLE_SEARCH_WEB"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartToolCall_ToolType_GoogleSearchWeb;
+/**
+ *  Media Processing tool types (e.g. video, audio, etc.).
+ *
+ *  Value: "MEDIA_PROCESSING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartToolCall_ToolType_MediaProcessing;
+/**
+ *  Unspecified tool type.
+ *
+ *  Value: "TOOL_TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartToolCall_ToolType_ToolTypeUnspecified;
+/**
+ *  URL context tool, maps to Tool.url_context.
+ *
+ *  Value: "URL_CONTEXT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartToolCall_ToolType_UrlContext;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1PartToolResponse.toolType
+
+/**
+ *  Google maps tool, maps to Tool.google_maps.
+ *
+ *  Value: "GOOGLE_MAPS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartToolResponse_ToolType_GoogleMaps;
+/**
+ *  Image search tool, maps to Tool.google_search.search_types.image_search.
+ *
+ *  Value: "GOOGLE_SEARCH_IMAGE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartToolResponse_ToolType_GoogleSearchImage;
+/**
+ *  Google search tool, maps to Tool.google_search.search_types.web_search.
+ *
+ *  Value: "GOOGLE_SEARCH_WEB"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartToolResponse_ToolType_GoogleSearchWeb;
+/**
+ *  Media Processing tool types (e.g. video, audio, etc.).
+ *
+ *  Value: "MEDIA_PROCESSING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartToolResponse_ToolType_MediaProcessing;
+/**
+ *  Unspecified tool type.
+ *
+ *  Value: "TOOL_TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartToolResponse_ToolType_ToolTypeUnspecified;
+/**
+ *  URL context tool, maps to Tool.url_context.
+ *
+ *  Value: "URL_CONTEXT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1PartToolResponse_ToolType_UrlContext;
 
 // ----------------------------------------------------------------------------
 // GTLRAiplatform_GoogleCloudAiplatformV1PersistentResource.state
@@ -8232,7 +9869,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1Publis
 // GTLRAiplatform_GoogleCloudAiplatformV1ReasoningEngineSpec.identityType
 
 /**
- *  Use Agent Identity. The `service_account` field must not be set.
+ *  Use Agent Identity. The `service_account` field must not be set. Restrict
+ *  `aiplatform.reasoningEngines.update` permissions on the engine because any
+ *  principal permitted to update it can run code as its identity.
  *
  *  Value: "AGENT_IDENTITY"
  */
@@ -8240,7 +9879,10 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1Reason
 /**
  *  Default value. Use a custom service account if the `service_account` field
  *  is set, otherwise use the default Vertex AI Reasoning Engine Service Agent
- *  in the project. Same behavior as SERVICE_ACCOUNT.
+ *  in the project. Same behavior as `SERVICE_ACCOUNT`. WARNING: The default
+ *  service agent is shared across all Reasoning Engines in the project that do
+ *  not specify an isolated identity or custom service account; see
+ *  `identity_type` for security guidance.
  *
  *  Value: "IDENTITY_TYPE_UNSPECIFIED"
  */
@@ -8248,7 +9890,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1Reason
 /**
  *  Use a custom service account if the `service_account` field is set,
  *  otherwise use the default Vertex AI Reasoning Engine Service Agent in the
- *  project.
+ *  project. WARNING: The default service agent is shared across all Reasoning
+ *  Engines in the project that do not specify an isolated identity or custom
+ *  service account; see `identity_type` for security guidance.
  *
  *  Value: "SERVICE_ACCOUNT"
  */
@@ -9759,6 +11403,69 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1Servin
  *  Value: "SERVING_PROFILE_SCOPE_UNSPECIFIED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ServingProfile_Scope_ServingProfileScopeUnspecified;
+/**
+ *  The scope for Voices API.
+ *
+ *  Value: "VOICES_API"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ServingProfile_Scope_VoicesApi;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1SpeechConfig.textNormalization
+
+/**
+ *  Automatically determines whether to apply text normalization based on the
+ *  model and speech mode.
+ *
+ *  Value: "AUTO"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1SpeechConfig_TextNormalization_Auto;
+/**
+ *  Disables text normalization for pre-normalized or phonetic inputs.
+ *
+ *  Value: "DISABLED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1SpeechConfig_TextNormalization_Disabled;
+/**
+ *  Enables text normalization for numbers, currencies, dates, and units.
+ *
+ *  Value: "ENABLED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1SpeechConfig_TextNormalization_Enabled;
+/**
+ *  Unspecified text normalization mode. Defaults to `AUTO`.
+ *
+ *  Value: "TEXT_NORMALIZATION_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1SpeechConfig_TextNormalization_TextNormalizationUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1SpreadsheetMetadata.contentLayers
+
+/**
+ *  Default value.
+ *
+ *  Value: "CONTENT_LAYER_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1SpreadsheetMetadata_ContentLayers_ContentLayerUnspecified;
+/**
+ *  Cell values, merges, and formats.
+ *
+ *  Value: "DATA"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1SpreadsheetMetadata_ContentLayers_Data;
+/**
+ *  Formula expressions and their computed results.
+ *
+ *  Value: "FORMULAS"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1SpreadsheetMetadata_ContentLayers_Formulas;
+/**
+ *  A rendered image of the sheet.
+ *
+ *  Value: "VISUAL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1SpreadsheetMetadata_ContentLayers_Visual;
 
 // ----------------------------------------------------------------------------
 // GTLRAiplatform_GoogleCloudAiplatformV1Study.state
@@ -10159,6 +11866,110 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1TimeSe
 FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1TimeSeriesData_ValueType_ValueTypeUnspecified;
 
 // ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration.elementType
+
+/**
+ *  A boolean.
+ *
+ *  Value: "BOOL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_ElementType_Bool;
+/**
+ *  A double-precision floating-point number.
+ *
+ *  Value: "DOUBLE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_ElementType_Double;
+/**
+ *  A 64-bit signed integer.
+ *
+ *  Value: "INT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_ElementType_Int;
+/**
+ *  A list. `element_type` gives the type of its elements.
+ *
+ *  Value: "LIST"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_ElementType_List;
+/**
+ *  An object. `fields` declares its properties.
+ *
+ *  Value: "MESSAGE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_ElementType_Message;
+/**
+ *  A string.
+ *
+ *  Value: "STRING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_ElementType_String;
+/**
+ *  A timestamp, sent in the tool call as an RFC 3339 string.
+ *
+ *  Value: "TIMESTAMP"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_ElementType_Timestamp;
+/**
+ *  Not specified. A declaration must set a type.
+ *
+ *  Value: "TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_ElementType_TypeUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration.type
+
+/**
+ *  A boolean.
+ *
+ *  Value: "BOOL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_Type_Bool;
+/**
+ *  A double-precision floating-point number.
+ *
+ *  Value: "DOUBLE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_Type_Double;
+/**
+ *  A 64-bit signed integer.
+ *
+ *  Value: "INT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_Type_Int;
+/**
+ *  A list. `element_type` gives the type of its elements.
+ *
+ *  Value: "LIST"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_Type_List;
+/**
+ *  An object. `fields` declares its properties.
+ *
+ *  Value: "MESSAGE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_Type_Message;
+/**
+ *  A string.
+ *
+ *  Value: "STRING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_Type_String;
+/**
+ *  A timestamp, sent in the tool call as an RFC 3339 string.
+ *
+ *  Value: "TIMESTAMP"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_Type_Timestamp;
+/**
+ *  Not specified. A declaration must set a type.
+ *
+ *  Value: "TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_Type_TypeUnspecified;
+
+// ----------------------------------------------------------------------------
 // GTLRAiplatform_GoogleCloudAiplatformV1ToolComputerUse.disabledSafetyPolicies
 
 /**
@@ -10527,6 +12338,34 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1UsageM
 FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1UsageMetadata_TrafficType_TrafficTypeUnspecified;
 
 // ----------------------------------------------------------------------------
+// GTLRAiplatform_GoogleCloudAiplatformV1VideoMetadata.contentLayers
+
+/**
+ *  Extract audio track.
+ *
+ *  Value: "AUDIO"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoMetadata_ContentLayers_Audio;
+/**
+ *  Default value.
+ *
+ *  Value: "CONTENT_LAYER_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoMetadata_ContentLayers_ContentLayerUnspecified;
+/**
+ *  Extract video frames.
+ *
+ *  Value: "FRAMES"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoMetadata_ContentLayers_Frames;
+/**
+ *  Extract audio transcript.
+ *
+ *  Value: "TRANSCRIPT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoMetadata_ContentLayers_Transcript;
+
+// ----------------------------------------------------------------------------
 // GTLRAiplatform_GoogleCloudAiplatformV1VideoResponseFormat.aspectRatio
 
 /**
@@ -10886,6 +12725,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
  */
 @interface GTLRAiplatform_CloudAiLargeModelsVisionGenerateVideoExperimentsLoraConfigAdapter : GTLRObject
 
+/** Optional checkpoint ID for dynamic LoRA adapters. */
+@property(nonatomic, copy, nullable) NSString *checkpointId;
+
 /**
  *  The registered ID of the LoRA adapter (e.g. "lora_xxx").
  *
@@ -11015,7 +12857,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
 @property(nonatomic, strong, nullable) NSArray<GTLRAiplatform_CloudAiLargeModelsVisionGenerateVideoExperimentsPerfEstimationConfigCharacterReference *> *targetCharacterReferences;
 
 /**
- *  Optional.
+ *  Optional. How much to temporally smooth the 3D fitting optimization (the
+ *  fitting server's `temporal_weight`). Must be finite and >= 0. Defaults to
+ *  the fitting server's default (10) if unset.
  *
  *  Uses NSNumber of floatValue.
  */
@@ -11856,6 +13700,20 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
  */
 @property(nonatomic, copy, nullable) NSString *mimeTypeString;
 
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1AudioContentAudioMediaProcessing *processingConfig;
+
+/**
+ *  processingType
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1AudioContent_ProcessingType_ProcessingUnspecified
+ *        Default. Uses model-specific processing. (Value:
+ *        "PROCESSING_UNSPECIFIED")
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1AudioContent_ProcessingType_Static
+ *        All audio placed in context. (Value: "STATIC")
+ */
+@property(nonatomic, copy, nullable) NSString *processingType;
+
 /**
  *  The sample rate of the audio.
  *
@@ -11865,6 +13723,66 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
 
 /** The URI of the audio. */
 @property(nonatomic, copy, nullable) NSString *uri;
+
+@end
+
+
+/**
+ *  GTLRAiplatform_GenaiVertexV1AudioContentAudioMediaProcessing
+ */
+@interface GTLRAiplatform_GenaiVertexV1AudioContentAudioMediaProcessing : GTLRObject
+
+/**
+ *  staticProperty
+ *
+ *  Remapped to 'staticProperty' to avoid language reserved word 'static'.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1AudioContentAudioStaticMediaProcessing *staticProperty;
+
+@end
+
+
+/**
+ *  GTLRAiplatform_GenaiVertexV1AudioContentAudioStaticMediaProcessing
+ */
+@interface GTLRAiplatform_GenaiVertexV1AudioContentAudioStaticMediaProcessing : GTLRObject
+
+/**
+ *  Optional. Segment end time, relative to the start of the audio stream.
+ *  Specified as a decimal number of seconds followed by an 's' suffix, e.g.,
+ *  "30s". Must be positive and greater than `start_offset` if `start_offset` is
+ *  set.
+ */
+@property(nonatomic, strong, nullable) GTLRDuration *endOffset;
+
+/**
+ *  Optional. Segment start time, relative to the start of the audio stream.
+ *  Specified as a decimal number of seconds followed by an 's' suffix, e.g.,
+ *  "10.5s". Must be non-negative.
+ */
+@property(nonatomic, strong, nullable) GTLRDuration *startOffset;
+
+@end
+
+
+/**
+ *  Audio payload used for voice creation.
+ */
+@interface GTLRAiplatform_GenaiVertexV1AudioData : GTLRObject
+
+/**
+ *  Required. The raw audio bytes.
+ *
+ *  Contains encoded binary data; GTLRBase64 can encode/decode (probably
+ *  web-safe format).
+ */
+@property(nonatomic, copy, nullable) NSString *data;
+
+/**
+ *  Required. The IANA MIME type of the audio data (for example, `audio/wav` or
+ *  `audio/mpeg`).
+ */
+@property(nonatomic, copy, nullable) NSString *mimeType;
 
 @end
 
@@ -12093,6 +14011,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
  */
 @interface GTLRAiplatform_GenaiVertexV1CodeExecutionResultStep : GTLRObject
 
+/** Multimodal output of the code execution. */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1ContentList *content;
+
 /**
  *  Whether the code execution resulted in an error.
  *
@@ -12213,6 +14134,15 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
 @property(nonatomic, copy, nullable) NSString *findingId;
 
 /**
+ *  Whether pre-fix triage should evaluate reachability, mitigations, and
+ *  scanner context before editing source code (used for unverified imported
+ *  findings).
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *preFixTriage;
+
+/**
  *  A list of source files providing context for the remediation. These files
  *  are typically the ones containing the identified vulnerability.
  */
@@ -12295,6 +14225,343 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
 /** The contents of the list. */
 @property(nonatomic, strong, nullable) NSArray<GTLRAiplatform_GenaiVertexV1Content *> *contents;
 
+@end
+
+
+/**
+ *  Request message for `CreateDecision`. Evaluates one or more structured
+ *  decision questions (Noul, Choice, or Score) against a shared `input`.
+ */
+@interface GTLRAiplatform_GenaiVertexV1CreateDecisionRequest : GTLRObject
+
+/**
+ *  Required. Shared input prefix evaluated once across all decision questions.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRAiplatform_GenaiVertexV1Content *> *input;
+
+/**
+ *  Required. The name of the `Model` to use for evaluating the decisions.
+ *  Format: `models/{model}`.
+ */
+@property(nonatomic, copy, nullable) NSString *model;
+
+/**
+ *  Required. The decision questions to evaluate, keyed by caller-defined unique
+ *  question identifiers (at least 1 question).
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1CreateDecisionRequest_Questions *questions;
+
+@end
+
+
+/**
+ *  Required. The decision questions to evaluate, keyed by caller-defined unique
+ *  question identifiers (at least 1 question).
+ *
+ *  @note This class is documented as having more properties of
+ *        GTLRAiplatform_GenaiVertexV1CreateDecisionRequestQuestion. Use @c
+ *        -additionalJSONKeys and @c -additionalPropertyForName: to get the list
+ *        of properties and then fetch them; or @c -additionalProperties to
+ *        fetch them all at once.
+ */
+@interface GTLRAiplatform_GenaiVertexV1CreateDecisionRequest_Questions : GTLRObject
+@end
+
+
+/**
+ *  A single-select categorical decision question over mutually exclusive
+ *  options.
+ */
+@interface GTLRAiplatform_GenaiVertexV1CreateDecisionRequestChoiceQuestion : GTLRObject
+
+/**
+ *  Required. Mutually exclusive options to choose from (between 2 and 255
+ *  options), mapping option ID to optional description or rubric criteria.
+ *  Option IDs must be non-empty with no control characters or leading/trailing
+ *  whitespace.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1CreateDecisionRequestChoiceQuestion_Criteria *criteria;
+
+@end
+
+
+/**
+ *  Required. Mutually exclusive options to choose from (between 2 and 255
+ *  options), mapping option ID to optional description or rubric criteria.
+ *  Option IDs must be non-empty with no control characters or leading/trailing
+ *  whitespace.
+ *
+ *  @note This class is documented as having more properties of NSString. Use @c
+ *        -additionalJSONKeys and @c -additionalPropertyForName: to get the list
+ *        of properties and then fetch them; or @c -additionalProperties to
+ *        fetch them all at once.
+ */
+@interface GTLRAiplatform_GenaiVertexV1CreateDecisionRequestChoiceQuestion_Criteria : GTLRObject
+@end
+
+
+/**
+ *  A binary (true / false) decision question.
+ */
+@interface GTLRAiplatform_GenaiVertexV1CreateDecisionRequestNoulQuestion : GTLRObject
+
+/** Optional. Optional criteria for the `true` and `false` outcomes. */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1CreateDecisionRequestNoulQuestionCriteria *criteria;
+
+@end
+
+
+/**
+ *  Criteria descriptions for the `true` and `false` outcomes.
+ */
+@interface GTLRAiplatform_GenaiVertexV1CreateDecisionRequestNoulQuestionCriteria : GTLRObject
+
+/** Optional. Optional criteria or description for the `false` outcome. */
+@property(nonatomic, copy, nullable) NSString *falseDescription;
+
+/** Optional. Optional criteria or description for the `true` outcome. */
+@property(nonatomic, copy, nullable) NSString *trueDescription;
+
+@end
+
+
+/**
+ *  A single decision question.
+ */
+@interface GTLRAiplatform_GenaiVertexV1CreateDecisionRequestQuestion : GTLRObject
+
+/** Populated when asking a single-select categorical question. */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1CreateDecisionRequestChoiceQuestion *choice;
+
+/**
+ *  Required. Human-readable decision guidelines, rubrics, or criteria evaluated
+ *  against the shared `input`. At least one content block is required.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRAiplatform_GenaiVertexV1Content *> *instructions;
+
+/** Populated when asking a binary (true / false) question. */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1CreateDecisionRequestNoulQuestion *noul;
+
+/** Populated when asking a quantitative rubric scoring question. */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1CreateDecisionRequestScoreQuestion *score;
+
+@end
+
+
+/**
+ *  A quantitative rubric scoring question over discrete numeric levels.
+ */
+@interface GTLRAiplatform_GenaiVertexV1CreateDecisionRequestScoreQuestion : GTLRObject
+
+/**
+ *  Required. Discrete score levels in the rubric (between 2 and 255 non-empty
+ *  levels), where 0-based index `i` corresponds to numeric level value `i` and
+ *  rubric description `criteria[i]`.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *criteria;
+
+@end
+
+
+/**
+ *  Response message for `CreateDecision`.
+ */
+@interface GTLRAiplatform_GenaiVertexV1CreateDecisionResponse : GTLRObject
+
+/**
+ *  Output only. Decision answers keyed by the question identifiers from
+ *  `CreateDecisionRequest.questions`.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1CreateDecisionResponse_Answers *answers;
+
+/**
+ *  Output only. Feedback from input content filters. If
+ *  `prompt_feedback.block_reason` is set, the prompt (`input` and question
+ *  text) was blocked by the input policy, no decisions were evaluated, and
+ *  `answers` is empty.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1CreateDecisionResponsePromptFeedback *promptFeedback;
+
+/**
+ *  Output only. Token usage statistics for this decision evaluation request.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1InteractionUsage *usage;
+
+@end
+
+
+/**
+ *  Output only. Decision answers keyed by the question identifiers from
+ *  `CreateDecisionRequest.questions`.
+ *
+ *  @note This class is documented as having more properties of
+ *        GTLRAiplatform_GenaiVertexV1CreateDecisionResponseAnswer. Use @c
+ *        -additionalJSONKeys and @c -additionalPropertyForName: to get the list
+ *        of properties and then fetch them; or @c -additionalProperties to
+ *        fetch them all at once.
+ */
+@interface GTLRAiplatform_GenaiVertexV1CreateDecisionResponse_Answers : GTLRObject
+@end
+
+
+/**
+ *  Decision answer for a single `CreateDecisionRequest.Question`.
+ */
+@interface GTLRAiplatform_GenaiVertexV1CreateDecisionResponseAnswer : GTLRObject
+
+/** Populated when the question was a `ChoiceQuestion`. */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1CreateDecisionResponseChoiceAnswer *choice;
+
+/**
+ *  Required. Output only. Closed-world confidence score in `[0, 1]`, equal to
+ *  the calibrated probability of the winning outcome: - `NoulAnswer`:
+ *  `max(noul, 1 - noul)` - `ChoiceAnswer`: `p_max` (the probability of
+ *  `choice`) - `ScoreAnswer`: `p_max` (the highest probability in
+ *  `probabilities`).
+ *
+ *  Uses NSNumber of doubleValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *confidence;
+
+/** Populated when the question was a `NoulQuestion`. */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1CreateDecisionResponseNoulAnswer *noul;
+
+/** Populated when the question was a `ScoreQuestion`. */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1CreateDecisionResponseScoreAnswer *score;
+
+@end
+
+
+/**
+ *  Calibrated result for a `ChoiceQuestion`.
+ */
+@interface GTLRAiplatform_GenaiVertexV1CreateDecisionResponseChoiceAnswer : GTLRObject
+
+/** Required. Output only. The option ID with the highest probability. */
+@property(nonatomic, copy, nullable) NSString *choice;
+
+/**
+ *  Required. Output only. Closed-world normalized probability in `[0, 1]` for
+ *  each option ID.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1CreateDecisionResponseChoiceAnswer_Probabilities *probabilities;
+
+@end
+
+
+/**
+ *  Required. Output only. Closed-world normalized probability in `[0, 1]` for
+ *  each option ID.
+ *
+ *  @note This class is documented as having more properties of NSNumber (Uses
+ *        NSNumber of doubleValue.). Use @c -additionalJSONKeys and @c
+ *        -additionalPropertyForName: to get the list of properties and then
+ *        fetch them; or @c -additionalProperties to fetch them all at once.
+ */
+@interface GTLRAiplatform_GenaiVertexV1CreateDecisionResponseChoiceAnswer_Probabilities : GTLRObject
+@end
+
+
+/**
+ *  Calibrated result for a `NoulQuestion`.
+ */
+@interface GTLRAiplatform_GenaiVertexV1CreateDecisionResponseNoulAnswer : GTLRObject
+
+/**
+ *  Required. Output only. Calibrated probability `P(true)` in `[0.01, 0.99]`.
+ *
+ *  Uses NSNumber of doubleValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *noul;
+
+@end
+
+
+/**
+ *  Feedback from input content filters.
+ */
+@interface GTLRAiplatform_GenaiVertexV1CreateDecisionResponsePromptFeedback : GTLRObject
+
+/**
+ *  Optional. If set, the input was blocked and no answers are returned.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1CreateDecisionResponsePromptFeedback_BlockReason_Blocklist
+ *        Prompt was blocked due to terms from the terminology blocklist.
+ *        (Value: "BLOCKLIST")
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1CreateDecisionResponsePromptFeedback_BlockReason_BlockReasonUnspecified
+ *        Default value. This value is unused. (Value:
+ *        "BLOCK_REASON_UNSPECIFIED")
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1CreateDecisionResponsePromptFeedback_BlockReason_ImageSafety
+ *        Prompt was blocked due to unsafe image content. (Value:
+ *        "IMAGE_SAFETY")
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1CreateDecisionResponsePromptFeedback_BlockReason_Other
+ *        Prompt was blocked due to unknown reasons. (Value: "OTHER")
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1CreateDecisionResponsePromptFeedback_BlockReason_ProhibitedContent
+ *        Prompt was blocked due to prohibited content. (Value:
+ *        "PROHIBITED_CONTENT")
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1CreateDecisionResponsePromptFeedback_BlockReason_Safety
+ *        Prompt was blocked due to safety reasons. (Value: "SAFETY")
+ */
+@property(nonatomic, copy, nullable) NSString *blockReason;
+
+/** Optional. Optional message detailing the reason for blocking. */
+@property(nonatomic, copy, nullable) NSString *blockReasonMessage;
+
+@end
+
+
+/**
+ *  Calibrated result for a `ScoreQuestion`.
+ */
+@interface GTLRAiplatform_GenaiVertexV1CreateDecisionResponseScoreAnswer : GTLRObject
+
+/**
+ *  Required. Output only. Rubric description for each non-empty 0-based level
+ *  index.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1CreateDecisionResponseScoreAnswer_Legend *legend;
+
+/**
+ *  Required. Output only. Closed-world normalized probability in `[0, 1]` for
+ *  each 0-based level index.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1CreateDecisionResponseScoreAnswer_Probabilities *probabilities;
+
+/**
+ *  Required. Output only. Probability-weighted expected score (`sum_k k *
+ *  probability_k`).
+ *
+ *  Uses NSNumber of doubleValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *score;
+
+@end
+
+
+/**
+ *  Required. Output only. Rubric description for each non-empty 0-based level
+ *  index.
+ *
+ *  @note This class is documented as having more properties of NSString. Use @c
+ *        -additionalJSONKeys and @c -additionalPropertyForName: to get the list
+ *        of properties and then fetch them; or @c -additionalProperties to
+ *        fetch them all at once.
+ */
+@interface GTLRAiplatform_GenaiVertexV1CreateDecisionResponseScoreAnswer_Legend : GTLRObject
+@end
+
+
+/**
+ *  Required. Output only. Closed-world normalized probability in `[0, 1]` for
+ *  each 0-based level index.
+ *
+ *  @note This class is documented as having more properties of NSNumber (Uses
+ *        NSNumber of doubleValue.). Use @c -additionalJSONKeys and @c
+ *        -additionalPropertyForName: to get the list of properties and then
+ *        fetch them; or @c -additionalProperties to fetch them all at once.
+ */
+@interface GTLRAiplatform_GenaiVertexV1CreateDecisionResponseScoreAnswer_Probabilities : GTLRObject
 @end
 
 
@@ -12421,8 +14688,128 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
  */
 @property(nonatomic, copy, nullable) NSString *mimeTypeString;
 
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1DocumentContentDocumentMediaProcessing *processingConfig;
+
+/**
+ *  processingType
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1DocumentContent_ProcessingType_ProcessingUnspecified
+ *        Default. Uses model-specific processing. (Value:
+ *        "PROCESSING_UNSPECIFIED")
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1DocumentContent_ProcessingType_Static
+ *        All extracted pages placed in context. (Value: "STATIC")
+ */
+@property(nonatomic, copy, nullable) NSString *processingType;
+
+/**
+ *  The resolution of the media. Applicable when PAGE_IMAGE is selected in
+ *  content_layers.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1DocumentContent_Resolution_High High
+ *        resolution. (Value: "HIGH")
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1DocumentContent_Resolution_Low Low
+ *        resolution. (Value: "LOW")
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1DocumentContent_Resolution_MediaResolutionUnspecified
+ *        Default value. This value is unused. (Value:
+ *        "MEDIA_RESOLUTION_UNSPECIFIED")
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1DocumentContent_Resolution_Medium
+ *        Medium resolution. (Value: "MEDIUM")
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1DocumentContent_Resolution_UltraHigh
+ *        Ultra high resolution. (Value: "ULTRA_HIGH")
+ */
+@property(nonatomic, copy, nullable) NSString *resolution;
+
 /** The URI of the document. */
 @property(nonatomic, copy, nullable) NSString *uri;
+
+@end
+
+
+/**
+ *  GTLRAiplatform_GenaiVertexV1DocumentContentDocumentMediaProcessing
+ */
+@interface GTLRAiplatform_GenaiVertexV1DocumentContentDocumentMediaProcessing : GTLRObject
+
+/**
+ *  staticProperty
+ *
+ *  Remapped to 'staticProperty' to avoid language reserved word 'static'.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1DocumentContentDocumentStaticMediaProcessing *staticProperty;
+
+@end
+
+
+/**
+ *  GTLRAiplatform_GenaiVertexV1DocumentContentDocumentStaticMediaProcessing
+ */
+@interface GTLRAiplatform_GenaiVertexV1DocumentContentDocumentStaticMediaProcessing : GTLRObject
+
+/**
+ *  Options for paginated documents. Only valid for paginated document MIME
+ *  types (e.g. PDF, Office documents, and presentations).
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1DocumentContentPageProcessingOptions *pageOptions;
+
+/**
+ *  Options for spreadsheets. Only valid for spreadsheet MIME types (.xlsx,
+ *  .xls, .ods).
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1DocumentContentSpreadsheetProcessingOptions *spreadsheetOptions;
+
+@end
+
+
+/**
+ *  Processing options for paginated documents, such as PDFs, Office documents,
+ *  and presentations.
+ */
+@interface GTLRAiplatform_GenaiVertexV1DocumentContentPageProcessingOptions : GTLRObject
+
+/** Optional. Content layers to extract from a paginated document. */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *contentLayers;
+
+/**
+ *  Optional. 1-indexed end page, inclusive. Must be >= `start_page` if
+ *  `start_page` is set.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *endPage;
+
+/**
+ *  Optional. 1-indexed start page, inclusive.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *startPage;
+
+@end
+
+
+/**
+ *  Processing options for spreadsheets.
+ */
+@interface GTLRAiplatform_GenaiVertexV1DocumentContentSpreadsheetProcessingOptions : GTLRObject
+
+/** Optional. Content layers to extract from a spreadsheet. */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *contentLayers;
+
+/**
+ *  Optional. The 1-indexed index of the sheet to extract, in workbook order. If
+ *  not set, all sheets are extracted.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *sheetIndex;
+
+/**
+ *  Optional. The range of cells to extract, in A1 notation (e.g. "A1:D10"). If
+ *  not set, the full occupied area of the sheet is used.
+ */
+@property(nonatomic, copy, nullable) NSString *visibleCells;
 
 @end
 
@@ -12446,10 +14833,30 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
  *  Likely values:
  *    @arg @c kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypeCsv CSV
  *        document format (Value: "TYPE_CSV")
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypeDoc DOC
+ *        document format (Value: "TYPE_DOC")
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypeDocx DOCX
+ *        document format (Value: "TYPE_DOCX")
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypeDotx DOTX
+ *        document template format (Value: "TYPE_DOTX")
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypeOdp ODP
+ *        presentation format (Value: "TYPE_ODP")
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypeOds ODS
+ *        spreadsheet format (Value: "TYPE_ODS")
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypeOdt ODT
+ *        document format (Value: "TYPE_ODT")
  *    @arg @c kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypePdf PDF
  *        document format (Value: "TYPE_PDF")
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypePpt PPT
+ *        presentation format (Value: "TYPE_PPT")
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypePptx PPTX
+ *        presentation format (Value: "TYPE_PPTX")
  *    @arg @c kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypeUnspecified
  *        Value "TYPE_UNSPECIFIED"
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypeXls XLS
+ *        spreadsheet format (Value: "TYPE_XLS")
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1DocumentDelta_MimeType_TypeXlsx XLSX
+ *        spreadsheet format (Value: "TYPE_XLSX")
  */
 @property(nonatomic, copy, nullable) NSString *mimeType;
 
@@ -12763,6 +15170,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
  *    @arg @c kGTLRAiplatform_GenaiVertexV1GenerationConfig_ThinkingLevel_ThinkingLevelUnspecified
  *        Default value. This value is unused. (Value:
  *        "THINKING_LEVEL_UNSPECIFIED")
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1GenerationConfig_ThinkingLevel_ThinkingLevelXhigh
+ *        Extra high thinking level, above `high`. (Value:
+ *        "THINKING_LEVEL_XHIGH")
  */
 @property(nonatomic, copy, nullable) NSString *thinkingLevel;
 
@@ -13314,6 +15724,17 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
 @property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1Content *content;
 
 /**
+ *  Opaque token to resume a long decode. Output: set when status is
+ *  REQUIRES_CONTINUATION and decoding can be resumed. Input: pass the latest
+ *  token back unchanged when creating the next interaction to continue
+ *  decoding.
+ *
+ *  Contains encoded binary data; GTLRBase64 can encode/decode (probably
+ *  web-safe format).
+ */
+@property(nonatomic, copy, nullable) NSString *continuationToken;
+
+/**
  *  Required. Output only. The time at which the response was created in ISO
  *  8601 format (YYYY-MM-DDThh:mm:ssZ).
  */
@@ -13495,6 +15916,15 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
  *  GTLRAiplatform_GenaiVertexV1InteractionStatusUpdate
  */
 @interface GTLRAiplatform_GenaiVertexV1InteractionStatusUpdate : GTLRObject
+
+/**
+ *  An optional opaque continuation token used to resume decoding from the
+ *  latest checkpoint after a disconnected stream.
+ *
+ *  Contains encoded binary data; GTLRBase64 can encode/decode (probably
+ *  web-safe format).
+ */
+@property(nonatomic, copy, nullable) NSString *continuationToken;
 
 @property(nonatomic, copy, nullable) NSString *interactionId;
 
@@ -14304,6 +16734,21 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
 
 
 /**
+ *  Configuration for smart transcription mode.
+ */
+@interface GTLRAiplatform_GenaiVertexV1SmartTranscriptionMode : GTLRObject
+
+/**
+ *  The source text to be edited or rewritten via voice instructions. When
+ *  provided, the model performs voice-driven editing and outputs the finalized
+ *  replacement text.
+ */
+@property(nonatomic, copy, nullable) NSString *sourceText;
+
+@end
+
+
+/**
  *  Configuration for multi-speaker and speech generation.
  */
 @interface GTLRAiplatform_GenaiVertexV1SpeakerConfig : GTLRObject
@@ -14371,7 +16816,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
 @property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1StepDeltaData *delta;
 
 /**
- *  index
+ *  Required. The 0-based index of the step to which this delta applies.
  *
  *  Uses NSNumber of intValue.
  */
@@ -14418,7 +16863,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
 @interface GTLRAiplatform_GenaiVertexV1StepStart : GTLRObject
 
 /**
- *  index
+ *  Required. The 0-based index of the step.
  *
  *  Uses NSNumber of intValue.
  */
@@ -14435,7 +16880,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
 @interface GTLRAiplatform_GenaiVertexV1StepStop : GTLRObject
 
 /**
- *  index
+ *  Required. The 0-based index of the step that stopped.
  *
  *  Uses NSNumber of intValue.
  */
@@ -14753,11 +17198,37 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
  */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *languageCodes;
 
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1TranscriptionMode *modeConfig;
+
+/**
+ *  modeEnum
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1TranscriptionConfig_ModeEnum_ModeUnspecified
+ *        Unspecified transcription mode. (Value: "MODE_UNSPECIFIED")
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1TranscriptionConfig_ModeEnum_Smart
+ *        Smart transcription mode. (Value: "SMART")
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1TranscriptionConfig_ModeEnum_Verbatim
+ *        Verbatim transcription mode. (Value: "VERBATIM")
+ */
+@property(nonatomic, copy, nullable) NSString *modeEnum;
+
 /**
  *  Optional. The granularity of timestamps to include in the transcription
  *  output. Supported values: "word". If empty, no timestamps are generated.
  */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *timestampGranularities GTLR_DEPRECATED;
+
+@end
+
+
+/**
+ *  Configuration for transcription mode.
+ */
+@interface GTLRAiplatform_GenaiVertexV1TranscriptionMode : GTLRObject
+
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1SmartTranscriptionMode *smart;
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1VerbatimTranscriptionMode *verbatim;
 
 @end
 
@@ -14981,6 +17452,23 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
 
 
 /**
+ *  Configuration for verbatim transcription mode.
+ */
+@interface GTLRAiplatform_GenaiVertexV1VerbatimTranscriptionMode : GTLRObject
+
+/** Optional. Configures speaker diarization. Supported values: "speaker". */
+@property(nonatomic, copy, nullable) NSString *diarizationMode;
+
+/**
+ *  Optional. The granularity of timestamps to include in the transcription
+ *  output. Supported values: "word". If empty, no timestamps are generated.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *timestampGranularities;
+
+@end
+
+
+/**
  *  Used to specify configuration for VertexAISearch.
  */
 @interface GTLRAiplatform_GenaiVertexV1VertexAISearchConfig : GTLRObject
@@ -15115,6 +17603,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
  *  GTLRAiplatform_GenaiVertexV1VideoContentStaticMediaProcessing
  */
 @interface GTLRAiplatform_GenaiVertexV1VideoContentStaticMediaProcessing : GTLRObject
+
+/** Optional. Content layers to extract from the video. */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *contentLayers;
 
 /**
  *  Optional. Segment end time. Specified as a decimal number of seconds
@@ -15266,6 +17757,209 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
 
 
 /**
+ *  A voice resource representing either a custom voice that you create or a
+ *  prebuilt system voice (returned when listing voices).
+ */
+@interface GTLRAiplatform_GenaiVertexV1Voice : GTLRObject
+
+/** Optional. Regional accent descriptor (e.g. "American", "British"). */
+@property(nonatomic, copy, nullable) NSString *accent;
+
+/**
+ *  Optional. Optimal usage context or domain (e.g. "Conversational",
+ *  "Audiobook", "News").
+ */
+@property(nonatomic, copy, nullable) NSString *context;
+
+/**
+ *  Optional. Descriptive summary of vocal timbre, personality, and tone.
+ *
+ *  Remapped to 'descriptionProperty' to avoid NSObject's 'description'.
+ */
+@property(nonatomic, copy, nullable) NSString *descriptionProperty;
+
+/**
+ *  Optional. User-provided display name for a stored voice (`store = true`), or
+ *  the catalog name for a prebuilt voice.
+ */
+@property(nonatomic, copy, nullable) NSString *displayName;
+
+/**
+ *  Output only. The timestamp at which a custom stored voice (`store = true`)
+ *  or replicated voice key (`store = false`) expires. For custom stored voices
+ *  (`store = true`), this expiration time is extended when the voice is used
+ *  for speech synthesis or as a `base_voice` when creating another voice. Unset
+ *  for prebuilt catalog voices (`"prebuilt"`), which do not expire.
+ */
+@property(nonatomic, strong, nullable) GTLRDateTime *expireTime;
+
+/**
+ *  Optional. Perceived voice gender presentation (e.g. "female", "male",
+ *  "neutral").
+ */
+@property(nonatomic, copy, nullable) NSString *gender;
+
+/**
+ *  Output only. The unique identifier of the voice. * For Google-managed custom
+ *  voices (`store = true`), this is a generated ID with prefix `voice_` (for
+ *  example, `voice_abc123def456`). Pass `voices/{id}` as the `name` when
+ *  getting or deleting the voice, and pass `{id}` directly to
+ *  `SpeechConfig.voice_config.voice` (or `SpeechConfig.voice`) during speech
+ *  synthesis. * For prebuilt catalog voices (`"prebuilt"` returned when listing
+ *  voices), this is the speaker name (for example, `Puck` or `Charon`). * Unset
+ *  when the voice is created with `store = false`.
+ *
+ *  identifier property maps to 'id' in JSON (to avoid Objective C's 'id').
+ */
+@property(nonatomic, copy, nullable) NSString *identifier;
+
+/**
+ *  Output only. The client-managed voice replication key (with prefix
+ *  `voicekey_`). Returned only when creating a voice with `type` `"replicated"`
+ *  and `store` `false`. Pass this key to `SpeechConfig.voice_config.voice` (or
+ *  `SpeechConfig.voice`) during speech synthesis.
+ */
+@property(nonatomic, copy, nullable) NSString *key;
+
+/** Optional. Primary BCP-47 language tag (e.g. "en-US", "fr-FR"). */
+@property(nonatomic, copy, nullable) NSString *languageCode;
+
+/**
+ *  Optional. The model used to design or replicate the voice. If omitted when
+ *  creating a voice, defaults to the latest supported voice design model.
+ *  Returned when creating, getting, or listing custom voices (`"prompted"` and
+ *  `"replicated"`); unset for `"prebuilt"` voices. Created voices can be
+ *  synthesized across any supported TTS synthesis model.
+ */
+@property(nonatomic, copy, nullable) NSString *model;
+
+/**
+ *  Optional. Intended persona or character archetype (e.g. "Warm, Friendly",
+ *  "Narrator").
+ */
+@property(nonatomic, copy, nullable) NSString *persona;
+
+/**
+ *  Optional. Voice pitch classification.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1Voice_Pitch_PitchHigh Higher pitch
+ *        voice. (Value: "PITCH_HIGH")
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1Voice_Pitch_PitchLow Lower pitch
+ *        voice. (Value: "PITCH_LOW")
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1Voice_Pitch_PitchMedium Medium pitch
+ *        voice. (Value: "PITCH_MEDIUM")
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1Voice_Pitch_PitchUnspecified Pitch is
+ *        unspecified. (Value: "PITCH_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *pitch;
+
+/**
+ *  Parameters for prompted voice generation. Required when creating a voice
+ *  with `type` `"prompted"`. Returned when creating, getting, or listing
+ *  prompted voices.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1VoicePromptedVoice *prompted;
+
+/**
+ *  Optional. ISO 3166-1 alpha-2 or UN M.49 geographic region code (e.g. "US",
+ *  "GB", "001").
+ */
+@property(nonatomic, copy, nullable) NSString *regionCode;
+
+/**
+ *  Input only. Parameters for replicated voice generation. Required on input
+ *  when `type` is `"replicated"`. Not returned in responses.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1VoiceReplicatedVoice *replicated;
+
+/**
+ *  Output only. Sample audio (synthesizer prompt audio) generated for a
+ *  prompted voice. Populated only when creating or getting a voice with `type`
+ *  `"prompted"`; unset when listing voices and for `"replicated"` or
+ *  `"prebuilt"` voices.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1AudioData *sampleAudio;
+
+/**
+ *  Required. The type of the voice. When creating a voice, must be
+ *  `"replicated"` or `"prompted"`. When listing voices, may also be
+ *  `"prebuilt"`.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1Voice_Type_VoiceTypePrebuilt A
+ *        built-in system voice from Google's voice catalog (e.g., `Puck`,
+ *        `Charon`). Returned in responses; cannot be specified as the type when
+ *        creating a voice. (Value: "VOICE_TYPE_PREBUILT")
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1Voice_Type_VoiceTypePrompted A custom
+ *        voice generated from a natural-language text prompt (optionally
+ *        editing or remixing a `base_voice`). (Value: "VOICE_TYPE_PROMPTED")
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1Voice_Type_VoiceTypeReplicated A
+ *        custom voice replicated from a reference audio sample and speaker
+ *        consent recording. (Value: "VOICE_TYPE_REPLICATED")
+ *    @arg @c kGTLRAiplatform_GenaiVertexV1Voice_Type_VoiceTypeUnspecified
+ *        Default value. This value is unused and must not be specified. (Value:
+ *        "VOICE_TYPE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *type;
+
+/**
+ *  Output only. Token usage statistics for the voice creation request.
+ *  Populated only in the response when creating a voice with `type`
+ *  `"prompted"`; unset for `"replicated"` and when getting or listing voices.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1InteractionUsage *usage;
+
+@end
+
+
+/**
+ *  Parameters for prompted voice generation. Required when creating a voice
+ *  with `type` `"prompted"`. Returned when creating, getting, or listing
+ *  prompted voices.
+ */
+@interface GTLRAiplatform_GenaiVertexV1VoicePromptedVoice : GTLRObject
+
+/**
+ *  Optional. The name or ID of an existing base voice to edit or remix. Use the
+ *  voice name for prebuilt voices (e.g., `Puck`) or the voice ID for previously
+ *  created voices (e.g., `voice_abc123`). This can be any prompted or
+ *  replicated voice that the user has access to. When present, `input`
+ *  describes relative alterations to make to the base voice.
+ */
+@property(nonatomic, copy, nullable) NSString *baseVoice;
+
+/**
+ *  Required. The natural-language prompt describing the desired voice, e.g. "A
+ *  deep, booming male voice of a massive evil ogre in his middle years."
+ */
+@property(nonatomic, copy, nullable) NSString *input;
+
+@end
+
+
+/**
+ *  Input only. Parameters for replicated voice generation. Required on input
+ *  when `type` is `"replicated"`. Not returned in responses.
+ */
+@interface GTLRAiplatform_GenaiVertexV1VoiceReplicatedVoice : GTLRObject
+
+/**
+ *  Required. Audio recording of the same speaker reading the required consent
+ *  phrase, confirming authorization to replicate the voice.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1AudioData *consentAudio;
+
+/**
+ *  Required. The reference audio sample of the speaker's voice to replicate.
+ *  Must be an unmodified recording of an adult human voice.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1AudioData *sourceAudio;
+
+@end
+
+
+/**
  *  Word-level ASR annotation for transcription output. Carries the word text,
  *  optional timing, and optional speaker attribution.
  */
@@ -15276,6 +17970,14 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
  *  when timestamp_granularities contains "word".
  */
 @property(nonatomic, strong, nullable) GTLRDuration *endOffset;
+
+/**
+ *  Optional. Represents the [IETF
+ *  BCP-47](https://en.wikipedia.org/wiki/IETF_language_tag) language code of
+ *  the detected language for this word or segment (e.g. "en", "es"). Populated
+ *  automatically in `verbatim` transcription mode.
+ */
+@property(nonatomic, copy, nullable) NSString *languageCode;
 
 /**
  *  Optional. Speaker label for this word (e.g. "spk_1", "spk_2"). Present when
@@ -15610,7 +18312,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
  */
 @property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1Persona *persona;
 
-/** Output only. The current operational state of the agent. */
+/** Optional. The current operational state of the agent. */
 @property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1AgentStatus *status;
 
 /**
@@ -15637,6 +18339,79 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
  *        fetch them all at once.
  */
 @interface GTLRAiplatform_GoogleCloudAiplatformV1Agent_Metadata : GTLRObject
+@end
+
+
+/**
+ *  Represents an Agent Anomaly Detection Scope.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1AgentAnomalyDetectionScope : GTLRObject
+
+/**
+ *  Optional. When `true`, newly discovered agents that share log and
+ *  observability buckets with this scope are automatically enrolled as `ACTIVE`
+ *  MonitoredAgents, up to the project's monitored agent quota. When `false`,
+ *  newly discovered agents are added as `DISABLED` MonitoredAgents, and you
+ *  must enable them explicitly through MonitoredAgent operations.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *autoEnroll;
+
+/** Optional. User-provided display name of the AgentAnomalyDetectionScope. */
+@property(nonatomic, copy, nullable) NSString *displayName;
+
+/**
+ *  Optional. Immutable. Specifies the customer-managed encryption key spec for
+ *  a Scope. If set, this Scope and all sub-resources will be secured by this
+ *  key. The key is immutable after the Scope is created and must be a
+ *  multi-region (`us` or `eu`) key in the same region as the Scope.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1EncryptionSpec *encryptionSpec;
+
+/**
+ *  Required. Customer-owned Cloud Logging bucket resource names attached to
+ *  this scope. Specify exactly one bucket, in the same project as this scope.
+ *  Format: `projects/{project}/locations/{location}/buckets/{bucket}`.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *logBuckets;
+
+/**
+ *  Identifier. The resource name of the AgentAnomalyDetectionScope. Format:
+ *  `projects/{project}/locations/{location}/agentAnomalyDetectionScopes/{agent_anomaly_detection_scope}`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Required. Customer-owned Cloud Observability datasets attached to this
+ *  scope. Each value is the resource name of a dataset in an Observability
+ *  bucket, such as the `Spans` dataset in the `_Trace` bucket. Specify exactly
+ *  one dataset, in the same project as this scope. Format:
+ *  `projects/{project}/locations/{location}/buckets/{bucket}/datasets/{dataset}`.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *observabilityBuckets;
+
+/**
+ *  Output only. The lifecycle state of the scope.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AgentAnomalyDetectionScope_State_Active
+ *        The scope is active and usable. (Value: "ACTIVE")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AgentAnomalyDetectionScope_State_Creating
+ *        The scope is being created and is not yet usable. (Value: "CREATING")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AgentAnomalyDetectionScope_State_Deleting
+ *        The scope is being deleted. (Value: "DELETING")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AgentAnomalyDetectionScope_State_Failed
+ *        Creation or deletion failed. The scope is not usable and must be
+ *        deleted before a new scope can be created in the same region. (Value:
+ *        "FAILED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AgentAnomalyDetectionScope_State_StateUnspecified
+ *        The default value. This value is unused. (Value: "STATE_UNSPECIFIED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AgentAnomalyDetectionScope_State_Updating
+ *        The scope is being updated. (Value: "UPDATING")
+ */
+@property(nonatomic, copy, nullable) NSString *state;
+
 @end
 
 
@@ -15820,10 +18595,12 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
  *  while this is true; the two are OR'ed. This level wins because it is the
  *  mutable one. Turning it on has to cover the tasks that already exist, whose
  *  stored specs still say whatever they were created with, so the agent's
- *  current value is re-applied every time a session opens, including on a
- *  resume. Memories already stored are retained and stay readable by the
- *  agent's users; this governs only whether the agent can access and modify
- *  them.
+ *  current value is read whenever a task first starts running: a new task, a
+ *  queued or not-yet-started task, each run of a recurring task, or a subtask.
+ *  Once a task has started running, later turns and reconnects (including
+ *  resuming an idle or suspended task) keep the value it started with. Memories
+ *  already stored are retained and stay readable by the agent's users; this
+ *  governs only whether the agent can access and modify them.
  *
  *  Uses NSNumber of boolValue.
  */
@@ -15849,14 +18626,93 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
  */
 @property(nonatomic, copy, nullable) NSString *model;
 
+@end
+
+
 /**
- *  Optional. Sampling temperature for the model's generation config (valid
- *  range (0.0, 2.0]); a value outside that range leaves the backend default
- *  standing.
- *
- *  Uses NSNumber of floatValue.
+ *  Defines the identity of an agent being monitored.
  */
-@property(nonatomic, strong, nullable) NSNumber *temperature;
+@interface GTLRAiplatform_GoogleCloudAiplatformV1AgentResource : GTLRObject
+
+/**
+ *  Required. The resource name or identifier of the agent to monitor. The
+ *  format depends on `agent_type`: * `REASONING_ENGINE`:
+ *  `//aiplatform.googleapis.com/projects/{project}/locations/{location}/reasoningEngines/{reasoning_engine}`
+ *  * `CLOUD_RUN_SERVICE`: the full resource name of the Cloud Run service,
+ *  `//run.googleapis.com/projects/{project}/locations/{location}/services/{service}`
+ *  * `GKE_WORKLOAD`: the full resource name of the Google Kubernetes Engine
+ *  cluster followed by the agent's OpenTelemetry `service.name`,
+ *  `//container.googleapis.com/projects/{project}/locations/{location}/clusters/{cluster}/{service}`.
+ *  For a zonal cluster, `zones/{zone}` replaces `locations/{location}`. Some
+ *  names end in `k8s/namespaces/{namespace}/apps/deployments/{deployment}`
+ *  instead of `{service}`. * `GCE_INSTANCE`: the full resource name of the
+ *  Compute Engine instance followed by the agent's OpenTelemetry
+ *  `service.name`,
+ *  `//compute.googleapis.com/projects/{project}/zones/{zone}/instances/{instance}/{service}`,
+ *  where `{instance}` is the numeric instance ID. * `AWS` and `AZURE`: an
+ *  identifier built from the agent's OpenTelemetry resource attributes, usually
+ *  `{platform}:{account}:{region}:{name}`. `{platform}` is the `cloud.platform`
+ *  value. `{account}` is `cloud.account.id`, or the ID of the Google Cloud
+ *  project that receives the telemetry if `cloud.account.id` isn't set.
+ *  `{region}` is `cloud.region`. `{name}` is `faas.name`, or the Kubernetes
+ *  cluster name followed by
+ *  `/k8s/namespaces/{namespace}/apps/deployments/{deployment}` or `/{service}`.
+ *  For example, `aws_lambda:123456789012:us-east-2:inventory-agent`. *
+ *  `AGENT_TYPE_OTHER`: a stable identifier for the agent, such as the full
+ *  resource name of its runtime or its OpenTelemetry `service.name`.
+ */
+@property(nonatomic, copy, nullable) NSString *agent;
+
+/**
+ *  Optional. The framework used to build the agent, orthogonal to the runtime
+ *  `agent_type`.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AgentResource_AgentFramework_Adk
+ *        The agent is built with the Agent Development Kit (ADK). (Value:
+ *        "ADK")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AgentResource_AgentFramework_AgentFrameworkUnspecified
+ *        The default value, used when the framework is unspecified. (Value:
+ *        "AGENT_FRAMEWORK_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *agentFramework;
+
+/**
+ *  Required. The runtime type of the agent.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AgentResource_AgentType_AgentTypeOther
+ *        The agent runs on a runtime that no other value represents, such as a
+ *        self-hosted or on-premises environment. (Value: "AGENT_TYPE_OTHER")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AgentResource_AgentType_AgentTypeUnspecified
+ *        The default value, used when the runtime type is unspecified. (Value:
+ *        "AGENT_TYPE_UNSPECIFIED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AgentResource_AgentType_Aws
+ *        The agent runs on Amazon Web Services (AWS), such as on AWS Lambda.
+ *        (Value: "AWS")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AgentResource_AgentType_Azure
+ *        The agent runs on Microsoft Azure, such as on Azure Kubernetes Service
+ *        (AKS) or as a Microsoft Foundry hosted agent. (Value: "AZURE")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AgentResource_AgentType_CloudRunService
+ *        The agent runs as a Google Cloud Run service. (Value:
+ *        "CLOUD_RUN_SERVICE")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AgentResource_AgentType_GceInstance
+ *        The agent runs on a Compute Engine instance. (Value: "GCE_INSTANCE")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AgentResource_AgentType_GkeWorkload
+ *        The agent runs as a workload on Google Kubernetes Engine. (Value:
+ *        "GKE_WORKLOAD")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AgentResource_AgentType_ReasoningEngine
+ *        The agent runs on the Gemini Enterprise Agent Platform Agent Runtime
+ *        (Reasoning Engine). (Value: "REASONING_ENGINE")
+ */
+@property(nonatomic, copy, nullable) NSString *agentType;
+
+/**
+ *  Output only. The region of the agent resource: a Google Cloud location (for
+ *  example, `us-central1`), or for an `AWS` or `AZURE` agent, the region in
+ *  that cloud (for example, `us-east-2`).
+ */
+@property(nonatomic, copy, nullable) NSString *location;
 
 @end
 
@@ -15887,7 +18743,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
 @property(nonatomic, strong, nullable) GTLRDateTime *deleteTime;
 
 /**
- *  Output only. The current state of the agent.
+ *  Optional. The current state of the agent.
  *
  *  Likely values:
  *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AgentStatus_State_Active
@@ -15896,6 +18752,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
  *        The agent is archived (read-only). (Value: "ARCHIVED")
  *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AgentStatus_State_Deleted
  *        The agent is soft-deleted. (Value: "DELETED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AgentStatus_State_Provisioning
+ *        The agent has been created and is awaiting post-creation provisioning
+ *        before becoming active. (Value: "PROVISIONING")
  *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AgentStatus_State_StateUnspecified
  *        Unspecified agent state. (Value: "STATE_UNSPECIFIED")
  *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AgentStatus_State_Suspended
@@ -15946,8 +18805,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
 @interface GTLRAiplatform_GoogleCloudAiplatformV1AgentTool : GTLRObject
 
 /**
- *  Optional. The headers for the MCP server, such as for authentication. Only
- *  applicable when `type` is `mcp_server`.
+ *  Optional. Not used; the tool is resolved from `name` via Agent Registry.
  */
 @property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1AgentTool_Headers *headers;
 
@@ -15962,18 +18820,14 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
 
 /**
  *  Required. The type of the tool. Supported types: * `audio_generation` *
- *  `code_execution` * `endpoint` * `filesystem` * `google_search` *
- *  `image_generation` * `mcp_server` * `speech_generation` * `url_context` *
- *  `video_generation`
+ *  `endpoint` * `google_search` * `image_generation` * `mcp_server` *
+ *  `speech_generation` * `url_context` * `video_generation`
  */
 @property(nonatomic, copy, nullable) NSString *type;
 
 /**
- *  Optional. Fallback for the tool's runtime reference, consumed by
- *  `CreateAgent` to create the downstream AI App. Applicable when `type` is
- *  `mcp_server` or `endpoint`, and optional: the Agent service derives the
- *  runtime reference from `name` via Agent Registry (`GetMcpServer` /
- *  `GetEndpoint`), and reads this only when that lookup yields none.
+ *  Optional. The runtime reference is resolved from `name` via Agent Registry
+ *  (`GetMcpServer` / `GetEndpoint`), so this is not required.
  */
 @property(nonatomic, copy, nullable) NSString *url;
 
@@ -15981,8 +18835,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
 
 
 /**
- *  Optional. The headers for the MCP server, such as for authentication. Only
- *  applicable when `type` is `mcp_server`.
+ *  Optional. Not used; the tool is resolved from `name` via Agent Registry.
  *
  *  @note This class is documented as having more properties of NSString. Use @c
  *        -additionalJSONKeys and @c -additionalPropertyForName: to get the list
@@ -15990,6 +18843,160 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
  *        fetch them all at once.
  */
 @interface GTLRAiplatform_GoogleCloudAiplatformV1AgentTool_Headers : GTLRObject
+@end
+
+
+/**
+ *  Contains aggregated AnalyzedSession statistics, grouped by MonitoredAgent.
+ *
+ *  @note This class supports NSFastEnumeration and indexed subscripting over
+ *        its "agentAggregates" property. If returned as the result of a query,
+ *        it should support automatic pagination (when @c shouldFetchNextPages
+ *        is enabled).
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponse : GTLRCollectionObject
+
+/**
+ *  Aggregated statistics — exactly one entry per unique MonitoredAgent matched
+ *  by the request.
+ *
+ *  @note This property is used to support NSFastEnumeration and indexed
+ *        subscripting on this class.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate *> *agentAggregates;
+
+/**
+ *  A token, which can be sent as `page_token` to retrieve the next page. If
+ *  this field is omitted, there are no subsequent pages.
+ */
+@property(nonatomic, copy, nullable) NSString *nextPageToken;
+
+/** Overall summary across every MonitoredAgent included in the response. */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1ListAnalyzedSessionsResponseViewSummary *summary;
+
+@end
+
+
+/**
+ *  Contains aggregated statistics for one MonitoredAgent.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate : GTLRObject
+
+/** Output only. The human-readable display name of the MonitoredAgent. */
+@property(nonatomic, copy, nullable) NSString *agentDisplayName;
+
+/**
+ *  The resource name or identifier of the agent. Matches `AgentResource.agent`
+ *  on the corresponding `MonitoredAgent`, so the format depends on that agent's
+ *  `AgentResource.agent_type`. For the format of each agent type, see
+ *  AgentResource.agent.
+ */
+@property(nonatomic, copy, nullable) NSString *agentResourceName;
+
+/**
+ *  Output only. The enablement state of the MonitoredAgent (for example,
+ *  ACTIVE, DISABLED, or ENABLING).
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentStatus_Active
+ *        The agent is successfully enabled and active. (Value: "ACTIVE")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentStatus_Disabled
+ *        The agent is disabled. (Value: "DISABLED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentStatus_EnablementStateUnspecified
+ *        The default value. This value is used if the state is omitted. (Value:
+ *        "ENABLEMENT_STATE_UNSPECIFIED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentStatus_Enabling
+ *        The agent is in the process of being enabled. (Value: "ENABLING")
+ */
+@property(nonatomic, copy, nullable) NSString *agentStatus;
+
+/**
+ *  Output only. The runtime the agent is hosted on (for example,
+ *  `CLOUD_RUN_SERVICE`). `AGENT_TYPE_UNSPECIFIED` means the runtime is unknown
+ *  to this service, which is distinct from `AGENT_TYPE_OTHER` (known, and not
+ *  one of the other enumerated runtimes).
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentType_AgentTypeOther
+ *        The agent runs on a runtime that no other value represents, such as a
+ *        self-hosted or on-premises environment. (Value: "AGENT_TYPE_OTHER")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentType_AgentTypeUnspecified
+ *        The default value, used when the runtime type is unspecified. (Value:
+ *        "AGENT_TYPE_UNSPECIFIED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentType_Aws
+ *        The agent runs on Amazon Web Services (AWS), such as on AWS Lambda.
+ *        (Value: "AWS")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentType_Azure
+ *        The agent runs on Microsoft Azure, such as on Azure Kubernetes Service
+ *        (AKS) or as a Microsoft Foundry hosted agent. (Value: "AZURE")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentType_CloudRunService
+ *        The agent runs as a Google Cloud Run service. (Value:
+ *        "CLOUD_RUN_SERVICE")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentType_GceInstance
+ *        The agent runs on a Compute Engine instance. (Value: "GCE_INSTANCE")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentType_GkeWorkload
+ *        The agent runs as a workload on Google Kubernetes Engine. (Value:
+ *        "GKE_WORKLOAD")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_AgentType_ReasoningEngine
+ *        The agent runs on the Gemini Enterprise Agent Platform Agent Runtime
+ *        (Reasoning Engine). (Value: "REASONING_ENGINE")
+ */
+@property(nonatomic, copy, nullable) NSString *agentType;
+
+/**
+ *  The number of anomalous (SESSION_STATE_FLAGGED) sessions for this agent.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *anomalousSessionsCount;
+
+/** The latest session update_time observed for this agent. */
+@property(nonatomic, strong, nullable) GTLRDateTime *latestSessionTime;
+
+/**
+ *  Output only. The region of the agent, in the same form as
+ *  `AgentResource.location` (for example, `us-central1`). Empty when the agent
+ *  is not enrolled or its location is unknown.
+ */
+@property(nonatomic, copy, nullable) NSString *location;
+
+/**
+ *  The MonitoredAgent resource name. Format:
+ *  `projects/{project}/locations/{location}/monitoredAgents/{monitored_agent}`
+ */
+@property(nonatomic, copy, nullable) NSString *monitoredAgent;
+
+/**
+ *  Map of severity level (string representation of Severity) to detector
+ *  summaries aggregated across all sessions for this agent. The key is the
+ *  string representation of Severity enum: "SEVERITY_UNSPECIFIED",
+ *  "SEVERITY_CRITICAL", "SEVERITY_HIGH", "SEVERITY_MEDIUM", "SEVERITY_LOW".
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_Severities *severities;
+
+/**
+ *  The number of analyzed sessions for this agent matched by the request.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *totalSessionsCount;
+
+@end
+
+
+/**
+ *  Map of severity level (string representation of Severity) to detector
+ *  summaries aggregated across all sessions for this agent. The key is the
+ *  string representation of Severity enum: "SEVERITY_UNSPECIFIED",
+ *  "SEVERITY_CRITICAL", "SEVERITY_HIGH", "SEVERITY_MEDIUM", "SEVERITY_LOW".
+ *
+ *  @note This class is documented as having more properties of
+ *        GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary.
+ *        Use @c -additionalJSONKeys and @c -additionalPropertyForName: to get
+ *        the list of properties and then fetch them; or @c
+ *        -additionalProperties to fetch them all at once.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1AggregateAnalyzedSessionsResponseAgentAggregate_Severities : GTLRObject
 @end
 
 
@@ -16091,6 +19098,250 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRAiplatform_GoogleCloudAiplatformV1Teammate *> *teammates;
 
+@end
+
+
+/**
+ *  Represents an analyzed invocation for a monitored agent's session.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedInvocation : GTLRObject
+
+/** Output only. The assessment of the invocation. */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1Assessment *assessment;
+
+/** Output only. The invocation ID. */
+@property(nonatomic, copy, nullable) NSString *invocationId;
+
+/**
+ *  Output only. The state of the invocation.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedInvocation_InvocationState_InvocationStateAnomalous
+ *        The invocation is anomalous. (Value: "INVOCATION_STATE_ANOMALOUS")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedInvocation_InvocationState_InvocationStateNotAnomalous
+ *        The invocation is not anomalous. (Value:
+ *        "INVOCATION_STATE_NOT_ANOMALOUS")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedInvocation_InvocationState_InvocationStateUnspecified
+ *        Unspecified state. (Value: "INVOCATION_STATE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *invocationState;
+
+/** Identifier. The resource name of the AnalyzedInvocation. */
+@property(nonatomic, copy, nullable) NSString *name;
+
+@end
+
+
+/**
+ *  Represents an analyzed session for a monitored agent.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession : GTLRObject
+
+/**
+ *  Output only. The human-readable display name of the MonitoredAgent that owns
+ *  this session. May be empty when the session's agent is not enrolled as a
+ *  MonitoredAgent; the `agent_resource_name` is always present and can be used
+ *  as a fallback identifier.
+ */
+@property(nonatomic, copy, nullable) NSString *agentDisplayName;
+
+/**
+ *  Output only. The resource name or identifier of the agent that ran this
+ *  session. Matches `AgentResource.agent` on the corresponding
+ *  `MonitoredAgent`, so the format depends on that agent's
+ *  `AgentResource.agent_type`. For the format of each agent type, see
+ *  AgentResource.agent.
+ */
+@property(nonatomic, copy, nullable) NSString *agentResourceName;
+
+/**
+ *  Output only. The current enablement state of the MonitoredAgent that owns
+ *  this session (for example, ACTIVE, DISABLED, or ENABLING). Defaults to
+ *  ENABLEMENT_STATE_UNSPECIFIED when the agent is not enrolled or its state is
+ *  unknown.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentState_Active
+ *        The agent is successfully enabled and active. (Value: "ACTIVE")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentState_Disabled
+ *        The agent is disabled. (Value: "DISABLED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentState_EnablementStateUnspecified
+ *        The default value. This value is used if the state is omitted. (Value:
+ *        "ENABLEMENT_STATE_UNSPECIFIED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentState_Enabling
+ *        The agent is in the process of being enabled. (Value: "ENABLING")
+ */
+@property(nonatomic, copy, nullable) NSString *agentState;
+
+/**
+ *  Output only. The runtime that the agent which ran this session is hosted on
+ *  (for example, `CLOUD_RUN_SERVICE`). `AGENT_TYPE_UNSPECIFIED` means the
+ *  runtime is unknown to this service -- the agent is not enrolled as a
+ *  `MonitoredAgent`, or was enrolled before its runtime was recorded. That is
+ *  distinct from `AGENT_TYPE_OTHER`, which means the runtime is known and is
+ *  not one of the other enumerated runtimes.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentType_AgentTypeOther
+ *        The agent runs on a runtime that no other value represents, such as a
+ *        self-hosted or on-premises environment. (Value: "AGENT_TYPE_OTHER")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentType_AgentTypeUnspecified
+ *        The default value, used when the runtime type is unspecified. (Value:
+ *        "AGENT_TYPE_UNSPECIFIED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentType_Aws
+ *        The agent runs on Amazon Web Services (AWS), such as on AWS Lambda.
+ *        (Value: "AWS")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentType_Azure
+ *        The agent runs on Microsoft Azure, such as on Azure Kubernetes Service
+ *        (AKS) or as a Microsoft Foundry hosted agent. (Value: "AZURE")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentType_CloudRunService
+ *        The agent runs as a Google Cloud Run service. (Value:
+ *        "CLOUD_RUN_SERVICE")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentType_GceInstance
+ *        The agent runs on a Compute Engine instance. (Value: "GCE_INSTANCE")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentType_GkeWorkload
+ *        The agent runs as a workload on Google Kubernetes Engine. (Value:
+ *        "GKE_WORKLOAD")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_AgentType_ReasoningEngine
+ *        The agent runs on the Gemini Enterprise Agent Platform Agent Runtime
+ *        (Reasoning Engine). (Value: "REASONING_ENGINE")
+ */
+@property(nonatomic, copy, nullable) NSString *agentType;
+
+/** Output only. Overall security assessment. Populated only in FULL view. */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1Assessment *assessment;
+
+/** Output only. The creation time of the session. */
+@property(nonatomic, strong, nullable) GTLRDateTime *createTime;
+
+/** Output only. The latest analyzed time of the session. */
+@property(nonatomic, strong, nullable) GTLRDateTime *latestAnalyzedTime;
+
+/**
+ *  Output only. The region of the agent that ran this session, in the same form
+ *  as `AgentResource.location` (for example, `us-central1`). Empty when the
+ *  agent is not enrolled or its location is unknown.
+ */
+@property(nonatomic, copy, nullable) NSString *location;
+
+/** Identifier. The resource name of the AnalyzedSession. */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/** Output only. The session ID. */
+@property(nonatomic, copy, nullable) NSString *sessionId;
+
+/**
+ *  Output only. The state of the session.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_SessionState_SessionStateFlagged
+ *        The session has been analyzed and at least one anomaly was flagged.
+ *        (Value: "SESSION_STATE_FLAGGED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_SessionState_SessionStateLlmUnflagged
+ *        The session was analyzed by the LLM judge, which did not flag any
+ *        anomalies. (Value: "SESSION_STATE_LLM_UNFLAGGED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_SessionState_SessionStateNotFlagged
+ *        The session has been analyzed and no anomalies were flagged. (Value:
+ *        "SESSION_STATE_NOT_FLAGGED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_SessionState_SessionStateUnanalyzed
+ *        The session has not yet been analyzed. (Value:
+ *        "SESSION_STATE_UNANALYZED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_SessionState_SessionStateUnspecified
+ *        The session state is unspecified. (Value: "SESSION_STATE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *sessionState;
+
+/**
+ *  Output only. Map of the detectors that flagged this session, grouped by
+ *  severity. The key is the string representation of `Severity`. Populated only
+ *  for flagged sessions, in both views. In
+ *  AgentAnomalyDetectionService.ListAnalyzedSessions responses, the map holds
+ *  only the session's highest severity.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_Severities *severities;
+
+/** Output only. The user ID. */
+@property(nonatomic, copy, nullable) NSString *userId;
+
+@end
+
+
+/**
+ *  Output only. Map of the detectors that flagged this session, grouped by
+ *  severity. The key is the string representation of `Severity`. Populated only
+ *  for flagged sessions, in both views. In
+ *  AgentAnomalyDetectionService.ListAnalyzedSessions responses, the map holds
+ *  only the session's highest severity.
+ *
+ *  @note This class is documented as having more properties of
+ *        GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary.
+ *        Use @c -additionalJSONKeys and @c -additionalPropertyForName: to get
+ *        the list of properties and then fetch them; or @c
+ *        -additionalProperties to fetch them all at once.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession_Severities : GTLRObject
+@end
+
+
+/**
+ *  Breaks down anomalies by severity.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary : GTLRObject
+
+/**
+ *  Output only. The display names of the customer-defined detectors in
+ *  `detector_ids`, keyed by detector ID. A detector ID with no entry -- a
+ *  Google-managed detector, or a customer-defined detector that has since been
+ *  deleted -- has no display name.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary_DetectorDisplayNames *detectorDisplayNames;
+
+/** The list of detectors summaries for this severity level. */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *detectorIds;
+
+/**
+ *  Output only. The number of distinct sessions whose maximum severity equals
+ *  `severity_level`. Each session is counted in exactly one bucket (its highest
+ *  severity). Scope depends on where this appears: a global count on
+ *  `AggregateAnalyzedSessionsResponse.summary`, per-agent on `agent_aggregates`
+ *  entries, and page-scoped on `ListAnalyzedSessionsResponse`.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *sessionsCount;
+
+/**
+ *  The severity level of the detector.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary_SeverityLevel_SeverityCritical
+ *        Critical severity. (Value: "SEVERITY_CRITICAL")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary_SeverityLevel_SeverityHigh
+ *        High severity. (Value: "SEVERITY_HIGH")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary_SeverityLevel_SeverityLow
+ *        Low severity. (Value: "SEVERITY_LOW")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary_SeverityLevel_SeverityMedium
+ *        Medium severity. (Value: "SEVERITY_MEDIUM")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary_SeverityLevel_SeverityUnspecified
+ *        Unspecified severity. (Value: "SEVERITY_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *severityLevel;
+
+@end
+
+
+/**
+ *  Output only. The display names of the customer-defined detectors in
+ *  `detector_ids`, keyed by detector ID. A detector ID with no entry -- a
+ *  Google-managed detector, or a customer-defined detector that has since been
+ *  deleted -- has no display name.
+ *
+ *  @note This class is documented as having more properties of NSString. Use @c
+ *        -additionalJSONKeys and @c -additionalPropertyForName: to get the list
+ *        of properties and then fetch them; or @c -additionalProperties to
+ *        fetch them all at once.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary_DetectorDisplayNames : GTLRObject
 @end
 
 
@@ -16397,6 +19648,61 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
 
 
 /**
+ *  Contains the detailed assessment for an analyzed session.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1Assessment : GTLRObject
+
+/** The list of detector findings. */
+@property(nonatomic, strong, nullable) NSArray<GTLRAiplatform_GoogleCloudAiplatformV1AssessmentDetectorFinding *> *detectorFindings;
+
+@end
+
+
+/**
+ *  The details of a detector's assessment within an analyzed session.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1AssessmentDetectorFinding : GTLRObject
+
+/** The detector ID. */
+@property(nonatomic, copy, nullable) NSString *detectorId;
+
+/** The detector display name. */
+@property(nonatomic, copy, nullable) NSString *displayName;
+
+/** The explanation of the finding. */
+@property(nonatomic, copy, nullable) NSString *explanation;
+
+/**
+ *  The probability that this finding is an anomaly, in the range [0.0, 1.0].
+ *
+ *  Uses NSNumber of doubleValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *probability;
+
+/** The list of recommendations for this detector finding. */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *recommendations;
+
+/**
+ *  The severity of the finding.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AssessmentDetectorFinding_Severity_SeverityCritical
+ *        Critical severity. (Value: "SEVERITY_CRITICAL")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AssessmentDetectorFinding_Severity_SeverityHigh
+ *        High severity. (Value: "SEVERITY_HIGH")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AssessmentDetectorFinding_Severity_SeverityLow
+ *        Low severity. (Value: "SEVERITY_LOW")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AssessmentDetectorFinding_Severity_SeverityMedium
+ *        Medium severity. (Value: "SEVERITY_MEDIUM")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1AssessmentDetectorFinding_Severity_SeverityUnspecified
+ *        Unspecified severity. (Value: "SEVERITY_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *severity;
+
+@end
+
+
+/**
  *  Metadata information for NotebookService.AssignNotebookRuntime.
  */
 @interface GTLRAiplatform_GoogleCloudAiplatformV1AssignNotebookRuntimeOperationMetadata : GTLRObject
@@ -16569,6 +19875,29 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
 
 
 /**
+ *  Metadata describes the input audio content. Set this in
+ *  `Part.audio_metadata` or `FunctionResponsePart.audio_metadata` when
+ *  `inline_data` or `file_data` contains audio to configure static audio
+ *  preprocessing.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1AudioMetadata : GTLRObject
+
+/**
+ *  Optional. The end offset of the audio, relative to the start of the audio
+ *  stream.
+ */
+@property(nonatomic, strong, nullable) GTLRDuration *endOffset;
+
+/**
+ *  Optional. The start offset of the audio, relative to the start of the audio
+ *  stream.
+ */
+@property(nonatomic, strong, nullable) GTLRDuration *startOffset;
+
+@end
+
+
+/**
  *  Configuration for audio-specific output formatting.
  */
 @interface GTLRAiplatform_GoogleCloudAiplatformV1AudioResponseFormat : GTLRObject
@@ -16631,6 +19960,14 @@ FOUNDATION_EXTERN NSString * const kGTLRAiplatform_GoogleCloudAiplatformV1VideoR
  *  `speaker_label`.
  */
 @interface GTLRAiplatform_GoogleCloudAiplatformV1AudioTranscription : GTLRObject
+
+/**
+ *  Optional. Represents the [IETF
+ *  BCP-47](https://en.wikipedia.org/wiki/IETF_language_tag) language code of
+ *  the detected language for this audio segment (e.g. "en", "es"). Populated
+ *  automatically in `VERBATIM` transcription mode.
+ */
+@property(nonatomic, copy, nullable) NSString *languageCode;
 
 /**
  *  Optional. A label identifying the speaker of this audio segment (e.g.
@@ -17303,7 +20640,8 @@ GTLR_DEPRECATED
  *  Required. Embed requests for the batch. The model in each of these requests
  *  must either be empty or match the model specified in
  *  `BatchEmbedContentsRequest.model`. All the requests in a batch must have the
- *  same output dimensionality and auto truncation parameters.
+ *  same output dimensionality and auto truncation parameters, and the same
+ *  labels.
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRAiplatform_GoogleCloudAiplatformV1EmbedContentRequest *> *requests;
 
@@ -18994,6 +22332,13 @@ GTLR_DEPRECATED
 
 
 /**
+ *  Request message for AgentAnomalyDetectionService.ClearTrainingData.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1ClearTrainingDataRequest : GTLRObject
+@end
+
+
+/**
  *  Configurations (e.g. inference timeout) that are applied on your endpoints.
  */
 @interface GTLRAiplatform_GoogleCloudAiplatformV1ClientConnectionConfig : GTLRObject
@@ -20488,6 +23833,217 @@ GTLR_DEPRECATED
  *  passed to the evaluation function.
  */
 @property(nonatomic, copy, nullable) NSString *evaluationFunction;
+
+@end
+
+
+/**
+ *  The detection logic of a customer-defined detector: deterministic Filters,
+ *  an LLM-evaluated AnomalyAnalysis, or both. At least one must be set.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfig : GTLRObject
+
+/**
+ *  Optional. The anomaly criterion evaluated by an LLM against the sessions the
+ *  filters admitted, or against every session when no filter is set.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigAnomalyAnalysis *anomalyAnalysis;
+
+/**
+ *  Optional. How the entries in `filters` combine, as a join over their 1-based
+ *  positions, for example "1 AND 2" or "1 OR 2 OR 3". The operators are
+ *  uppercase "AND" and "OR", and each level uses only one of them. To combine
+ *  both, put one inside parentheses, as in "(1 AND 2) OR 3". Parentheses nest
+ *  at most one level, and every filter must appear. Required when `filters`
+ *  holds more than one entry, and validated whenever set.
+ */
+@property(nonatomic, copy, nullable) NSString *filterCombination;
+
+/**
+ *  Optional. Deterministic predicates a session must satisfy. At most five.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilter *> *filters;
+
+@end
+
+
+/**
+ *  A customer-authored description of the anomaly to detect, evaluated by an
+ *  LLM.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigAnomalyAnalysis : GTLRObject
+
+/**
+ *  Required. What the detector should flag, written as a description of the
+ *  anomaly rather than as instructions to the model. Evaluated against each
+ *  session's transcript.
+ */
+@property(nonatomic, copy, nullable) NSString *prompt;
+
+@end
+
+
+/**
+ *  One deterministic predicate over a session: `(field, operation, value)`. A
+ *  config may carry several; `CustomDetectorConfig.filter_combination` says how
+ *  they join.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilter : GTLRObject
+
+/**
+ *  Optional. How to interpret the field and value. Required for TOOL_CALL_ARGS
+ *  and TOOL_CALL_RESPONSE, whose underlying values are untyped; must be unset
+ *  for every other field type, whose type the field itself determines.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilter_DataType_Bool
+ *        Compare as booleans. (Value: "BOOL")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilter_DataType_DataTypeUnspecified
+ *        Unspecified data type. (Value: "DATA_TYPE_UNSPECIFIED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilter_DataType_Number
+ *        Compare as numbers. (Value: "NUMBER")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilter_DataType_String
+ *        Compare as strings. (Value: "STRING")
+ */
+@property(nonatomic, copy, nullable) NSString *dataType;
+
+/** Required. What the filter observes. */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField *field;
+
+/** Required. How `field` is compared against `value`. */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation *operation;
+
+/** Required. The literal compared against `field`. */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterValue *value;
+
+@end
+
+
+/**
+ *  What the filter observes.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField : GTLRObject
+
+/** Optional. Additional context for `type`. */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterFieldQualifiers *qualifiers;
+
+/**
+ *  Required. The observable property.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_AgentId
+ *        The agent the session ran against, in the format of
+ *        AgentResource.agent. (Value: "AGENT_ID")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_ErrorCount
+ *        The number of errors recorded anywhere in the session. (Value:
+ *        "ERROR_COUNT")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_LlmResponseLengthChars
+ *        The length in characters of a final model response in the session.
+ *        (Value: "LLM_RESPONSE_LENGTH_CHARS")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_LlmResponseText
+ *        The text of a final model response in the session. (Value:
+ *        "LLM_RESPONSE_TEXT")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_LlmResponseTurnCount
+ *        The number of model-response turns in the session. (Value:
+ *        "LLM_RESPONSE_TURN_COUNT")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_ToolCallArgs
+ *        The value of a named argument to a named tool call. Requires
+ *        `qualifiers.tool_name` and `qualifiers.tool_parameter_name`, and
+ *        `data_type`. (Value: "TOOL_CALL_ARGS")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_ToolCallCount
+ *        The number of calls to a given tool in the session. Requires
+ *        `qualifiers.tool_name`. (Value: "TOOL_CALL_COUNT")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_ToolCallResponse
+ *        The response returned by a named tool call. Requires
+ *        `qualifiers.tool_name` and `data_type`. (Value: "TOOL_CALL_RESPONSE")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_TypeUnspecified
+ *        Unspecified field type. (Value: "TYPE_UNSPECIFIED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_UserPromptLengthChars
+ *        The length in characters of a user prompt in the session. (Value:
+ *        "USER_PROMPT_LENGTH_CHARS")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_UserPromptText
+ *        The text of a user prompt in the session. (Value: "USER_PROMPT_TEXT")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterField_Type_UserPromptTurnCount
+ *        The number of user-prompt turns in the session. (Value:
+ *        "USER_PROMPT_TURN_COUNT")
+ */
+@property(nonatomic, copy, nullable) NSString *type;
+
+@end
+
+
+/**
+ *  Additional context for a field type. One shared message covers every type;
+ *  which members are required, optional, or rejected depends on `type`, and is
+ *  validated on write.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterFieldQualifiers : GTLRObject
+
+/**
+ *  Optional. The tool this field refers to. Required for TOOL_CALL_COUNT,
+ *  TOOL_CALL_ARGS and TOOL_CALL_RESPONSE; enforced on write.
+ */
+@property(nonatomic, copy, nullable) NSString *toolName;
+
+/**
+ *  Optional. The tool parameter whose argument this field refers to. Required
+ *  for TOOL_CALL_ARGS; enforced on write.
+ */
+@property(nonatomic, copy, nullable) NSString *toolParameterName;
+
+@end
+
+
+/**
+ *  How the field is compared against the value.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation : GTLRObject
+
+/**
+ *  Required. The comparison to apply.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation_Type_Contains
+ *        The field contains the value as a substring. (Value: "CONTAINS")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation_Type_Equals
+ *        The field equals the value. (Value: "EQUALS")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation_Type_GreaterThan
+ *        The field is greater than the value. (Value: "GREATER_THAN")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation_Type_GreaterThanOrEquals
+ *        The field is greater than or equal to the value. (Value:
+ *        "GREATER_THAN_OR_EQUALS")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation_Type_LessThan
+ *        The field is less than the value. (Value: "LESS_THAN")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation_Type_LessThanOrEquals
+ *        The field is less than or equal to the value. (Value:
+ *        "LESS_THAN_OR_EQUALS")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation_Type_MatchRegex
+ *        The field matches the value interpreted as an RE2 regular expression.
+ *        (Value: "MATCH_REGEX")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation_Type_NotContains
+ *        The field does not contain the value as a substring. (Value:
+ *        "NOT_CONTAINS")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation_Type_NotEquals
+ *        The field does not equal the value. (Value: "NOT_EQUALS")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterOperation_Type_TypeUnspecified
+ *        Unspecified operation. (Value: "TYPE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *type;
+
+@end
+
+
+/**
+ *  The literal compared against the field.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfigFilterValue : GTLRObject
+
+/**
+ *  Required. The literal, always carried as a string. `Field.Type` determines
+ *  how it is interpreted, except for TOOL_CALL_ARGS and TOOL_CALL_RESPONSE,
+ *  where `Filter.data_type` does.
+ */
+@property(nonatomic, copy, nullable) NSString *literal;
 
 @end
 
@@ -22666,6 +26222,194 @@ GTLR_DEPRECATED
 
 
 /**
+ *  Request message for PredictionService.DetectContent.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1DetectContentRequest : GTLRObject
+
+/**
+ *  Required. The image to analyze. Must contain exactly one inline_data part
+ *  with mime_type image/jpeg, image/png or image/webp, at most 20 MiB.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1Content *content;
+
+@end
+
+
+/**
+ *  Response message for PredictionService.DetectContent.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponse : GTLRObject
+
+/**
+ *  Output only. Categorical likelihood that the content was generated or
+ *  modified by AI.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponse_AiGeneratedLikelihood_AiGeneratedLikelihoodUnspecified
+ *        Default unspecified likelihood. (Value:
+ *        "AI_GENERATED_LIKELIHOOD_UNSPECIFIED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponse_AiGeneratedLikelihood_High
+ *        High likelihood that the content is AI-generated or AI-modified.
+ *        (Value: "HIGH")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponse_AiGeneratedLikelihood_Low
+ *        Low likelihood that the content is AI-generated or AI-modified.
+ *        (Value: "LOW")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponse_AiGeneratedLikelihood_Medium
+ *        Medium likelihood that the content is AI-generated or AI-modified.
+ *        (Value: "MEDIUM")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponse_AiGeneratedLikelihood_VeryHigh
+ *        Very high likelihood that the content is AI-generated or AI-modified.
+ *        (Value: "VERY_HIGH")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponse_AiGeneratedLikelihood_VeryLow
+ *        Very low likelihood that the content is AI-generated or AI-modified.
+ *        (Value: "VERY_LOW")
+ */
+@property(nonatomic, copy, nullable) NSString *aiGeneratedLikelihood;
+
+/** Output only. C2PA Content Credentials verification results. */
+@property(nonatomic, strong, nullable) NSArray<GTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResult *> *c2pa;
+
+/**
+ *  Output only. Version of the detection pipeline that produced the verdict
+ *  (for example, `ai-content-detection\@001`).
+ */
+@property(nonatomic, copy, nullable) NSString *modelVersion;
+
+/** Output only. Unique identifier for the detection response. */
+@property(nonatomic, copy, nullable) NSString *responseId;
+
+@end
+
+
+/**
+ *  C2PA Content Credentials verification result for a media part.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResult : GTLRObject
+
+/**
+ *  Output only. Verified C2PA manifest details, populated when outcome is
+ *  VALID_MANIFEST.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest *manifest;
+
+/**
+ *  Output only. Verification outcome for C2PA Content Credentials.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResult_Outcome_InvalidManifest
+ *        C2PA manifest was found but failed cryptographic or structural
+ *        validation. (Value: "INVALID_MANIFEST")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResult_Outcome_NotDetected
+ *        No C2PA Content Credentials manifest found in the media. (Value:
+ *        "NOT_DETECTED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResult_Outcome_OutcomeUnspecified
+ *        Default unspecified outcome. (Value: "OUTCOME_UNSPECIFIED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResult_Outcome_UnsupportedFormat
+ *        Media format is not supported for C2PA extraction. (Value:
+ *        "UNSUPPORTED_FORMAT")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResult_Outcome_ValidManifest
+ *        Valid C2PA Content Credentials manifest detected and verified. (Value:
+ *        "VALID_MANIFEST")
+ */
+@property(nonatomic, copy, nullable) NSString *outcome;
+
+@end
+
+
+/**
+ *  Verified C2PA manifest metadata extracted from the media.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1DetectContentResponseC2paResultManifest : GTLRObject
+
+/** Output only. Actions recorded in the C2PA manifest. */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *actions;
+
+/**
+ *  Output only. Claim generator software or hardware recorded in the C2PA
+ *  manifest.
+ */
+@property(nonatomic, copy, nullable) NSString *claimGenerator;
+
+/** Output only. Creation types asserted in the C2PA manifest. */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *creationTypes;
+
+/**
+ *  Output only. Common name of the certificate that signed the C2PA manifest.
+ */
+@property(nonatomic, copy, nullable) NSString *signerCommonName;
+
+/** Output only. Organization of the entity that signed the C2PA manifest. */
+@property(nonatomic, copy, nullable) NSString *signerOrganization;
+
+/** Output only. Timestamp when the C2PA manifest was signed. */
+@property(nonatomic, strong, nullable) GTLRDateTime *signTime;
+
+@end
+
+
+/**
+ *  Represents a security rule or LLM-as-a-judge entity that scans agent
+ *  interactions for anomalies.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1Detector : GTLRObject
+
+/**
+ *  Optional. The detection logic for a customer-defined detector. Unset on
+ *  Google-managed detectors, whose logic is not customer visible.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1CustomDetectorConfig *customDetectorConfig;
+
+/**
+ *  Optional. A description of what the detector scans for.
+ *
+ *  Remapped to 'descriptionProperty' to avoid NSObject's 'description'.
+ */
+@property(nonatomic, copy, nullable) NSString *descriptionProperty;
+
+/**
+ *  Optional. The human-readable name of the detector. Example: "Large refund
+ *  issued".
+ */
+@property(nonatomic, copy, nullable) NSString *displayName;
+
+/**
+ *  Identifier. The resource name of the detector. Format:
+ *  `projects/{project}/locations/{location}/detectors/{detector}`
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/** Output only. When this revision was created. */
+@property(nonatomic, strong, nullable) GTLRDateTime *revisionCreateTime;
+
+/** Output only. The revision id of the configuration in this response. */
+@property(nonatomic, copy, nullable) NSString *revisionId;
+
+/**
+ *  Output only. The revision that runs when this detector is ACTIVE. Set
+ *  whatever the state, because the selected revision is kept through a disable.
+ *  May differ from `revision_id`: an edit does not change the selected
+ *  revision, so `revision_id != selected_revision_id` means this detector is
+ *  holding an edit that enabling it would not apply.
+ */
+@property(nonatomic, copy, nullable) NSString *selectedRevisionId;
+
+/**
+ *  Output only. The state of the detector. Only an ACTIVE detector scans.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1Detector_State_Active The
+ *        detector is active and scanning. (Value: "ACTIVE")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1Detector_State_Disabled The
+ *        detector is turned off. (Value: "DISABLED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1Detector_State_StateUnspecified
+ *        Unspecified state. (Value: "STATE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *state;
+
+@end
+
+
+/**
  *  Request message for PredictionService.DirectPredict.
  */
 @interface GTLRAiplatform_GoogleCloudAiplatformV1DirectPredictRequest : GTLRObject
@@ -22740,6 +26484,20 @@ GTLR_DEPRECATED
 
 
 /**
+ *  Request message for AgentAnomalyDetectionService.DisableDetector.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1DisableDetectorRequest : GTLRObject
+@end
+
+
+/**
+ *  Request message for AgentAnomalyDetectionService.DisableMonitoredAgent.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1DisableMonitoredAgentRequest : GTLRObject
+@end
+
+
+/**
  *  Represents the spec of disk options.
  */
 @interface GTLRAiplatform_GoogleCloudAiplatformV1DiskSpec : GTLRObject
@@ -22788,6 +26546,38 @@ GTLR_DEPRECATED
  *  project.
  */
 @property(nonatomic, copy, nullable) NSString *targetProject;
+
+@end
+
+
+/**
+ *  Metadata describes the input document content. Set this in
+ *  `Part.document_metadata` or `FunctionResponsePart.document_metadata` when
+ *  `inline_data` or `file_data` contains a document to configure static
+ *  document preprocessing.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1DocumentMediaMetadata : GTLRObject
+
+/**
+ *  Optional. Content layers to return. If empty, defaults to [PAGE_IMAGE] when
+ *  DocumentMediaMetadata is set. When DocumentMediaMetadata is not set, default
+ *  document processing is used (for example, page images for PDFs).
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *contentLayers;
+
+/**
+ *  Optional. 1-indexed inclusive end page.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *endPage;
+
+/**
+ *  Optional. 1-indexed inclusive start page.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *startPage;
 
 @end
 
@@ -22863,6 +26653,16 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1EmbedContentRequestEmbedContentConfig *embedContentConfig;
 
 /**
+ *  Optional. The labels with user-defined metadata for the request. They are
+ *  used for billing and reporting only. Label keys and values can be no longer
+ *  than 63 characters (Unicode codepoints) and can only contain lowercase
+ *  letters, numeric characters, underscores, and dashes. International
+ *  characters are allowed. Label values are optional. Label keys must start
+ *  with a letter.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1EmbedContentRequest_Labels *labels;
+
+/**
  *  Required. The name of the publisher model requested to serve the prediction.
  *  Format: `projects/{project}/locations/{location}/publishers/ * /models/ *`
  */
@@ -22918,6 +26718,23 @@ GTLR_DEPRECATED
  */
 @property(nonatomic, copy, nullable) NSString *title GTLR_DEPRECATED;
 
+@end
+
+
+/**
+ *  Optional. The labels with user-defined metadata for the request. They are
+ *  used for billing and reporting only. Label keys and values can be no longer
+ *  than 63 characters (Unicode codepoints) and can only contain lowercase
+ *  letters, numeric characters, underscores, and dashes. International
+ *  characters are allowed. Label values are optional. Label keys must start
+ *  with a letter.
+ *
+ *  @note This class is documented as having more properties of NSString. Use @c
+ *        -additionalJSONKeys and @c -additionalPropertyForName: to get the list
+ *        of properties and then fetch them; or @c -additionalProperties to
+ *        fetch them all at once.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1EmbedContentRequest_Labels : GTLRObject
 @end
 
 
@@ -23033,6 +26850,27 @@ GTLR_DEPRECATED
  */
 @property(nonatomic, strong, nullable) NSArray<NSNumber *> *values;
 
+@end
+
+
+/**
+ *  Request message for AgentAnomalyDetectionService.EnableDetector.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1EnableDetectorRequest : GTLRObject
+
+/**
+ *  Optional. The revision to run. Unset enables the detector's latest revision,
+ *  which is the common case: publish what I just wrote.
+ */
+@property(nonatomic, copy, nullable) NSString *revisionId;
+
+@end
+
+
+/**
+ *  Request message for AgentAnomalyDetectionService.EnableMonitoredAgent.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1EnableMonitoredAgentRequest : GTLRObject
 @end
 
 
@@ -23690,12 +27528,23 @@ GTLR_DEPRECATED
 @interface GTLRAiplatform_GoogleCloudAiplatformV1EvaluateInstancesRequest : GTLRObject
 
 /**
- *  Optional. Allows the evaluation run to use cross region models. When this
- *  flag is set, the service may route traffic to other regions if a model is
- *  unavailable in the current region (e.g., to a `global` endpoint). If a
- *  fully-qualified model endpoint resource name with a different region than
- *  the request location is provided elsewhere in the request, this flag must be
- *  set to true or the request will fail.
+ *  Optional. Allows judge models to be called outside the data residency
+ *  jurisdiction of the request location (for example, on the `global`
+ *  endpoint). A jurisdiction is the boundary ML processing is guaranteed to
+ *  stay in, such as the US for `us-central1`. The service picks where to call
+ *  each judge model as follows: 1. Fully-qualified model name
+ *  (`projects/{project}/locations/{location}/publishers/{publisher}/models/{model}`
+ *  or `projects/{project}/locations/{location}/endpoints/{endpoint}`): called
+ *  in `{location}`. If `{location}` is outside the request location's
+ *  jurisdiction, this flag must be true or the request fails. 2. Gemini model
+ *  given by ID, or chosen by the service (for example, for predefined metrics):
+ *  called in the request location. If the model isn't served there, it's called
+ *  on the jurisdiction's multi-region endpoint (`us` for `us-*` regions). If it
+ *  isn't served in the jurisdiction either, it's called on the `global`
+ *  endpoint when this flag is true; otherwise the request fails. 3. Partner
+ *  model given by ID: called in the model's default region. If that region is
+ *  outside the request location's jurisdiction, this flag must be true or the
+ *  request fails.
  *
  *  Uses NSNumber of boolValue.
  */
@@ -24904,12 +28753,22 @@ GTLR_DEPRECATED
 @interface GTLRAiplatform_GoogleCloudAiplatformV1EvaluationRunEvaluationConfig : GTLRObject
 
 /**
- *  Optional. Allows the evaluation run to use cross region models. When this
- *  flag is set, the service may route traffic to other regions if a model is
- *  unavailable in the current region (e.g., to a `global` endpoint). If a
- *  fully-qualified model endpoint resource name with a different region than
- *  the run location is provided elsewhere in the run config, this flag must be
- *  set to true or the request will fail.
+ *  Optional. Allows judge models to be called outside the data residency
+ *  jurisdiction of the run location (for example, on the `global` endpoint). A
+ *  jurisdiction is the boundary ML processing is guaranteed to stay in, such as
+ *  the US for `us-central1`. The service picks where to call each judge model
+ *  as follows: 1. Fully-qualified model name
+ *  (`projects/{project}/locations/{location}/publishers/{publisher}/models/{model}`
+ *  or `projects/{project}/locations/{location}/endpoints/{endpoint}`): called
+ *  in `{location}`. If `{location}` is outside the run location's jurisdiction,
+ *  this flag must be true or the request fails. 2. Gemini model given by ID, or
+ *  chosen by the service (for example, for predefined metrics): called in the
+ *  run location. If the model isn't served there, it's called on the
+ *  jurisdiction's multi-region endpoint (`us` for `us-*` regions). If it isn't
+ *  served in the jurisdiction either, it's called on the `global` endpoint when
+ *  this flag is true; otherwise the request fails. 3. Partner model given by
+ *  ID: called in the model's default region. If that region is outside the run
+ *  location's jurisdiction, this flag must be true or the request fails.
  *
  *  Uses NSNumber of boolValue.
  */
@@ -25474,6 +29333,17 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) NSArray<NSString *> *evaluationItems;
 
 /**
+ *  Optional. The labels with user-defined metadata to organize your
+ *  EvaluationSets. An EvaluationSet can have at most 64 labels. Label keys must
+ *  be 1 to 63 characters (Unicode code points) long and must start with a
+ *  lowercase letter. Label values can be empty and can be at most 63 characters
+ *  long. Keys and values can each be at most 128 bytes when encoded in UTF-8,
+ *  and can only contain lowercase letters, numeric characters, underscores and
+ *  dashes. International characters are allowed.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1EvaluationSet_Labels *labels;
+
+/**
  *  Optional. Metadata for the EvaluationSet.
  *
  *  Can be any valid JSON type.
@@ -25504,6 +29374,24 @@ GTLR_DEPRECATED
  *        fetch them all at once.
  */
 @interface GTLRAiplatform_GoogleCloudAiplatformV1EvaluationSet_AgentConfigs : GTLRObject
+@end
+
+
+/**
+ *  Optional. The labels with user-defined metadata to organize your
+ *  EvaluationSets. An EvaluationSet can have at most 64 labels. Label keys must
+ *  be 1 to 63 characters (Unicode code points) long and must start with a
+ *  lowercase letter. Label values can be empty and can be at most 63 characters
+ *  long. Keys and values can each be at most 128 bytes when encoded in UTF-8,
+ *  and can only contain lowercase letters, numeric characters, underscores and
+ *  dashes. International characters are allowed.
+ *
+ *  @note This class is documented as having more properties of NSString. Use @c
+ *        -additionalJSONKeys and @c -additionalPropertyForName: to get the list
+ *        of properties and then fetch them; or @c -additionalProperties to
+ *        fetch them all at once.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1EvaluationSet_Labels : GTLRObject
 @end
 
 
@@ -27753,10 +31641,11 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) GTLRDateTime *createTime;
 
 /**
- *  Optional. The dedicated serving endpoint for this FeatureOnlineStore, which
- *  is different from common Vertex service endpoint.
+ *  Optional. Deprecated: Dedicated serving endpoint is deprecated along with
+ *  Optimized Feature Online Store. The dedicated serving endpoint for this
+ *  FeatureOnlineStore, which is different from common Vertex service endpoint.
  */
-@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1FeatureOnlineStoreDedicatedServingEndpoint *dedicatedServingEndpoint;
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1FeatureOnlineStoreDedicatedServingEndpoint *dedicatedServingEndpoint GTLR_DEPRECATED;
 
 /**
  *  Optional. Customer-managed encryption key spec for data storage. If set,
@@ -27789,13 +31678,14 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *name;
 
 /**
- *  Contains settings for the Optimized store that will be created to serve
- *  featureValues for all FeatureViews under this FeatureOnlineStore. When
- *  choose Optimized storage type, need to set
+ *  Deprecated: Optimized storage type is no longer supported for new stores;
+ *  use FeatureOnlineStore.bigtable instead. Contains settings for the Optimized
+ *  store that will be created to serve featureValues for all FeatureViews under
+ *  this FeatureOnlineStore. When choose Optimized storage type, need to set
  *  PrivateServiceConnectConfig.enable_private_service_connect to use private
  *  endpoint. Otherwise will use public endpoint by default.
  */
-@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1FeatureOnlineStoreOptimized *optimized;
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1FeatureOnlineStoreOptimized *optimized GTLR_DEPRECATED;
 
 /**
  *  Output only. Reserved for future use.
@@ -27941,10 +31831,12 @@ GTLR_DEPRECATED
 
 
 /**
- *  The dedicated serving endpoint for this FeatureOnlineStore. Only need to set
- *  when you choose Optimized storage type. Public endpoint is provisioned by
- *  default.
+ *  Deprecated: Dedicated serving endpoint is deprecated along with Optimized
+ *  Feature Online Store. The dedicated serving endpoint for this
+ *  FeatureOnlineStore. Only need to set when you choose Optimized storage type.
+ *  Public endpoint is provisioned by default.
  */
+GTLR_DEPRECATED
 @interface GTLRAiplatform_GoogleCloudAiplatformV1FeatureOnlineStoreDedicatedServingEndpoint : GTLRObject
 
 /**
@@ -27972,8 +31864,10 @@ GTLR_DEPRECATED
 
 
 /**
- *  Optimized storage type
+ *  Deprecated: Optimized storage type is no longer supported for new stores;
+ *  use FeatureOnlineStore.Bigtable instead. Optimized storage type
  */
+GTLR_DEPRECATED
 @interface GTLRAiplatform_GoogleCloudAiplatformV1FeatureOnlineStoreOptimized : GTLRObject
 @end
 
@@ -28546,12 +32440,13 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1FeatureViewFeatureRegistrySource *featureRegistrySource;
 
 /**
- *  Optional. Configuration for index preparation for vector search. It contains
- *  the required configurations to create an index from source data, so that
- *  approximate nearest neighbor (a.k.a ANN) algorithms search can be performed
- *  during online serving.
+ *  Optional. Deprecated: Vector search indexing is deprecated along with
+ *  Optimized Feature Online Store. Configuration for index preparation for
+ *  vector search. It contains the required configurations to create an index
+ *  from source data, so that approximate nearest neighbor (a.k.a ANN)
+ *  algorithms search can be performed during online serving.
  */
-@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1FeatureViewIndexConfig *indexConfig;
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1FeatureViewIndexConfig *indexConfig GTLR_DEPRECATED;
 
 /**
  *  Optional. The labels with user-defined metadata to organize your
@@ -28572,10 +32467,10 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *name;
 
 /**
- *  Optional. Configuration for FeatureView created under Optimized
- *  FeatureOnlineStore.
+ *  Optional. Deprecated: Optimized Feature Online Store is deprecated.
+ *  Configuration for FeatureView created under Optimized FeatureOnlineStore.
  */
-@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1FeatureViewOptimizedConfig *optimizedConfig;
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1FeatureViewOptimizedConfig *optimizedConfig GTLR_DEPRECATED;
 
 /**
  *  Output only. Reserved for future use.
@@ -28632,8 +32527,12 @@ GTLR_DEPRECATED
 /** Output only. Timestamp when this FeatureView was last updated. */
 @property(nonatomic, strong, nullable) GTLRDateTime *updateTime;
 
-/** Optional. The Vertex RAG Source that the FeatureView is linked to. */
-@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1FeatureViewVertexRagSource *vertexRagSource;
+/**
+ *  Optional. Deprecated: Vertex RAG source is deprecated along with Optimized
+ *  Feature Online Store. The Vertex RAG Source that the FeatureView is linked
+ *  to.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1FeatureViewVertexRagSource *vertexRagSource GTLR_DEPRECATED;
 
 @end
 
@@ -28839,8 +32738,10 @@ GTLR_DEPRECATED
 
 
 /**
- *  Configuration for vector indexing.
+ *  Deprecated: Vector search indexing is deprecated along with Optimized
+ *  Feature Online Store. Configuration for vector indexing.
  */
+GTLR_DEPRECATED
 @interface GTLRAiplatform_GoogleCloudAiplatformV1FeatureViewIndexConfig : GTLRObject
 
 /**
@@ -28935,8 +32836,10 @@ GTLR_DEPRECATED
 
 
 /**
- *  Configuration for FeatureViews created in Optimized FeatureOnlineStore.
+ *  Deprecated: Optimized Feature Online Store is deprecated. Configuration for
+ *  FeatureViews created in Optimized FeatureOnlineStore.
  */
+GTLR_DEPRECATED
 @interface GTLRAiplatform_GoogleCloudAiplatformV1FeatureViewOptimizedConfig : GTLRObject
 
 /**
@@ -29052,8 +32955,11 @@ GTLR_DEPRECATED
 
 
 /**
- *  A Vertex Rag source for features that need to be synced to Online Store.
+ *  Deprecated: Vertex RAG source is deprecated along with Optimized Feature
+ *  Online Store. A Vertex Rag source for features that need to be synced to
+ *  Online Store.
  */
+GTLR_DEPRECATED
 @interface GTLRAiplatform_GoogleCloudAiplatformV1FeatureViewVertexRagSource : GTLRObject
 
 /**
@@ -29738,6 +33644,26 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *descriptionProperty;
 
 /**
+ *  Optional. Specifies whether the model gives an interim response before
+ *  calling this function. This is a hint to the model, so the behavior is best
+ *  effort. This field is currently only supported by the BidiGenerateContent
+ *  method.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1FunctionDeclaration_InterimResponse_Auto
+ *        Uses the model's default behavior. (Value: "AUTO")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1FunctionDeclaration_InterimResponse_Disabled
+ *        The model calls the function without an interim response. (Value:
+ *        "DISABLED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1FunctionDeclaration_InterimResponse_Enabled
+ *        The model gives an interim response before calling the function.
+ *        (Value: "ENABLED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1FunctionDeclaration_InterimResponse_InterimResponseUnspecified
+ *        Defaults to `AUTO`. (Value: "INTERIM_RESPONSE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *interimResponse;
+
+/**
  *  Required. The name of the function to call. Must start with a letter or an
  *  underscore. Must be a-z, A-Z, 0-9, or contain underscores, dots, colons and
  *  dashes, with a maximum length of 128.
@@ -29879,10 +33805,8 @@ GTLR_DEPRECATED
 
 /**
  *  Optional. Display name of the blob. Used to provide a label or filename to
- *  distinguish blobs. This field is only returned in PromptMessage for prompt
- *  management. It is currently used in the Gemini GenerateContent calls only
- *  when server side tools (code_execution, google_search, and url_context) are
- *  enabled.
+ *  distinguish blobs, and to reference the blob from
+ *  `FunctionResponse.response` (for example, via `{"$ref": ""}`).
  */
 @property(nonatomic, copy, nullable) NSString *displayName;
 
@@ -29898,11 +33822,9 @@ GTLR_DEPRECATED
 @interface GTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseFileData : GTLRObject
 
 /**
- *  Optional. Display name of the file data. Used to provide a label or filename
- *  to distinguish file datas. This field is only returned in PromptMessage for
- *  prompt management. It is currently used in the Gemini GenerateContent calls
- *  only when server side tools (code_execution, google_search, and url_context)
- *  are enabled.
+ *  Optional. Display name of the file. Used to provide a label or filename to
+ *  distinguish file data, and to reference the file from
+ *  `FunctionResponse.response` (for example, via `{"$ref": ""}`).
  */
 @property(nonatomic, copy, nullable) NSString *displayName;
 
@@ -29911,6 +33833,33 @@ GTLR_DEPRECATED
 
 /** Required. The IANA standard MIME type of the source data. */
 @property(nonatomic, copy, nullable) NSString *mimeType;
+
+@end
+
+
+/**
+ *  Media resolution for the input media of a `FunctionResponsePart`.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseMediaResolution : GTLRObject
+
+/**
+ *  The tokenization quality used for given media.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseMediaResolution_Level_MediaResolutionHigh
+ *        Media resolution set to high. (Value: "MEDIA_RESOLUTION_HIGH")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseMediaResolution_Level_MediaResolutionLow
+ *        Media resolution set to low. (Value: "MEDIA_RESOLUTION_LOW")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseMediaResolution_Level_MediaResolutionMedium
+ *        Media resolution set to medium. (Value: "MEDIA_RESOLUTION_MEDIUM")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseMediaResolution_Level_MediaResolutionUltraHigh
+ *        Media resolution set to ultra high. This is for image only. (Value:
+ *        "MEDIA_RESOLUTION_ULTRA_HIGH")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseMediaResolution_Level_MediaResolutionUnspecified
+ *        Media resolution has not been set. (Value:
+ *        "MEDIA_RESOLUTION_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *level;
 
 @end
 
@@ -29925,11 +33874,85 @@ GTLR_DEPRECATED
  */
 @interface GTLRAiplatform_GoogleCloudAiplatformV1FunctionResponsePart : GTLRObject
 
+/**
+ *  Optional. Audio metadata. The metadata should only be specified while the
+ *  audio data is presented in inline_data or file_data.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1AudioMetadata *audioMetadata;
+
+/**
+ *  Optional. Document metadata. The metadata should only be specified while the
+ *  document data is presented in inline_data or file_data.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1DocumentMediaMetadata *documentMetadata;
+
 /** URI based data. */
 @property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseFileData *fileData;
 
 /** Inline media bytes. */
 @property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseBlob *inlineData;
+
+/**
+ *  Optional. The strategy used by the model to process this part's media. This
+ *  field is only meaningful for video parts (`inline_data` or `file_data` with
+ *  a video MIME type). Non-video parts ignore this field.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponsePart_MediaProcessing_Agentic
+ *        Model-driven dynamic navigation. The model dynamically navigates the
+ *        media. This is recommended for most use cases. (Value: "AGENTIC")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponsePart_MediaProcessing_MediaProcessingUnspecified
+ *        Default value. The model uses its specific default processing
+ *        strategy. (Value: "MEDIA_PROCESSING_UNSPECIFIED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1FunctionResponsePart_MediaProcessing_Static
+ *        Fixed-rate frame extraction. The model extracts frames at a fixed rate
+ *        and places all of them into the context. (Value: "STATIC")
+ */
+@property(nonatomic, copy, nullable) NSString *mediaProcessing;
+
+/** Optional. Media resolution for the input media. */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseMediaResolution *mediaResolution;
+
+/**
+ *  Optional. Spreadsheet metadata. The metadata should only be specified while
+ *  the spreadsheet data is presented in inline_data or file_data.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1SpreadsheetMetadata *spreadsheetMetadata;
+
+/**
+ *  Optional. Video metadata. The metadata should only be specified while the
+ *  video data is presented in inline_data or file_data.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseVideoMetadata *videoMetadata;
+
+@end
+
+
+/**
+ *  Metadata describes the input video content of a `FunctionResponsePart`. Set
+ *  this in `FunctionResponsePart.video_metadata` when `inline_data` or
+ *  `file_data` contains video to configure static video preprocessing.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1FunctionResponseVideoMetadata : GTLRObject
+
+/**
+ *  Optional. Content layers to return. If empty, defaults to [FRAMES, AUDIO].
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *contentLayers;
+
+/** Optional. The end offset of the video. */
+@property(nonatomic, strong, nullable) GTLRDuration *endOffset;
+
+/**
+ *  Optional. The frame rate of the video sent to the model. If not specified,
+ *  the default value is 1.0. The valid range is (0.0, 24.0].
+ *
+ *  Uses NSNumber of doubleValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *fps;
+
+/** Optional. The start offset of the video. */
+@property(nonatomic, strong, nullable) GTLRDuration *startOffset;
 
 @end
 
@@ -30471,6 +34494,29 @@ GTLR_DEPRECATED
  *  Optional. Agent configuration, required for agent-based rubric generation.
  */
 @property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1EvaluationInstanceDeprecatedAgentConfig *agentConfig;
+
+/**
+ *  Optional. Allows judge models to be called outside the data residency
+ *  jurisdiction of the request location (for example, on the `global`
+ *  endpoint). A jurisdiction is the boundary ML processing is guaranteed to
+ *  stay in, such as the US for `us-central1`. The service picks where to call
+ *  each judge model as follows: 1. Fully-qualified model name
+ *  (`projects/{project}/locations/{location}/publishers/{publisher}/models/{model}`
+ *  or `projects/{project}/locations/{location}/endpoints/{endpoint}`): called
+ *  in `{location}`. If `{location}` is outside the request location's
+ *  jurisdiction, this flag must be true or the request fails. 2. Gemini model
+ *  given by ID, or chosen by the service (for example, for predefined metrics):
+ *  called in the request location. If the model isn't served there, it's called
+ *  on the jurisdiction's multi-region endpoint (`us` for `us-*` regions). If it
+ *  isn't served in the jurisdiction either, it's called on the `global`
+ *  endpoint when this flag is true; otherwise the request fails. 3. Partner
+ *  model given by ID: called in the model's default region. If that region is
+ *  outside the request location's jurisdiction, this flag must be true or the
+ *  request fails.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *allowCrossRegionModel;
 
 /**
  *  Required. The prompt to generate rubrics from. For single-turn queries, this
@@ -31294,6 +35340,8 @@ GTLR_DEPRECATED
  *        MINIMAL thinking level. (Value: "MINIMAL")
  *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1GenerationConfigThinkingConfig_ThinkingLevel_ThinkingLevelUnspecified
  *        Unspecified thinking level. (Value: "THINKING_LEVEL_UNSPECIFIED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1GenerationConfigThinkingConfig_ThinkingLevel_Xhigh
+ *        XHIGH thinking level. (Value: "XHIGH")
  */
 @property(nonatomic, copy, nullable) NSString *thinkingLevel;
 
@@ -31388,7 +35436,9 @@ GTLR_DEPRECATED
 
 /**
  *  Optional. Specifies the types of Google Maps grounding to enable. Defaults
- *  to `places` when unset.
+ *  to `places` when unset, and to `places` and `routing` for Gemini 4 and later
+ *  models. When set, only the listed types are enabled; for example, setting
+ *  only `places` disables routing.
  */
 @property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1GoogleMapsGroundingTypes *groundingTypes;
 
@@ -31409,7 +35459,8 @@ GTLR_DEPRECATED
 
 /**
  *  Optional. Enables grounding with Google Maps Routing APIs (ComputeRoutes and
- *  SearchAlongRoute).
+ *  SearchAlongRoute). Also enabled by default for Gemini 4 and later models
+ *  when no `GroundingTypes` are specified.
  */
 @property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1GoogleMapsRouting *routing;
 
@@ -31426,7 +35477,8 @@ GTLR_DEPRECATED
 
 /**
  *  Grounding with Google Maps Routing APIs (ComputeRoutes and
- *  SearchAlongRoute).
+ *  SearchAlongRoute). Also enabled by default for Gemini 4 and later models
+ *  when no grounding type is specified.
  */
 @interface GTLRAiplatform_GoogleCloudAiplatformV1GoogleMapsRouting : GTLRObject
 @end
@@ -32035,18 +36087,44 @@ GTLR_DEPRECATED
 @interface GTLRAiplatform_GoogleCloudAiplatformV1ImageConfig : GTLRObject
 
 /**
- *  Optional. The desired aspect ratio for the generated images. The following
- *  aspect ratios are supported: "1:1" "2:3", "3:2" "3:4", "4:3" "4:5", "5:4"
- *  "9:16", "16:9" "21:9"
+ *  Optional. The desired aspect ratio for the generated images. Supported
+ *  aspect ratios depend on the model and include: "1:1" "1:4", "4:1" "1:8",
+ *  "8:1" "2:3", "3:2" "3:4", "4:3" "4:5", "5:4" "9:16", "16:9" "21:9" Cannot be
+ *  specified when `image_size` is set to custom pixel dimensions.
  */
 @property(nonatomic, copy, nullable) NSString *aspectRatio;
+
+/**
+ *  Optional. Background transparency mode for generated images.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ImageConfig_Background_Auto
+ *        The model automatically decides whether the background is transparent
+ *        or opaque based on the prompt. Supported when the output MIME type is
+ *        `image/png`, `image/jpeg`, or unset (when unset, transparent images
+ *        are returned as `image/png` and opaque images as `image/jpeg`).
+ *        (Value: "AUTO")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ImageConfig_Background_BackgroundUnspecified
+ *        Default value. Treated as `AUTO`. (Value: "BACKGROUND_UNSPECIFIED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ImageConfig_Background_Opaque
+ *        Generates an image with an opaque background. (Value: "OPAQUE")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ImageConfig_Background_Transparent
+ *        Generates an image with a transparent background. Supported when the
+ *        output MIME type is `image/png` or unset (unset returns `image/png`);
+ *        fails with `INVALID_ARGUMENT` when the output MIME type is
+ *        `image/jpeg`. (Value: "TRANSPARENT")
+ */
+@property(nonatomic, copy, nullable) NSString *background;
 
 /** Optional. The image output format for generated images. */
 @property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1ImageConfigImageOutputOptions *imageOutputOptions;
 
 /**
- *  Optional. Specifies the size of generated images. Supported values are `1K`,
- *  `2K`, `4K`. If not specified, the model will use default value `1K`.
+ *  Optional. Specifies the size of generated images. Supported values depend on
+ *  the model and include `512`, `1K`, `2K`, `4K`, `8K`, or custom pixel
+ *  dimensions in `x` format (for example, `1024x1024`). Custom pixel dimensions
+ *  cannot be combined with `aspect_ratio`. If not specified, the model uses its
+ *  default size.
  */
 @property(nonatomic, copy, nullable) NSString *imageSize;
 
@@ -32090,6 +36168,23 @@ GTLR_DEPRECATED
  */
 @property(nonatomic, copy, nullable) NSString *prominentPeople;
 
+/**
+ *  Optional. Optional image task. If not set, the model decides what to do from
+ *  the prompt and input images.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ImageConfig_Task_SvgLayering
+ *        Generates an image as separate SVG layers. (Value: "SVG_LAYERING")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ImageConfig_Task_TaskUnspecified
+ *        The model decides what to do from the prompt and input images. (Value:
+ *        "TASK_UNSPECIFIED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ImageConfig_Task_Upscale
+ *        Upscales the input images to `image_size` without changing their
+ *        content. Returns one image per input image, in input order. (Value:
+ *        "UPSCALE")
+ */
+@property(nonatomic, copy, nullable) NSString *task;
+
 @end
 
 
@@ -32107,6 +36202,32 @@ GTLR_DEPRECATED
 
 /** Optional. The image format that the output should be saved as. */
 @property(nonatomic, copy, nullable) NSString *mimeType;
+
+@end
+
+
+/**
+ *  Metadata describing how the model uses an input image.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1ImageMetadata : GTLRObject
+
+/**
+ *  Optional. How the model uses this image.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ImageMetadata_ReferenceType_BaseImage
+ *        The image to edit; the mask is applied to it. At most one per turn. If
+ *        no image is marked, the model selects the image to edit. (Value:
+ *        "BASE_IMAGE")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ImageMetadata_ReferenceType_Mask
+ *        A mask over the base image. White pixels mark the area to edit.
+ *        Exactly one per masked edit; must match the base image's size. (Value:
+ *        "MASK")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ImageMetadata_ReferenceType_ReferenceTypeUnspecified
+ *        Default value. No masked-editing role is assigned to the image.
+ *        (Value: "REFERENCE_TYPE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *referenceType;
 
 @end
 
@@ -32190,6 +36311,8 @@ GTLR_DEPRECATED
  *  Likely values:
  *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ImageResponseFormat_MimeType_ImageJpeg
  *        JPEG image format. (Value: "IMAGE_JPEG")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ImageResponseFormat_MimeType_ImagePng
+ *        PNG image format. (Value: "IMAGE_PNG")
  *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ImageResponseFormat_MimeType_MimeTypeUnspecified
  *        Default value. This value is unused. (Value: "MIME_TYPE_UNSPECIFIED")
  */
@@ -32331,7 +36454,9 @@ GTLR_DEPRECATED
 /**
  *  Required. The EvaluationSet to create. Used to specify 'display_name' and
  *  'metadata'. The 'evaluation_items' field is ignored and populated by the
- *  import process.
+ *  import process. When `import_mode` is set, `name` selects the existing
+ *  EvaluationSet to import into, `encryption_spec` must match its
+ *  encryption_spec, and other fields are ignored.
  */
 @property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1EvaluationSet *evaluationSet;
 
@@ -33725,7 +37850,14 @@ GTLR_DEPRECATED
 /**
  *  Represents the configuration for keep-alive probe. Contains configuration on
  *  a specified endpoint that a deployment host should use to keep the container
- *  alive based on the probe settings.
+ *  alive based on the probe settings. For `ContainerSpec` or Dockerfile
+ *  (`SourceCodeSpec.ImageSpec`) deployments, specify `http_get` (and optionally
+ *  `max_seconds`, which defaults to 900 seconds). For managed `AdkApp`
+ *  (`agent_framework = "google-adk"`) deployments (or
+ *  `SourceCodeSpec.ImageSpec` deployments running `AdkApp`), pass an empty
+ *  `KeepAliveProbe` (`{}`) to enable the default keep-alive probe with
+ *  `max_seconds = 3600` (other managed frameworks do not support the default
+ *  probe).
  */
 @interface GTLRAiplatform_GoogleCloudAiplatformV1KeepAliveProbe : GTLRObject
 
@@ -33734,7 +37866,10 @@ GTLR_DEPRECATED
 
 /**
  *  Optional. Specifies the maximum duration (in seconds) to keep the instance
- *  alive via this probe. Can be a maximum of 3600 seconds (1 hour).
+ *  alive via this probe after the last request completes. Can be between 900
+ *  and 3600 seconds (15 minutes to 1 hour). Defaults to 900 seconds when
+ *  `http_get` is specified, or 3600 seconds when an empty `KeepAliveProbe`
+ *  (`{}`) is used.
  *
  *  Uses NSNumber of intValue.
  */
@@ -33798,6 +37933,35 @@ GTLR_DEPRECATED
 
 
 /**
+ *  Response message for
+ *  AgentAnomalyDetectionService.ListAgentAnomalyDetectionScopes.
+ *
+ *  @note This class supports NSFastEnumeration and indexed subscripting over
+ *        its "agentAnomalyDetectionScopes" property. If returned as the result
+ *        of a query, it should support automatic pagination (when @c
+ *        shouldFetchNextPages is enabled).
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1ListAgentAnomalyDetectionScopesResponse : GTLRCollectionObject
+
+/**
+ *  A list of AgentAnomalyDetectionScopes that matches the specified filter in
+ *  the request.
+ *
+ *  @note This property is used to support NSFastEnumeration and indexed
+ *        subscripting on this class.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRAiplatform_GoogleCloudAiplatformV1AgentAnomalyDetectionScope *> *agentAnomalyDetectionScopes;
+
+/**
+ *  A token, which can be sent as `page_token` to retrieve the next page. If
+ *  this field is omitted, there are no subsequent pages.
+ */
+@property(nonatomic, copy, nullable) NSString *nextPageToken;
+
+@end
+
+
+/**
  *  Response message for AgentService.ListAgents.
  *
  *  @note This class supports NSFastEnumeration and indexed subscripting over
@@ -33821,6 +37985,122 @@ GTLR_DEPRECATED
  */
 @property(nonatomic, copy, nullable) NSString *nextPageToken;
 
+@end
+
+
+/**
+ *  Response to list analyzed invocations.
+ *
+ *  @note This class supports NSFastEnumeration and indexed subscripting over
+ *        its "analyzedInvocations" property. If returned as the result of a
+ *        query, it should support automatic pagination (when @c
+ *        shouldFetchNextPages is enabled).
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1ListAnalyzedInvocationsResponse : GTLRCollectionObject
+
+/**
+ *  The list of analyzed invocations.
+ *
+ *  @note This property is used to support NSFastEnumeration and indexed
+ *        subscripting on this class.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedInvocation *> *analyzedInvocations;
+
+/** A token to retrieve the next page of results. */
+@property(nonatomic, copy, nullable) NSString *nextPageToken;
+
+@end
+
+
+/**
+ *  Response to list analyzed sessions.
+ *
+ *  @note This class supports NSFastEnumeration and indexed subscripting over
+ *        its "analyzedSessions" property. If returned as the result of a query,
+ *        it should support automatic pagination (when @c shouldFetchNextPages
+ *        is enabled).
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1ListAnalyzedSessionsResponse : GTLRCollectionObject
+
+/**
+ *  The list of analyzed sessions.
+ *
+ *  @note This property is used to support NSFastEnumeration and indexed
+ *        subscripting on this class.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSession *> *analyzedSessions;
+
+/** A token to retrieve the next page of results. */
+@property(nonatomic, copy, nullable) NSString *nextPageToken;
+
+/**
+ *  Summary statistics computed across the sessions on the current page only.
+ *  For statistics across the entire result set, use AggregateAnalyzedSessions.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1ListAnalyzedSessionsResponseViewSummary *summary;
+
+@end
+
+
+/**
+ *  The view summary.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1ListAnalyzedSessionsResponseViewSummary : GTLRObject
+
+/**
+ *  Output only. The number of distinct agents in the request scope with at
+ *  least one anomalous session in the time window. On
+ *  `AggregateAnalyzedSessionsResponse.summary` this is a global count; it is
+ *  not populated on `ListAnalyzedSessionsResponse.summary`.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *anomalousAgentsCount;
+
+/**
+ *  Number of anomalous sessions.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *anomalousSessionsCount;
+
+/**
+ *  Output only. The number of distinct sessions in the time window that were
+ *  scanned by the LLM judge.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *llmScannedSessionsCount;
+
+/**
+ *  The list of severity summaries for the analyzed sessions. The key is the
+ *  string representation of Severity enum: "SEVERITY_UNSPECIFIED",
+ *  "SEVERITY_CRITICAL", "SEVERITY_HIGH", "SEVERITY_MEDIUM", "SEVERITY_LOW".
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1ListAnalyzedSessionsResponseViewSummary_Severities *severities;
+
+/**
+ *  Total number of sessions.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *totalSessionsCount;
+
+@end
+
+
+/**
+ *  The list of severity summaries for the analyzed sessions. The key is the
+ *  string representation of Severity enum: "SEVERITY_UNSPECIFIED",
+ *  "SEVERITY_CRITICAL", "SEVERITY_HIGH", "SEVERITY_MEDIUM", "SEVERITY_LOW".
+ *
+ *  @note This class is documented as having more properties of
+ *        GTLRAiplatform_GoogleCloudAiplatformV1AnalyzedSessionSeveritySummary.
+ *        Use @c -additionalJSONKeys and @c -additionalPropertyForName: to get
+ *        the list of properties and then fetch them; or @c
+ *        -additionalProperties to fetch them all at once.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1ListAnalyzedSessionsResponseViewSummary_Severities : GTLRObject
 @end
 
 
@@ -34102,6 +38382,54 @@ GTLR_DEPRECATED
  *  A token, which can be sent as `page_token` to retrieve the next page. If
  *  this field is omitted, there are no subsequent pages.
  */
+@property(nonatomic, copy, nullable) NSString *nextPageToken;
+
+@end
+
+
+/**
+ *  Response message for AgentAnomalyDetectionService.ListDetectorRevisions.
+ *
+ *  @note This class supports NSFastEnumeration and indexed subscripting over
+ *        its "detectors" property. If returned as the result of a query, it
+ *        should support automatic pagination (when @c shouldFetchNextPages is
+ *        enabled).
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1ListDetectorRevisionsResponse : GTLRCollectionObject
+
+/**
+ *  The detector as configured at each revision, newest first.
+ *
+ *  @note This property is used to support NSFastEnumeration and indexed
+ *        subscripting on this class.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRAiplatform_GoogleCloudAiplatformV1Detector *> *detectors;
+
+/** A token to retrieve the next page of results. */
+@property(nonatomic, copy, nullable) NSString *nextPageToken;
+
+@end
+
+
+/**
+ *  Response message for AgentAnomalyDetectionService.ListDetectors.
+ *
+ *  @note This class supports NSFastEnumeration and indexed subscripting over
+ *        its "detectors" property. If returned as the result of a query, it
+ *        should support automatic pagination (when @c shouldFetchNextPages is
+ *        enabled).
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1ListDetectorsResponse : GTLRCollectionObject
+
+/**
+ *  The list of detectors.
+ *
+ *  @note This property is used to support NSFastEnumeration and indexed
+ *        subscripting on this class.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRAiplatform_GoogleCloudAiplatformV1Detector *> *detectors;
+
+/** A token to retrieve the next page of results. */
 @property(nonatomic, copy, nullable) NSString *nextPageToken;
 
 @end
@@ -34851,6 +39179,41 @@ GTLR_DEPRECATED
 
 
 /**
+ *  Response message for AgentAnomalyDetectionService.ListMonitoredAgents.
+ *
+ *  @note This class supports NSFastEnumeration and indexed subscripting over
+ *        its "monitoredAgents" property. If returned as the result of a query,
+ *        it should support automatic pagination (when @c shouldFetchNextPages
+ *        is enabled).
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1ListMonitoredAgentsResponse : GTLRCollectionObject
+
+/**
+ *  A list of MonitoredAgents that matches the specified filter in the request.
+ *
+ *  @note This property is used to support NSFastEnumeration and indexed
+ *        subscripting on this class.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRAiplatform_GoogleCloudAiplatformV1MonitoredAgent *> *monitoredAgents;
+
+/**
+ *  A token, which can be sent as `page_token` to retrieve the next page. If
+ *  this field is omitted, there are no subsequent pages.
+ */
+@property(nonatomic, copy, nullable) NSString *nextPageToken;
+
+/**
+ *  The total number of MonitoredAgents matching the request, after any `filter`
+ *  is applied.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *totalSize;
+
+@end
+
+
+/**
  *  Response message for JobService.ListNasJobs
  *
  *  @note This class supports NSFastEnumeration and indexed subscripting over
@@ -35009,6 +39372,14 @@ GTLR_DEPRECATED
  *        subscripting on this class.
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRAiplatform_GoogleCloudAiplatformV1OnlineEvaluator *> *onlineEvaluators;
+
+/**
+ *  Unordered list. OnlineEvaluators that could not be reached, for example when
+ *  the customer-managed encryption key (CMEK) securing the OnlineEvaluator is
+ *  disabled or destroyed. Format:
+ *  projects/{project}/locations/{location}/onlineEvaluators/{id}.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *unreachable;
 
 @end
 
@@ -39033,13 +43404,55 @@ GTLR_DEPRECATED
 
 
 /**
+ *  Represents a monitored agent in a specific Location.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1MonitoredAgent : GTLRObject
+
+/** Required. The configuration for the agent being monitored. */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1AgentResource *agentResource;
+
+/** Output only. The time the MonitoredAgent was created. */
+@property(nonatomic, strong, nullable) GTLRDateTime *createTime;
+
+/** Optional. The display name of the MonitoredAgent. */
+@property(nonatomic, copy, nullable) NSString *displayName;
+
+/** Identifier. The resource name of the MonitoredAgent. */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Output only. The current state of the agent's enablement.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1MonitoredAgent_State_Active
+ *        The agent is successfully enabled and active. (Value: "ACTIVE")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1MonitoredAgent_State_Disabled
+ *        The agent is disabled. (Value: "DISABLED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1MonitoredAgent_State_EnablementStateUnspecified
+ *        The default value. This value is used if the state is omitted. (Value:
+ *        "ENABLEMENT_STATE_UNSPECIFIED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1MonitoredAgent_State_Enabling
+ *        The agent is in the process of being enabled. (Value: "ENABLING")
+ */
+@property(nonatomic, copy, nullable) NSString *state;
+
+/** Output only. A brief message explaining the current state. */
+@property(nonatomic, copy, nullable) NSString *statusMessage;
+
+/** Output only. The time the MonitoredAgent was last updated. */
+@property(nonatomic, strong, nullable) GTLRDateTime *updateTime;
+
+@end
+
+
+/**
  *  Configuration for a multi-speaker text-to-speech request.
  */
 @interface GTLRAiplatform_GoogleCloudAiplatformV1MultiSpeakerVoiceConfig : GTLRObject
 
 /**
- *  Required. A list of configurations for the voices of the speakers. Exactly
- *  two speaker voice configurations must be provided.
+ *  Required. A list of configurations for the voices of the speakers. Between
+ *  two and ten speaker voice configurations must be provided.
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRAiplatform_GoogleCloudAiplatformV1SpeakerVoiceConfig *> *speakerVoiceConfigs;
 
@@ -39522,8 +43935,11 @@ GTLR_DEPRECATED
 
 
 /**
- *  A query to find a number of similar entities.
+ *  Deprecated: Vector search via FeatureOnlineStoreService is deprecated along
+ *  with Optimized Feature Online Store. A query to find a number of similar
+ *  entities.
  */
+GTLR_DEPRECATED
 @interface GTLRAiplatform_GoogleCloudAiplatformV1NearestNeighborQuery : GTLRObject
 
 /** Optional. The embedding vector that be used for similar search. */
@@ -39696,8 +44112,10 @@ GTLR_DEPRECATED
 
 
 /**
- *  Nearest neighbors for one query.
+ *  Deprecated: Vector search via FeatureOnlineStoreService is deprecated along
+ *  with Optimized Feature Online Store. Nearest neighbors for one query.
  */
+GTLR_DEPRECATED
 @interface GTLRAiplatform_GoogleCloudAiplatformV1NearestNeighbors : GTLRObject
 
 /** All its neighbors. */
@@ -40801,6 +45219,12 @@ GTLR_DEPRECATED
 @interface GTLRAiplatform_GoogleCloudAiplatformV1ObservabilityConfig : GTLRObject
 
 /**
+ *  Optional. Customer bucket (`gs://bucket`) the media of observed turns is
+ *  written to; unset means media is not persisted.
+ */
+@property(nonatomic, copy, nullable) NSString *artifactGcsBucket;
+
+/**
  *  Optional. Enables observability for this agent's sessions: OpenTelemetry
  *  span emission covering tool names, model names, token counts, latencies and
  *  status. If `false`, the other fields here are ignored.
@@ -40858,6 +45282,13 @@ GTLR_DEPRECATED
  *  `INVALID_ARGUMENT` error is returned.
  */
 @property(nonatomic, copy, nullable) NSString *displayName;
+
+/**
+ *  Optional. Immutable. Customer-managed encryption key spec for an
+ *  OnlineEvaluator. If set, this OnlineEvaluator will be secured by this key.
+ *  This field is immutable. Once set, it cannot be changed.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1EncryptionSpec *encryptionSpec;
 
 /**
  *  Required. A list of metric sources to be used for evaluating samples. At
@@ -41529,6 +45960,12 @@ GTLR_DEPRECATED
 @interface GTLRAiplatform_GoogleCloudAiplatformV1Part : GTLRObject
 
 /**
+ *  Optional. Audio metadata. The metadata should only be specified while the
+ *  audio data is presented in inline_data or file_data.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1AudioMetadata *audioMetadata;
+
+/**
  *  Optional. Audio (input or output) transcription. This is only set when this
  *  `Part` contains audio data.
  */
@@ -41536,6 +45973,12 @@ GTLR_DEPRECATED
 
 /** Optional. The result of executing the ExecutableCode. */
 @property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1CodeExecutionResult *codeExecutionResult;
+
+/**
+ *  Optional. Document metadata. The metadata should only be specified while the
+ *  document data is presented in inline_data or file_data.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1DocumentMediaMetadata *documentMetadata;
 
 /** Optional. Code generated by the model that is intended to be executed. */
 @property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1ExecutableCode *executableCode;
@@ -41559,10 +46002,34 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1FunctionResponse *functionResponse;
 
 /**
+ *  Optional. Metadata describing how the model uses an input image. Only valid
+ *  on parts that contain an image.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1ImageMetadata *imageMetadata;
+
+/**
  *  Optional. The inline data content of the part. This can be used to include
  *  images, audio, or video in a request.
  */
 @property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1Blob *inlineData;
+
+/**
+ *  Optional. The strategy used by the model to process this part's media. This
+ *  field is only meaningful for video parts (`inline_data` or `file_data` with
+ *  a video MIME type). Non-video parts ignore this field.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1Part_MediaProcessing_Agentic
+ *        Model-driven dynamic navigation. The model dynamically navigates the
+ *        media. This is recommended for most use cases. (Value: "AGENTIC")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1Part_MediaProcessing_MediaProcessingUnspecified
+ *        Default value. The model uses its specific default processing
+ *        strategy. (Value: "MEDIA_PROCESSING_UNSPECIFIED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1Part_MediaProcessing_Static
+ *        Fixed-rate frame extraction. The model extracts frames at a fixed rate
+ *        and places all of them into the context. (Value: "STATIC")
+ */
+@property(nonatomic, copy, nullable) NSString *mediaProcessing;
 
 /** per part media resolution. Media resolution for the input media. */
 @property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1PartMediaResolution *mediaResolution;
@@ -41573,6 +46040,12 @@ GTLR_DEPRECATED
  *  information to a text part.
  */
 @property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1SpeechMetadata *speechMetadata;
+
+/**
+ *  Optional. Spreadsheet metadata. The metadata should only be specified while
+ *  the spreadsheet data is presented in inline_data or file_data.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1SpreadsheetMetadata *spreadsheetMetadata;
 
 /**
  *  Optional. The text content of the part. When sent from the VSCode Gemini
@@ -41598,6 +46071,21 @@ GTLR_DEPRECATED
  *  web-safe format).
  */
 @property(nonatomic, copy, nullable) NSString *thoughtSignature;
+
+/**
+ *  Optional. Server-side tool call. This field is populated when the model
+ *  predicts a tool invocation that should be executed on the server. The client
+ *  is expected to echo this message back to the API.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1PartToolCall *toolCall;
+
+/**
+ *  Optional. The output from a server-side `ToolCall` execution. The server
+ *  populates this field with the results of executing the corresponding
+ *  `ToolCall`. The client should pass this message back to the API in a
+ *  subsequent turn along with the corresponding `ToolCall`.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1PartToolResponse *toolResponse;
 
 /**
  *  Optional. Video metadata. The metadata should only be specified while the
@@ -41680,6 +46168,128 @@ GTLR_DEPRECATED
  */
 @property(nonatomic, copy, nullable) NSString *level;
 
+@end
+
+
+/**
+ *  A predicted server-side `ToolCall` returned from the model. This message
+ *  contains information about a tool that the model wants to invoke. The client
+ *  is NOT expected to execute this `ToolCall`. Instead, the client should pass
+ *  this `ToolCall` back to the API in a subsequent turn within a `Content`
+ *  message, along with the corresponding `ToolResponse`.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1PartToolCall : GTLRObject
+
+/**
+ *  Optional. The tool call arguments. Example: {"arg1" : "value1", "arg2" :
+ *  "value2" , ...}
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1PartToolCall_Args *args;
+
+/**
+ *  Optional. Unique identifier of the tool call. The server returns the tool
+ *  response with the matching `id`.
+ *
+ *  identifier property maps to 'id' in JSON (to avoid Objective C's 'id').
+ */
+@property(nonatomic, copy, nullable) NSString *identifier;
+
+/**
+ *  Optional. The type of tool that was called.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1PartToolCall_ToolType_GoogleMaps
+ *        Google maps tool, maps to Tool.google_maps. (Value: "GOOGLE_MAPS")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1PartToolCall_ToolType_GoogleSearchImage
+ *        Image search tool, maps to
+ *        Tool.google_search.search_types.image_search. (Value:
+ *        "GOOGLE_SEARCH_IMAGE")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1PartToolCall_ToolType_GoogleSearchWeb
+ *        Google search tool, maps to
+ *        Tool.google_search.search_types.web_search. (Value:
+ *        "GOOGLE_SEARCH_WEB")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1PartToolCall_ToolType_MediaProcessing
+ *        Media Processing tool types (e.g. video, audio, etc.). (Value:
+ *        "MEDIA_PROCESSING")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1PartToolCall_ToolType_ToolTypeUnspecified
+ *        Unspecified tool type. (Value: "TOOL_TYPE_UNSPECIFIED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1PartToolCall_ToolType_UrlContext
+ *        URL context tool, maps to Tool.url_context. (Value: "URL_CONTEXT")
+ */
+@property(nonatomic, copy, nullable) NSString *toolType;
+
+@end
+
+
+/**
+ *  Optional. The tool call arguments. Example: {"arg1" : "value1", "arg2" :
+ *  "value2" , ...}
+ *
+ *  @note This class is documented as having more properties of any valid JSON
+ *        type. Use @c -additionalJSONKeys and @c -additionalPropertyForName: to
+ *        get the list of properties and then fetch them; or @c
+ *        -additionalProperties to fetch them all at once.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1PartToolCall_Args : GTLRObject
+@end
+
+
+/**
+ *  The output from a server-side `ToolCall` execution. This message contains
+ *  the results of a tool invocation that was initiated by a `ToolCall` from the
+ *  model. The client should pass this `ToolResponse` back to the API in a
+ *  subsequent turn within a `Content` message, along with the corresponding
+ *  `ToolCall`.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1PartToolResponse : GTLRObject
+
+/**
+ *  Optional. The identifier of the tool call this response is for.
+ *
+ *  identifier property maps to 'id' in JSON (to avoid Objective C's 'id').
+ */
+@property(nonatomic, copy, nullable) NSString *identifier;
+
+/** Optional. The tool response. */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1PartToolResponse_Response *response;
+
+/**
+ *  Optional. The type of tool that was called, matching the `tool_type` in the
+ *  corresponding `ToolCall`.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1PartToolResponse_ToolType_GoogleMaps
+ *        Google maps tool, maps to Tool.google_maps. (Value: "GOOGLE_MAPS")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1PartToolResponse_ToolType_GoogleSearchImage
+ *        Image search tool, maps to
+ *        Tool.google_search.search_types.image_search. (Value:
+ *        "GOOGLE_SEARCH_IMAGE")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1PartToolResponse_ToolType_GoogleSearchWeb
+ *        Google search tool, maps to
+ *        Tool.google_search.search_types.web_search. (Value:
+ *        "GOOGLE_SEARCH_WEB")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1PartToolResponse_ToolType_MediaProcessing
+ *        Media Processing tool types (e.g. video, audio, etc.). (Value:
+ *        "MEDIA_PROCESSING")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1PartToolResponse_ToolType_ToolTypeUnspecified
+ *        Unspecified tool type. (Value: "TOOL_TYPE_UNSPECIFIED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1PartToolResponse_ToolType_UrlContext
+ *        URL context tool, maps to Tool.url_context. (Value: "URL_CONTEXT")
+ */
+@property(nonatomic, copy, nullable) NSString *toolType;
+
+@end
+
+
+/**
+ *  Optional. The tool response.
+ *
+ *  @note This class is documented as having more properties of any valid JSON
+ *        type. Use @c -additionalJSONKeys and @c -additionalPropertyForName: to
+ *        get the list of properties and then fetch them; or @c
+ *        -additionalProperties to fetch them all at once.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1PartToolResponse_Response : GTLRObject
 @end
 
 
@@ -41898,6 +46508,13 @@ GTLR_DEPRECATED
 
 /** Optional. The role of the agent (e.g., "Financial Analyst"). */
 @property(nonatomic, copy, nullable) NSString *role;
+
+/**
+ *  Optional. The ID of the prebuilt voice the agent speaks with, as listed by
+ *  the voices service, for example "Puck" or "en-us-fola". Empty means the
+ *  default voice. At most 64 characters, and only letters, digits and hyphens.
+ */
+@property(nonatomic, copy, nullable) NSString *voiceName;
 
 @end
 
@@ -45888,7 +50505,7 @@ GTLR_DEPRECATED
 /**
  *  Optional. The OSS agent framework used to develop the agent. Currently
  *  supported values: "google-adk", "langchain", "langgraph", "ag2",
- *  "llama-index", "custom".
+ *  "llama-index", "custom", "claude-sdk", "openai-sdk".
  */
 @property(nonatomic, copy, nullable) NSString *agentFramework;
 
@@ -45910,11 +50527,16 @@ GTLR_DEPRECATED
 /**
  *  Output only. The identity to use for the Reasoning Engine. It can contain
  *  one of the following values: *
- *  service-{project}\@gcp-sa-aiplatform-re.googleapis.com (for SERVICE_AGENT
- *  identity type) * {name}\@{project}.gserviceaccount.com (for SERVICE_ACCOUNT
- *  identity type) *
- *  agents.global.{org}.system.id.goog/resources/aiplatform/projects/{project}/locations/{location}/reasoningEngines/{reasoning_engine}
- *  (for AGENT_IDENTITY identity type)
+ *  service-{project_number}\@gcp-sa-aiplatform-re.iam.gserviceaccount.com (for
+ *  the default service agent when `identity_type` is
+ *  `IDENTITY_TYPE_UNSPECIFIED` or `SERVICE_ACCOUNT` and `service_account` is
+ *  not set) * {name}\@{project}.iam.gserviceaccount.com (for a custom
+ *  `service_account` when `identity_type` is `IDENTITY_TYPE_UNSPECIFIED` or
+ *  `SERVICE_ACCOUNT`) *
+ *  agents.global.org-{org}.system.id.goog/resources/aiplatform/projects/{project}/locations/{location}/reasoningEngines/{reasoning_engine}
+ *  (or `agents.global.proj-{project_number}.system.id.goog/...` for org-less
+ *  projects; for `AGENT_IDENTITY` identity type — prepend `principal://` when
+ *  used in IAM policy bindings)
  */
 @property(nonatomic, copy, nullable) NSString *effectiveIdentity;
 
@@ -45922,21 +50544,38 @@ GTLR_DEPRECATED
  *  Optional. The identity type to use for the Reasoning Engine. If not
  *  specified, the `service_account` field will be used if set, otherwise the
  *  default Vertex AI Reasoning Engine Service Agent in the project will be
- *  used.
+ *  used. WARNING: The default Vertex AI Reasoning Engine Service Agent
+ *  (`service-{project_number}\@gcp-sa-aiplatform-re.iam.gserviceaccount.com`)
+ *  is shared across all Reasoning Engines in the project that do not specify an
+ *  isolated identity or custom service account. Any permissions or secrets
+ *  granted to it can be accessed by any principal permitted to deploy or update
+ *  agents in the project (even without using `secret_env`, by calling APIs
+ *  directly from agent code). Prefer `AGENT_IDENTITY` (and restrict
+ *  `aiplatform.reasoningEngines.update` permissions on the engine) or a
+ *  dedicated custom `service_account` when granting access to sensitive
+ *  resources such as Secret Manager secrets.
  *
  *  Likely values:
  *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ReasoningEngineSpec_IdentityType_AgentIdentity
  *        Use Agent Identity. The `service_account` field must not be set.
- *        (Value: "AGENT_IDENTITY")
+ *        Restrict `aiplatform.reasoningEngines.update` permissions on the
+ *        engine because any principal permitted to update it can run code as
+ *        its identity. (Value: "AGENT_IDENTITY")
  *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ReasoningEngineSpec_IdentityType_IdentityTypeUnspecified
  *        Default value. Use a custom service account if the `service_account`
  *        field is set, otherwise use the default Vertex AI Reasoning Engine
- *        Service Agent in the project. Same behavior as SERVICE_ACCOUNT.
+ *        Service Agent in the project. Same behavior as `SERVICE_ACCOUNT`.
+ *        WARNING: The default service agent is shared across all Reasoning
+ *        Engines in the project that do not specify an isolated identity or
+ *        custom service account; see `identity_type` for security guidance.
  *        (Value: "IDENTITY_TYPE_UNSPECIFIED")
  *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ReasoningEngineSpec_IdentityType_ServiceAccount
  *        Use a custom service account if the `service_account` field is set,
  *        otherwise use the default Vertex AI Reasoning Engine Service Agent in
- *        the project. (Value: "SERVICE_ACCOUNT")
+ *        the project. WARNING: The default service agent is shared across all
+ *        Reasoning Engines in the project that do not specify an isolated
+ *        identity or custom service account; see `identity_type` for security
+ *        guidance. (Value: "SERVICE_ACCOUNT")
  */
 @property(nonatomic, copy, nullable) NSString *identityType;
 
@@ -45953,8 +50592,18 @@ GTLR_DEPRECATED
  *  Optional. The service account that the Reasoning Engine artifact runs as. It
  *  should have "roles/storage.objectViewer" for reading the user project's
  *  Cloud Storage and "roles/aiplatform.user" for using Vertex extensions. If
- *  not specified, the Vertex AI Reasoning Engine Service Agent in the project
- *  will be used.
+ *  not specified and `identity_type` is not `AGENT_IDENTITY`, the default
+ *  Vertex AI Reasoning Engine Service Agent in the project will be used.
+ *  WARNING: The default Vertex AI Reasoning Engine Service Agent
+ *  (`service-{project_number}\@gcp-sa-aiplatform-re.iam.gserviceaccount.com`)
+ *  is shared across all Reasoning Engines in the project that do not specify an
+ *  isolated identity or custom service account. Any permissions or secrets
+ *  granted to it can be accessed by any principal permitted to deploy or update
+ *  agents in the project (even without using `secret_env`, by calling APIs
+ *  directly from agent code). For sensitive resources such as Secret Manager
+ *  secrets, use `identity_type = AGENT_IDENTITY` (restricting
+ *  `aiplatform.reasoningEngines.update` access to that engine) or a dedicated
+ *  custom `service_account`.
  */
 @property(nonatomic, copy, nullable) NSString *serviceAccount;
 
@@ -45983,9 +50632,9 @@ GTLR_DEPRECATED
 
 /**
  *  Optional. The service account that Cloud Build uses to run the build. This
- *  field is only applicable when `worker_pool` is specified (i.e., for custom
- *  worker pools). If `worker_pool` is not specified, this field is ignored and
- *  the build runs using the Google-managed service agent. Format:
+ *  field is only applicable when `worker_pool` is specified (i.e., for private
+ *  pools). If `worker_pool` is not specified, this field is ignored and the
+ *  build runs using the Google-managed service agent. Format:
  *  `projects/{project}/serviceAccounts/{service_account}` or
  *  `{service_account}\@{project}.iam.gserviceaccount.com`
  */
@@ -46051,7 +50700,11 @@ GTLR_DEPRECATED
 /**
  *  Optional. Specifies the configuration for keep-alive probe. Contains
  *  configuration on a specified endpoint that a deployment host should use to
- *  keep the container alive based on the probe settings.
+ *  keep the container alive based on the probe settings. Pass an empty message
+ *  (`{}`) to use the default keep-alive probe (`max_seconds = 3600`), which is
+ *  supported for `AdkApp` (`agent_framework = "google-adk"`) deployments.
+ *  Custom `http_get` and `max_seconds` settings are only supported when
+ *  deploying via `ContainerSpec` or `SourceCodeSpec.ImageSpec`.
  */
 @property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1KeepAliveProbe *keepAliveProbe;
 
@@ -46087,10 +50740,29 @@ GTLR_DEPRECATED
 @property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1ReasoningEngineSpecDeploymentSpec_ResourceLimits *resourceLimits;
 
 /**
- *  Optional. Environment variables where the value is a secret in Cloud Secret
- *  Manager. To use this feature, add 'Secret Manager Secret Accessor' role
- *  (roles/secretmanager.secretAccessor) to AI Platform Reasoning Engine Service
- *  Agent.
+ *  Optional. Environment variables where the value is a secret in Secret
+ *  Manager. Secrets must be global secrets in the same project as the Reasoning
+ *  Engine. At startup (and during deployment validation for
+ *  service-account-based deployments), the Reasoning Engine accesses the
+ *  referenced secrets using its configured runtime identity. Grant the Secret
+ *  Manager Secret Accessor role (`roles/secretmanager.secretAccessor`) on the
+ *  specific secret to an isolated per-agent identity (`identity_type =
+ *  AGENT_IDENTITY`) or a dedicated custom `service_account`. When using
+ *  `AGENT_IDENTITY`, create the Reasoning Engine first without `secret_env`,
+ *  grant access to its provisioned agent identity (prepend `principal://` to
+ *  the `effective_identity` value returned by the SDK/CLI, e.g.,
+ *  `principal://agents.global...`), and then update the Reasoning Engine to add
+ *  `secret_env`. WARNING: Avoid granting secret access to the default Vertex AI
+ *  Reasoning Engine Service Agent
+ *  (`service-{project_number}\@gcp-sa-aiplatform-re.iam.gserviceaccount.com`).
+ *  That service agent is shared across all Reasoning Engines in the project
+ *  that do not specify an isolated identity or custom service account, so any
+ *  principal with permission to deploy or update agents in the project can
+ *  access secrets granted to it (including without `secret_env`, by calling
+ *  Secret Manager directly from agent code). Note also that any principal with
+ *  `aiplatform.reasoningEngines.update` permission on an `AGENT_IDENTITY`
+ *  engine can run code as that agent's identity; restrict update permissions
+ *  accordingly.
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRAiplatform_GoogleCloudAiplatformV1SecretEnvVar *> *secretEnv;
 
@@ -54430,6 +59102,30 @@ GTLR_DEPRECATED
 
 
 /**
+ *  Response message for AgentService.SearchAgents.
+ *
+ *  @note This class supports NSFastEnumeration and indexed subscripting over
+ *        its "agents" property. If returned as the result of a query, it should
+ *        support automatic pagination (when @c shouldFetchNextPages is
+ *        enabled).
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1SearchAgentsResponse : GTLRCollectionObject
+
+/**
+ *  The agents matching the request.
+ *
+ *  @note This property is used to support NSFastEnumeration and indexed
+ *        subscripting on this class.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRAiplatform_GoogleCloudAiplatformV1Agent *> *agents;
+
+/** A token to retrieve the next page of results. */
+@property(nonatomic, copy, nullable) NSString *nextPageToken;
+
+@end
+
+
+/**
  *  Response message for DatasetService.SearchDataItems.
  *
  *  @note This class supports NSFastEnumeration and indexed subscripting over
@@ -54696,8 +59392,11 @@ GTLR_DEPRECATED
 
 
 /**
- *  The request message for FeatureOnlineStoreService.SearchNearestEntities.
+ *  Deprecated: Vector search via FeatureOnlineStoreService is deprecated along
+ *  with Optimized Feature Online Store. The request message for
+ *  FeatureOnlineStoreService.SearchNearestEntities.
  */
+GTLR_DEPRECATED
 @interface GTLRAiplatform_GoogleCloudAiplatformV1SearchNearestEntitiesRequest : GTLRObject
 
 /** Required. The query. */
@@ -54717,8 +59416,11 @@ GTLR_DEPRECATED
 
 
 /**
- *  Response message for FeatureOnlineStoreService.SearchNearestEntities
+ *  Deprecated: Vector search via FeatureOnlineStoreService is deprecated along
+ *  with Optimized Feature Online Store. Response message for
+ *  FeatureOnlineStoreService.SearchNearestEntities
  */
+GTLR_DEPRECATED
 @interface GTLRAiplatform_GoogleCloudAiplatformV1SearchNearestEntitiesResponse : GTLRObject
 
 /** The nearest neighbors of the query entity. */
@@ -54872,9 +59574,19 @@ GTLR_DEPRECATED
 @property(nonatomic, copy, nullable) NSString *name;
 
 /**
- *  Required. The natural language constraint of the SemanticGovernancePolicy.
+ *  Optional. The natural language constraint of the SemanticGovernancePolicy.
+ *  Exactly one of this field and `tool_call_rule` must be set.
  */
 @property(nonatomic, copy, nullable) NSString *naturalLanguageConstraint;
+
+/**
+ *  Optional. A rule, written in Common Expression Language (CEL), that allows
+ *  or blocks each call the agent makes to the MCP tool named in `mcp_tools`. A
+ *  policy that sets this field must have exactly one `mcp_tools` entry, and
+ *  that entry's `tools` must list exactly one tool. Exactly one of this field
+ *  and `natural_language_constraint` must be set.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1ToolCallRule *toolCallRule;
 
 /**
  *  Output only. Timestamp when this SemanticGovernancePolicy was last updated.
@@ -55063,6 +59775,8 @@ GTLR_DEPRECATED
  *        Default value. This value is unused. When users create a
  *        ServingProfile, they must choose a scope. (Value:
  *        "SERVING_PROFILE_SCOPE_UNSPECIFIED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ServingProfile_Scope_VoicesApi
+ *        The scope for Voices API. (Value: "VOICES_API")
  */
 @property(nonatomic, copy, nullable) NSString *scope;
 
@@ -55533,6 +60247,25 @@ GTLR_DEPRECATED
  */
 @property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1MultiSpeakerVoiceConfig *multiSpeakerVoiceConfig;
 
+/**
+ *  Optional. Controls text normalization before speech synthesis.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1SpeechConfig_TextNormalization_Auto
+ *        Automatically determines whether to apply text normalization based on
+ *        the model and speech mode. (Value: "AUTO")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1SpeechConfig_TextNormalization_Disabled
+ *        Disables text normalization for pre-normalized or phonetic inputs.
+ *        (Value: "DISABLED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1SpeechConfig_TextNormalization_Enabled
+ *        Enables text normalization for numbers, currencies, dates, and units.
+ *        (Value: "ENABLED")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1SpeechConfig_TextNormalization_TextNormalizationUnspecified
+ *        Unspecified text normalization mode. Defaults to `AUTO`. (Value:
+ *        "TEXT_NORMALIZATION_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *textNormalization;
+
 /** The configuration for the voice to use. */
 @property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1VoiceConfig *voiceConfig;
 
@@ -55552,6 +60285,37 @@ GTLR_DEPRECATED
  *  "cheerful").
  */
 @property(nonatomic, copy, nullable) NSString *style;
+
+@end
+
+
+/**
+ *  Metadata describes the input spreadsheet content. Set this in
+ *  `Part.spreadsheet_metadata` or `FunctionResponsePart.spreadsheet_metadata`
+ *  when `inline_data` or `file_data` contains a spreadsheet to configure static
+ *  spreadsheet preprocessing.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1SpreadsheetMetadata : GTLRObject
+
+/**
+ *  Optional. Content layers to return. If empty, defaults to [DATA, FORMULAS]
+ *  when SpreadsheetMetadata is set.
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *contentLayers;
+
+/**
+ *  Optional. The 1-indexed index of the sheet to extract, in workbook order. If
+ *  not set, all sheets are extracted.
+ *
+ *  Uses NSNumber of intValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *sheetIndex;
+
+/**
+ *  Optional. The range of cells to extract, in A1 notation (e.g. "A1:D10"). If
+ *  not set, the full occupied area of the sheet is used.
+ */
+@property(nonatomic, copy, nullable) NSString *visibleCells;
 
 @end
 
@@ -58086,6 +62850,158 @@ GTLR_DEPRECATED
 
 
 /**
+ *  A rule, written in Common Expression Language (CEL), over the arguments of
+ *  each call to the MCP tool that the policy's `mcp_tools` names. Calls are
+ *  matched by tool name, so a tool with the same name on another MCP server is
+ *  governed too. On every call to the tool, the runtime evaluates
+ *  `normalized_expression`: `true` allows the call and `false` denies it. If
+ *  evaluation fails, the call is blocked. Evaluation fails, for example, when a
+ *  call omits an argument that the expression reads and the tool's schema marks
+ *  as required, or sends such an argument with the wrong type.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1ToolCallRule : GTLRObject
+
+/**
+ *  Required. The CEL expression, as written. It must evaluate to a boolean:
+ *  `true` allows the call and `false` denies it. It reads an argument of the
+ *  tool defined in `tool_definition` as `toolCall.`, and the text of the latest
+ *  user turn that has text as `request.prompt`. An argument is readable only if
+ *  its name is a valid CEL identifier, so an argument such as `user-id` can't
+ *  be read. For example: `toolCall.amount <= 100 && toolCall.currency ==
+ *  "USD"`.
+ */
+@property(nonatomic, copy, nullable) NSString *expression;
+
+/**
+ *  Output only. The expression the runtime evaluates: `expression` with each
+ *  integer literal that is compared with a `DOUBLE` value rewritten as a double
+ *  (for example, `100` becomes `100.0`). Equal to `expression` when nothing
+ *  needs rewriting.
+ */
+@property(nonatomic, copy, nullable) NSString *normalizedExpression;
+
+/**
+ *  Output only. A declaration for each tool argument that `expression` reads,
+ *  derived from `tool_definition`. Arguments the expression doesn't read are
+ *  not declared and are not checked.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration *> *parameters;
+
+/**
+ *  Optional. The definition of the tool the rule governs, as the MCP server
+ *  returns it in a `tools/list` result: an object with the tool's `name` and
+ *  its `inputSchema`, a JSON Schema. `name` must match the tool in the policy's
+ *  `mcp_tools`. The server reads `inputSchema` to derive `parameters`, and
+ *  stores the definition so that an update can change `expression` alone. Other
+ *  members of the object are kept but not read.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1ToolCallRule_ToolDefinition *toolDefinition;
+
+@end
+
+
+/**
+ *  Optional. The definition of the tool the rule governs, as the MCP server
+ *  returns it in a `tools/list` result: an object with the tool's `name` and
+ *  its `inputSchema`, a JSON Schema. `name` must match the tool in the policy's
+ *  `mcp_tools`. The server reads `inputSchema` to derive `parameters`, and
+ *  stores the definition so that an update can change `expression` alone. Other
+ *  members of the object are kept but not read.
+ *
+ *  @note This class is documented as having more properties of any valid JSON
+ *        type. Use @c -additionalJSONKeys and @c -additionalPropertyForName: to
+ *        get the list of properties and then fetch them; or @c
+ *        -additionalProperties to fetch them all at once.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1ToolCallRule_ToolDefinition : GTLRObject
+@end
+
+
+/**
+ *  The declaration of one tool argument that `expression` reads, derived from
+ *  the tool's input schema in `tool_definition`.
+ */
+@interface GTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration : GTLRObject
+
+/**
+ *  Output only. The type of the elements of a `LIST`: `STRING`, `INT`,
+ *  `DOUBLE`, `BOOL`, or `TIMESTAMP`. Set only when `type` is `LIST`.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_ElementType_Bool
+ *        A boolean. (Value: "BOOL")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_ElementType_Double
+ *        A double-precision floating-point number. (Value: "DOUBLE")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_ElementType_Int
+ *        A 64-bit signed integer. (Value: "INT")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_ElementType_List
+ *        A list. `element_type` gives the type of its elements. (Value: "LIST")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_ElementType_Message
+ *        An object. `fields` declares its properties. (Value: "MESSAGE")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_ElementType_String
+ *        A string. (Value: "STRING")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_ElementType_Timestamp
+ *        A timestamp, sent in the tool call as an RFC 3339 string. (Value:
+ *        "TIMESTAMP")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_ElementType_TypeUnspecified
+ *        Not specified. A declaration must set a type. (Value:
+ *        "TYPE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *elementType;
+
+/**
+ *  Output only. The properties of an object that the expression reads. Set only
+ *  when `type` is `MESSAGE`.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration *> *fields;
+
+/**
+ *  Output only. The argument's name in the tool's input schema. The expression
+ *  reads a top-level argument as `toolCall.`, and a property of an object
+ *  argument as `toolCall..`.
+ */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Output only. Whether the tool's input schema lists the argument as required.
+ *  When `false`, a call can omit the argument or send it as null, so the
+ *  expression must use `has()` before it reads the argument, for example
+ *  `!has(toolCall.limit) || toolCall.limit <= 10`. When `true`, a call that
+ *  omits the argument is blocked.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *required;
+
+/**
+ *  Output only. The type the argument must have.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_Type_Bool
+ *        A boolean. (Value: "BOOL")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_Type_Double
+ *        A double-precision floating-point number. (Value: "DOUBLE")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_Type_Int
+ *        A 64-bit signed integer. (Value: "INT")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_Type_List
+ *        A list. `element_type` gives the type of its elements. (Value: "LIST")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_Type_Message
+ *        An object. `fields` declares its properties. (Value: "MESSAGE")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_Type_String
+ *        A string. (Value: "STRING")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_Type_Timestamp
+ *        A timestamp, sent in the tool call as an RFC 3339 string. (Value:
+ *        "TIMESTAMP")
+ *    @arg @c kGTLRAiplatform_GoogleCloudAiplatformV1ToolCallRuleParameterDeclaration_Type_TypeUnspecified
+ *        Not specified. A declaration must set a type. (Value:
+ *        "TYPE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *type;
+
+@end
+
+
+/**
  *  Input for tool call valid metric.
  */
 @interface GTLRAiplatform_GoogleCloudAiplatformV1ToolCallValidInput : GTLRObject
@@ -58210,6 +63126,15 @@ GTLR_DEPRECATED
 
 /** Optional. Function calling config. */
 @property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1FunctionCallingConfig *functionCallingConfig;
+
+/**
+ *  Optional. If true, the API response will include the server-side tool calls
+ *  and responses within the `Content` message. This allows clients to observe
+ *  the server's tool interactions.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *includeServerSideToolInvocations;
 
 /** Optional. Retrieval config. */
 @property(nonatomic, strong, nullable) GTLRAiplatform_GoogleCloudAiplatformV1RetrievalConfig *retrievalConfig;
@@ -60555,6 +65480,11 @@ GTLR_DEPRECATED
  */
 @interface GTLRAiplatform_GoogleCloudAiplatformV1VideoMetadata : GTLRObject
 
+/**
+ *  Optional. Content layers to return. If empty, defaults to [FRAMES, AUDIO].
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *contentLayers;
+
 /** Optional. The end offset of the video. */
 @property(nonatomic, strong, nullable) GTLRDuration *endOffset;
 
@@ -61106,6 +66036,84 @@ GTLR_DEPRECATED
  *  A subset of `TestPermissionsRequest.permissions` that the caller is allowed.
  */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *permissions;
+
+@end
+
+
+/**
+ *  Request for creating a voice.
+ */
+@interface GTLRAiplatform_GoogleLearningVertexApiInteractionsV1CreateVoiceHttpTranscoderRequest : GTLRObject
+
+/** Required. The request body containing the `CreateVoiceRequest` payload. */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GoogleApiHttpBody *httpBody;
+
+@end
+
+
+/**
+ *  Request for creating a voice.
+ */
+@interface GTLRAiplatform_GoogleLearningVertexApiInteractionsV1CreateVoiceRequest : GTLRObject
+
+/**
+ *  Optional. Whether the created voice is persisted and managed by Google. *
+ *  When `true`, Google stores the voice and returns `Voice.id` (for example,
+ *  `voice_abc123def456`), which you can get, list, and delete, and reference by
+ *  ID in synthesis requests. Stored voices expire after 1 year of inactivity;
+ *  using a stored voice in speech synthesis or as a `base_voice` when creating
+ *  another voice extends its `expire_time`. Projects are subject to a maximum
+ *  active stored voice quota; exceeding the quota returns `RESOURCE_EXHAUSTED`.
+ *  * When `false` (default), the voice is not stored by Google and `Voice.key`
+ *  (for example, `voicekey_...`) is returned for client-side storage and
+ *  synthesis. Optional discovery metadata fields on `voice` are not persisted
+ *  or returned when `store` is `false`. * Required to be `true` when
+ *  `voice.type` is `"prompted"` (otherwise fails with `INVALID_ARGUMENT`).
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *store;
+
+/**
+ *  Required. The voice to create. `voice.model` is optional; if omitted, the
+ *  service selects the default voice creation model. Output-only fields on
+ *  `Voice` (`id`, `key`, `expire_time`, `usage`) are ignored if set.
+ */
+@property(nonatomic, strong, nullable) GTLRAiplatform_GenaiVertexV1Voice *voice;
+
+@end
+
+
+/**
+ *  Response for deleting a voice.
+ */
+@interface GTLRAiplatform_GoogleLearningVertexApiInteractionsV1DeleteVoiceResponse : GTLRObject
+@end
+
+
+/**
+ *  Response for listing voices.
+ *
+ *  @note This class supports NSFastEnumeration and indexed subscripting over
+ *        its "voices" property. If returned as the result of a query, it should
+ *        support automatic pagination (when @c shouldFetchNextPages is
+ *        enabled).
+ */
+@interface GTLRAiplatform_GoogleLearningVertexApiInteractionsV1ListVoicesResponse : GTLRCollectionObject
+
+/**
+ *  A token that can be sent as `page_token` to retrieve the next page. If
+ *  empty, there are no subsequent pages.
+ */
+@property(nonatomic, copy, nullable) NSString *nextPageToken;
+
+/**
+ *  The voices from the specified collection.
+ *
+ *  @note This property is used to support NSFastEnumeration and indexed
+ *        subscripting on this class.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRAiplatform_GenaiVertexV1Voice *> *voices;
 
 @end
 

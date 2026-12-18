@@ -76,6 +76,7 @@
 @class GTLRHypercomputeCluster_OperationProgress;
 @class GTLRHypercomputeCluster_OperationStep;
 @class GTLRHypercomputeCluster_Orchestrator;
+@class GTLRHypercomputeCluster_ServiceAccount;
 @class GTLRHypercomputeCluster_SlurmLoginNodes;
 @class GTLRHypercomputeCluster_SlurmLoginNodes_Labels;
 @class GTLRHypercomputeCluster_SlurmNodeSet;
@@ -267,8 +268,7 @@ FOUNDATION_EXTERN NSString * const kGTLRHypercomputeCluster_OperationStep_State_
 @interface GTLRHypercomputeCluster_BootDisk : GTLRObject
 
 /**
- *  Optional. The size of the disk in gigabytes (GB), which must be at least 40
- *  GB.
+ *  Optional. The size of the disk in gigabytes (GB).
  *
  *  Uses NSNumber of longLongValue.
  */
@@ -824,8 +824,10 @@ FOUNDATION_EXTERN NSString * const kGTLRHypercomputeCluster_OperationStep_State_
 @property(nonatomic, copy, nullable) NSString *network;
 
 /**
- *  Required. Immutable. Particular subnetwork to use, in the format
- *  `projects/{project}/regions/{region}/subnetworks/{subnetwork}`.
+ *  Optional. Immutable. Particular subnetwork to use, in the format
+ *  `projects/{project}/regions/{region}/subnetworks/{subnetwork}`. Required
+ *  unless `subnetworks` is set; `subnetwork` and `subnetworks` are mutually
+ *  exclusive.
  */
 @property(nonatomic, copy, nullable) NSString *subnetwork;
 
@@ -1087,6 +1089,8 @@ FOUNDATION_EXTERN NSString * const kGTLRHypercomputeCluster_OperationStep_State_
 /**
  *  Output only. Name of the particular subnetwork being used by the cluster, in
  *  the format `projects/{project}/regions/{region}/subnetworks/{subnetwork}`.
+ *  If the cluster uses multiple subnetworks of this network, this is the
+ *  primary subnetwork.
  */
 @property(nonatomic, copy, nullable) NSString *subnetwork;
 
@@ -1734,6 +1738,20 @@ FOUNDATION_EXTERN NSString * const kGTLRHypercomputeCluster_OperationStep_State_
 
 
 /**
+ *  Service account email and scopes
+ */
+@interface GTLRHypercomputeCluster_ServiceAccount : GTLRObject
+
+/** Optional. Service account email */
+@property(nonatomic, copy, nullable) NSString *email;
+
+/** Optional. Service account scopes */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *scopes;
+
+@end
+
+
+/**
  *  Configuration for Slurm [login
  *  nodes](https://slurm.schedmd.com/quickstart_admin.html#login) in the
  *  cluster. Login nodes are Compute Engine VM instances that allow users to
@@ -1785,6 +1803,9 @@ FOUNDATION_EXTERN NSString * const kGTLRHypercomputeCluster_OperationStep_State_
  *  login nodes, e.g. `n2-standard-2`.
  */
 @property(nonatomic, copy, nullable) NSString *machineType;
+
+/** Optional. Service account to be used by login node instances. */
+@property(nonatomic, strong, nullable) GTLRHypercomputeCluster_ServiceAccount *serviceAccount;
 
 /**
  *  Optional. [Startup
@@ -1863,6 +1884,11 @@ FOUNDATION_EXTERN NSString * const kGTLRHypercomputeCluster_OperationStep_State_
  *  Uses NSNumber of longLongValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *maxDynamicNodeCount;
+
+/**
+ *  Optional. Immutable. Service account to be used by instances in the nodeset.
+ */
+@property(nonatomic, strong, nullable) GTLRHypercomputeCluster_ServiceAccount *serviceAccount;
 
 /**
  *  Optional. Number of nodes to be statically created for this nodeset. The

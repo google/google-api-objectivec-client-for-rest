@@ -243,12 +243,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonAdAssetPolicySummary_R
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonAdAssetPolicySummary_ReviewStatus_Unknown = @"UNKNOWN";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonAdAssetPolicySummary_ReviewStatus_Unspecified = @"UNSPECIFIED";
 
-// GTLRSA360_GoogleAdsSearchads360V23CommonAdditionalApplicationInfo.applicationInstance
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonAdditionalApplicationInfo_ApplicationInstance_DevelopmentAndTesting = @"DEVELOPMENT_AND_TESTING";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonAdditionalApplicationInfo_ApplicationInstance_Production = @"PRODUCTION";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonAdditionalApplicationInfo_ApplicationInstance_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonAdditionalApplicationInfo_ApplicationInstance_Unspecified = @"UNSPECIFIED";
-
 // GTLRSA360_GoogleAdsSearchads360V23CommonAdScheduleInfo.dayOfWeek
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonAdScheduleInfo_DayOfWeek_Friday = @"FRIDAY";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonAdScheduleInfo_DayOfWeek_Monday = @"MONDAY";
@@ -410,26 +404,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonAssetUsage_ServedAsset
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonAssetUsage_ServedAssetFieldType_Unspecified = @"UNSPECIFIED";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonAssetUsage_ServedAssetFieldType_YouTubeVideo = @"YOU_TUBE_VIDEO";
 
-// GTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttributeMetadata.dimension
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttributeMetadata_Dimension_AffinityUserInterest = @"AFFINITY_USER_INTEREST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttributeMetadata_Dimension_AgeRange = @"AGE_RANGE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttributeMetadata_Dimension_Category = @"CATEGORY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttributeMetadata_Dimension_Device = @"DEVICE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttributeMetadata_Dimension_Gender = @"GENDER";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttributeMetadata_Dimension_GeoTargetCountry = @"GEO_TARGET_COUNTRY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttributeMetadata_Dimension_IncomeRange = @"INCOME_RANGE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttributeMetadata_Dimension_InMarketUserInterest = @"IN_MARKET_USER_INTEREST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttributeMetadata_Dimension_KnowledgeGraph = @"KNOWLEDGE_GRAPH";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttributeMetadata_Dimension_LifeEventUserInterest = @"LIFE_EVENT_USER_INTEREST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttributeMetadata_Dimension_ParentalStatus = @"PARENTAL_STATUS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttributeMetadata_Dimension_SubCountryLocation = @"SUB_COUNTRY_LOCATION";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttributeMetadata_Dimension_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttributeMetadata_Dimension_Unspecified = @"UNSPECIFIED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttributeMetadata_Dimension_UserList = @"USER_LIST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttributeMetadata_Dimension_YoutubeChannel = @"YOUTUBE_CHANNEL";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttributeMetadata_Dimension_YoutubeLineup = @"YOUTUBE_LINEUP";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttributeMetadata_Dimension_YoutubeVideo = @"YOUTUBE_VIDEO";
-
 // GTLRSA360_GoogleAdsSearchads360V23CommonBrandInfo.rejectionReason
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonBrandInfo_RejectionReason_ExistingBrand = @"EXISTING_BRAND";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonBrandInfo_RejectionReason_ExistingBrandVariant = @"EXISTING_BRAND_VARIANT";
@@ -478,13 +452,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonCallAsset_CallConversi
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonCallAsset_CallConversionReportingState_Unspecified = @"UNSPECIFIED";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonCallAsset_CallConversionReportingState_UseAccountLevelCallConversionAction = @"USE_ACCOUNT_LEVEL_CALL_CONVERSION_ACTION";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonCallAsset_CallConversionReportingState_UseResourceLevelCallConversionAction = @"USE_RESOURCE_LEVEL_CALL_CONVERSION_ACTION";
-
-// GTLRSA360_GoogleAdsSearchads360V23CommonCallFeedItem.callConversionReportingState
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonCallFeedItem_CallConversionReportingState_Disabled = @"DISABLED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonCallFeedItem_CallConversionReportingState_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonCallFeedItem_CallConversionReportingState_Unspecified = @"UNSPECIFIED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonCallFeedItem_CallConversionReportingState_UseAccountLevelCallConversionAction = @"USE_ACCOUNT_LEVEL_CALL_CONVERSION_ACTION";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonCallFeedItem_CallConversionReportingState_UseResourceLevelCallConversionAction = @"USE_RESOURCE_LEVEL_CALL_CONVERSION_ACTION";
 
 // GTLRSA360_GoogleAdsSearchads360V23CommonCallToActionAsset.callToAction
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonCallToActionAsset_CallToAction_ApplyNow = @"APPLY_NOW";
@@ -558,13 +525,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonChainSet_RelationshipT
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonChainSet_RelationshipType_GeneralRetailers = @"GENERAL_RETAILERS";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonChainSet_RelationshipType_Unknown = @"UNKNOWN";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonChainSet_RelationshipType_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23CommonConceptGroup.type
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonConceptGroup_Type_Brand = @"BRAND";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonConceptGroup_Type_NonBrand = @"NON_BRAND";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonConceptGroup_Type_OtherBrands = @"OTHER_BRANDS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonConceptGroup_Type_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonConceptGroup_Type_Unspecified = @"UNSPECIFIED";
 
 // GTLRSA360_GoogleAdsSearchads360V23CommonConsent.adPersonalization
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonConsent_AdPersonalization_Denied = @"DENIED";
@@ -871,33 +831,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonKeywordInfo_MatchType_
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonKeywordInfo_MatchType_Unknown = @"UNKNOWN";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonKeywordInfo_MatchType_Unspecified = @"UNSPECIFIED";
 
-// GTLRSA360_GoogleAdsSearchads360V23CommonKeywordPlanAggregateMetrics.aggregateMetricTypes
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonKeywordPlanAggregateMetrics_AggregateMetricTypes_Device = @"DEVICE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonKeywordPlanAggregateMetrics_AggregateMetricTypes_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonKeywordPlanAggregateMetrics_AggregateMetricTypes_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23CommonKeywordPlanDeviceSearches.device
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonKeywordPlanDeviceSearches_Device_ConnectedTv = @"CONNECTED_TV";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonKeywordPlanDeviceSearches_Device_Desktop = @"DESKTOP";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonKeywordPlanDeviceSearches_Device_Mobile = @"MOBILE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonKeywordPlanDeviceSearches_Device_Other = @"OTHER";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonKeywordPlanDeviceSearches_Device_Tablet = @"TABLET";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonKeywordPlanDeviceSearches_Device_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonKeywordPlanDeviceSearches_Device_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23CommonKeywordPlanHistoricalMetrics.competition
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonKeywordPlanHistoricalMetrics_Competition_High = @"HIGH";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonKeywordPlanHistoricalMetrics_Competition_Low = @"LOW";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonKeywordPlanHistoricalMetrics_Competition_Medium = @"MEDIUM";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonKeywordPlanHistoricalMetrics_Competition_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonKeywordPlanHistoricalMetrics_Competition_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23CommonKnowledgeGraphAttributeMetadata.entityCapabilities
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonKnowledgeGraphAttributeMetadata_EntityCapabilities_ContentTrendingInsights = @"CONTENT_TRENDING_INSIGHTS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonKnowledgeGraphAttributeMetadata_EntityCapabilities_CreatorAttribute = @"CREATOR_ATTRIBUTE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonKnowledgeGraphAttributeMetadata_EntityCapabilities_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonKnowledgeGraphAttributeMetadata_EntityCapabilities_Unspecified = @"UNSPECIFIED";
-
 // GTLRSA360_GoogleAdsSearchads360V23CommonLeadFormAsset.callToActionType
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonLeadFormAsset_CallToActionType_ApplyNow = @"APPLY_NOW";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonLeadFormAsset_CallToActionType_BookNow = @"BOOK_NOW";
@@ -1159,22 +1092,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonMobileAppAsset_AppStor
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonMobileAppAsset_AppStore_Unknown = @"UNKNOWN";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonMobileAppAsset_AppStore_Unspecified = @"UNSPECIFIED";
 
-// GTLRSA360_GoogleAdsSearchads360V23CommonMonthlySearchVolume.month
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonMonthlySearchVolume_Month_April = @"APRIL";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonMonthlySearchVolume_Month_August = @"AUGUST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonMonthlySearchVolume_Month_December = @"DECEMBER";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonMonthlySearchVolume_Month_February = @"FEBRUARY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonMonthlySearchVolume_Month_January = @"JANUARY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonMonthlySearchVolume_Month_July = @"JULY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonMonthlySearchVolume_Month_June = @"JUNE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonMonthlySearchVolume_Month_March = @"MARCH";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonMonthlySearchVolume_Month_May = @"MAY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonMonthlySearchVolume_Month_November = @"NOVEMBER";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonMonthlySearchVolume_Month_October = @"OCTOBER";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonMonthlySearchVolume_Month_September = @"SEPTEMBER";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonMonthlySearchVolume_Month_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonMonthlySearchVolume_Month_Unspecified = @"UNSPECIFIED";
-
 // GTLRSA360_GoogleAdsSearchads360V23CommonParentalStatusDimension.parentalStatuses
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonParentalStatusDimension_ParentalStatuses_NotAParent = @"NOT_A_PARENT";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonParentalStatusDimension_ParentalStatuses_Parent = @"PARENT";
@@ -1393,6 +1310,21 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonRuleBasedUserListInfo_
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonRuleBasedUserListInfo_PrepopulationStatus_Unknown = @"UNKNOWN";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonRuleBasedUserListInfo_PrepopulationStatus_Unspecified = @"UNSPECIFIED";
 
+// GTLRSA360_GoogleAdsSearchads360V23CommonSegments.adDestinationType
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_AdDestinationType_AppDeepLink = @"APP_DEEP_LINK";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_AdDestinationType_AppStore = @"APP_STORE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_AdDestinationType_LeadForm = @"LEAD_FORM";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_AdDestinationType_LocationListing = @"LOCATION_LISTING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_AdDestinationType_MapDirections = @"MAP_DIRECTIONS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_AdDestinationType_Message = @"MESSAGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_AdDestinationType_NotApplicable = @"NOT_APPLICABLE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_AdDestinationType_PhoneCall = @"PHONE_CALL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_AdDestinationType_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_AdDestinationType_UnmodeledForConversions = @"UNMODELED_FOR_CONVERSIONS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_AdDestinationType_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_AdDestinationType_Website = @"WEBSITE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_AdDestinationType_Youtube = @"YOUTUBE";
+
 // GTLRSA360_GoogleAdsSearchads360V23CommonSegments.adFormatType
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_AdFormatType_Audio = @"AUDIO";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_AdFormatType_Bumper = @"BUMPER";
@@ -1424,6 +1356,72 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_AdNetworkType
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_AdNetworkType_Unknown = @"UNKNOWN";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_AdNetworkType_Unspecified = @"UNSPECIFIED";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_AdNetworkType_Youtube = @"YOUTUBE";
+
+// GTLRSA360_GoogleAdsSearchads360V23CommonSegments.clickType
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_AdImage = @"AD_IMAGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_AppDeeplink = @"APP_DEEPLINK";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_Breadcrumbs = @"BREADCRUMBS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_BroadbandPlan = @"BROADBAND_PLAN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_Calls = @"CALLS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_CallTracking = @"CALL_TRACKING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_ClickOnEngagementAd = @"CLICK_ON_ENGAGEMENT_AD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_ClickToMessageLandingPageClick = @"CLICK_TO_MESSAGE_LANDING_PAGE_CLICK";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_ClickToMessageThirdPartyClick = @"CLICK_TO_MESSAGE_THIRD_PARTY_CLICK";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_CrossNetwork = @"CROSS_NETWORK";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_GetDirections = @"GET_DIRECTIONS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_HotelBookOnGoogleRoomSelection = @"HOTEL_BOOK_ON_GOOGLE_ROOM_SELECTION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_HotelPrice = @"HOTEL_PRICE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_LocationExpansion = @"LOCATION_EXPANSION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_LocationFormatCall = @"LOCATION_FORMAT_CALL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_LocationFormatDirections = @"LOCATION_FORMAT_DIRECTIONS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_LocationFormatImage = @"LOCATION_FORMAT_IMAGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_LocationFormatLandingPage = @"LOCATION_FORMAT_LANDING_PAGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_LocationFormatMap = @"LOCATION_FORMAT_MAP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_LocationFormatStoreInfo = @"LOCATION_FORMAT_STORE_INFO";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_LocationFormatText = @"LOCATION_FORMAT_TEXT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_MobileCallTracking = @"MOBILE_CALL_TRACKING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_OfferPrints = @"OFFER_PRINTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_Other = @"OTHER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_PriceExtension = @"PRICE_EXTENSION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_ProductAdAppDeeplink = @"PRODUCT_AD_APP_DEEPLINK";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_ProductAssets = @"PRODUCT_ASSETS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_ProductExtensionClicks = @"PRODUCT_EXTENSION_CLICKS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_ProductListingAdClicks = @"PRODUCT_LISTING_AD_CLICKS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_ProductListingAdLocal = @"PRODUCT_LISTING_AD_LOCAL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_ProductListingAdMultichannelLocal = @"PRODUCT_LISTING_AD_MULTICHANNEL_LOCAL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_ProductListingAdMultichannelOnline = @"PRODUCT_LISTING_AD_MULTICHANNEL_ONLINE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_ProductListingAdsCoupon = @"PRODUCT_LISTING_ADS_COUPON";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_ProductListingAdTransactable = @"PRODUCT_LISTING_AD_TRANSACTABLE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_PromotionExtension = @"PROMOTION_EXTENSION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_ShoppingComparisonListing = @"SHOPPING_COMPARISON_LISTING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_ShowcaseAdCategoryLink = @"SHOWCASE_AD_CATEGORY_LINK";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_ShowcaseAdLocalProductLink = @"SHOWCASE_AD_LOCAL_PRODUCT_LINK";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_ShowcaseAdLocalStorefrontLink = @"SHOWCASE_AD_LOCAL_STOREFRONT_LINK";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_ShowcaseAdOnlineProductLink = @"SHOWCASE_AD_ONLINE_PRODUCT_LINK";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_Sitelinks = @"SITELINKS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_StoreLocator = @"STORE_LOCATOR";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_SwipeableGalleryAdHeadline = @"SWIPEABLE_GALLERY_AD_HEADLINE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_SwipeableGalleryAdSeeMore = @"SWIPEABLE_GALLERY_AD_SEE_MORE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_SwipeableGalleryAdSitelinkFive = @"SWIPEABLE_GALLERY_AD_SITELINK_FIVE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_SwipeableGalleryAdSitelinkFour = @"SWIPEABLE_GALLERY_AD_SITELINK_FOUR";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_SwipeableGalleryAdSitelinkOne = @"SWIPEABLE_GALLERY_AD_SITELINK_ONE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_SwipeableGalleryAdSitelinkThree = @"SWIPEABLE_GALLERY_AD_SITELINK_THREE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_SwipeableGalleryAdSitelinkTwo = @"SWIPEABLE_GALLERY_AD_SITELINK_TWO";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_SwipeableGalleryAdSwipes = @"SWIPEABLE_GALLERY_AD_SWIPES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_TravelAssets = @"TRAVEL_ASSETS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_UrlClicks = @"URL_CLICKS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_VehicleAssets = @"VEHICLE_ASSETS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_VideoAppStoreClicks = @"VIDEO_APP_STORE_CLICKS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_VideoCallToActionClicks = @"VIDEO_CALL_TO_ACTION_CLICKS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_VideoCardActionHeadlineClicks = @"VIDEO_CARD_ACTION_HEADLINE_CLICKS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_VideoChannelClick = @"VIDEO_CHANNEL_CLICK";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_VideoEndCapClicks = @"VIDEO_END_CAP_CLICKS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_VideoRelatedVideosClick = @"VIDEO_RELATED_VIDEOS_CLICK";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_VideoWebsiteClicks = @"VIDEO_WEBSITE_CLICKS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_VisualSitelinks = @"VISUAL_SITELINKS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ClickType_WirelessPlan = @"WIRELESS_PLAN";
 
 // GTLRSA360_GoogleAdsSearchads360V23CommonSegments.conversionActionCategory
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ConversionActionCategory_AddToCart = @"ADD_TO_CART";
@@ -1470,6 +1468,14 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_Device_Tablet
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_Device_Unknown = @"UNKNOWN";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_Device_Unspecified = @"UNSPECIFIED";
 
+// GTLRSA360_GoogleAdsSearchads360V23CommonSegments.matchType
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_MatchType_AiMax = @"AI_MAX";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_MatchType_Broad = @"BROAD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_MatchType_Exact = @"EXACT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_MatchType_Phrase = @"PHRASE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_MatchType_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_MatchType_Unspecified = @"UNSPECIFIED";
+
 // GTLRSA360_GoogleAdsSearchads360V23CommonSegments.mobileDevicePlatform
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_MobileDevicePlatform_Android = @"ANDROID";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_MobileDevicePlatform_Desktop = @"DESKTOP";
@@ -1477,6 +1483,22 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_MobileDeviceP
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_MobileDevicePlatform_OtherMobile = @"OTHER_MOBILE";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_MobileDevicePlatform_Unknown = @"UNKNOWN";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_MobileDevicePlatform_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V23CommonSegments.monthOfYear
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_MonthOfYear_April = @"APRIL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_MonthOfYear_August = @"AUGUST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_MonthOfYear_December = @"DECEMBER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_MonthOfYear_February = @"FEBRUARY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_MonthOfYear_January = @"JANUARY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_MonthOfYear_July = @"JULY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_MonthOfYear_June = @"JUNE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_MonthOfYear_March = @"MARCH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_MonthOfYear_May = @"MAY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_MonthOfYear_November = @"NOVEMBER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_MonthOfYear_October = @"OCTOBER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_MonthOfYear_September = @"SEPTEMBER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_MonthOfYear_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_MonthOfYear_Unspecified = @"UNSPECIFIED";
 
 // GTLRSA360_GoogleAdsSearchads360V23CommonSegments.productChannel
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ProductChannel_Local = @"LOCAL";
@@ -1503,6 +1525,28 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ProductSoldCo
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ProductSoldCondition_Unknown = @"UNKNOWN";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ProductSoldCondition_Unspecified = @"UNSPECIFIED";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_ProductSoldCondition_Used = @"USED";
+
+// GTLRSA360_GoogleAdsSearchads360V23CommonSegments.searchTermMatchType
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_SearchTermMatchType_AiMax = @"AI_MAX";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_SearchTermMatchType_Broad = @"BROAD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_SearchTermMatchType_Exact = @"EXACT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_SearchTermMatchType_NearExact = @"NEAR_EXACT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_SearchTermMatchType_NearPhrase = @"NEAR_PHRASE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_SearchTermMatchType_PerformanceMax = @"PERFORMANCE_MAX";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_SearchTermMatchType_Phrase = @"PHRASE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_SearchTermMatchType_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_SearchTermMatchType_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V23CommonSegments.slot
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_Slot_Content = @"CONTENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_Slot_Mixed = @"MIXED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_Slot_SearchOther = @"SEARCH_OTHER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_Slot_SearchPartnerOther = @"SEARCH_PARTNER_OTHER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_Slot_SearchPartnerTop = @"SEARCH_PARTNER_TOP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_Slot_SearchSide = @"SEARCH_SIDE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_Slot_SearchTop = @"SEARCH_TOP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_Slot_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_Slot_Unspecified = @"UNSPECIFIED";
 
 // GTLRSA360_GoogleAdsSearchads360V23CommonSegments.verticalAdsVertical
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonSegments_VerticalAdsVertical_Events = @"EVENTS";
@@ -1585,17 +1629,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonUserIdentifier_UserIde
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonUserIdentifier_UserIdentifierSource_Unknown = @"UNKNOWN";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonUserIdentifier_UserIdentifierSource_Unspecified = @"UNSPECIFIED";
 
-// GTLRSA360_GoogleAdsSearchads360V23CommonUserListAttributeMetadata.userListType
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonUserListAttributeMetadata_UserListType_CrmBased = @"CRM_BASED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonUserListAttributeMetadata_UserListType_ExternalRemarketing = @"EXTERNAL_REMARKETING";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonUserListAttributeMetadata_UserListType_Logical = @"LOGICAL";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonUserListAttributeMetadata_UserListType_Lookalike = @"LOOKALIKE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonUserListAttributeMetadata_UserListType_Remarketing = @"REMARKETING";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonUserListAttributeMetadata_UserListType_RuleBased = @"RULE_BASED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonUserListAttributeMetadata_UserListType_Similar = @"SIMILAR";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonUserListAttributeMetadata_UserListType_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonUserListAttributeMetadata_UserListType_Unspecified = @"UNSPECIFIED";
-
 // GTLRSA360_GoogleAdsSearchads360V23CommonUserListDateRuleItemInfo.operatorProperty
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonUserListDateRuleItemInfo_OperatorProperty_After = @"AFTER";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonUserListDateRuleItemInfo_OperatorProperty_Before = @"BEFORE";
@@ -1653,28 +1686,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonWebpageConditionInfo_O
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonWebpageConditionInfo_OperatorProperty_Equals = @"EQUALS";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonWebpageConditionInfo_OperatorProperty_Unknown = @"UNKNOWN";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonWebpageConditionInfo_OperatorProperty_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23CommonYearMonth.month
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonYearMonth_Month_April = @"APRIL";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonYearMonth_Month_August = @"AUGUST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonYearMonth_Month_December = @"DECEMBER";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonYearMonth_Month_February = @"FEBRUARY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonYearMonth_Month_January = @"JANUARY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonYearMonth_Month_July = @"JULY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonYearMonth_Month_June = @"JUNE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonYearMonth_Month_March = @"MARCH";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonYearMonth_Month_May = @"MAY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonYearMonth_Month_November = @"NOVEMBER";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonYearMonth_Month_October = @"OCTOBER";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonYearMonth_Month_September = @"SEPTEMBER";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonYearMonth_Month_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonYearMonth_Month_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23CommonYouTubeVideoAttributeMetadata.videoProperties
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonYouTubeVideoAttributeMetadata_VideoProperties_LiveStream = @"LIVE_STREAM";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonYouTubeVideoAttributeMetadata_VideoProperties_Shorts = @"SHORTS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonYouTubeVideoAttributeMetadata_VideoProperties_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23CommonYouTubeVideoAttributeMetadata_VideoProperties_Unspecified = @"UNSPECIFIED";
 
 // GTLRSA360_GoogleAdsSearchads360V23ErrorsErrorCode.accessInvitationError
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ErrorsErrorCode_AccessInvitationError_EmailAddressAlreadyHasAccess = @"EMAIL_ADDRESS_ALREADY_HAS_ACCESS";
@@ -2348,8 +2359,13 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ErrorsErrorCode_BiddingError
 
 // GTLRSA360_GoogleAdsSearchads360V23ErrorsErrorCode.biddingStrategyError
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ErrorsErrorCode_BiddingStrategyError_BiddingStrategyNotSupported = @"BIDDING_STRATEGY_NOT_SUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23ErrorsErrorCode_BiddingStrategyError_CannotAttachBiddingStrategyToNonPortfolioGroup = @"CANNOT_ATTACH_BIDDING_STRATEGY_TO_NON_PORTFOLIO_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23ErrorsErrorCode_BiddingStrategyError_CannotAttachPortfolioGroupToPortfolioGroup = @"CANNOT_ATTACH_PORTFOLIO_GROUP_TO_PORTFOLIO_GROUP";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ErrorsErrorCode_BiddingStrategyError_CannotChangeBiddingStrategyType = @"CANNOT_CHANGE_BIDDING_STRATEGY_TYPE";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ErrorsErrorCode_BiddingStrategyError_CannotRemoveAssociatedStrategy = @"CANNOT_REMOVE_ASSOCIATED_STRATEGY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23ErrorsErrorCode_BiddingStrategyError_DifferentAuctionTimeBiddingStatusInPortfolioGroup = @"DIFFERENT_AUCTION_TIME_BIDDING_STATUS_IN_PORTFOLIO_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23ErrorsErrorCode_BiddingStrategyError_DifferentBiddingStrategyTypeInPortfolioGroup = @"DIFFERENT_BIDDING_STRATEGY_TYPE_IN_PORTFOLIO_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V23ErrorsErrorCode_BiddingStrategyError_DifferentCurrencyInPortfolioGroup = @"DIFFERENT_CURRENCY_IN_PORTFOLIO_GROUP";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ErrorsErrorCode_BiddingStrategyError_DuplicateName = @"DUPLICATE_NAME";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ErrorsErrorCode_BiddingStrategyError_IncompatibleBiddingStrategyAndBiddingStrategyGoalType = @"INCOMPATIBLE_BIDDING_STRATEGY_AND_BIDDING_STRATEGY_GOAL_TYPE";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ErrorsErrorCode_BiddingStrategyError_Unknown = @"UNKNOWN";
@@ -7841,58 +7857,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInsuranceVerificati
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInsuranceVerificationArtifact_RejectionReason_Unspecified = @"UNSPECIFIED";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInsuranceVerificationArtifact_RejectionReason_WrongDocumentType = @"WRONG_DOCUMENT_TYPE";
 
-// GTLRSA360_GoogleAdsSearchads360V23ResourcesInvoice.type
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoice_Type_CreditMemo = @"CREDIT_MEMO";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoice_Type_Invoice = @"INVOICE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoice_Type_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoice_Type_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceCampaignSummary.unitOfMeasure
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceCampaignSummary_UnitOfMeasure_Acquisitions = @"ACQUISITIONS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceCampaignSummary_UnitOfMeasure_AudioPlays = @"AUDIO_PLAYS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceCampaignSummary_UnitOfMeasure_Clicks = @"CLICKS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceCampaignSummary_UnitOfMeasure_Days = @"DAYS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceCampaignSummary_UnitOfMeasure_Engagements = @"ENGAGEMENTS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceCampaignSummary_UnitOfMeasure_GuestStays = @"GUEST_STAYS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceCampaignSummary_UnitOfMeasure_Hours = @"HOURS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceCampaignSummary_UnitOfMeasure_Impressions = @"IMPRESSIONS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceCampaignSummary_UnitOfMeasure_Leads = @"LEADS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceCampaignSummary_UnitOfMeasure_PhoneCalls = @"PHONE_CALLS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceCampaignSummary_UnitOfMeasure_Seconds = @"SECONDS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceCampaignSummary_UnitOfMeasure_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceCampaignSummary_UnitOfMeasure_Unspecified = @"UNSPECIFIED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceCampaignSummary_UnitOfMeasure_VideoPlays = @"VIDEO_PLAYS";
-
-// GTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceInvalidActivitySummary.originalMonthOfService
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceInvalidActivitySummary_OriginalMonthOfService_April = @"APRIL";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceInvalidActivitySummary_OriginalMonthOfService_August = @"AUGUST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceInvalidActivitySummary_OriginalMonthOfService_December = @"DECEMBER";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceInvalidActivitySummary_OriginalMonthOfService_February = @"FEBRUARY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceInvalidActivitySummary_OriginalMonthOfService_January = @"JANUARY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceInvalidActivitySummary_OriginalMonthOfService_July = @"JULY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceInvalidActivitySummary_OriginalMonthOfService_June = @"JUNE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceInvalidActivitySummary_OriginalMonthOfService_March = @"MARCH";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceInvalidActivitySummary_OriginalMonthOfService_May = @"MAY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceInvalidActivitySummary_OriginalMonthOfService_November = @"NOVEMBER";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceInvalidActivitySummary_OriginalMonthOfService_October = @"OCTOBER";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceInvalidActivitySummary_OriginalMonthOfService_September = @"SEPTEMBER";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceInvalidActivitySummary_OriginalMonthOfService_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceInvalidActivitySummary_OriginalMonthOfService_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceRegulatoryCostSummary.regulatoryFeeType
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceRegulatoryCostSummary_RegulatoryFeeType_AustriaDstFee = @"AUSTRIA_DST_FEE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceRegulatoryCostSummary_RegulatoryFeeType_CanadaDstFee = @"CANADA_DST_FEE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceRegulatoryCostSummary_RegulatoryFeeType_FranceRegulatoryOperatingCost = @"FRANCE_REGULATORY_OPERATING_COST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceRegulatoryCostSummary_RegulatoryFeeType_IndiaRegulatoryOperatingCost = @"INDIA_REGULATORY_OPERATING_COST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceRegulatoryCostSummary_RegulatoryFeeType_ItalyRegulatoryOperatingCost = @"ITALY_REGULATORY_OPERATING_COST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceRegulatoryCostSummary_RegulatoryFeeType_OperatingCharges = @"OPERATING_CHARGES";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceRegulatoryCostSummary_RegulatoryFeeType_PolandRegulatoryOperatingCost = @"POLAND_REGULATORY_OPERATING_COST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceRegulatoryCostSummary_RegulatoryFeeType_SpainRegulatoryOperatingCost = @"SPAIN_REGULATORY_OPERATING_COST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceRegulatoryCostSummary_RegulatoryFeeType_TurkiyeRegulatoryOperatingCost = @"TURKIYE_REGULATORY_OPERATING_COST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceRegulatoryCostSummary_RegulatoryFeeType_UkDstFee = @"UK_DST_FEE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceRegulatoryCostSummary_RegulatoryFeeType_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceRegulatoryCostSummary_RegulatoryFeeType_Unspecified = @"UNSPECIFIED";
-
 // GTLRSA360_GoogleAdsSearchads360V23ResourcesKeywordPlanAdGroupKeyword.matchType
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesKeywordPlanAdGroupKeyword_MatchType_Broad = @"BROAD";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesKeywordPlanAdGroupKeyword_MatchType_Exact = @"EXACT";
@@ -8953,26 +8917,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesVisit_ProductChanne
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesVisit_ProductChannel_Unknown = @"UNKNOWN";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ResourcesVisit_ProductChannel_Unspecified = @"UNSPECIFIED";
 
-// GTLRSA360_GoogleAdsSearchads360V23ServicesAdGroupKeywordSuggestion.suggestedMatchType
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAdGroupKeywordSuggestion_SuggestedMatchType_Broad = @"BROAD";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAdGroupKeywordSuggestion_SuggestedMatchType_Exact = @"EXACT";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAdGroupKeywordSuggestion_SuggestedMatchType_Phrase = @"PHRASE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAdGroupKeywordSuggestion_SuggestedMatchType_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAdGroupKeywordSuggestion_SuggestedMatchType_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationAdAssetApplyParameters.scope
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationAdAssetApplyParameters_Scope_Campaign = @"CAMPAIGN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationAdAssetApplyParameters_Scope_Customer = @"CUSTOMER";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationAdAssetApplyParameters_Scope_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationAdAssetApplyParameters_Scope_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationKeywordParameters.matchType
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationKeywordParameters_MatchType_Broad = @"BROAD";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationKeywordParameters_MatchType_Exact = @"EXACT";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationKeywordParameters_MatchType_Phrase = @"PHRASE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationKeywordParameters_MatchType_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationKeywordParameters_MatchType_Unspecified = @"UNSPECIFIED";
-
 // GTLRSA360_GoogleAdsSearchads360V23ServicesAssetsWithFieldType.assetFieldType
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAssetsWithFieldType_AssetFieldType_AdImage = @"AD_IMAGE";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAssetsWithFieldType_AssetFieldType_BookOnGoogle = @"BOOK_ON_GOOGLE";
@@ -9010,64 +8954,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAssetsWithFieldType_
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAssetsWithFieldType_AssetFieldType_Video = @"VIDEO";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAssetsWithFieldType_AssetFieldType_YoutubeVideo = @"YOUTUBE_VIDEO";
 
-// GTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionSection.dimension
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionSection_Dimension_AffinityUserInterest = @"AFFINITY_USER_INTEREST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionSection_Dimension_AgeRange = @"AGE_RANGE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionSection_Dimension_Category = @"CATEGORY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionSection_Dimension_Device = @"DEVICE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionSection_Dimension_Gender = @"GENDER";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionSection_Dimension_GeoTargetCountry = @"GEO_TARGET_COUNTRY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionSection_Dimension_IncomeRange = @"INCOME_RANGE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionSection_Dimension_InMarketUserInterest = @"IN_MARKET_USER_INTEREST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionSection_Dimension_KnowledgeGraph = @"KNOWLEDGE_GRAPH";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionSection_Dimension_LifeEventUserInterest = @"LIFE_EVENT_USER_INTEREST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionSection_Dimension_ParentalStatus = @"PARENTAL_STATUS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionSection_Dimension_SubCountryLocation = @"SUB_COUNTRY_LOCATION";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionSection_Dimension_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionSection_Dimension_Unspecified = @"UNSPECIFIED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionSection_Dimension_UserList = @"USER_LIST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionSection_Dimension_YoutubeChannel = @"YOUTUBE_CHANNEL";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionSection_Dimension_YoutubeLineup = @"YOUTUBE_LINEUP";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionSection_Dimension_YoutubeVideo = @"YOUTUBE_VIDEO";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesAudienceInsightsDimensions.dimensions
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceInsightsDimensions_Dimensions_AffinityUserInterest = @"AFFINITY_USER_INTEREST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceInsightsDimensions_Dimensions_AgeRange = @"AGE_RANGE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceInsightsDimensions_Dimensions_Category = @"CATEGORY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceInsightsDimensions_Dimensions_Device = @"DEVICE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceInsightsDimensions_Dimensions_Gender = @"GENDER";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceInsightsDimensions_Dimensions_GeoTargetCountry = @"GEO_TARGET_COUNTRY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceInsightsDimensions_Dimensions_IncomeRange = @"INCOME_RANGE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceInsightsDimensions_Dimensions_InMarketUserInterest = @"IN_MARKET_USER_INTEREST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceInsightsDimensions_Dimensions_KnowledgeGraph = @"KNOWLEDGE_GRAPH";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceInsightsDimensions_Dimensions_LifeEventUserInterest = @"LIFE_EVENT_USER_INTEREST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceInsightsDimensions_Dimensions_ParentalStatus = @"PARENTAL_STATUS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceInsightsDimensions_Dimensions_SubCountryLocation = @"SUB_COUNTRY_LOCATION";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceInsightsDimensions_Dimensions_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceInsightsDimensions_Dimensions_Unspecified = @"UNSPECIFIED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceInsightsDimensions_Dimensions_UserList = @"USER_LIST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceInsightsDimensions_Dimensions_YoutubeChannel = @"YOUTUBE_CHANNEL";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceInsightsDimensions_Dimensions_YoutubeLineup = @"YOUTUBE_LINEUP";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesAudienceInsightsDimensions_Dimensions_YoutubeVideo = @"YOUTUBE_VIDEO";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesBenchmarksProductMetadata.marketingObjective
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesBenchmarksProductMetadata_MarketingObjective_Action = @"ACTION";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesBenchmarksProductMetadata_MarketingObjective_Awareness = @"AWARENESS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesBenchmarksProductMetadata_MarketingObjective_Consideration = @"CONSIDERATION";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesBenchmarksProductMetadata_MarketingObjective_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesBenchmarksProductMetadata_MarketingObjective_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesBenchmarksSourceMetadata.benchmarksSourceType
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesBenchmarksSourceMetadata_BenchmarksSourceType_IndustryVertical = @"INDUSTRY_VERTICAL";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesBenchmarksSourceMetadata_BenchmarksSourceType_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesBenchmarksSourceMetadata_BenchmarksSourceType_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesCampaignToForecast.keywordPlanNetwork
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesCampaignToForecast_KeywordPlanNetwork_GoogleSearch = @"GOOGLE_SEARCH";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesCampaignToForecast_KeywordPlanNetwork_GoogleSearchAndPartners = @"GOOGLE_SEARCH_AND_PARTNERS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesCampaignToForecast_KeywordPlanNetwork_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesCampaignToForecast_KeywordPlanNetwork_Unspecified = @"UNSPECIFIED";
-
 // GTLRSA360_GoogleAdsSearchads360V23ServicesClickConversion.conversionEnvironment
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesClickConversion_ConversionEnvironment_App = @"APP";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesClickConversion_ConversionEnvironment_Unknown = @"UNKNOWN";
@@ -9094,14 +8980,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesConversionAdjustment
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesConversionAdjustmentResult_AdjustmentType_Unknown = @"UNKNOWN";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesConversionAdjustmentResult_AdjustmentType_Unspecified = @"UNSPECIFIED";
 
-// GTLRSA360_GoogleAdsSearchads360V23ServicesConversionRateSuggestion.conversionRateModel
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesConversionRateSuggestion_ConversionRateModel_CustomerHistory = @"CUSTOMER_HISTORY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesConversionRateSuggestion_ConversionRateModel_InventoryAggressive = @"INVENTORY_AGGRESSIVE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesConversionRateSuggestion_ConversionRateModel_InventoryConservative = @"INVENTORY_CONSERVATIVE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesConversionRateSuggestion_ConversionRateModel_InventoryMedian = @"INVENTORY_MEDIAN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesConversionRateSuggestion_ConversionRateModel_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesConversionRateSuggestion_ConversionRateModel_Unspecified = @"UNSPECIFIED";
-
 // GTLRSA360_GoogleAdsSearchads360V23ServicesCreateCustomerClientRequest.accessRole
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesCreateCustomerClientRequest_AccessRole_Admin = @"ADMIN";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesCreateCustomerClientRequest_AccessRole_EmailOnly = @"EMAIL_ONLY";
@@ -9109,232 +8987,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesCreateCustomerClient
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesCreateCustomerClientRequest_AccessRole_Standard = @"STANDARD";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesCreateCustomerClientRequest_AccessRole_Unknown = @"UNKNOWN";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesCreateCustomerClientRequest_AccessRole_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesDimensionOverlapResult.dimension
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesDimensionOverlapResult_Dimension_AffinityUserInterest = @"AFFINITY_USER_INTEREST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesDimensionOverlapResult_Dimension_AgeRange = @"AGE_RANGE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesDimensionOverlapResult_Dimension_Category = @"CATEGORY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesDimensionOverlapResult_Dimension_Device = @"DEVICE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesDimensionOverlapResult_Dimension_Gender = @"GENDER";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesDimensionOverlapResult_Dimension_GeoTargetCountry = @"GEO_TARGET_COUNTRY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesDimensionOverlapResult_Dimension_IncomeRange = @"INCOME_RANGE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesDimensionOverlapResult_Dimension_InMarketUserInterest = @"IN_MARKET_USER_INTEREST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesDimensionOverlapResult_Dimension_KnowledgeGraph = @"KNOWLEDGE_GRAPH";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesDimensionOverlapResult_Dimension_LifeEventUserInterest = @"LIFE_EVENT_USER_INTEREST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesDimensionOverlapResult_Dimension_ParentalStatus = @"PARENTAL_STATUS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesDimensionOverlapResult_Dimension_SubCountryLocation = @"SUB_COUNTRY_LOCATION";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesDimensionOverlapResult_Dimension_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesDimensionOverlapResult_Dimension_Unspecified = @"UNSPECIFIED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesDimensionOverlapResult_Dimension_UserList = @"USER_LIST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesDimensionOverlapResult_Dimension_YoutubeChannel = @"YOUTUBE_CHANNEL";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesDimensionOverlapResult_Dimension_YoutubeLineup = @"YOUTUBE_LINEUP";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesDimensionOverlapResult_Dimension_YoutubeVideo = @"YOUTUBE_VIDEO";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesFrequencyCap.timeUnit
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesFrequencyCap_TimeUnit_Day = @"DAY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesFrequencyCap_TimeUnit_Month = @"MONTH";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesFrequencyCap_TimeUnit_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesFrequencyCap_TimeUnit_Unspecified = @"UNSPECIFIED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesFrequencyCap_TimeUnit_Week = @"WEEK";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceCompositionInsightsRequest.dimensions
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceCompositionInsightsRequest_Dimensions_AffinityUserInterest = @"AFFINITY_USER_INTEREST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceCompositionInsightsRequest_Dimensions_AgeRange = @"AGE_RANGE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceCompositionInsightsRequest_Dimensions_Category = @"CATEGORY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceCompositionInsightsRequest_Dimensions_Device = @"DEVICE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceCompositionInsightsRequest_Dimensions_Gender = @"GENDER";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceCompositionInsightsRequest_Dimensions_GeoTargetCountry = @"GEO_TARGET_COUNTRY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceCompositionInsightsRequest_Dimensions_IncomeRange = @"INCOME_RANGE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceCompositionInsightsRequest_Dimensions_InMarketUserInterest = @"IN_MARKET_USER_INTEREST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceCompositionInsightsRequest_Dimensions_KnowledgeGraph = @"KNOWLEDGE_GRAPH";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceCompositionInsightsRequest_Dimensions_LifeEventUserInterest = @"LIFE_EVENT_USER_INTEREST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceCompositionInsightsRequest_Dimensions_ParentalStatus = @"PARENTAL_STATUS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceCompositionInsightsRequest_Dimensions_SubCountryLocation = @"SUB_COUNTRY_LOCATION";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceCompositionInsightsRequest_Dimensions_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceCompositionInsightsRequest_Dimensions_Unspecified = @"UNSPECIFIED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceCompositionInsightsRequest_Dimensions_UserList = @"USER_LIST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceCompositionInsightsRequest_Dimensions_YoutubeChannel = @"YOUTUBE_CHANNEL";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceCompositionInsightsRequest_Dimensions_YoutubeLineup = @"YOUTUBE_LINEUP";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceCompositionInsightsRequest_Dimensions_YoutubeVideo = @"YOUTUBE_VIDEO";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceOverlapInsightsRequest.dimensions
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceOverlapInsightsRequest_Dimensions_AffinityUserInterest = @"AFFINITY_USER_INTEREST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceOverlapInsightsRequest_Dimensions_AgeRange = @"AGE_RANGE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceOverlapInsightsRequest_Dimensions_Category = @"CATEGORY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceOverlapInsightsRequest_Dimensions_Device = @"DEVICE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceOverlapInsightsRequest_Dimensions_Gender = @"GENDER";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceOverlapInsightsRequest_Dimensions_GeoTargetCountry = @"GEO_TARGET_COUNTRY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceOverlapInsightsRequest_Dimensions_IncomeRange = @"INCOME_RANGE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceOverlapInsightsRequest_Dimensions_InMarketUserInterest = @"IN_MARKET_USER_INTEREST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceOverlapInsightsRequest_Dimensions_KnowledgeGraph = @"KNOWLEDGE_GRAPH";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceOverlapInsightsRequest_Dimensions_LifeEventUserInterest = @"LIFE_EVENT_USER_INTEREST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceOverlapInsightsRequest_Dimensions_ParentalStatus = @"PARENTAL_STATUS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceOverlapInsightsRequest_Dimensions_SubCountryLocation = @"SUB_COUNTRY_LOCATION";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceOverlapInsightsRequest_Dimensions_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceOverlapInsightsRequest_Dimensions_Unspecified = @"UNSPECIFIED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceOverlapInsightsRequest_Dimensions_UserList = @"USER_LIST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceOverlapInsightsRequest_Dimensions_YoutubeChannel = @"YOUTUBE_CHANNEL";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceOverlapInsightsRequest_Dimensions_YoutubeLineup = @"YOUTUBE_LINEUP";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceOverlapInsightsRequest_Dimensions_YoutubeVideo = @"YOUTUBE_VIDEO";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordHistoricalMetricsRequest.keywordPlanNetwork
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordHistoricalMetricsRequest_KeywordPlanNetwork_GoogleSearch = @"GOOGLE_SEARCH";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordHistoricalMetricsRequest_KeywordPlanNetwork_GoogleSearchAndPartners = @"GOOGLE_SEARCH_AND_PARTNERS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordHistoricalMetricsRequest_KeywordPlanNetwork_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordHistoricalMetricsRequest_KeywordPlanNetwork_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordIdeasRequest.keywordAnnotation
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordIdeasRequest_KeywordAnnotation_KeywordConcept = @"KEYWORD_CONCEPT";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordIdeasRequest_KeywordAnnotation_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordIdeasRequest_KeywordAnnotation_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordIdeasRequest.keywordPlanNetwork
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordIdeasRequest_KeywordPlanNetwork_GoogleSearch = @"GOOGLE_SEARCH";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordIdeasRequest_KeywordPlanNetwork_GoogleSearchAndPartners = @"GOOGLE_SEARCH_AND_PARTNERS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordIdeasRequest_KeywordPlanNetwork_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordIdeasRequest_KeywordPlanNetwork_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest.advertisingChannelType
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_AdvertisingChannelType_DemandGen = @"DEMAND_GEN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_AdvertisingChannelType_Display = @"DISPLAY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_AdvertisingChannelType_Hotel = @"HOTEL";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_AdvertisingChannelType_Local = @"LOCAL";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_AdvertisingChannelType_LocalServices = @"LOCAL_SERVICES";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_AdvertisingChannelType_MultiChannel = @"MULTI_CHANNEL";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_AdvertisingChannelType_PerformanceMax = @"PERFORMANCE_MAX";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_AdvertisingChannelType_Search = @"SEARCH";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_AdvertisingChannelType_Shopping = @"SHOPPING";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_AdvertisingChannelType_Smart = @"SMART";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_AdvertisingChannelType_Social = @"SOCIAL";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_AdvertisingChannelType_Travel = @"TRAVEL";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_AdvertisingChannelType_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_AdvertisingChannelType_Unspecified = @"UNSPECIFIED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_AdvertisingChannelType_Video = @"VIDEO";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest.conversionTrackingStatus
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_ConversionTrackingStatus_ConversionTrackingManagedByAnotherManager = @"CONVERSION_TRACKING_MANAGED_BY_ANOTHER_MANAGER";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_ConversionTrackingStatus_ConversionTrackingManagedBySelf = @"CONVERSION_TRACKING_MANAGED_BY_SELF";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_ConversionTrackingStatus_ConversionTrackingManagedByThisManager = @"CONVERSION_TRACKING_MANAGED_BY_THIS_MANAGER";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_ConversionTrackingStatus_NotConversionTracked = @"NOT_CONVERSION_TRACKED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_ConversionTrackingStatus_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_ConversionTrackingStatus_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest.recommendationTypes
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_CallAsset = @"CALL_ASSET";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_CalloutAsset = @"CALLOUT_ASSET";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_CampaignBudget = @"CAMPAIGN_BUDGET";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_CustomAudienceOptIn = @"CUSTOM_AUDIENCE_OPT_IN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_DisplayExpansionOptIn = @"DISPLAY_EXPANSION_OPT_IN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_DynamicImageExtensionOptIn = @"DYNAMIC_IMAGE_EXTENSION_OPT_IN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_EnhancedCpcOptIn = @"ENHANCED_CPC_OPT_IN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_ForecastingCampaignBudget = @"FORECASTING_CAMPAIGN_BUDGET";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_ForecastingSetTargetCpa = @"FORECASTING_SET_TARGET_CPA";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_ForecastingSetTargetRoas = @"FORECASTING_SET_TARGET_ROAS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_ImproveDemandGenAdStrength = @"IMPROVE_DEMAND_GEN_AD_STRENGTH";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_ImproveGoogleTagCoverage = @"IMPROVE_GOOGLE_TAG_COVERAGE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_ImprovePerformanceMaxAdStrength = @"IMPROVE_PERFORMANCE_MAX_AD_STRENGTH";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_Keyword = @"KEYWORD";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_KeywordMatchType = @"KEYWORD_MATCH_TYPE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_LeadFormAsset = @"LEAD_FORM_ASSET";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_LowerTargetRoas = @"LOWER_TARGET_ROAS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_MarginalRoiCampaignBudget = @"MARGINAL_ROI_CAMPAIGN_BUDGET";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_MaximizeClicksOptIn = @"MAXIMIZE_CLICKS_OPT_IN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_MaximizeConversionsOptIn = @"MAXIMIZE_CONVERSIONS_OPT_IN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_MaximizeConversionValueOptIn = @"MAXIMIZE_CONVERSION_VALUE_OPT_IN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_MigrateDynamicSearchAdsCampaignToPerformanceMax = @"MIGRATE_DYNAMIC_SEARCH_ADS_CAMPAIGN_TO_PERFORMANCE_MAX";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_MoveUnusedBudget = @"MOVE_UNUSED_BUDGET";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_OptimizeAdRotation = @"OPTIMIZE_AD_ROTATION";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_PerformanceMaxFinalUrlOptIn = @"PERFORMANCE_MAX_FINAL_URL_OPT_IN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_PerformanceMaxOptIn = @"PERFORMANCE_MAX_OPT_IN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_RaiseTargetCpa = @"RAISE_TARGET_CPA";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_RaiseTargetCpaBidTooLow = @"RAISE_TARGET_CPA_BID_TOO_LOW";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_RefreshCustomerMatchList = @"REFRESH_CUSTOMER_MATCH_LIST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_ResponsiveSearchAd = @"RESPONSIVE_SEARCH_AD";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_ResponsiveSearchAdAsset = @"RESPONSIVE_SEARCH_AD_ASSET";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_ResponsiveSearchAdImproveAdStrength = @"RESPONSIVE_SEARCH_AD_IMPROVE_AD_STRENGTH";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_SearchPartnersOptIn = @"SEARCH_PARTNERS_OPT_IN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_SetTargetCpa = @"SET_TARGET_CPA";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_SetTargetRoas = @"SET_TARGET_ROAS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_ShoppingAddAgeGroup = @"SHOPPING_ADD_AGE_GROUP";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_ShoppingAddColor = @"SHOPPING_ADD_COLOR";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_ShoppingAddGender = @"SHOPPING_ADD_GENDER";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_ShoppingAddGtin = @"SHOPPING_ADD_GTIN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_ShoppingAddMoreIdentifiers = @"SHOPPING_ADD_MORE_IDENTIFIERS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_ShoppingAddProductsToCampaign = @"SHOPPING_ADD_PRODUCTS_TO_CAMPAIGN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_ShoppingAddSize = @"SHOPPING_ADD_SIZE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_ShoppingFixDisapprovedProducts = @"SHOPPING_FIX_DISAPPROVED_PRODUCTS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_ShoppingFixMerchantCenterAccountSuspensionWarning = @"SHOPPING_FIX_MERCHANT_CENTER_ACCOUNT_SUSPENSION_WARNING";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_ShoppingFixSuspendedMerchantCenterAccount = @"SHOPPING_FIX_SUSPENDED_MERCHANT_CENTER_ACCOUNT";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_ShoppingMigrateRegularShoppingCampaignOffersToPerformanceMax = @"SHOPPING_MIGRATE_REGULAR_SHOPPING_CAMPAIGN_OFFERS_TO_PERFORMANCE_MAX";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_ShoppingTargetAllOffers = @"SHOPPING_TARGET_ALL_OFFERS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_SitelinkAsset = @"SITELINK_ASSET";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_TargetCpaOptIn = @"TARGET_CPA_OPT_IN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_TargetRoasOptIn = @"TARGET_ROAS_OPT_IN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_TextAd = @"TEXT_AD";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_Unspecified = @"UNSPECIFIED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_UpgradeLocalCampaignToPerformanceMax = @"UPGRADE_LOCAL_CAMPAIGN_TO_PERFORMANCE_MAX";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_UpgradeSmartShoppingCampaignToPerformanceMax = @"UPGRADE_SMART_SHOPPING_CAMPAIGN_TO_PERFORMANCE_MAX";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest_RecommendationTypes_UseBroadMatchKeyword = @"USE_BROAD_MATCH_KEYWORD";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestAdGroupInfo.adGroupType
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestAdGroupInfo_AdGroupType_DisplayStandard = @"DISPLAY_STANDARD";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestAdGroupInfo_AdGroupType_HotelAds = @"HOTEL_ADS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestAdGroupInfo_AdGroupType_PromotedHotelAds = @"PROMOTED_HOTEL_ADS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestAdGroupInfo_AdGroupType_SearchDynamicAds = @"SEARCH_DYNAMIC_ADS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestAdGroupInfo_AdGroupType_SearchStandard = @"SEARCH_STANDARD";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestAdGroupInfo_AdGroupType_ShoppingComparisonListingAds = @"SHOPPING_COMPARISON_LISTING_ADS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestAdGroupInfo_AdGroupType_ShoppingProductAds = @"SHOPPING_PRODUCT_ADS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestAdGroupInfo_AdGroupType_ShoppingSmartAds = @"SHOPPING_SMART_ADS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestAdGroupInfo_AdGroupType_SmartCampaignAds = @"SMART_CAMPAIGN_ADS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestAdGroupInfo_AdGroupType_TravelAds = @"TRAVEL_ADS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestAdGroupInfo_AdGroupType_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestAdGroupInfo_AdGroupType_Unspecified = @"UNSPECIFIED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestAdGroupInfo_AdGroupType_VideoBumper = @"VIDEO_BUMPER";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestAdGroupInfo_AdGroupType_VideoEfficientReach = @"VIDEO_EFFICIENT_REACH";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestAdGroupInfo_AdGroupType_VideoNonSkippableInStream = @"VIDEO_NON_SKIPPABLE_IN_STREAM";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestAdGroupInfo_AdGroupType_VideoResponsive = @"VIDEO_RESPONSIVE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestAdGroupInfo_AdGroupType_VideoTrueViewInDisplay = @"VIDEO_TRUE_VIEW_IN_DISPLAY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestAdGroupInfo_AdGroupType_VideoTrueViewInStream = @"VIDEO_TRUE_VIEW_IN_STREAM";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestBiddingInfo.biddingStrategyType
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestBiddingInfo_BiddingStrategyType_Commission = @"COMMISSION";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestBiddingInfo_BiddingStrategyType_EnhancedCpc = @"ENHANCED_CPC";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestBiddingInfo_BiddingStrategyType_Invalid = @"INVALID";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestBiddingInfo_BiddingStrategyType_ManualCpa = @"MANUAL_CPA";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestBiddingInfo_BiddingStrategyType_ManualCpc = @"MANUAL_CPC";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestBiddingInfo_BiddingStrategyType_ManualCpm = @"MANUAL_CPM";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestBiddingInfo_BiddingStrategyType_ManualCpv = @"MANUAL_CPV";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestBiddingInfo_BiddingStrategyType_MaximizeConversions = @"MAXIMIZE_CONVERSIONS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestBiddingInfo_BiddingStrategyType_MaximizeConversionValue = @"MAXIMIZE_CONVERSION_VALUE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestBiddingInfo_BiddingStrategyType_PageOnePromoted = @"PAGE_ONE_PROMOTED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestBiddingInfo_BiddingStrategyType_PercentCpc = @"PERCENT_CPC";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestBiddingInfo_BiddingStrategyType_TargetCpa = @"TARGET_CPA";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestBiddingInfo_BiddingStrategyType_TargetCpc = @"TARGET_CPC";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestBiddingInfo_BiddingStrategyType_TargetCpm = @"TARGET_CPM";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestBiddingInfo_BiddingStrategyType_TargetImpressionShare = @"TARGET_IMPRESSION_SHARE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestBiddingInfo_BiddingStrategyType_TargetOutrankShare = @"TARGET_OUTRANK_SHARE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestBiddingInfo_BiddingStrategyType_TargetRoas = @"TARGET_ROAS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestBiddingInfo_BiddingStrategyType_TargetSpend = @"TARGET_SPEND";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestBiddingInfo_BiddingStrategyType_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestBiddingInfo_BiddingStrategyType_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestTargetImpressionShareInfo.location
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestTargetImpressionShareInfo_Location_AbsoluteTopOfPage = @"ABSOLUTE_TOP_OF_PAGE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestTargetImpressionShareInfo_Location_AnywhereOnPage = @"ANYWHERE_ON_PAGE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestTargetImpressionShareInfo_Location_TopOfPage = @"TOP_OF_PAGE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestTargetImpressionShareInfo_Location_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestTargetImpressionShareInfo_Location_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesGetSmartCampaignStatusResponse.smartCampaignStatus
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGetSmartCampaignStatusResponse_SmartCampaignStatus_Eligible = @"ELIGIBLE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGetSmartCampaignStatusResponse_SmartCampaignStatus_Ended = @"ENDED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGetSmartCampaignStatusResponse_SmartCampaignStatus_NotEligible = @"NOT_ELIGIBLE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGetSmartCampaignStatusResponse_SmartCampaignStatus_Paused = @"PAUSED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGetSmartCampaignStatusResponse_SmartCampaignStatus_Pending = @"PENDING";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGetSmartCampaignStatusResponse_SmartCampaignStatus_Removed = @"REMOVED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGetSmartCampaignStatusResponse_SmartCampaignStatus_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesGetSmartCampaignStatusResponse_SmartCampaignStatus_Unspecified = @"UNSPECIFIED";
 
 // GTLRSA360_GoogleAdsSearchads360V23ServicesHotelAssetSuggestion.callToAction
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesHotelAssetSuggestion_CallToAction_ApplyNow = @"APPLY_NOW";
@@ -9437,71 +9089,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesHotelTextAsset_Asset
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesHotelTextAsset_AssetFieldType_Unspecified = @"UNSPECIFIED";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesHotelTextAsset_AssetFieldType_Video = @"VIDEO";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesHotelTextAsset_AssetFieldType_YoutubeVideo = @"YOUTUBE_VIDEO";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesIdentityVerification.verificationProgram
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesIdentityVerification_VerificationProgram_AdvertiserIdentityVerification = @"ADVERTISER_IDENTITY_VERIFICATION";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesIdentityVerification_VerificationProgram_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesIdentityVerification_VerificationProgram_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesIdentityVerificationProgress.programStatus
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesIdentityVerificationProgress_ProgramStatus_Failure = @"FAILURE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesIdentityVerificationProgress_ProgramStatus_PendingReview = @"PENDING_REVIEW";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesIdentityVerificationProgress_ProgramStatus_PendingUserAction = @"PENDING_USER_ACTION";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesIdentityVerificationProgress_ProgramStatus_Success = @"SUCCESS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesIdentityVerificationProgress_ProgramStatus_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesIdentityVerificationProgress_ProgramStatus_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesIncentive.type
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesIncentive_Type_Acquisition = @"ACQUISITION";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesIncentive_Type_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesIncentive_Type_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesIncentiveOffer.type
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesIncentiveOffer_Type_CyoIncentive = @"CYO_INCENTIVE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesIncentiveOffer_Type_NoIncentive = @"NO_INCENTIVE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesIncentiveOffer_Type_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesIncentiveOffer_Type_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesInsightsAudienceDescription.marketingObjective
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesInsightsAudienceDescription_MarketingObjective_Awareness = @"AWARENESS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesInsightsAudienceDescription_MarketingObjective_Consideration = @"CONSIDERATION";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesInsightsAudienceDescription_MarketingObjective_Research = @"RESEARCH";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesInsightsAudienceDescription_MarketingObjective_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesInsightsAudienceDescription_MarketingObjective_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesListAudienceInsightsAttributesRequest.dimensions
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesListAudienceInsightsAttributesRequest_Dimensions_AffinityUserInterest = @"AFFINITY_USER_INTEREST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesListAudienceInsightsAttributesRequest_Dimensions_AgeRange = @"AGE_RANGE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesListAudienceInsightsAttributesRequest_Dimensions_Category = @"CATEGORY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesListAudienceInsightsAttributesRequest_Dimensions_Device = @"DEVICE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesListAudienceInsightsAttributesRequest_Dimensions_Gender = @"GENDER";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesListAudienceInsightsAttributesRequest_Dimensions_GeoTargetCountry = @"GEO_TARGET_COUNTRY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesListAudienceInsightsAttributesRequest_Dimensions_IncomeRange = @"INCOME_RANGE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesListAudienceInsightsAttributesRequest_Dimensions_InMarketUserInterest = @"IN_MARKET_USER_INTEREST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesListAudienceInsightsAttributesRequest_Dimensions_KnowledgeGraph = @"KNOWLEDGE_GRAPH";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesListAudienceInsightsAttributesRequest_Dimensions_LifeEventUserInterest = @"LIFE_EVENT_USER_INTEREST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesListAudienceInsightsAttributesRequest_Dimensions_ParentalStatus = @"PARENTAL_STATUS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesListAudienceInsightsAttributesRequest_Dimensions_SubCountryLocation = @"SUB_COUNTRY_LOCATION";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesListAudienceInsightsAttributesRequest_Dimensions_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesListAudienceInsightsAttributesRequest_Dimensions_Unspecified = @"UNSPECIFIED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesListAudienceInsightsAttributesRequest_Dimensions_UserList = @"USER_LIST";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesListAudienceInsightsAttributesRequest_Dimensions_YoutubeChannel = @"YOUTUBE_CHANNEL";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesListAudienceInsightsAttributesRequest_Dimensions_YoutubeLineup = @"YOUTUBE_LINEUP";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesListAudienceInsightsAttributesRequest_Dimensions_YoutubeVideo = @"YOUTUBE_VIDEO";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesListBenchmarksSourcesRequest.benchmarksSources
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesListBenchmarksSourcesRequest_BenchmarksSources_IndustryVertical = @"INDUSTRY_VERTICAL";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesListBenchmarksSourcesRequest_BenchmarksSources_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesListBenchmarksSourcesRequest_BenchmarksSources_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesListPlannableUserInterestsRequest.userInterestTaxonomyTypes
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesListPlannableUserInterestsRequest_UserInterestTaxonomyTypes_Affinity = @"AFFINITY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesListPlannableUserInterestsRequest_UserInterestTaxonomyTypes_InMarket = @"IN_MARKET";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesListPlannableUserInterestsRequest_UserInterestTaxonomyTypes_MobileAppInstallUser = @"MOBILE_APP_INSTALL_USER";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesListPlannableUserInterestsRequest_UserInterestTaxonomyTypes_NewSmartPhoneUser = @"NEW_SMART_PHONE_USER";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesListPlannableUserInterestsRequest_UserInterestTaxonomyTypes_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesListPlannableUserInterestsRequest_UserInterestTaxonomyTypes_Unspecified = @"UNSPECIFIED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesListPlannableUserInterestsRequest_UserInterestTaxonomyTypes_VerticalGeo = @"VERTICAL_GEO";
 
 // GTLRSA360_GoogleAdsSearchads360V23ServicesMutateAdGroupAdsRequest.responseContentType
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesMutateAdGroupAdsRequest_ResponseContentType_MutableResource = @"MUTABLE_RESOURCE";
@@ -9743,89 +9330,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesMutateSharedSetsRequ
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesMutateSharedSetsRequest_ResponseContentType_ResourceNameOnly = @"RESOURCE_NAME_ONLY";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesMutateSharedSetsRequest_ResponseContentType_Unspecified = @"UNSPECIFIED";
 
-// GTLRSA360_GoogleAdsSearchads360V23ServicesMutateSmartCampaignSettingsRequest.responseContentType
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesMutateSmartCampaignSettingsRequest_ResponseContentType_MutableResource = @"MUTABLE_RESOURCE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesMutateSmartCampaignSettingsRequest_ResponseContentType_ResourceNameOnly = @"RESOURCE_NAME_ONLY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesMutateSmartCampaignSettingsRequest_ResponseContentType_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting.ageRanges
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_AgeRanges_AgeRange1824 = @"AGE_RANGE_18_24";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_AgeRanges_AgeRange1834 = @"AGE_RANGE_18_34";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_AgeRanges_AgeRange1844 = @"AGE_RANGE_18_44";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_AgeRanges_AgeRange1849 = @"AGE_RANGE_18_49";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_AgeRanges_AgeRange1854 = @"AGE_RANGE_18_54";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_AgeRanges_AgeRange1864 = @"AGE_RANGE_18_64";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_AgeRanges_AgeRange1865Up = @"AGE_RANGE_18_65_UP";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_AgeRanges_AgeRange2134 = @"AGE_RANGE_21_34";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_AgeRanges_AgeRange2534 = @"AGE_RANGE_25_34";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_AgeRanges_AgeRange2544 = @"AGE_RANGE_25_44";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_AgeRanges_AgeRange2549 = @"AGE_RANGE_25_49";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_AgeRanges_AgeRange2554 = @"AGE_RANGE_25_54";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_AgeRanges_AgeRange2564 = @"AGE_RANGE_25_64";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_AgeRanges_AgeRange2565Up = @"AGE_RANGE_25_65_UP";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_AgeRanges_AgeRange3544 = @"AGE_RANGE_35_44";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_AgeRanges_AgeRange3549 = @"AGE_RANGE_35_49";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_AgeRanges_AgeRange3554 = @"AGE_RANGE_35_54";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_AgeRanges_AgeRange3564 = @"AGE_RANGE_35_64";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_AgeRanges_AgeRange3565Up = @"AGE_RANGE_35_65_UP";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_AgeRanges_AgeRange4554 = @"AGE_RANGE_45_54";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_AgeRanges_AgeRange4564 = @"AGE_RANGE_45_64";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_AgeRanges_AgeRange4565Up = @"AGE_RANGE_45_65_UP";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_AgeRanges_AgeRange5065Up = @"AGE_RANGE_50_65_UP";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_AgeRanges_AgeRange5564 = @"AGE_RANGE_55_64";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_AgeRanges_AgeRange5565Up = @"AGE_RANGE_55_65_UP";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_AgeRanges_AgeRange65Up = @"AGE_RANGE_65_UP";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_AgeRanges_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_AgeRanges_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting.networks
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_Networks_GoogleVideoPartners = @"GOOGLE_VIDEO_PARTNERS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_Networks_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_Networks_Unspecified = @"UNSPECIFIED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_Networks_Youtube = @"YOUTUBE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting_Networks_YoutubeAndGoogleVideoPartners = @"YOUTUBE_AND_GOOGLE_VIDEO_PARTNERS";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserInterest.userInterestType
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserInterest_UserInterestType_Affinity = @"AFFINITY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserInterest_UserInterestType_InMarket = @"IN_MARKET";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserInterest_UserInterestType_MobileAppInstallUser = @"MOBILE_APP_INSTALL_USER";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserInterest_UserInterestType_NewSmartPhoneUser = @"NEW_SMART_PHONE_USER";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserInterest_UserInterestType_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserInterest_UserInterestType_Unspecified = @"UNSPECIFIED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserInterest_UserInterestType_VerticalGeo = @"VERTICAL_GEO";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserList.plannableStatus
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserList_PlannableStatus_Plannable = @"PLANNABLE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserList_PlannableStatus_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserList_PlannableStatus_Unplannable = @"UNPLANNABLE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserList_PlannableStatus_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserList.userListType
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserList_UserListType_CrmBased = @"CRM_BASED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserList_UserListType_ExternalRemarketing = @"EXTERNAL_REMARKETING";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserList_UserListType_Logical = @"LOGICAL";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserList_UserListType_Lookalike = @"LOOKALIKE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserList_UserListType_Remarketing = @"REMARKETING";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserList_UserListType_RuleBased = @"RULE_BASED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserList_UserListType_Similar = @"SIMILAR";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserList_UserListType_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserList_UserListType_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserListMetadata.userListCrmDataSourceType
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserListMetadata_UserListCrmDataSourceType_FirstParty = @"FIRST_PARTY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserListMetadata_UserListCrmDataSourceType_ThirdPartyCreditBureau = @"THIRD_PARTY_CREDIT_BUREAU";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserListMetadata_UserListCrmDataSourceType_ThirdPartyPartnerData = @"THIRD_PARTY_PARTNER_DATA";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserListMetadata_UserListCrmDataSourceType_ThirdPartyVoterFile = @"THIRD_PARTY_VOTER_FILE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserListMetadata_UserListCrmDataSourceType_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserListMetadata_UserListCrmDataSourceType_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesProductFilterMarketingObjectiveList.marketingObjectives
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesProductFilterMarketingObjectiveList_MarketingObjectives_Action = @"ACTION";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesProductFilterMarketingObjectiveList_MarketingObjectives_Awareness = @"AWARENESS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesProductFilterMarketingObjectiveList_MarketingObjectives_Consideration = @"CONSIDERATION";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesProductFilterMarketingObjectiveList_MarketingObjectives_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesProductFilterMarketingObjectiveList_MarketingObjectives_Unspecified = @"UNSPECIFIED";
-
 // GTLRSA360_GoogleAdsSearchads360V23ServicesProvideLeadFeedbackRequest.surveyAnswer
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesProvideLeadFeedbackRequest_SurveyAnswer_Dissatisfied = @"DISSATISFIED";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesProvideLeadFeedbackRequest_SurveyAnswer_Neutral = @"NEUTRAL";
@@ -9880,30 +9384,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesRemoveCampaignAutoma
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesRemoveCampaignAutomaticallyCreatedAssetOperation_FieldType_Video = @"VIDEO";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesRemoveCampaignAutomaticallyCreatedAssetOperation_FieldType_YoutubeVideo = @"YOUTUBE_VIDEO";
 
-// GTLRSA360_GoogleAdsSearchads360V23ServicesSmartCampaignNotEligibleDetails.notEligibleReason
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesSmartCampaignNotEligibleDetails_NotEligibleReason_AccountIssue = @"ACCOUNT_ISSUE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesSmartCampaignNotEligibleDetails_NotEligibleReason_AllAdsDisapproved = @"ALL_ADS_DISAPPROVED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesSmartCampaignNotEligibleDetails_NotEligibleReason_BillingIssue = @"BILLING_ISSUE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesSmartCampaignNotEligibleDetails_NotEligibleReason_BusinessProfileLocationRemoved = @"BUSINESS_PROFILE_LOCATION_REMOVED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesSmartCampaignNotEligibleDetails_NotEligibleReason_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesSmartCampaignNotEligibleDetails_NotEligibleReason_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesStartIdentityVerificationRequest.verificationProgram
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesStartIdentityVerificationRequest_VerificationProgram_AdvertiserIdentityVerification = @"ADVERTISER_IDENTITY_VERIFICATION";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesStartIdentityVerificationRequest_VerificationProgram_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesStartIdentityVerificationRequest_VerificationProgram_Unspecified = @"UNSPECIFIED";
-
-// GTLRSA360_GoogleAdsSearchads360V23ServicesSurfaceTargeting.surfaces
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesSurfaceTargeting_Surfaces_DiscoverFeed = @"DISCOVER_FEED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesSurfaceTargeting_Surfaces_Gmail = @"GMAIL";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesSurfaceTargeting_Surfaces_InFeed = @"IN_FEED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesSurfaceTargeting_Surfaces_InStreamBumper = @"IN_STREAM_BUMPER";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesSurfaceTargeting_Surfaces_InStreamNonSkippable = @"IN_STREAM_NON_SKIPPABLE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesSurfaceTargeting_Surfaces_InStreamSkippable = @"IN_STREAM_SKIPPABLE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesSurfaceTargeting_Surfaces_Shorts = @"SHORTS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesSurfaceTargeting_Surfaces_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesSurfaceTargeting_Surfaces_Unspecified = @"UNSPECIFIED";
-
 // GTLRSA360_GoogleAdsSearchads360V23ServicesSurveyDissatisfied.surveyDissatisfiedReason
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesSurveyDissatisfied_SurveyDissatisfiedReason_Duplicate = @"DUPLICATE";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesSurveyDissatisfied_SurveyDissatisfiedReason_GeoMismatch = @"GEO_MISMATCH";
@@ -9924,68 +9404,3097 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesSurveySatisfied_Surv
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesSurveySatisfied_SurveySatisfiedReason_Unknown = @"UNKNOWN";
 NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesSurveySatisfied_SurveySatisfiedReason_Unspecified = @"UNSPECIFIED";
 
-// GTLRSA360_GoogleAdsSearchads360V23ServicesTargetFrequencySettings.timeUnit
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargetFrequencySettings_TimeUnit_Monthly = @"MONTHLY";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargetFrequencySettings_TimeUnit_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargetFrequencySettings_TimeUnit_Unspecified = @"UNSPECIFIED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargetFrequencySettings_TimeUnit_Weekly = @"WEEKLY";
+// GTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEntry.type
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEntry_Type_AreaOfInterestOnly = @"AREA_OF_INTEREST_ONLY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEntry_Type_Broadening = @"BROADENING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEntry_Type_Descriptive = @"DESCRIPTIVE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEntry_Type_FullyLimited = @"FULLY_LIMITED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEntry_Type_Limited = @"LIMITED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEntry_Type_Prohibited = @"PROHIBITED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEntry_Type_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEntry_Type_Unspecified = @"UNSPECIFIED";
 
-// GTLRSA360_GoogleAdsSearchads360V23ServicesTargeting.ageRange
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_AgeRange_AgeRange1824 = @"AGE_RANGE_18_24";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_AgeRange_AgeRange1834 = @"AGE_RANGE_18_34";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_AgeRange_AgeRange1844 = @"AGE_RANGE_18_44";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_AgeRange_AgeRange1849 = @"AGE_RANGE_18_49";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_AgeRange_AgeRange1854 = @"AGE_RANGE_18_54";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_AgeRange_AgeRange1864 = @"AGE_RANGE_18_64";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_AgeRange_AgeRange1865Up = @"AGE_RANGE_18_65_UP";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_AgeRange_AgeRange2134 = @"AGE_RANGE_21_34";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_AgeRange_AgeRange2534 = @"AGE_RANGE_25_34";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_AgeRange_AgeRange2544 = @"AGE_RANGE_25_44";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_AgeRange_AgeRange2549 = @"AGE_RANGE_25_49";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_AgeRange_AgeRange2554 = @"AGE_RANGE_25_54";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_AgeRange_AgeRange2564 = @"AGE_RANGE_25_64";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_AgeRange_AgeRange2565Up = @"AGE_RANGE_25_65_UP";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_AgeRange_AgeRange3544 = @"AGE_RANGE_35_44";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_AgeRange_AgeRange3549 = @"AGE_RANGE_35_49";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_AgeRange_AgeRange3554 = @"AGE_RANGE_35_54";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_AgeRange_AgeRange3564 = @"AGE_RANGE_35_64";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_AgeRange_AgeRange3565Up = @"AGE_RANGE_35_65_UP";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_AgeRange_AgeRange4554 = @"AGE_RANGE_45_54";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_AgeRange_AgeRange4564 = @"AGE_RANGE_45_64";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_AgeRange_AgeRange4565Up = @"AGE_RANGE_45_65_UP";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_AgeRange_AgeRange5065Up = @"AGE_RANGE_50_65_UP";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_AgeRange_AgeRange5564 = @"AGE_RANGE_55_64";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_AgeRange_AgeRange5565Up = @"AGE_RANGE_55_65_UP";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_AgeRange_AgeRange65Up = @"AGE_RANGE_65_UP";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_AgeRange_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_AgeRange_Unspecified = @"UNSPECIFIED";
+// GTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidenceDestinationMismatch.urlTypes
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidenceDestinationMismatch_UrlTypes_DisplayUrl = @"DISPLAY_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidenceDestinationMismatch_UrlTypes_FinalMobileUrl = @"FINAL_MOBILE_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidenceDestinationMismatch_UrlTypes_FinalUrl = @"FINAL_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidenceDestinationMismatch_UrlTypes_MobileTrackingUrl = @"MOBILE_TRACKING_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidenceDestinationMismatch_UrlTypes_TrackingUrl = @"TRACKING_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidenceDestinationMismatch_UrlTypes_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidenceDestinationMismatch_UrlTypes_Unspecified = @"UNSPECIFIED";
 
-// GTLRSA360_GoogleAdsSearchads360V23ServicesTargeting.network
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_Network_GoogleVideoPartners = @"GOOGLE_VIDEO_PARTNERS";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_Network_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_Network_Unspecified = @"UNSPECIFIED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_Network_Youtube = @"YOUTUBE";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesTargeting_Network_YoutubeAndGoogleVideoPartners = @"YOUTUBE_AND_GOOGLE_VIDEO_PARTNERS";
+// GTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidenceDestinationNotWorking.device
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidenceDestinationNotWorking_Device_Android = @"ANDROID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidenceDestinationNotWorking_Device_Desktop = @"DESKTOP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidenceDestinationNotWorking_Device_Ios = @"IOS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidenceDestinationNotWorking_Device_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidenceDestinationNotWorking_Device_Unspecified = @"UNSPECIFIED";
 
-// GTLRSA360_GoogleAdsSearchads360V23ServicesUpdateDataLinkRequest.dataLinkStatus
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateDataLinkRequest_DataLinkStatus_Disabled = @"DISABLED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateDataLinkRequest_DataLinkStatus_Enabled = @"ENABLED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateDataLinkRequest_DataLinkStatus_PendingApproval = @"PENDING_APPROVAL";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateDataLinkRequest_DataLinkStatus_Rejected = @"REJECTED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateDataLinkRequest_DataLinkStatus_Requested = @"REQUESTED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateDataLinkRequest_DataLinkStatus_Revoked = @"REVOKED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateDataLinkRequest_DataLinkStatus_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateDataLinkRequest_DataLinkStatus_Unspecified = @"UNSPECIFIED";
+// GTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidenceDestinationNotWorking.dnsErrorType
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidenceDestinationNotWorking_DnsErrorType_GoogleCrawlerDnsIssue = @"GOOGLE_CRAWLER_DNS_ISSUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidenceDestinationNotWorking_DnsErrorType_HostnameNotFound = @"HOSTNAME_NOT_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidenceDestinationNotWorking_DnsErrorType_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidenceDestinationNotWorking_DnsErrorType_Unspecified = @"UNSPECIFIED";
 
-// GTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInvitationRequest.productLinkInvitationStatus
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInvitationRequest_ProductLinkInvitationStatus_Accepted = @"ACCEPTED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInvitationRequest_ProductLinkInvitationStatus_Expired = @"EXPIRED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInvitationRequest_ProductLinkInvitationStatus_PendingApproval = @"PENDING_APPROVAL";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInvitationRequest_ProductLinkInvitationStatus_Rejected = @"REJECTED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInvitationRequest_ProductLinkInvitationStatus_Requested = @"REQUESTED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInvitationRequest_ProductLinkInvitationStatus_Revoked = @"REVOKED";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInvitationRequest_ProductLinkInvitationStatus_Unknown = @"UNKNOWN";
-NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInvitationRequest_ProductLinkInvitationStatus_Unspecified = @"UNSPECIFIED";
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.accessInvitationError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccessInvitationError_EmailAddressAlreadyHasAccess = @"EMAIL_ADDRESS_ALREADY_HAS_ACCESS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccessInvitationError_EmailAddressAlreadyHasPendingInvitation = @"EMAIL_ADDRESS_ALREADY_HAS_PENDING_INVITATION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccessInvitationError_EmailDomainPolicyViolated = @"EMAIL_DOMAIN_POLICY_VIOLATED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccessInvitationError_GoogleConsumerAccountNotAllowed = @"GOOGLE_CONSUMER_ACCOUNT_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccessInvitationError_InvalidEmailAddress = @"INVALID_EMAIL_ADDRESS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccessInvitationError_InvalidInvitationId = @"INVALID_INVITATION_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccessInvitationError_InvalidInvitationStatus = @"INVALID_INVITATION_STATUS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccessInvitationError_PendingInvitationsLimitExceeded = @"PENDING_INVITATIONS_LIMIT_EXCEEDED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccessInvitationError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccessInvitationError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.accountBudgetProposalError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountBudgetProposalError_BudgetDateRangeIncompatibleWithBillingSetup = @"BUDGET_DATE_RANGE_INCOMPATIBLE_WITH_BILLING_SETUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountBudgetProposalError_BudgetNameRequired = @"BUDGET_NAME_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountBudgetProposalError_CanceledBillingSetup = @"CANCELED_BILLING_SETUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountBudgetProposalError_CannotCancelApprovedProposal = @"CANNOT_CANCEL_APPROVED_PROPOSAL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountBudgetProposalError_CannotCreateBudgetThroughApi = @"CANNOT_CREATE_BUDGET_THROUGH_API";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountBudgetProposalError_CannotEndInactiveBudget = @"CANNOT_END_INACTIVE_BUDGET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountBudgetProposalError_CannotEndInPast = @"CANNOT_END_IN_PAST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountBudgetProposalError_CannotEndUnapprovedBudget = @"CANNOT_END_UNAPPROVED_BUDGET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountBudgetProposalError_CannotExtendEndTime = @"CANNOT_EXTEND_END_TIME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountBudgetProposalError_CannotRemoveRunningBudget = @"CANNOT_REMOVE_RUNNING_BUDGET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountBudgetProposalError_CannotRemoveUnapprovedBudget = @"CANNOT_REMOVE_UNAPPROVED_BUDGET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountBudgetProposalError_CannotUpdateOldBudget = @"CANNOT_UPDATE_OLD_BUDGET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountBudgetProposalError_CannotUpdateStartTimeForStartedBudget = @"CANNOT_UPDATE_START_TIME_FOR_STARTED_BUDGET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountBudgetProposalError_EndTimeMustFollowStartTime = @"END_TIME_MUST_FOLLOW_START_TIME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountBudgetProposalError_FieldMaskNotAllowed = @"FIELD_MASK_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountBudgetProposalError_ImmutableField = @"IMMUTABLE_FIELD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountBudgetProposalError_InvalidBillingSetup = @"INVALID_BILLING_SETUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountBudgetProposalError_InvalidMasterServiceAgreement = @"INVALID_MASTER_SERVICE_AGREEMENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountBudgetProposalError_MultipleBudgetsNotAllowedForUnapprovedBillingSetup = @"MULTIPLE_BUDGETS_NOT_ALLOWED_FOR_UNAPPROVED_BILLING_SETUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountBudgetProposalError_NotAuthorized = @"NOT_AUTHORIZED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountBudgetProposalError_OverlapsExistingBudget = @"OVERLAPS_EXISTING_BUDGET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountBudgetProposalError_PendingUpdateProposalExists = @"PENDING_UPDATE_PROPOSAL_EXISTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountBudgetProposalError_PurchaseOrderNumberRequired = @"PURCHASE_ORDER_NUMBER_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountBudgetProposalError_RequiredFieldMissing = @"REQUIRED_FIELD_MISSING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountBudgetProposalError_SpendingLimitLowerThanAccruedCostNotAllowed = @"SPENDING_LIMIT_LOWER_THAN_ACCRUED_COST_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountBudgetProposalError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountBudgetProposalError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountBudgetProposalError_UpdateIsNoOp = @"UPDATE_IS_NO_OP";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.accountLinkError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountLinkError_InvalidStatus = @"INVALID_STATUS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountLinkError_PermissionDenied = @"PERMISSION_DENIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountLinkError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AccountLinkError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.actionError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ActionError_InvalidArgument = @"INVALID_ARGUMENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ActionError_RequiredFieldMissing = @"REQUIRED_FIELD_MISSING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ActionError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ActionError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.adCustomizerError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdCustomizerError_CountdownDateInPast = @"COUNTDOWN_DATE_IN_PAST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdCustomizerError_CountdownInvalidDateFormat = @"COUNTDOWN_INVALID_DATE_FORMAT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdCustomizerError_CountdownInvalidLocale = @"COUNTDOWN_INVALID_LOCALE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdCustomizerError_CountdownInvalidStartDaysBefore = @"COUNTDOWN_INVALID_START_DAYS_BEFORE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdCustomizerError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdCustomizerError_UnknownUserList = @"UNKNOWN_USER_LIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdCustomizerError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.adError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_AdCustomizersMayNotBeAdjacent = @"AD_CUSTOMIZERS_MAY_NOT_BE_ADJACENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_AdCustomizersNotSupportedForAdType = @"AD_CUSTOMIZERS_NOT_SUPPORTED_FOR_AD_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_AddressInvalid = @"ADDRESS_INVALID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_AddressNotComplete = @"ADDRESS_NOT_COMPLETE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_ApproximatelyTooLong = @"APPROXIMATELY_TOO_LONG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_ApproximatelyTooShort = @"APPROXIMATELY_TOO_SHORT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_AudioError = @"AUDIO_ERROR";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_BadSnippet = @"BAD_SNIPPET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_CallAdFinalUrlAndVerificationUrlCannotBothBeEmpty = @"CALL_AD_FINAL_URL_AND_VERIFICATION_URL_CANNOT_BOTH_BE_EMPTY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_CallAdVerificationUrlFinalUrlDoesNotHaveSameDomain = @"CALL_AD_VERIFICATION_URL_FINAL_URL_DOES_NOT_HAVE_SAME_DOMAIN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_CalltrackingNotSupportedForCountry = @"CALLTRACKING_NOT_SUPPORTED_FOR_COUNTRY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_CannotDisableCallConversionAndSetConversionTypeId = @"CANNOT_DISABLE_CALL_CONVERSION_AND_SET_CONVERSION_TYPE_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_CannotModifyAd = @"CANNOT_MODIFY_AD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_CannotSetAllowFlexibleColorFalse = @"CANNOT_SET_ALLOW_FLEXIBLE_COLOR_FALSE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_CannotSetBusinessNameIfUrlSet = @"CANNOT_SET_BUSINESS_NAME_IF_URL_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_CannotSetColorControlWhenNativeFormatSetting = @"CANNOT_SET_COLOR_CONTROL_WHEN_NATIVE_FORMAT_SETTING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_CannotSetField = @"CANNOT_SET_FIELD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_CannotSetFieldWithAdIdSetForSharing = @"CANNOT_SET_FIELD_WITH_AD_ID_SET_FOR_SHARING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_CannotSetFieldWithOriginAdIdSet = @"CANNOT_SET_FIELD_WITH_ORIGIN_AD_ID_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_CannotSetPath2WithoutPath1 = @"CANNOT_SET_PATH2_WITHOUT_PATH1";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_CannotSetUrl = @"CANNOT_SET_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_CannotSetWithFinalUrls = @"CANNOT_SET_WITH_FINAL_URLS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_CannotSetWithoutFinalUrls = @"CANNOT_SET_WITHOUT_FINAL_URLS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_CannotSetWithUrlData = @"CANNOT_SET_WITH_URL_DATA";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_CannotUseAdSubclassForOperator = @"CANNOT_USE_AD_SUBCLASS_FOR_OPERATOR";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_CarrierSpecificShortNumberNotAllowed = @"CARRIER_SPECIFIC_SHORT_NUMBER_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_CustomerConsentForCallRecordingRequired = @"CUSTOMER_CONSENT_FOR_CALL_RECORDING_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_CustomerNotApprovedMobileads = @"CUSTOMER_NOT_APPROVED_MOBILEADS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_CustomerNotApprovedThirdpartyAds = @"CUSTOMER_NOT_APPROVED_THIRDPARTY_ADS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_CustomerNotApprovedThirdpartyRedirectAds = @"CUSTOMER_NOT_APPROVED_THIRDPARTY_REDIRECT_ADS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_CustomerNotEligible = @"CUSTOMER_NOT_ELIGIBLE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_CustomerNotEligibleForUpdatingBeaconUrl = @"CUSTOMER_NOT_ELIGIBLE_FOR_UPDATING_BEACON_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_CustomizerTypeForbiddenForField = @"CUSTOMIZER_TYPE_FORBIDDEN_FOR_FIELD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_DateTimeInCountdownTagIsInvalid = @"DATE_TIME_IN_COUNTDOWN_TAG_IS_INVALID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_DateTimeInCountdownTagIsPast = @"DATE_TIME_IN_COUNTDOWN_TAG_IS_PAST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_DimensionAlreadyInUnion = @"DIMENSION_ALREADY_IN_UNION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_DimensionMustBeSet = @"DIMENSION_MUST_BE_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_DimensionNotInUnion = @"DIMENSION_NOT_IN_UNION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_DisallowedNumberType = @"DISALLOWED_NUMBER_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_DisplayUrlCannotBeSpecified = @"DISPLAY_URL_CANNOT_BE_SPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_DomesticPhoneNumberFormat = @"DOMESTIC_PHONE_NUMBER_FORMAT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_DuplicateImageAcrossCarouselCards = @"DUPLICATE_IMAGE_ACROSS_CAROUSEL_CARDS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_ElementNotPresent = @"ELEMENT_NOT_PRESENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_EmergencyPhoneNumber = @"EMERGENCY_PHONE_NUMBER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_EmptyField = @"EMPTY_FIELD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_FeedAttributeMappingTypeMismatch = @"FEED_ATTRIBUTE_MAPPING_TYPE_MISMATCH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_FeedAttributeMustHaveMappingForTypeId = @"FEED_ATTRIBUTE_MUST_HAVE_MAPPING_FOR_TYPE_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_FieldNotPresent = @"FIELD_NOT_PRESENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_IllegalAdCustomizerTagUse = @"ILLEGAL_AD_CUSTOMIZER_TAG_USE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_IllegalTagUse = @"ILLEGAL_TAG_USE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_ImageError = @"IMAGE_ERROR";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_IncompatibleAdTypeAndDevicePreference = @"INCOMPATIBLE_AD_TYPE_AND_DEVICE_PREFERENCE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_IncompatibleWithRestrictionType = @"INCOMPATIBLE_WITH_RESTRICTION_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_InconsistentDimensions = @"INCONSISTENT_DIMENSIONS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_InconsistentExpandableSettings = @"INCONSISTENT_EXPANDABLE_SETTINGS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_InconsistentStatusInTemplateUnion = @"INCONSISTENT_STATUS_IN_TEMPLATE_UNION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_IncorrectLength = @"INCORRECT_LENGTH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_IneligibleForUpgrade = @"INELIGIBLE_FOR_UPGRADE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_InvalidAdAddressCampaignTarget = @"INVALID_AD_ADDRESS_CAMPAIGN_TARGET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_InvalidAdCustomizerFormat = @"INVALID_AD_CUSTOMIZER_FORMAT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_InvalidAdType = @"INVALID_AD_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_InvalidAttributesForMobileImage = @"INVALID_ATTRIBUTES_FOR_MOBILE_IMAGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_InvalidAttributesForMobileText = @"INVALID_ATTRIBUTES_FOR_MOBILE_TEXT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_InvalidCallConversionTypeId = @"INVALID_CALL_CONVERSION_TYPE_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_InvalidCallToActionText = @"INVALID_CALL_TO_ACTION_TEXT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_InvalidCharacterForUrl = @"INVALID_CHARACTER_FOR_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_InvalidCountryCode = @"INVALID_COUNTRY_CODE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_InvalidCustomizerAttributeName = @"INVALID_CUSTOMIZER_ATTRIBUTE_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_InvalidExpandedDynamicSearchAdTag = @"INVALID_EXPANDED_DYNAMIC_SEARCH_AD_TAG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_InvalidFieldText = @"INVALID_FIELD_TEXT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_InvalidFormat = @"INVALID_FORMAT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_InvalidInput = @"INVALID_INPUT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_InvalidMarkupLanguage = @"INVALID_MARKUP_LANGUAGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_InvalidMobileCarrier = @"INVALID_MOBILE_CARRIER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_InvalidMobileCarrierTarget = @"INVALID_MOBILE_CARRIER_TARGET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_InvalidNumberOfElements = @"INVALID_NUMBER_OF_ELEMENTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_InvalidPhoneNumberFormat = @"INVALID_PHONE_NUMBER_FORMAT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_InvalidRichMediaCertifiedVendorFormatId = @"INVALID_RICH_MEDIA_CERTIFIED_VENDOR_FORMAT_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_InvalidTemplateData = @"INVALID_TEMPLATE_DATA";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_InvalidTemplateElementFieldType = @"INVALID_TEMPLATE_ELEMENT_FIELD_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_InvalidTemplateId = @"INVALID_TEMPLATE_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_InvalidYoutubeDisplayUrl = @"INVALID_YOUTUBE_DISPLAY_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_InvalidYoutubeVideoAssetIdForVideoAdsSequencing = @"INVALID_YOUTUBE_VIDEO_ASSET_ID_FOR_VIDEO_ADS_SEQUENCING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_LineTooWide = @"LINE_TOO_WIDE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_MismatchedAspectRatios = @"MISMATCHED_ASPECT_RATIOS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_MissingAdCustomizerMapping = @"MISSING_AD_CUSTOMIZER_MAPPING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_MissingAddressComponent = @"MISSING_ADDRESS_COMPONENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_MissingAdvertisementName = @"MISSING_ADVERTISEMENT_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_MissingBusinessName = @"MISSING_BUSINESS_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_MissingDescription1 = @"MISSING_DESCRIPTION1";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_MissingDescription2 = @"MISSING_DESCRIPTION2";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_MissingDestinationUrlTag = @"MISSING_DESTINATION_URL_TAG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_MissingDimension = @"MISSING_DIMENSION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_MissingDisplayUrl = @"MISSING_DISPLAY_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_MissingDynamicSearchAdsSettingDomainName = @"MISSING_DYNAMIC_SEARCH_ADS_SETTING_DOMAIN_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_MissingHeadline = @"MISSING_HEADLINE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_MissingHeight = @"MISSING_HEIGHT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_MissingImage = @"MISSING_IMAGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_MissingImageOrMediaBundle = @"MISSING_IMAGE_OR_MEDIA_BUNDLE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_MissingLandingPageUrlTag = @"MISSING_LANDING_PAGE_URL_TAG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_MissingMarketingImageOrProductVideos = @"MISSING_MARKETING_IMAGE_OR_PRODUCT_VIDEOS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_MissingMarkupLanguages = @"MISSING_MARKUP_LANGUAGES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_MissingMobileCarrier = @"MISSING_MOBILE_CARRIER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_MissingPhone = @"MISSING_PHONE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_MissingRequiredImageAspectRatio = @"MISSING_REQUIRED_IMAGE_ASPECT_RATIO";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_MissingRequiredTemplateFields = @"MISSING_REQUIRED_TEMPLATE_FIELDS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_MissingTemplateFieldValue = @"MISSING_TEMPLATE_FIELD_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_MissingText = @"MISSING_TEXT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_MissingVisibleUrl = @"MISSING_VISIBLE_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_MissingWidth = @"MISSING_WIDTH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_MoreThanOneCountdownTagTypeExists = @"MORE_THAN_ONE_COUNTDOWN_TAG_TYPE_EXISTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_MultipleDistinctFeedsUnsupported = @"MULTIPLE_DISTINCT_FEEDS_UNSUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_MustUseTempAdUnionIdOnAdd = @"MUST_USE_TEMP_AD_UNION_ID_ON_ADD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_NestedAdCustomizerSyntax = @"NESTED_AD_CUSTOMIZER_SYNTAX";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_PhoneNumberNotSupportedForCountry = @"PHONE_NUMBER_NOT_SUPPORTED_FOR_COUNTRY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_PhoneNumberNotSupportedWithCalltrackingForCountry = @"PHONE_NUMBER_NOT_SUPPORTED_WITH_CALLTRACKING_FOR_COUNTRY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_PlaceholderCannotHaveEmptyDefaultValue = @"PLACEHOLDER_CANNOT_HAVE_EMPTY_DEFAULT_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_PlaceholderCountdownFunctionCannotHaveDefaultValue = @"PLACEHOLDER_COUNTDOWN_FUNCTION_CANNOT_HAVE_DEFAULT_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_PlaceholderDefaultValueMissing = @"PLACEHOLDER_DEFAULT_VALUE_MISSING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_PremiumRateNumberNotAllowed = @"PREMIUM_RATE_NUMBER_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_ProductTypeNotSupportedInThisCampaign = @"PRODUCT_TYPE_NOT_SUPPORTED_IN_THIS_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_StoreMismatch = @"STORE_MISMATCH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_TooLong = @"TOO_LONG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_TooManyAdCustomizers = @"TOO_MANY_AD_CUSTOMIZERS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_TooManyProductImages = @"TOO_MANY_PRODUCT_IMAGES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_TooManyProductVideos = @"TOO_MANY_PRODUCT_VIDEOS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_TooShort = @"TOO_SHORT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_UnexpectedPlaceholderDefaultValue = @"UNEXPECTED_PLACEHOLDER_DEFAULT_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_UnionDimensionsCannotChange = @"UNION_DIMENSIONS_CANNOT_CHANGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_UnknownAddressComponent = @"UNKNOWN_ADDRESS_COMPONENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_UnknownFieldName = @"UNKNOWN_FIELD_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_UnknownUniqueName = @"UNKNOWN_UNIQUE_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_UnpairedBraceInAdCustomizerTag = @"UNPAIRED_BRACE_IN_AD_CUSTOMIZER_TAG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_UnrecognizedAdCustomizerTagFound = @"UNRECOGNIZED_AD_CUSTOMIZER_TAG_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_UnsupportedAdCustomizerSyntax = @"UNSUPPORTED_AD_CUSTOMIZER_SYNTAX";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_UnsupportedDimensions = @"UNSUPPORTED_DIMENSIONS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_UpdatingAdWithNoEnabledAssociation = @"UPDATING_AD_WITH_NO_ENABLED_ASSOCIATION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_UrlHostNameTooLong = @"URL_HOST_NAME_TOO_LONG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_UrlInvalidScheme = @"URL_INVALID_SCHEME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_UrlInvalidTopLevelDomain = @"URL_INVALID_TOP_LEVEL_DOMAIN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_UrlMalformed = @"URL_MALFORMED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_UrlNoHost = @"URL_NO_HOST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_UrlNoScheme = @"URL_NO_SCHEME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_UrlNotEquivalent = @"URL_NOT_EQUIVALENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_UrlNoTopLevelDomain = @"URL_NO_TOP_LEVEL_DOMAIN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_UrlPathNotAllowed = @"URL_PATH_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_UrlPortNotAllowed = @"URL_PORT_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_UrlQueryNotAllowed = @"URL_QUERY_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_UrlSchemeBeforeExpandedDynamicSearchAdTag = @"URL_SCHEME_BEFORE_EXPANDED_DYNAMIC_SEARCH_AD_TAG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_UserDoesNotHaveAccessToTemplate = @"USER_DOES_NOT_HAVE_ACCESS_TO_TEMPLATE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_ValueNotInRange = @"VALUE_NOT_IN_RANGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_VanityPhoneNumberNotAllowed = @"VANITY_PHONE_NUMBER_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdError_VideoRetrievalError = @"VIDEO_RETRIEVAL_ERROR";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.adGroupAdError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupAdError_AdGroupAdLabelAlreadyExists = @"AD_GROUP_AD_LABEL_ALREADY_EXISTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupAdError_AdGroupAdLabelDoesNotExist = @"AD_GROUP_AD_LABEL_DOES_NOT_EXIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupAdError_AdNotUnderAdgroup = @"AD_NOT_UNDER_ADGROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupAdError_AdSharingNotAllowed = @"AD_SHARING_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupAdError_AdTypeCannotBePaused = @"AD_TYPE_CANNOT_BE_PAUSED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupAdError_AdTypeCannotBeRemoved = @"AD_TYPE_CANNOT_BE_REMOVED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupAdError_CannotCreateDeprecatedAds = @"CANNOT_CREATE_DEPRECATED_ADS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupAdError_CannotCreateTextAds = @"CANNOT_CREATE_TEXT_ADS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupAdError_CannotOperateOnRemovedAdgroupad = @"CANNOT_OPERATE_ON_REMOVED_ADGROUPAD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupAdError_CannotUpdateDeprecatedAds = @"CANNOT_UPDATE_DEPRECATED_ADS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupAdError_DurationTooShort = @"DURATION_TOO_SHORT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupAdError_EmptyField = @"EMPTY_FIELD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupAdError_ResourceReferencedInMultipleOps = @"RESOURCE_REFERENCED_IN_MULTIPLE_OPS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupAdError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupAdError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.adGroupBidModifierError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupBidModifierError_CannotOverrideOptedOutCampaignCriterionBidModifier = @"CANNOT_OVERRIDE_OPTED_OUT_CAMPAIGN_CRITERION_BID_MODIFIER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupBidModifierError_CriterionIdNotSupported = @"CRITERION_ID_NOT_SUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupBidModifierError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupBidModifierError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.adGroupCriterionCustomizerError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionCustomizerError_CriterionIsNotKeyword = @"CRITERION_IS_NOT_KEYWORD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionCustomizerError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionCustomizerError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.adGroupCriterionError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionError_AdGroupCriterionLabelAlreadyExists = @"AD_GROUP_CRITERION_LABEL_ALREADY_EXISTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionError_AdGroupCriterionLabelDoesNotExist = @"AD_GROUP_CRITERION_LABEL_DOES_NOT_EXIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionError_BidIncompatibleWithAdgroup = @"BID_INCOMPATIBLE_WITH_ADGROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionError_CampaignTypeNotCompatibleWithPartialFailure = @"CAMPAIGN_TYPE_NOT_COMPATIBLE_WITH_PARTIAL_FAILURE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionError_CannotAddCriteriaType = @"CANNOT_ADD_CRITERIA_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionError_CannotAddLabelToNegativeCriterion = @"CANNOT_ADD_LABEL_TO_NEGATIVE_CRITERION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionError_CannotClearFinalUrlsIfFinalAppUrlsExist = @"CANNOT_CLEAR_FINAL_URLS_IF_FINAL_APP_URLS_EXIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionError_CannotClearFinalUrlsIfFinalMobileUrlsExist = @"CANNOT_CLEAR_FINAL_URLS_IF_FINAL_MOBILE_URLS_EXIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionError_CannotClearFinalUrlsIfTrackingUrlTemplateExists = @"CANNOT_CLEAR_FINAL_URLS_IF_TRACKING_URL_TEMPLATE_EXISTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionError_CannotClearFinalUrlsIfUrlCustomParametersExist = @"CANNOT_CLEAR_FINAL_URLS_IF_URL_CUSTOM_PARAMETERS_EXIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionError_CannotExcludeCriteriaType = @"CANNOT_EXCLUDE_CRITERIA_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionError_CannotModifyUrlFieldsWithDuplicateElements = @"CANNOT_MODIFY_URL_FIELDS_WITH_DUPLICATE_ELEMENTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionError_CannotSetBothDestinationUrlAndFinalUrls = @"CANNOT_SET_BOTH_DESTINATION_URL_AND_FINAL_URLS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionError_CannotSetBothDestinationUrlAndTrackingUrlTemplate = @"CANNOT_SET_BOTH_DESTINATION_URL_AND_TRACKING_URL_TEMPLATE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionError_CannotSetWithoutFinalUrls = @"CANNOT_SET_WITHOUT_FINAL_URLS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionError_CannotTargetAndExclude = @"CANNOT_TARGET_AND_EXCLUDE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionError_CantUpdateNegative = @"CANT_UPDATE_NEGATIVE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionError_ConcreteTypeRequired = @"CONCRETE_TYPE_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionError_FinalMobileUrlsNotSupportedForCriterionType = @"FINAL_MOBILE_URLS_NOT_SUPPORTED_FOR_CRITERION_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionError_FinalUrlsNotSupportedForCriterionType = @"FINAL_URLS_NOT_SUPPORTED_FOR_CRITERION_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionError_IllegalUrl = @"ILLEGAL_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionError_InvalidDestinationUrl = @"INVALID_DESTINATION_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionError_InvalidKeywordText = @"INVALID_KEYWORD_TEXT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionError_InvalidUserStatus = @"INVALID_USER_STATUS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionError_KeywordLevelBidNotSupportedForManualcpm = @"KEYWORD_LEVEL_BID_NOT_SUPPORTED_FOR_MANUALCPM";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionError_MissingDestinationUrlTag = @"MISSING_DESTINATION_URL_TAG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionError_OperationsForTooManyShoppingAdgroups = @"OPERATIONS_FOR_TOO_MANY_SHOPPING_ADGROUPS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionError_TooManyOperations = @"TOO_MANY_OPERATIONS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCriterionError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.adGroupCustomizerError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCustomizerError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupCustomizerError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.adGroupError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupError_AdgroupLabelAlreadyExists = @"ADGROUP_LABEL_ALREADY_EXISTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupError_AdgroupLabelDoesNotExist = @"ADGROUP_LABEL_DOES_NOT_EXIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupError_AdgroupTypeNotSupportedForCampaignSalesCountry = @"ADGROUP_TYPE_NOT_SUPPORTED_FOR_CAMPAIGN_SALES_COUNTRY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupError_AdGroupTypeNotValidForAdvertisingChannelType = @"AD_GROUP_TYPE_NOT_VALID_FOR_ADVERTISING_CHANNEL_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupError_AdvertiserNotOnContentNetwork = @"ADVERTISER_NOT_ON_CONTENT_NETWORK";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupError_BidTooBig = @"BID_TOO_BIG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupError_BidTypeAndBiddingStrategyMismatch = @"BID_TYPE_AND_BIDDING_STRATEGY_MISMATCH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupError_CannotAddAdGroupForCampaignType = @"CANNOT_ADD_AD_GROUP_FOR_CAMPAIGN_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupError_CannotAddAdgroupOfTypeDsaToCampaignWithoutDsaSetting = @"CANNOT_ADD_ADGROUP_OF_TYPE_DSA_TO_CAMPAIGN_WITHOUT_DSA_SETTING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupError_DuplicateAdgroupName = @"DUPLICATE_ADGROUP_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupError_DuplicateStepId = @"DUPLICATE_STEP_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupError_InvalidAdgroupName = @"INVALID_ADGROUP_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupError_InvalidAdGroupTypeForVideoAdsSequencing = @"INVALID_AD_GROUP_TYPE_FOR_VIDEO_ADS_SEQUENCING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupError_InvalidContentBidCriterionTypeGroup = @"INVALID_CONTENT_BID_CRITERION_TYPE_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupError_InvalidExcludedParentAssetFieldType = @"INVALID_EXCLUDED_PARENT_ASSET_FIELD_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupError_InvalidExcludedParentAssetSetType = @"INVALID_EXCLUDED_PARENT_ASSET_SET_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupError_InvalidStatus = @"INVALID_STATUS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupError_InvalidStepIdForVideoAdsSequencing = @"INVALID_STEP_ID_FOR_VIDEO_ADS_SEQUENCING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupError_InvalidVerticalAdsFormatSetting = @"INVALID_VERTICAL_ADS_FORMAT_SETTING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupError_MissingAdgroupName = @"MISSING_ADGROUP_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupError_MissingEuPoliticalAdvertisingSelfDeclaration = @"MISSING_EU_POLITICAL_ADVERTISING_SELF_DECLARATION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupError_PromotedHotelAdGroupsNotAvailableForCustomer = @"PROMOTED_HOTEL_AD_GROUPS_NOT_AVAILABLE_FOR_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupError_VerticalAdsFormatSettingNotSupportedForCampaignsWithoutAiMax = @"VERTICAL_ADS_FORMAT_SETTING_NOT_SUPPORTED_FOR_CAMPAIGNS_WITHOUT_AI_MAX";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupError_VerticalAdsFormatSettingNotSupportedForCampaignsWithoutEnabledTravelFeed = @"VERTICAL_ADS_FORMAT_SETTING_NOT_SUPPORTED_FOR_CAMPAIGNS_WITHOUT_ENABLED_TRAVEL_FEED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.adGroupFeedError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupFeedError_AdgroupFeedAlreadyExists = @"ADGROUP_FEED_ALREADY_EXISTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupFeedError_CannotCreateForRemovedFeed = @"CANNOT_CREATE_FOR_REMOVED_FEED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupFeedError_CannotOperateOnRemovedAdgroupFeed = @"CANNOT_OPERATE_ON_REMOVED_ADGROUP_FEED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupFeedError_FeedAlreadyExistsForPlaceholderType = @"FEED_ALREADY_EXISTS_FOR_PLACEHOLDER_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupFeedError_InvalidPlaceholderType = @"INVALID_PLACEHOLDER_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupFeedError_MissingFeedmappingForPlaceholderType = @"MISSING_FEEDMAPPING_FOR_PLACEHOLDER_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupFeedError_NoExistingLocationCustomerFeed = @"NO_EXISTING_LOCATION_CUSTOMER_FEED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupFeedError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdGroupFeedError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.adParameterError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdParameterError_AdGroupCriterionMustBeKeyword = @"AD_GROUP_CRITERION_MUST_BE_KEYWORD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdParameterError_InvalidInsertionTextFormat = @"INVALID_INSERTION_TEXT_FORMAT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdParameterError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdParameterError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.adSharingError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdSharingError_AdGroupAlreadyContainsAd = @"AD_GROUP_ALREADY_CONTAINS_AD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdSharingError_CannotShareInactiveAd = @"CANNOT_SHARE_INACTIVE_AD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdSharingError_IncompatibleAdUnderAdGroup = @"INCOMPATIBLE_AD_UNDER_AD_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdSharingError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdSharingError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.adxError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdxError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdxError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AdxError_UnsupportedFeature = @"UNSUPPORTED_FEATURE";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.assetError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_AssetDataIsMissing = @"ASSET_DATA_IS_MISSING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_CallCarrierSpecificShortNumberNotAllowed = @"CALL_CARRIER_SPECIFIC_SHORT_NUMBER_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_CallCustomerConsentForCallRecordingRequired = @"CALL_CUSTOMER_CONSENT_FOR_CALL_RECORDING_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_CallDisallowedNumberType = @"CALL_DISALLOWED_NUMBER_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_CallInvalidConversionAction = @"CALL_INVALID_CONVERSION_ACTION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_CallInvalidCountryCode = @"CALL_INVALID_COUNTRY_CODE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_CallInvalidDomesticPhoneNumberFormat = @"CALL_INVALID_DOMESTIC_PHONE_NUMBER_FORMAT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_CallInvalidPhoneNumber = @"CALL_INVALID_PHONE_NUMBER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_CallPhoneNumberNotSupportedForCountry = @"CALL_PHONE_NUMBER_NOT_SUPPORTED_FOR_COUNTRY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_CallPremiumRateNumberNotAllowed = @"CALL_PREMIUM_RATE_NUMBER_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_CallVanityPhoneNumberNotAllowed = @"CALL_VANITY_PHONE_NUMBER_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_CannotModifyAssetName = @"CANNOT_MODIFY_ASSET_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_CannotModifyAssetSource = @"CANNOT_MODIFY_ASSET_SOURCE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_CannotModifyAutomaticallyCreatedAsset = @"CANNOT_MODIFY_AUTOMATICALLY_CREATED_ASSET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_CustomerNotOnAllowlistForAppDeepLinkAssets = @"CUSTOMER_NOT_ON_ALLOWLIST_FOR_APP_DEEP_LINK_ASSETS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_CustomerNotOnAllowlistForAssetType = @"CUSTOMER_NOT_ON_ALLOWLIST_FOR_ASSET_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_CustomerNotOnAllowlistForMessageAssets = @"CUSTOMER_NOT_ON_ALLOWLIST_FOR_MESSAGE_ASSETS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_CustomerNotOnAllowlistForWhatsappMessageAssets = @"CUSTOMER_NOT_ON_ALLOWLIST_FOR_WHATSAPP_MESSAGE_ASSETS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_DuplicateAsset = @"DUPLICATE_ASSET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_DuplicateAssetName = @"DUPLICATE_ASSET_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_DuplicateAssetsWithDifferentFieldValue = @"DUPLICATE_ASSETS_WITH_DIFFERENT_FIELD_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_FieldCannotBeModifiedForAssetType = @"FIELD_CANNOT_BE_MODIFIED_FOR_ASSET_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_FieldIncompatibleWithAssetType = @"FIELD_INCOMPATIBLE_WITH_ASSET_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_InvalidAssetStatus = @"INVALID_ASSET_STATUS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_InvalidCallToActionText = @"INVALID_CALL_TO_ACTION_TEXT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_LeadFormInvalidFieldsCombination = @"LEAD_FORM_INVALID_FIELDS_COMBINATION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_LeadFormLegacyQualifyingQuestionsDisallowed = @"LEAD_FORM_LEGACY_QUALIFYING_QUESTIONS_DISALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_LeadFormLocationAnswerTypeDisallowed = @"LEAD_FORM_LOCATION_ANSWER_TYPE_DISALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_LeadFormMissingAgreement = @"LEAD_FORM_MISSING_AGREEMENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_MobileAppInvalidAppId = @"MOBILE_APP_INVALID_APP_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_MobileAppInvalidFinalUrlForAppDownloadUrl = @"MOBILE_APP_INVALID_FINAL_URL_FOR_APP_DOWNLOAD_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_NameConflictForAssetType = @"NAME_CONFLICT_FOR_ASSET_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_NameRequiredForAssetType = @"NAME_REQUIRED_FOR_ASSET_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_PageFeedInvalidLabelText = @"PAGE_FEED_INVALID_LABEL_TEXT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_PartnerPromotionIdTypeIncompatible = @"PARTNER_PROMOTION_ID_TYPE_INCOMPATIBLE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_PriceHeaderSameAsDescription = @"PRICE_HEADER_SAME_AS_DESCRIPTION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_PromotionBarcodeCannotContainLinks = @"PROMOTION_BARCODE_CANNOT_CONTAIN_LINKS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_PromotionBarcodeInvalidFormat = @"PROMOTION_BARCODE_INVALID_FORMAT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_PromotionCannotSetPercentOffAndMoneyAmountOff = @"PROMOTION_CANNOT_SET_PERCENT_OFF_AND_MONEY_AMOUNT_OFF";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_PromotionCannotSetPromotionCodeAndOrdersOverAmount = @"PROMOTION_CANNOT_SET_PROMOTION_CODE_AND_ORDERS_OVER_AMOUNT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_PromotionQrCodeCannotContainLinks = @"PROMOTION_QR_CODE_CANNOT_CONTAIN_LINKS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_PromotionQrCodeInvalidFormat = @"PROMOTION_QR_CODE_INVALID_FORMAT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_SchedulesCannotOverlap = @"SCHEDULES_CANNOT_OVERLAP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_TooManyDecimalPlacesSpecified = @"TOO_MANY_DECIMAL_PLACES_SPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetError_UnsupportedBarcodeType = @"UNSUPPORTED_BARCODE_TYPE";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.assetGenerationError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_AllOutputImagesFilteredOut = @"ALL_OUTPUT_IMAGES_FILTERED_OUT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_AllOutputImagesFilteredOutChildrenDepiction = @"ALL_OUTPUT_IMAGES_FILTERED_OUT_CHILDREN_DEPICTION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_AllOutputImagesFilteredOutSpecificPeople = @"ALL_OUTPUT_IMAGES_FILTERED_OUT_SPECIFIC_PEOPLE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_CampaignTypeRequired = @"CAMPAIGN_TYPE_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_ContextAdGroupAdNotFound = @"CONTEXT_AD_GROUP_AD_NOT_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_ContextAssetGroupNotFound = @"CONTEXT_ASSET_GROUP_NOT_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_ContextCampaignNotFound = @"CONTEXT_CAMPAIGN_NOT_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_FinalUrlRequired = @"FINAL_URL_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_FinalUrlSensitive = @"FINAL_URL_SENSITIVE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_FinalUrlUnavailable = @"FINAL_URL_UNAVAILABLE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_FinalUrlUnsupportedLanguage = @"FINAL_URL_UNSUPPORTED_LANGUAGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_FreeformPromptBrandContent = @"FREEFORM_PROMPT_BRAND_CONTENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_FreeformPromptInvalidLength = @"FREEFORM_PROMPT_INVALID_LENGTH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_FreeformPromptReferencesChildren = @"FREEFORM_PROMPT_REFERENCES_CHILDREN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_FreeformPromptReferencesSpecificPeople = @"FREEFORM_PROMPT_REFERENCES_SPECIFIC_PEOPLE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_FreeformPromptSensitive = @"FREEFORM_PROMPT_SENSITIVE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_FreeformPromptUnsupportedLanguage = @"FREEFORM_PROMPT_UNSUPPORTED_LANGUAGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_FreeformPromptViolatesAdsPolicy = @"FREEFORM_PROMPT_VIOLATES_ADS_POLICY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_GenerationContextMissingFinalUrl = @"GENERATION_CONTEXT_MISSING_FINAL_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_GenerationTypeRequired = @"GENERATION_TYPE_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_InputImageContainsBrandContent = @"INPUT_IMAGE_CONTAINS_BRAND_CONTENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_InputImageDepictsChildren = @"INPUT_IMAGE_DEPICTS_CHILDREN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_InputImageEmpty = @"INPUT_IMAGE_EMPTY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_InputImageFileSizeTooLarge = @"INPUT_IMAGE_FILE_SIZE_TOO_LARGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_InputImageRequired = @"INPUT_IMAGE_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_InputImageSensitive = @"INPUT_IMAGE_SENSITIVE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_InputImageUnsupportedImageType = @"INPUT_IMAGE_UNSUPPORTED_IMAGE_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_InputImageViolatesPolicy = @"INPUT_IMAGE_VIOLATES_POLICY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_KeywordInvalidLength = @"KEYWORD_INVALID_LENGTH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_NoAssetsGenerated = @"NO_ASSETS_GENERATED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_NoValidKeywords = @"NO_VALID_KEYWORDS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_TooManyKeywords = @"TOO_MANY_KEYWORDS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_UnsupportedCampaignType = @"UNSUPPORTED_CAMPAIGN_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_UnsupportedFieldType = @"UNSUPPORTED_FIELD_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGenerationError_UnsupportedFieldTypeForCampaignType = @"UNSUPPORTED_FIELD_TYPE_FOR_CAMPAIGN_TYPE";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.assetGroupAssetError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupAssetError_AdCustomizerNotSupported = @"AD_CUSTOMIZER_NOT_SUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupAssetError_DuplicateResource = @"DUPLICATE_RESOURCE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupAssetError_ExpandableTagsNotAllowedInDescription = @"EXPANDABLE_TAGS_NOT_ALLOWED_IN_DESCRIPTION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupAssetError_HotelPropertyAssetNotLinkedToCampaign = @"HOTEL_PROPERTY_ASSET_NOT_LINKED_TO_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupAssetError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupAssetError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.assetGroupError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupError_AdCustomizerNotSupported = @"AD_CUSTOMIZER_NOT_SUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupError_CannotAddAssetGroupForCampaignType = @"CANNOT_ADD_ASSET_GROUP_FOR_CAMPAIGN_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupError_CannotMutateAssetGroupForRemovedCampaign = @"CANNOT_MUTATE_ASSET_GROUP_FOR_REMOVED_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupError_CannotRemoveAllAssetGroupsFromCampaign = @"CANNOT_REMOVE_ALL_ASSET_GROUPS_FROM_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupError_DuplicateName = @"DUPLICATE_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupError_FinalUrlContainsInvalidDomainName = @"FINAL_URL_CONTAINS_INVALID_DOMAIN_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupError_FinalUrlRequired = @"FINAL_URL_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupError_FinalUrlShoppingMerchantHomePageUrlDomainsDiffer = @"FINAL_URL_SHOPPING_MERCHANT_HOME_PAGE_URL_DOMAINS_DIFFER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupError_NotEnoughBusinessNameAsset = @"NOT_ENOUGH_BUSINESS_NAME_ASSET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupError_NotEnoughDescriptionAsset = @"NOT_ENOUGH_DESCRIPTION_ASSET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupError_NotEnoughHeadlineAsset = @"NOT_ENOUGH_HEADLINE_ASSET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupError_NotEnoughLogoAsset = @"NOT_ENOUGH_LOGO_ASSET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupError_NotEnoughLongHeadlineAsset = @"NOT_ENOUGH_LONG_HEADLINE_ASSET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupError_NotEnoughMarketingImageAsset = @"NOT_ENOUGH_MARKETING_IMAGE_ASSET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupError_NotEnoughSquareMarketingImageAsset = @"NOT_ENOUGH_SQUARE_MARKETING_IMAGE_ASSET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupError_Path1RequiredWhenPath2IsSet = @"PATH1_REQUIRED_WHEN_PATH2_IS_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupError_ShortDescriptionRequired = @"SHORT_DESCRIPTION_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupError_UnsupportedLocalServicesCategory = @"UNSUPPORTED_LOCAL_SERVICES_CATEGORY";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.assetGroupListingGroupFilterError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupListingGroupFilterError_CannotRefineHierarchicalEverythingElse = @"CANNOT_REFINE_HIERARCHICAL_EVERYTHING_ELSE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupListingGroupFilterError_ChangingCaseValueWithChildren = @"CHANGING_CASE_VALUE_WITH_CHILDREN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupListingGroupFilterError_DifferentDimensionTypeBetweenSiblings = @"DIFFERENT_DIMENSION_TYPE_BETWEEN_SIBLINGS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupListingGroupFilterError_DimensionTypeNotAllowed = @"DIMENSION_TYPE_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupListingGroupFilterError_DuplicateWebpageFilterUnderAssetGroup = @"DUPLICATE_WEBPAGE_FILTER_UNDER_ASSET_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupListingGroupFilterError_FilterExclusionNotAllowed = @"FILTER_EXCLUSION_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupListingGroupFilterError_InvalidDimensionValue = @"INVALID_DIMENSION_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupListingGroupFilterError_InvalidProductBiddingCategory = @"INVALID_PRODUCT_BIDDING_CATEGORY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupListingGroupFilterError_ListingSourceNotAllowed = @"LISTING_SOURCE_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupListingGroupFilterError_MultipleListingSources = @"MULTIPLE_LISTING_SOURCES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupListingGroupFilterError_MultipleOperationsOnOneNode = @"MULTIPLE_OPERATIONS_ON_ONE_NODE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupListingGroupFilterError_MultipleRoots = @"MULTIPLE_ROOTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupListingGroupFilterError_MultipleWebpageConditionTypesNotAllowed = @"MULTIPLE_WEBPAGE_CONDITION_TYPES_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupListingGroupFilterError_MultipleWebpageTypesPerAssetGroup = @"MULTIPLE_WEBPAGE_TYPES_PER_ASSET_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupListingGroupFilterError_MustRefineHierarchicalParentType = @"MUST_REFINE_HIERARCHICAL_PARENT_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupListingGroupFilterError_PageFeedFilterHasParent = @"PAGE_FEED_FILTER_HAS_PARENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupListingGroupFilterError_RetailInvalidSharedSetType = @"RETAIL_INVALID_SHARED_SET_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupListingGroupFilterError_SameDimensionTypeBetweenAncestors = @"SAME_DIMENSION_TYPE_BETWEEN_ANCESTORS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupListingGroupFilterError_SameDimensionValueBetweenSiblings = @"SAME_DIMENSION_VALUE_BETWEEN_SIBLINGS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupListingGroupFilterError_SubdivisionHasChildren = @"SUBDIVISION_HAS_CHILDREN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupListingGroupFilterError_SubdivisionMustHaveEverythingElseChild = @"SUBDIVISION_MUST_HAVE_EVERYTHING_ELSE_CHILD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupListingGroupFilterError_TreeTooDeep = @"TREE_TOO_DEEP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupListingGroupFilterError_TreeWasInvalidBeforeMutation = @"TREE_WAS_INVALID_BEFORE_MUTATION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupListingGroupFilterError_UnitCannotHaveChildren = @"UNIT_CANNOT_HAVE_CHILDREN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupListingGroupFilterError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupListingGroupFilterError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.assetGroupSignalError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupSignalError_AudienceWithWrongAssetGroupId = @"AUDIENCE_WITH_WRONG_ASSET_GROUP_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupSignalError_CannotRemoveAllSignals = @"CANNOT_REMOVE_ALL_SIGNALS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupSignalError_SearchThemePolicyViolation = @"SEARCH_THEME_POLICY_VIOLATION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupSignalError_TooManyWords = @"TOO_MANY_WORDS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupSignalError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetGroupSignalError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.assetLinkError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetLinkError_BrandAssetsNotLinkedAtAssetGroupLevel = @"BRAND_ASSETS_NOT_LINKED_AT_ASSET_GROUP_LEVEL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetLinkError_BrandAssetsNotLinkedAtCampaignLevel = @"BRAND_ASSETS_NOT_LINKED_AT_CAMPAIGN_LEVEL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetLinkError_CannotCreateAutomaticallyCreatedLinks = @"CANNOT_CREATE_AUTOMATICALLY_CREATED_LINKS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetLinkError_CannotLinkLocationLeadFormWithoutLocationAsset = @"CANNOT_LINK_LOCATION_LEAD_FORM_WITHOUT_LOCATION_ASSET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetLinkError_CannotLinkToAutomaticallyCreatedAsset = @"CANNOT_LINK_TO_AUTOMATICALLY_CREATED_ASSET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetLinkError_CannotModifyAssetLinkSource = @"CANNOT_MODIFY_ASSET_LINK_SOURCE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetLinkError_CustomerNotVerified = @"CUSTOMER_NOT_VERIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetLinkError_ExcludedParentFieldType = @"EXCLUDED_PARENT_FIELD_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetLinkError_FieldTypeIncompatibleWithAssetType = @"FIELD_TYPE_INCOMPATIBLE_WITH_ASSET_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetLinkError_FieldTypeIncompatibleWithCampaignType = @"FIELD_TYPE_INCOMPATIBLE_WITH_CAMPAIGN_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetLinkError_ImageNotWithinSpecifiedDimensionRange = @"IMAGE_NOT_WITHIN_SPECIFIED_DIMENSION_RANGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetLinkError_IncompatibleAdvertisingChannelType = @"INCOMPATIBLE_ADVERTISING_CHANNEL_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetLinkError_InvalidPinnedField = @"INVALID_PINNED_FIELD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetLinkError_InvalidStatus = @"INVALID_STATUS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetLinkError_MediaBundleAssetFileSizeTooLarge = @"MEDIA_BUNDLE_ASSET_FILE_SIZE_TOO_LARGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetLinkError_NotEnoughAvailableAssetLinksForValidCombination = @"NOT_ENOUGH_AVAILABLE_ASSET_LINKS_FOR_VALID_COMBINATION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetLinkError_NotEnoughAvailableAssetLinksWithFallback = @"NOT_ENOUGH_AVAILABLE_ASSET_LINKS_WITH_FALLBACK";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetLinkError_NotEnoughAvailableAssetLinksWithFallbackForValidCombination = @"NOT_ENOUGH_AVAILABLE_ASSET_LINKS_WITH_FALLBACK_FOR_VALID_COMBINATION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetLinkError_PinningUnsupported = @"PINNING_UNSUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetLinkError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetLinkError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetLinkError_UnsupportedCallToAction = @"UNSUPPORTED_CALL_TO_ACTION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetLinkError_UnsupportedFieldType = @"UNSUPPORTED_FIELD_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetLinkError_YoutubeVideoDurationNotDefined = @"YOUTUBE_VIDEO_DURATION_NOT_DEFINED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetLinkError_YoutubeVideoRemoved = @"YOUTUBE_VIDEO_REMOVED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetLinkError_YoutubeVideoTooLong = @"YOUTUBE_VIDEO_TOO_LONG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetLinkError_YoutubeVideoTooShort = @"YOUTUBE_VIDEO_TOO_SHORT";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.assetSetAssetError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetSetAssetError_DuplicateExternalKey = @"DUPLICATE_EXTERNAL_KEY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetSetAssetError_InvalidAssetSetType = @"INVALID_ASSET_SET_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetSetAssetError_InvalidAssetType = @"INVALID_ASSET_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetSetAssetError_ParentLinkageDoesNotExist = @"PARENT_LINKAGE_DOES_NOT_EXIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetSetAssetError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetSetAssetError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.assetSetError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetSetError_AssetSetSourceIncompatibleWithParentAssetSet = @"ASSET_SET_SOURCE_INCOMPATIBLE_WITH_PARENT_ASSET_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetSetError_AssetSetTypeCannotBeLinkedToCustomer = @"ASSET_SET_TYPE_CANNOT_BE_LINKED_TO_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetSetError_CannotDeleteAsEnabledLinkagesExist = @"CANNOT_DELETE_AS_ENABLED_LINKAGES_EXIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetSetError_DuplicateAssetSetName = @"DUPLICATE_ASSET_SET_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetSetError_InvalidChainIds = @"INVALID_CHAIN_IDS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetSetError_InvalidParentAssetSetType = @"INVALID_PARENT_ASSET_SET_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetSetError_InvalidPlaceIds = @"INVALID_PLACE_IDS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetSetError_LocationSyncAssetSetDoesNotSupportRelationshipType = @"LOCATION_SYNC_ASSET_SET_DOES_NOT_SUPPORT_RELATIONSHIP_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetSetError_NotUniqueEnabledLocationSyncTypedAssetSet = @"NOT_UNIQUE_ENABLED_LOCATION_SYNC_TYPED_ASSET_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetSetError_OauthInfoInvalid = @"OAUTH_INFO_INVALID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetSetError_OauthInfoMissing = @"OAUTH_INFO_MISSING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetSetError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetSetError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.assetSetLinkError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetSetLinkError_AssetSetLinkCannotBeRemoved = @"ASSET_SET_LINK_CANNOT_BE_REMOVED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetSetLinkError_DuplicateAssetSetLink = @"DUPLICATE_ASSET_SET_LINK";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetSetLinkError_DuplicateFeedLink = @"DUPLICATE_FEED_LINK";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetSetLinkError_IncompatibleAdvertisingChannelType = @"INCOMPATIBLE_ADVERTISING_CHANNEL_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetSetLinkError_IncompatibleAssetSetTypeWithCampaignType = @"INCOMPATIBLE_ASSET_SET_TYPE_WITH_CAMPAIGN_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetSetLinkError_LocationAssetDoesNotMatchCampaignListingId = @"LOCATION_ASSET_DOES_NOT_MATCH_CAMPAIGN_LISTING_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetSetLinkError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AssetSetLinkError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.audienceError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AudienceError_AudienceSegmentNotFound = @"AUDIENCE_SEGMENT_NOT_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AudienceError_AudienceSegmentTypeNotSupported = @"AUDIENCE_SEGMENT_TYPE_NOT_SUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AudienceError_CannotChangeFromCustomerToAssetGroupScope = @"CANNOT_CHANGE_FROM_CUSTOMER_TO_ASSET_GROUP_SCOPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AudienceError_DimensionInvalid = @"DIMENSION_INVALID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AudienceError_DuplicateAudienceSegment = @"DUPLICATE_AUDIENCE_SEGMENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AudienceError_InUse = @"IN_USE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AudienceError_MissingAssetGroupId = @"MISSING_ASSET_GROUP_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AudienceError_NameAlreadyInUse = @"NAME_ALREADY_IN_USE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AudienceError_TooManyDimensionsOfSameType = @"TOO_MANY_DIMENSIONS_OF_SAME_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AudienceError_TooManySegments = @"TOO_MANY_SEGMENTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AudienceError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AudienceError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.audienceInsightsError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AudienceInsightsError_DimensionIncompatibleWithTopicAudienceCombinations = @"DIMENSION_INCOMPATIBLE_WITH_TOPIC_AUDIENCE_COMBINATIONS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AudienceInsightsError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AudienceInsightsError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.authenticationError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthenticationError_AdvancedProtectionNotEnrolled = @"ADVANCED_PROTECTION_NOT_ENROLLED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthenticationError_AuthenticationError = @"AUTHENTICATION_ERROR";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthenticationError_ClientCustomerIdInvalid = @"CLIENT_CUSTOMER_ID_INVALID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthenticationError_CustomerNotFound = @"CUSTOMER_NOT_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthenticationError_DeveloperTokenInvalid = @"DEVELOPER_TOKEN_INVALID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthenticationError_GoogleAccountAuthenticationFailed = @"GOOGLE_ACCOUNT_AUTHENTICATION_FAILED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthenticationError_GoogleAccountCookieInvalid = @"GOOGLE_ACCOUNT_COOKIE_INVALID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthenticationError_GoogleAccountDeleted = @"GOOGLE_ACCOUNT_DELETED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthenticationError_GoogleAccountUserAndAdsUserMismatch = @"GOOGLE_ACCOUNT_USER_AND_ADS_USER_MISMATCH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthenticationError_InvalidEmailAddress = @"INVALID_EMAIL_ADDRESS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthenticationError_LoginCookieInvalid = @"LOGIN_COOKIE_INVALID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthenticationError_LoginCookieRequired = @"LOGIN_COOKIE_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthenticationError_NotAdsUser = @"NOT_ADS_USER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthenticationError_OauthTokenDisabled = @"OAUTH_TOKEN_DISABLED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthenticationError_OauthTokenExpired = @"OAUTH_TOKEN_EXPIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthenticationError_OauthTokenHeaderInvalid = @"OAUTH_TOKEN_HEADER_INVALID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthenticationError_OauthTokenInvalid = @"OAUTH_TOKEN_INVALID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthenticationError_OauthTokenRevoked = @"OAUTH_TOKEN_REVOKED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthenticationError_OrganizationNotApproved = @"ORGANIZATION_NOT_APPROVED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthenticationError_OrganizationNotAssociatedWithDeveloperToken = @"ORGANIZATION_NOT_ASSOCIATED_WITH_DEVELOPER_TOKEN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthenticationError_OrganizationNotRecognized = @"ORGANIZATION_NOT_RECOGNIZED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthenticationError_TwoStepVerificationNotEnrolled = @"TWO_STEP_VERIFICATION_NOT_ENROLLED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthenticationError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthenticationError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthenticationError_UserIdInvalid = @"USER_ID_INVALID";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.authorizationError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthorizationError_AccessDeniedForAccountType = @"ACCESS_DENIED_FOR_ACCOUNT_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthorizationError_ActionNotPermitted = @"ACTION_NOT_PERMITTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthorizationError_ActionNotPermittedForSuspendedAccount = @"ACTION_NOT_PERMITTED_FOR_SUSPENDED_ACCOUNT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthorizationError_AuthorizationError = @"AUTHORIZATION_ERROR";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthorizationError_CloudProjectNotApprovedForProduction = @"CLOUD_PROJECT_NOT_APPROVED_FOR_PRODUCTION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthorizationError_CloudProjectNotUnderOrganization = @"CLOUD_PROJECT_NOT_UNDER_ORGANIZATION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthorizationError_CustomerNotEnabled = @"CUSTOMER_NOT_ENABLED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthorizationError_DeveloperTokenNotApproved = @"DEVELOPER_TOKEN_NOT_APPROVED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthorizationError_DeveloperTokenNotOnAllowlist = @"DEVELOPER_TOKEN_NOT_ON_ALLOWLIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthorizationError_DeveloperTokenProhibited = @"DEVELOPER_TOKEN_PROHIBITED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthorizationError_IncompleteSignup = @"INCOMPLETE_SIGNUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthorizationError_InvalidLoginCustomerIdServingCustomerIdCombination = @"INVALID_LOGIN_CUSTOMER_ID_SERVING_CUSTOMER_ID_COMBINATION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthorizationError_MetricAccessDenied = @"METRIC_ACCESS_DENIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthorizationError_MissingTos = @"MISSING_TOS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthorizationError_ProjectDisabled = @"PROJECT_DISABLED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthorizationError_SearchAds360MutateAllowlistDenied = @"SEARCH_ADS360_MUTATE_ALLOWLIST_DENIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthorizationError_SearchAds360MutateFieldDenied = @"SEARCH_ADS360_MUTATE_FIELD_DENIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthorizationError_SearchAds360OtherEngineMutateDenied = @"SEARCH_ADS360_OTHER_ENGINE_MUTATE_DENIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthorizationError_ServiceAccessDenied = @"SERVICE_ACCESS_DENIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthorizationError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthorizationError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AuthorizationError_UserPermissionDenied = @"USER_PERMISSION_DENIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.automaticallyCreatedAssetRemovalError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AutomaticallyCreatedAssetRemovalError_AdDoesNotExist = @"AD_DOES_NOT_EXIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AutomaticallyCreatedAssetRemovalError_AssetDoesNotExist = @"ASSET_DOES_NOT_EXIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AutomaticallyCreatedAssetRemovalError_AssetFieldTypeDoesNotMatch = @"ASSET_FIELD_TYPE_DOES_NOT_MATCH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AutomaticallyCreatedAssetRemovalError_InvalidAdType = @"INVALID_AD_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AutomaticallyCreatedAssetRemovalError_NotAnAutomaticallyCreatedAsset = @"NOT_AN_AUTOMATICALLY_CREATED_ASSET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AutomaticallyCreatedAssetRemovalError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_AutomaticallyCreatedAssetRemovalError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.batchJobError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BatchJobError_AssetGroupAndAssetGroupAssetTransactionFailure = @"ASSET_GROUP_AND_ASSET_GROUP_ASSET_TRANSACTION_FAILURE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BatchJobError_AssetGroupListingGroupFilterTransactionFailure = @"ASSET_GROUP_LISTING_GROUP_FILTER_TRANSACTION_FAILURE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BatchJobError_CampaignAndCampaignAssetTransactionFailure = @"CAMPAIGN_AND_CAMPAIGN_ASSET_TRANSACTION_FAILURE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BatchJobError_CannotListResults = @"CANNOT_LIST_RESULTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BatchJobError_CannotModifyJobAfterJobStartsRunning = @"CANNOT_MODIFY_JOB_AFTER_JOB_STARTS_RUNNING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BatchJobError_CanOnlyRemovePendingJob = @"CAN_ONLY_REMOVE_PENDING_JOB";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BatchJobError_EmptyOperations = @"EMPTY_OPERATIONS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BatchJobError_InvalidPageSize = @"INVALID_PAGE_SIZE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BatchJobError_InvalidSequenceToken = @"INVALID_SEQUENCE_TOKEN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BatchJobError_RequestTooLarge = @"REQUEST_TOO_LARGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BatchJobError_ResultsNotReady = @"RESULTS_NOT_READY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BatchJobError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BatchJobError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.benchmarksError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BenchmarksError_MaxQueryComplexityExceeded = @"MAX_QUERY_COMPLEXITY_EXCEEDED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BenchmarksError_NoMetricsFound = @"NO_METRICS_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BenchmarksError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BenchmarksError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.biddingError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingError_BiddingStrategyAndBudgetMustBeAligned = @"BIDDING_STRATEGY_AND_BUDGET_MUST_BE_ALIGNED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingError_BiddingStrategyAndBudgetMustBeAttachedToTheSameCampaignsToAlign = @"BIDDING_STRATEGY_AND_BUDGET_MUST_BE_ATTACHED_TO_THE_SAME_CAMPAIGNS_TO_ALIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingError_BiddingStrategyAndBudgetMustBeRemovedTogether = @"BIDDING_STRATEGY_AND_BUDGET_MUST_BE_REMOVED_TOGETHER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingError_BiddingStrategyNotAllowedForSearchOnlyCampaigns = @"BIDDING_STRATEGY_NOT_ALLOWED_FOR_SEARCH_ONLY_CAMPAIGNS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingError_BiddingStrategyNotAvailableForAccountType = @"BIDDING_STRATEGY_NOT_AVAILABLE_FOR_ACCOUNT_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingError_BiddingStrategyNotSupportedInDraftsOrExperiments = @"BIDDING_STRATEGY_NOT_SUPPORTED_IN_DRAFTS_OR_EXPERIMENTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingError_BiddingStrategyNotSupportedWithAdSchedule = @"BIDDING_STRATEGY_NOT_SUPPORTED_WITH_AD_SCHEDULE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingError_BiddingStrategyTransitionNotAllowed = @"BIDDING_STRATEGY_TRANSITION_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingError_BiddingStrategyTypeDoesNotSupportProductTypeAdgroupCriterion = @"BIDDING_STRATEGY_TYPE_DOES_NOT_SUPPORT_PRODUCT_TYPE_ADGROUP_CRITERION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingError_BiddingStrategyTypeIncompatibleWithSharedBudget = @"BIDDING_STRATEGY_TYPE_INCOMPATIBLE_WITH_SHARED_BUDGET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingError_BidTooBig = @"BID_TOO_BIG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingError_BidTooManyFractionalDigits = @"BID_TOO_MANY_FRACTIONAL_DIGITS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingError_BidTooSmall = @"BID_TOO_SMALL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingError_CannotAttachBiddingStrategyToCampaign = @"CANNOT_ATTACH_BIDDING_STRATEGY_TO_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingError_CannotCreateCampaignWithBiddingStrategy = @"CANNOT_CREATE_CAMPAIGN_WITH_BIDDING_STRATEGY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingError_CannotTargetContentNetworkOnlyWithCampaignLevelPopBiddingStrategy = @"CANNOT_TARGET_CONTENT_NETWORK_ONLY_WITH_CAMPAIGN_LEVEL_POP_BIDDING_STRATEGY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingError_CpcBidFloorMicrosGreaterThanCpcBidCeilingMicros = @"CPC_BID_FLOOR_MICROS_GREATER_THAN_CPC_BID_CEILING_MICROS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingError_InvalidAnonymousBiddingStrategyType = @"INVALID_ANONYMOUS_BIDDING_STRATEGY_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingError_InvalidBid = @"INVALID_BID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingError_InvalidBiddingStrategyType = @"INVALID_BIDDING_STRATEGY_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingError_InvalidDomainName = @"INVALID_DOMAIN_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingError_NotCompatibleWithPaymentMode = @"NOT_COMPATIBLE_WITH_PAYMENT_MODE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingError_PayPerConversionNotAllowedWithTargetCpa = @"PAY_PER_CONVERSION_NOT_ALLOWED_WITH_TARGET_CPA";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingError_PayPerConversionNotAvailableForCustomer = @"PAY_PER_CONVERSION_NOT_AVAILABLE_FOR_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingError_TargetRoasTolerancePercentMillisMustBeInteger = @"TARGET_ROAS_TOLERANCE_PERCENT_MILLIS_MUST_BE_INTEGER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.biddingStrategyError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingStrategyError_BiddingStrategyNotSupported = @"BIDDING_STRATEGY_NOT_SUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingStrategyError_CannotAttachBiddingStrategyToNonPortfolioGroup = @"CANNOT_ATTACH_BIDDING_STRATEGY_TO_NON_PORTFOLIO_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingStrategyError_CannotAttachPortfolioGroupToPortfolioGroup = @"CANNOT_ATTACH_PORTFOLIO_GROUP_TO_PORTFOLIO_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingStrategyError_CannotChangeBiddingStrategyType = @"CANNOT_CHANGE_BIDDING_STRATEGY_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingStrategyError_CannotRemoveAssociatedStrategy = @"CANNOT_REMOVE_ASSOCIATED_STRATEGY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingStrategyError_DifferentAuctionTimeBiddingStatusInPortfolioGroup = @"DIFFERENT_AUCTION_TIME_BIDDING_STATUS_IN_PORTFOLIO_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingStrategyError_DifferentBiddingStrategyTypeInPortfolioGroup = @"DIFFERENT_BIDDING_STRATEGY_TYPE_IN_PORTFOLIO_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingStrategyError_DifferentCurrencyInPortfolioGroup = @"DIFFERENT_CURRENCY_IN_PORTFOLIO_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingStrategyError_DuplicateName = @"DUPLICATE_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingStrategyError_IncompatibleBiddingStrategyAndBiddingStrategyGoalType = @"INCOMPATIBLE_BIDDING_STRATEGY_AND_BIDDING_STRATEGY_GOAL_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingStrategyError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BiddingStrategyError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.billingSetupError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BillingSetupError_BillingSetupInProgress = @"BILLING_SETUP_IN_PROGRESS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BillingSetupError_BillingSetupNotPermittedForCustomerCategory = @"BILLING_SETUP_NOT_PERMITTED_FOR_CUSTOMER_CATEGORY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BillingSetupError_BillingSetupNotPermittedForCustomerStatus = @"BILLING_SETUP_NOT_PERMITTED_FOR_CUSTOMER_STATUS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BillingSetupError_CannotChangeBillingToSamePaymentsAccount = @"CANNOT_CHANGE_BILLING_TO_SAME_PAYMENTS_ACCOUNT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BillingSetupError_CannotRemoveStartedBillingSetup = @"CANNOT_REMOVE_STARTED_BILLING_SETUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BillingSetupError_CannotUseExistingAndNewAccount = @"CANNOT_USE_EXISTING_AND_NEW_ACCOUNT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BillingSetupError_ChangeOfBillToInProgress = @"CHANGE_OF_BILL_TO_IN_PROGRESS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BillingSetupError_CustomerNeedsInternalApproval = @"CUSTOMER_NEEDS_INTERNAL_APPROVAL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BillingSetupError_FutureStartTimeProhibited = @"FUTURE_START_TIME_PROHIBITED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BillingSetupError_InvalidPaymentsAccount = @"INVALID_PAYMENTS_ACCOUNT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BillingSetupError_InvalidStartTimeType = @"INVALID_START_TIME_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BillingSetupError_NoSignupPermission = @"NO_SIGNUP_PERMISSION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BillingSetupError_PaymentsAccountIneligible = @"PAYMENTS_ACCOUNT_INELIGIBLE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BillingSetupError_PaymentsAccountIneligibleCurrencyCodeMismatch = @"PAYMENTS_ACCOUNT_INELIGIBLE_CURRENCY_CODE_MISMATCH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BillingSetupError_PaymentsAccountNotFound = @"PAYMENTS_ACCOUNT_NOT_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BillingSetupError_PaymentsProfileIneligible = @"PAYMENTS_PROFILE_INELIGIBLE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BillingSetupError_PaymentsProfileNeedsServiceAgreementAcceptance = @"PAYMENTS_PROFILE_NEEDS_SERVICE_AGREEMENT_ACCEPTANCE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BillingSetupError_PaymentsProfileNotFound = @"PAYMENTS_PROFILE_NOT_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BillingSetupError_ThirdPartyAlreadyHasBilling = @"THIRD_PARTY_ALREADY_HAS_BILLING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BillingSetupError_TooManyBillingSetupsForPaymentsAccount = @"TOO_MANY_BILLING_SETUPS_FOR_PAYMENTS_ACCOUNT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BillingSetupError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BillingSetupError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.brandGuidelinesMigrationError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BrandGuidelinesMigrationError_AutoPopulateBrandAssetsRequiredWhenBrandAssetsOmitted = @"AUTO_POPULATE_BRAND_ASSETS_REQUIRED_WHEN_BRAND_ASSETS_OMITTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BrandGuidelinesMigrationError_BrandGuidelinesAlreadyEnabled = @"BRAND_GUIDELINES_ALREADY_ENABLED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BrandGuidelinesMigrationError_BrandGuidelinesLogoLimitExceeded = @"BRAND_GUIDELINES_LOGO_LIMIT_EXCEEDED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BrandGuidelinesMigrationError_CannotAutoPopulateBrandAssetsWhenBrandAssetsProvided = @"CANNOT_AUTO_POPULATE_BRAND_ASSETS_WHEN_BRAND_ASSETS_PROVIDED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BrandGuidelinesMigrationError_CannotEnableBrandGuidelinesForRemovedCampaign = @"CANNOT_ENABLE_BRAND_GUIDELINES_FOR_REMOVED_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BrandGuidelinesMigrationError_TooManyEnableOperations = @"TOO_MANY_ENABLE_OPERATIONS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BrandGuidelinesMigrationError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BrandGuidelinesMigrationError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.businessProfileLocationSyncError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BusinessProfileLocationSyncError_AccountRemoved = @"ACCOUNT_REMOVED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BusinessProfileLocationSyncError_EmailInvalid = @"EMAIL_INVALID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BusinessProfileLocationSyncError_NoPermissionToAccessLocationAccount = @"NO_PERMISSION_TO_ACCESS_LOCATION_ACCOUNT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BusinessProfileLocationSyncError_OauthTokenInvalid = @"OAUTH_TOKEN_INVALID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BusinessProfileLocationSyncError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_BusinessProfileLocationSyncError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.campaignBudgetError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignBudgetError_BudgetAmountMustBeUnsetForCustomBudgetPeriod = @"BUDGET_AMOUNT_MUST_BE_UNSET_FOR_CUSTOM_BUDGET_PERIOD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignBudgetError_BudgetBelowPerDayMinimum = @"BUDGET_BELOW_PER_DAY_MINIMUM";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignBudgetError_CampaignBudgetCannotBeShared = @"CAMPAIGN_BUDGET_CANNOT_BE_SHARED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignBudgetError_CampaignBudgetInUse = @"CAMPAIGN_BUDGET_IN_USE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignBudgetError_CampaignBudgetPeriodNotAvailable = @"CAMPAIGN_BUDGET_PERIOD_NOT_AVAILABLE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignBudgetError_CampaignBudgetRemoved = @"CAMPAIGN_BUDGET_REMOVED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignBudgetError_CannotModifyFieldOfImplicitlySharedCampaignBudget = @"CANNOT_MODIFY_FIELD_OF_IMPLICITLY_SHARED_CAMPAIGN_BUDGET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignBudgetError_CannotUpdateCampaignBudgetToExplicitlyShared = @"CANNOT_UPDATE_CAMPAIGN_BUDGET_TO_EXPLICITLY_SHARED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignBudgetError_CannotUpdateCampaignBudgetToExplicitlySharedWithoutName = @"CANNOT_UPDATE_CAMPAIGN_BUDGET_TO_EXPLICITLY_SHARED_WITHOUT_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignBudgetError_CannotUpdateCampaignBudgetToImplicitlyShared = @"CANNOT_UPDATE_CAMPAIGN_BUDGET_TO_IMPLICITLY_SHARED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignBudgetError_CannotUseAcceleratedDeliveryMode = @"CANNOT_USE_ACCELERATED_DELIVERY_MODE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignBudgetError_CannotUseImplicitlySharedCampaignBudgetWithMultipleCampaigns = @"CANNOT_USE_IMPLICITLY_SHARED_CAMPAIGN_BUDGET_WITH_MULTIPLE_CAMPAIGNS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignBudgetError_DuplicateName = @"DUPLICATE_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignBudgetError_InvalidPeriod = @"INVALID_PERIOD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignBudgetError_MoneyAmountInWrongCurrency = @"MONEY_AMOUNT_IN_WRONG_CURRENCY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignBudgetError_MoneyAmountLessThanCurrencyMinimumCpc = @"MONEY_AMOUNT_LESS_THAN_CURRENCY_MINIMUM_CPC";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignBudgetError_MoneyAmountTooLarge = @"MONEY_AMOUNT_TOO_LARGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignBudgetError_NegativeMoneyAmount = @"NEGATIVE_MONEY_AMOUNT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignBudgetError_NonMultipleOfMinimumCurrencyUnit = @"NON_MULTIPLE_OF_MINIMUM_CURRENCY_UNIT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignBudgetError_TotalBudgetAmountMustBeUnsetForBudgetPeriodDaily = @"TOTAL_BUDGET_AMOUNT_MUST_BE_UNSET_FOR_BUDGET_PERIOD_DAILY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignBudgetError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignBudgetError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.campaignConversionGoalError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignConversionGoalError_CannotUnlinkLocalServicesGoalFromLocalServicesCampaign = @"CANNOT_UNLINK_LOCAL_SERVICES_GOAL_FROM_LOCAL_SERVICES_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignConversionGoalError_CannotUseCampaignGoalForSearchAds360ManagedCampaign = @"CANNOT_USE_CAMPAIGN_GOAL_FOR_SEARCH_ADS_360_MANAGED_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignConversionGoalError_CannotUseStoreSaleGoalForPerformanceMaxCampaign = @"CANNOT_USE_STORE_SALE_GOAL_FOR_PERFORMANCE_MAX_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignConversionGoalError_GoalNotAllowedForLocalServicesCampaign = @"GOAL_NOT_ALLOWED_FOR_LOCAL_SERVICES_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignConversionGoalError_LocalServicesGoalNotAllowedForNonLocalServicesCampaign = @"LOCAL_SERVICES_GOAL_NOT_ALLOWED_FOR_NON_LOCAL_SERVICES_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignConversionGoalError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignConversionGoalError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.campaignCriterionError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCriterionError_AtLeastOneLocalServiceIdCriterionRequiredForLocalServicesCampaign = @"AT_LEAST_ONE_LOCAL_SERVICE_ID_CRITERION_REQUIRED_FOR_LOCAL_SERVICES_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCriterionError_AtLeastOnePositiveLocationRequiredForLocalServicesCampaign = @"AT_LEAST_ONE_POSITIVE_LOCATION_REQUIRED_FOR_LOCAL_SERVICES_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCriterionError_CannotAddExistingField = @"CANNOT_ADD_EXISTING_FIELD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCriterionError_CannotAddOrRemoveLocationForLocalServicesCampaign = @"CANNOT_ADD_OR_REMOVE_LOCATION_FOR_LOCAL_SERVICES_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCriterionError_CannotAttachBrandListToNonQualifiedSearchCampaign = @"CANNOT_ATTACH_BRAND_LIST_TO_NON_QUALIFIED_SEARCH_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCriterionError_CannotExcludeCriteriaType = @"CANNOT_EXCLUDE_CRITERIA_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCriterionError_CannotRemoveAllLocationsDueToTooManyCountryExclusions = @"CANNOT_REMOVE_ALL_LOCATIONS_DUE_TO_TOO_MANY_COUNTRY_EXCLUSIONS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCriterionError_CannotRemoveAllLocationsFromLocalServicesPmaxCampaign = @"CANNOT_REMOVE_ALL_LOCATIONS_FROM_LOCAL_SERVICES_PMAX_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCriterionError_CannotSetNegativeKeywordThemeConstantCriterion = @"CANNOT_SET_NEGATIVE_KEYWORD_THEME_CONSTANT_CRITERION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCriterionError_CannotSetStatusForCriteriaType = @"CANNOT_SET_STATUS_FOR_CRITERIA_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCriterionError_CannotSetStatusForExcludedCriteria = @"CANNOT_SET_STATUS_FOR_EXCLUDED_CRITERIA";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCriterionError_CannotTargetAndExclude = @"CANNOT_TARGET_AND_EXCLUDE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCriterionError_CannotTargetBothProximityAndLocationCriteriaForSmartCampaign = @"CANNOT_TARGET_BOTH_PROXIMITY_AND_LOCATION_CRITERIA_FOR_SMART_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCriterionError_CannotTargetCountryForLocalServicesCampaign = @"CANNOT_TARGET_COUNTRY_FOR_LOCAL_SERVICES_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCriterionError_CannotTargetMultipleProximityCriteriaForSmartCampaign = @"CANNOT_TARGET_MULTIPLE_PROXIMITY_CRITERIA_FOR_SMART_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCriterionError_CannotUpdateNegativeCriterion = @"CANNOT_UPDATE_NEGATIVE_CRITERION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCriterionError_ConcreteTypeRequired = @"CONCRETE_TYPE_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCriterionError_InvalidKeywordThemeConstant = @"INVALID_KEYWORD_THEME_CONSTANT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCriterionError_InvalidPlacementUrl = @"INVALID_PLACEMENT_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCriterionError_InvalidVideoLineupId = @"INVALID_VIDEO_LINEUP_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCriterionError_LocalServiceIdNotFoundForCategory = @"LOCAL_SERVICE_ID_NOT_FOUND_FOR_CATEGORY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCriterionError_LocationInvalidForLocalServicesCampaign = @"LOCATION_INVALID_FOR_LOCAL_SERVICES_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCriterionError_LocationNotInHomeCountryForLocalServicesCampaign = @"LOCATION_NOT_IN_HOME_COUNTRY_FOR_LOCAL_SERVICES_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCriterionError_LocationNotLaunchedForLocalServicesCampaign = @"LOCATION_NOT_LAUNCHED_FOR_LOCAL_SERVICES_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCriterionError_MissingKeywordThemeConstantOrFreeFormKeywordTheme = @"MISSING_KEYWORD_THEME_CONSTANT_OR_FREE_FORM_KEYWORD_THEME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCriterionError_OperatorNotSupportedForCriterionType = @"OPERATOR_NOT_SUPPORTED_FOR_CRITERION_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCriterionError_ShoppingCampaignSalesCountryNotSupportedForSalesChannel = @"SHOPPING_CAMPAIGN_SALES_COUNTRY_NOT_SUPPORTED_FOR_SALES_CHANNEL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCriterionError_TooManyOperations = @"TOO_MANY_OPERATIONS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCriterionError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCriterionError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.campaignCustomizerError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCustomizerError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignCustomizerError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.campaignDraftError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignDraftError_CampaignCannotCreateDraft = @"CAMPAIGN_CANNOT_CREATE_DRAFT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignDraftError_CustomerCannotCreateDraft = @"CUSTOMER_CANNOT_CREATE_DRAFT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignDraftError_DuplicateDraftName = @"DUPLICATE_DRAFT_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignDraftError_InvalidDraftChange = @"INVALID_DRAFT_CHANGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignDraftError_InvalidStatusTransition = @"INVALID_STATUS_TRANSITION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignDraftError_InvalidStatusTransitionFromPromoted = @"INVALID_STATUS_TRANSITION_FROM_PROMOTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignDraftError_InvalidStatusTransitionFromPromoteFailed = @"INVALID_STATUS_TRANSITION_FROM_PROMOTE_FAILED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignDraftError_InvalidStatusTransitionFromRemoved = @"INVALID_STATUS_TRANSITION_FROM_REMOVED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignDraftError_ListErrorsForPromotedDraftOnly = @"LIST_ERRORS_FOR_PROMOTED_DRAFT_ONLY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignDraftError_MaxNumberOfDraftsPerCampaignReached = @"MAX_NUMBER_OF_DRAFTS_PER_CAMPAIGN_REACHED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignDraftError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignDraftError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.campaignError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_AdvertisingChannelTypeNotAvailableForAccountType = @"ADVERTISING_CHANNEL_TYPE_NOT_AVAILABLE_FOR_ACCOUNT_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_AiMaxMustBeEnabled = @"AI_MAX_MUST_BE_ENABLED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_AppIdMustMatchConversionActionAppId = @"APP_ID_MUST_MATCH_CONVERSION_ACTION_APP_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_AppNotAvailableToCreateAppPreRegistrationCampaign = @"APP_NOT_AVAILABLE_TO_CREATE_APP_PRE_REGISTRATION_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_AppNotFound = @"APP_NOT_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_AssetSetNotAHotelPropertyAssetSet = @"ASSET_SET_NOT_A_HOTEL_PROPERTY_ASSET_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_AtLeastOneConversionMustBeSelected = @"AT_LEAST_ONE_CONVERSION_MUST_BE_SELECTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_AverageDailySpendTooHigh = @"AVERAGE_DAILY_SPEND_TOO_HIGH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_BrandGuidelinesColorInvalidFormat = @"BRAND_GUIDELINES_COLOR_INVALID_FORMAT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_BrandGuidelinesMainAndAccentColorsRequired = @"BRAND_GUIDELINES_MAIN_AND_ACCENT_COLORS_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_BrandGuidelinesNotEnabledForCampaign = @"BRAND_GUIDELINES_NOT_ENABLED_FOR_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_BrandGuidelinesUnsupportedChannel = @"BRAND_GUIDELINES_UNSUPPORTED_CHANNEL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_BrandGuidelinesUnsupportedFontFamily = @"BRAND_GUIDELINES_UNSUPPORTED_FONT_FAMILY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_BrandTargetingOverridesNotSupported = @"BRAND_TARGETING_OVERRIDES_NOT_SUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_BudgetCannotBeShared = @"BUDGET_CANNOT_BE_SHARED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CampaignCannotUseSharedBudget = @"CAMPAIGN_CANNOT_USE_SHARED_BUDGET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CampaignDurationMustContainAllRunnableTrials = @"CAMPAIGN_DURATION_MUST_CONTAIN_ALL_RUNNABLE_TRIALS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CampaignLabelAlreadyExists = @"CAMPAIGN_LABEL_ALREADY_EXISTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CampaignLabelDoesNotExist = @"CAMPAIGN_LABEL_DOES_NOT_EXIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CampaignMustTargetAtLeastOneNetwork = @"CAMPAIGN_MUST_TARGET_AT_LEAST_ONE_NETWORK";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CannotAttachToBiddingStrategy = @"CANNOT_ATTACH_TO_BIDDING_STRATEGY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CannotAttachToRemovedCampaignGroup = @"CANNOT_ATTACH_TO_REMOVED_CAMPAIGN_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CannotChangeBudgetOnCampaignWithTrials = @"CANNOT_CHANGE_BUDGET_ON_CAMPAIGN_WITH_TRIALS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CannotChangeBudgetPeriod = @"CANNOT_CHANGE_BUDGET_PERIOD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CannotCreateAppPreRegistrationForNonAndroidApp = @"CANNOT_CREATE_APP_PRE_REGISTRATION_FOR_NON_ANDROID_APP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CannotDisableBroadMatchWhenKeywordConversionInProcess = @"CANNOT_DISABLE_BROAD_MATCH_WHEN_KEYWORD_CONVERSION_IN_PROCESS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CannotDisableBroadMatchWhenTargetingBrands = @"CANNOT_DISABLE_BROAD_MATCH_WHEN_TARGETING_BRANDS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CannotEnableBrandGuidelinesForTravelGoals = @"CANNOT_ENABLE_BRAND_GUIDELINES_FOR_TRAVEL_GOALS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CannotEnableBroadMatchForBaseCampaignWithPromotingTrial = @"CANNOT_ENABLE_BROAD_MATCH_FOR_BASE_CAMPAIGN_WITH_PROMOTING_TRIAL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CannotEnableBroadMatchForPromotingTrialCampaign = @"CANNOT_ENABLE_BROAD_MATCH_FOR_PROMOTING_TRIAL_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CannotLinkToComparisonShoppingServiceAccount = @"CANNOT_LINK_TO_COMPARISON_SHOPPING_SERVICE_ACCOUNT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CannotModifyForTrialCampaign = @"CANNOT_MODIFY_FOR_TRIAL_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CannotModifyStartDateIfAlreadyStarted = @"CANNOT_MODIFY_START_DATE_IF_ALREADY_STARTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CannotModifyTextAssetAutomationWithEnabledTrial = @"CANNOT_MODIFY_TEXT_ASSET_AUTOMATION_WITH_ENABLED_TRIAL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CannotSetAdRotationMode = @"CANNOT_SET_AD_ROTATION_MODE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CannotSetBothTrackingUrlTemplateAndTrackingSetting = @"CANNOT_SET_BOTH_TRACKING_URL_TEMPLATE_AND_TRACKING_SETTING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CannotSetCampaignKeywordMatchType = @"CANNOT_SET_CAMPAIGN_KEYWORD_MATCH_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CannotSetDateToPast = @"CANNOT_SET_DATE_TO_PAST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CannotSetMoreThanOneConversionAction = @"CANNOT_SET_MORE_THAN_ONE_CONVERSION_ACTION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CannotTargetContentNetwork = @"CANNOT_TARGET_CONTENT_NETWORK";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CannotTargetContentNetworkOnlyWithCriteriaLevelBiddingStrategy = @"CANNOT_TARGET_CONTENT_NETWORK_ONLY_WITH_CRITERIA_LEVEL_BIDDING_STRATEGY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CannotTargetDisplayNetworkWithoutYoutube = @"CANNOT_TARGET_DISPLAY_NETWORK_WITHOUT_YOUTUBE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CannotTargetGoogleSearchForCpmCampaign = @"CANNOT_TARGET_GOOGLE_SEARCH_FOR_CPM_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CannotTargetNetworkForComparisonShoppingServiceLinkedAccounts = @"CANNOT_TARGET_NETWORK_FOR_COMPARISON_SHOPPING_SERVICE_LINKED_ACCOUNTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CannotTargetPartnerSearchNetwork = @"CANNOT_TARGET_PARTNER_SEARCH_NETWORK";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CannotTargetSearchNetwork = @"CANNOT_TARGET_SEARCH_NETWORK";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CannotTargetSearchNetworkWithoutGoogleSearch = @"CANNOT_TARGET_SEARCH_NETWORK_WITHOUT_GOOGLE_SEARCH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CannotUseSharedCampaignBudgetWhilePartOfCampaignGroup = @"CANNOT_USE_SHARED_CAMPAIGN_BUDGET_WHILE_PART_OF_CAMPAIGN_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_ConversionActionWithDownloadCategoryNotAllowed = @"CONVERSION_ACTION_WITH_DOWNLOAD_CATEGORY_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_ConversionActionWithDownloadCategoryRequired = @"CONVERSION_ACTION_WITH_DOWNLOAD_CATEGORY_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_ConversionLagTooHigh = @"CONVERSION_LAG_TOO_HIGH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_ConversionTrackingNotEnabled = @"CONVERSION_TRACKING_NOT_ENABLED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_CustomerNotAllowlistedForBrandGuidelines = @"CUSTOMER_NOT_ALLOWLISTED_FOR_BRAND_GUIDELINES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_DuplicateCampaignName = @"DUPLICATE_CAMPAIGN_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_DuplicateInteractionType = @"DUPLICATE_INTERACTION_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_DurationTooLongForTotalBudget = @"DURATION_TOO_LONG_FOR_TOTAL_BUDGET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_DynamicTextAssetCannotOptOutWithFinalUrlExpansionOptIn = @"DYNAMIC_TEXT_ASSET_CANNOT_OPT_OUT_WITH_FINAL_URL_EXPANSION_OPT_IN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_EndDateTimeRequiredForTotalBudget = @"END_DATE_TIME_REQUIRED_FOR_TOTAL_BUDGET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_HecAgreementRequired = @"HEC_AGREEMENT_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_HotelPropertyAssetSetHotelCenterLinkRequired = @"HOTEL_PROPERTY_ASSET_SET_HOTEL_CENTER_LINK_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_HotelPropertyAssetSetOnlyForPerformanceMaxForTravelGoals = @"HOTEL_PROPERTY_ASSET_SET_ONLY_FOR_PERFORMANCE_MAX_FOR_TRAVEL_GOALS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_IncompatibleBudgetType = @"INCOMPATIBLE_BUDGET_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_IncompatibleCampaignField = @"INCOMPATIBLE_CAMPAIGN_FIELD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_InsufficientAppInstallsCount = @"INSUFFICIENT_APP_INSTALLS_COUNT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_InvalidAdServingOptimizationStatus = @"INVALID_AD_SERVING_OPTIMIZATION_STATUS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_InvalidAdvertisingChannelSubType = @"INVALID_ADVERTISING_CHANNEL_SUB_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_InvalidCampaignName = @"INVALID_CAMPAIGN_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_InvalidExcludedParentAssetFieldType = @"INVALID_EXCLUDED_PARENT_ASSET_FIELD_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_InvalidExcludedParentAssetSetType = @"INVALID_EXCLUDED_PARENT_ASSET_SET_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_InvalidHotelCustomerLink = @"INVALID_HOTEL_CUSTOMER_LINK";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_InvalidInteractionType = @"INVALID_INTERACTION_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_InvalidLocalServicesPerformanceMaxListingId = @"INVALID_LOCAL_SERVICES_PERFORMANCE_MAX_LISTING_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_InvalidNumberOfAdvertisingPartnerIds = @"INVALID_NUMBER_OF_ADVERTISING_PARTNER_IDS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_InvalidOperationIfServingStatusHasEnded = @"INVALID_OPERATION_IF_SERVING_STATUS_HAS_ENDED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_InvalidShoppingSalesCountry = @"INVALID_SHOPPING_SALES_COUNTRY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_InvalidStatusChange = @"INVALID_STATUS_CHANGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_InvalidTrackingUrl = @"INVALID_TRACKING_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_InvalidTravelCustomerLink = @"INVALID_TRAVEL_CUSTOMER_LINK";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_LocalServicesAgreementRequired = @"LOCAL_SERVICES_AGREEMENT_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_LocalServicesDuplicateCategoryBid = @"LOCAL_SERVICES_DUPLICATE_CATEGORY_BID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_LocalServicesInvalidCategoryBid = @"LOCAL_SERVICES_INVALID_CATEGORY_BID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_LocalServicesMissingCategoryBid = @"LOCAL_SERVICES_MISSING_CATEGORY_BID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_LocalServicesMultiplePerformanceMaxCampaignsNotAllowed = @"LOCAL_SERVICES_MULTIPLE_PERFORMANCE_MAX_CAMPAIGNS_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_MaxImpressionsNotInRange = @"MAX_IMPRESSIONS_NOT_IN_RANGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_MerchantNotAllowedForComparisonListingAds = @"MERCHANT_NOT_ALLOWED_FOR_COMPARISON_LISTING_ADS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_MissingHotelCustomerLink = @"MISSING_HOTEL_CUSTOMER_LINK";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_MissingHotelSetting = @"MISSING_HOTEL_SETTING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_MissingShoppingSetting = @"MISSING_SHOPPING_SETTING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_MissingTravelCustomerLink = @"MISSING_TRAVEL_CUSTOMER_LINK";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_NotCompatibleWithBiddingStrategyType = @"NOT_COMPATIBLE_WITH_BIDDING_STRATEGY_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_NotCompatibleWithBudgetType = @"NOT_COMPATIBLE_WITH_BUDGET_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_NotCompatibleWithGoogleAttributionConversions = @"NOT_COMPATIBLE_WITH_GOOGLE_ATTRIBUTION_CONVERSIONS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_NotCompatibleWithUploadClicksConversion = @"NOT_COMPATIBLE_WITH_UPLOAD_CLICKS_CONVERSION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_NotCompatibleWithViewThroughConversionOptimization = @"NOT_COMPATIBLE_WITH_VIEW_THROUGH_CONVERSION_OPTIMIZATION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_NotEnoughConversions = @"NOT_ENOUGH_CONVERSIONS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_NotLinkedAdvertisingPartner = @"NOT_LINKED_ADVERTISING_PARTNER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_PmaxChannelTargetModifierNotAllowedForNonOfflineCampaign = @"PMAX_CHANNEL_TARGET_MODIFIER_NOT_ALLOWED_FOR_NON_OFFLINE_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_PmaxChannelTargetModifierNotAllowedForOfflineCampaign = @"PMAX_CHANNEL_TARGET_MODIFIER_NOT_ALLOWED_FOR_OFFLINE_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_RequiredBusinessNameAssetNotLinked = @"REQUIRED_BUSINESS_NAME_ASSET_NOT_LINKED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_RequiredLogoAssetNotLinked = @"REQUIRED_LOGO_ASSET_NOT_LINKED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_SensitiveCategoryApp = @"SENSITIVE_CATEGORY_APP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_ShoppingEnableLocalNotSupportedForCampaignType = @"SHOPPING_ENABLE_LOCAL_NOT_SUPPORTED_FOR_CAMPAIGN_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_ThirdPartyIntegrationPartnerNotAllowed = @"THIRD_PARTY_INTEGRATION_PARTNER_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_ThirdPartyIntegrationPartnerShareCostNotAllowed = @"THIRD_PARTY_INTEGRATION_PARTNER_SHARE_COST_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_TimeUnitNotSupported = @"TIME_UNIT_NOT_SUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignError_VideoSequenceErrorSequenceDefinitionRequired = @"VIDEO_SEQUENCE_ERROR_SEQUENCE_DEFINITION_REQUIRED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.campaignExperimentError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignExperimentError_CampaignCannotCreateExperiment = @"CAMPAIGN_CANNOT_CREATE_EXPERIMENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignExperimentError_CannotCreateExperimentForNonProposedDraft = @"CANNOT_CREATE_EXPERIMENT_FOR_NON_PROPOSED_DRAFT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignExperimentError_CannotCreateExperimentForRemovedBaseCampaign = @"CANNOT_CREATE_EXPERIMENT_FOR_REMOVED_BASE_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignExperimentError_CannotCreateExperimentWithSharedBudget = @"CANNOT_CREATE_EXPERIMENT_WITH_SHARED_BUDGET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignExperimentError_CannotMutateExperimentDueToStatus = @"CANNOT_MUTATE_EXPERIMENT_DUE_TO_STATUS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignExperimentError_CustomerCannotCreateExperiment = @"CUSTOMER_CANNOT_CREATE_EXPERIMENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignExperimentError_DuplicateName = @"DUPLICATE_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignExperimentError_ExperimentDurationMustBeWithinCampaignDuration = @"EXPERIMENT_DURATION_MUST_BE_WITHIN_CAMPAIGN_DURATION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignExperimentError_ExperimentDurationsMustNotOverlap = @"EXPERIMENT_DURATIONS_MUST_NOT_OVERLAP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignExperimentError_InvalidTransition = @"INVALID_TRANSITION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignExperimentError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignExperimentError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.campaignFeedError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignFeedError_CannotCreateAlreadyExistingCampaignFeed = @"CANNOT_CREATE_ALREADY_EXISTING_CAMPAIGN_FEED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignFeedError_CannotCreateForRemovedFeed = @"CANNOT_CREATE_FOR_REMOVED_FEED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignFeedError_CannotModifyRemovedCampaignFeed = @"CANNOT_MODIFY_REMOVED_CAMPAIGN_FEED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignFeedError_FeedAlreadyExistsForPlaceholderType = @"FEED_ALREADY_EXISTS_FOR_PLACEHOLDER_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignFeedError_InvalidPlaceholderType = @"INVALID_PLACEHOLDER_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignFeedError_LegacyFeedTypeReadOnly = @"LEGACY_FEED_TYPE_READ_ONLY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignFeedError_MissingFeedmappingForPlaceholderType = @"MISSING_FEEDMAPPING_FOR_PLACEHOLDER_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignFeedError_NoExistingLocationCustomerFeed = @"NO_EXISTING_LOCATION_CUSTOMER_FEED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignFeedError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignFeedError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.campaignGoalConfigError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignGoalConfigError_CampaignNotFound = @"CAMPAIGN_NOT_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignGoalConfigError_CampaignOverrideHighLifetimeValueMultiplierNotSupportedForCampaignType = @"CAMPAIGN_OVERRIDE_HIGH_LIFETIME_VALUE_MULTIPLIER_NOT_SUPPORTED_FOR_CAMPAIGN_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignGoalConfigError_CampaignOverrideHighLifetimeValueNotSupportedForCampaignType = @"CAMPAIGN_OVERRIDE_HIGH_LIFETIME_VALUE_NOT_SUPPORTED_FOR_CAMPAIGN_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignGoalConfigError_CampaignOverrideValuesSetForNewCustomerAcquisitionTargetSpecificOption = @"CAMPAIGN_OVERRIDE_VALUES_SET_FOR_NEW_CUSTOMER_ACQUISITION_TARGET_SPECIFIC_OPTION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignGoalConfigError_CannotUnlinkLocalServicesGoalFromLocalServicesCampaign = @"CANNOT_UNLINK_LOCAL_SERVICES_GOAL_FROM_LOCAL_SERVICES_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignGoalConfigError_CannotUseIncompatibleCloGoals = @"CANNOT_USE_INCOMPATIBLE_CLO_GOALS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignGoalConfigError_CustomerLifecycleOptimizationCampaignTypeNotSupported = @"CUSTOMER_LIFECYCLE_OPTIMIZATION_CAMPAIGN_TYPE_NOT_SUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignGoalConfigError_CustomerNotAllowlistedForRetentionOnly = @"CUSTOMER_NOT_ALLOWLISTED_FOR_RETENTION_ONLY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignGoalConfigError_GoalNotAllowedForLocalServicesCampaign = @"GOAL_NOT_ALLOWED_FOR_LOCAL_SERVICES_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignGoalConfigError_GoalNotFound = @"GOAL_NOT_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignGoalConfigError_HighLifetimeValueLessThanOrEqualToValue = @"HIGH_LIFETIME_VALUE_LESS_THAN_OR_EQUAL_TO_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignGoalConfigError_HighLifetimeValueMultiplierLessThanOrEqualToValueMultiplier = @"HIGH_LIFETIME_VALUE_MULTIPLIER_LESS_THAN_OR_EQUAL_TO_VALUE_MULTIPLIER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignGoalConfigError_HighLifetimeValueMultiplierPresentButValueMultiplierAbsent = @"HIGH_LIFETIME_VALUE_MULTIPLIER_PRESENT_BUT_VALUE_MULTIPLIER_ABSENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignGoalConfigError_HighLifetimeValuePresentButValueAbsent = @"HIGH_LIFETIME_VALUE_PRESENT_BUT_VALUE_ABSENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignGoalConfigError_LocalServicesGoalNotAllowedForNonLocalServicesCampaign = @"LOCAL_SERVICES_GOAL_NOT_ALLOWED_FOR_NON_LOCAL_SERVICES_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignGoalConfigError_LoyaltyRetentionGoalInvalidMode = @"LOYALTY_RETENTION_GOAL_INVALID_MODE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignGoalConfigError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignGoalConfigError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.campaignSharedSetError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignSharedSetError_SharedSetAccessDenied = @"SHARED_SET_ACCESS_DENIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignSharedSetError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CampaignSharedSetError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.changeEventError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ChangeEventError_ChangeDateRangeInfinite = @"CHANGE_DATE_RANGE_INFINITE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ChangeEventError_ChangeDateRangeNegative = @"CHANGE_DATE_RANGE_NEGATIVE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ChangeEventError_InvalidLimitClause = @"INVALID_LIMIT_CLAUSE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ChangeEventError_LimitNotSpecified = @"LIMIT_NOT_SPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ChangeEventError_StartDateTooOld = @"START_DATE_TOO_OLD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ChangeEventError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ChangeEventError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.changeStatusError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ChangeStatusError_ChangeDateRangeInfinite = @"CHANGE_DATE_RANGE_INFINITE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ChangeStatusError_ChangeDateRangeNegative = @"CHANGE_DATE_RANGE_NEGATIVE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ChangeStatusError_InvalidLimitClause = @"INVALID_LIMIT_CLAUSE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ChangeStatusError_LimitNotSpecified = @"LIMIT_NOT_SPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ChangeStatusError_StartDateTooOld = @"START_DATE_TOO_OLD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ChangeStatusError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ChangeStatusError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.clickViewError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ClickViewError_DateTooOld = @"DATE_TOO_OLD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ClickViewError_ExpectedFilterOnASingleDay = @"EXPECTED_FILTER_ON_A_SINGLE_DAY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ClickViewError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ClickViewError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.collectionSizeError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CollectionSizeError_TooFew = @"TOO_FEW";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CollectionSizeError_TooMany = @"TOO_MANY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CollectionSizeError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CollectionSizeError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.contentCreatorInsightsError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ContentCreatorInsightsError_DimensionIncompatibleWithAudienceCombinations = @"DIMENSION_INCOMPATIBLE_WITH_AUDIENCE_COMBINATIONS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ContentCreatorInsightsError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ContentCreatorInsightsError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.contextError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ContextError_OperationNotPermittedForContext = @"OPERATION_NOT_PERMITTED_FOR_CONTEXT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ContextError_OperationNotPermittedForRemovedResource = @"OPERATION_NOT_PERMITTED_FOR_REMOVED_RESOURCE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ContextError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ContextError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.conversionActionError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionActionError_BiddingOnSameAppDownloadAsGlobalAction = @"BIDDING_ON_SAME_APP_DOWNLOAD_AS_GLOBAL_ACTION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionActionError_CannotSetRuleBasedAttributionModels = @"CANNOT_SET_RULE_BASED_ATTRIBUTION_MODELS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionActionError_CreationNotSupported = @"CREATION_NOT_SUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionActionError_DataDrivenModelExpired = @"DATA_DRIVEN_MODEL_EXPIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionActionError_DataDrivenModelStale = @"DATA_DRIVEN_MODEL_STALE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionActionError_DataDrivenModelUnknown = @"DATA_DRIVEN_MODEL_UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionActionError_DataDrivenModelWasNeverGenerated = @"DATA_DRIVEN_MODEL_WAS_NEVER_GENERATED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionActionError_DuplicateAppId = @"DUPLICATE_APP_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionActionError_DuplicateName = @"DUPLICATE_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionActionError_TwoConversionActionsBiddingOnSameAppDownload = @"TWO_CONVERSION_ACTIONS_BIDDING_ON_SAME_APP_DOWNLOAD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionActionError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionActionError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionActionError_UpdateNotSupported = @"UPDATE_NOT_SUPPORTED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.conversionAdjustmentUploadError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionAdjustmentUploadError_AdjustmentPrecedesConversion = @"ADJUSTMENT_PRECEDES_CONVERSION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionAdjustmentUploadError_CannotRestateConversionActionThatAlwaysUsesDefaultConversionValue = @"CANNOT_RESTATE_CONVERSION_ACTION_THAT_ALWAYS_USES_DEFAULT_CONVERSION_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionAdjustmentUploadError_ConversionActionNotEligibleForEnhancement = @"CONVERSION_ACTION_NOT_ELIGIBLE_FOR_ENHANCEMENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionAdjustmentUploadError_ConversionAlreadyEnhanced = @"CONVERSION_ALREADY_ENHANCED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionAdjustmentUploadError_ConversionAlreadyRetracted = @"CONVERSION_ALREADY_RETRACTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionAdjustmentUploadError_ConversionExpired = @"CONVERSION_EXPIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionAdjustmentUploadError_ConversionNotFound = @"CONVERSION_NOT_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionAdjustmentUploadError_CustomerDataPolicyProhibitsEnhancement = @"CUSTOMER_DATA_POLICY_PROHIBITS_ENHANCEMENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionAdjustmentUploadError_CustomerNotAcceptedCustomerDataTerms = @"CUSTOMER_NOT_ACCEPTED_CUSTOMER_DATA_TERMS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionAdjustmentUploadError_DuplicateAdjustmentInRequest = @"DUPLICATE_ADJUSTMENT_IN_REQUEST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionAdjustmentUploadError_DuplicateEnhancementInRequest = @"DUPLICATE_ENHANCEMENT_IN_REQUEST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionAdjustmentUploadError_GclidDateTimePairAndOrderIdBothSet = @"GCLID_DATE_TIME_PAIR_AND_ORDER_ID_BOTH_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionAdjustmentUploadError_InvalidConversionActionType = @"INVALID_CONVERSION_ACTION_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionAdjustmentUploadError_InvalidJobId = @"INVALID_JOB_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionAdjustmentUploadError_InvalidUserIdentifier = @"INVALID_USER_IDENTIFIER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionAdjustmentUploadError_MissingOrderIdForWebpage = @"MISSING_ORDER_ID_FOR_WEBPAGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionAdjustmentUploadError_MoreRecentRestatementFound = @"MORE_RECENT_RESTATEMENT_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionAdjustmentUploadError_NoConversionActionFound = @"NO_CONVERSION_ACTION_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionAdjustmentUploadError_OrderIdContainsPii = @"ORDER_ID_CONTAINS_PII";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionAdjustmentUploadError_RestatementAlreadyExists = @"RESTATEMENT_ALREADY_EXISTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionAdjustmentUploadError_TooManyAdjustments = @"TOO_MANY_ADJUSTMENTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionAdjustmentUploadError_TooManyAdjustmentsInRequest = @"TOO_MANY_ADJUSTMENTS_IN_REQUEST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionAdjustmentUploadError_TooRecentConversion = @"TOO_RECENT_CONVERSION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionAdjustmentUploadError_TooRecentConversionAction = @"TOO_RECENT_CONVERSION_ACTION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionAdjustmentUploadError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionAdjustmentUploadError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionAdjustmentUploadError_UnsupportedUserIdentifier = @"UNSUPPORTED_USER_IDENTIFIER";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.conversionCustomVariableError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionCustomVariableError_DuplicateName = @"DUPLICATE_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionCustomVariableError_DuplicateTag = @"DUPLICATE_TAG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionCustomVariableError_ReservedTag = @"RESERVED_TAG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionCustomVariableError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionCustomVariableError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.conversionGoalCampaignConfigError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionGoalCampaignConfigError_CampaignCannotUseUnifiedGoals = @"CAMPAIGN_CANNOT_USE_UNIFIED_GOALS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionGoalCampaignConfigError_CannotDisableCampaignOverrideGoalsForLocalServicesCampaign = @"CANNOT_DISABLE_CAMPAIGN_OVERRIDE_GOALS_FOR_LOCAL_SERVICES_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionGoalCampaignConfigError_CannotUseCampaignGoalForSearchAds360ManagedCampaign = @"CANNOT_USE_CAMPAIGN_GOAL_FOR_SEARCH_ADS_360_MANAGED_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionGoalCampaignConfigError_CustomGoalDoesNotBelongToGoogleAdsConversionCustomer = @"CUSTOM_GOAL_DOES_NOT_BELONG_TO_GOOGLE_ADS_CONVERSION_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionGoalCampaignConfigError_EmptyConversionGoals = @"EMPTY_CONVERSION_GOALS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionGoalCampaignConfigError_PerformanceMaxCampaignCannotUseCustomGoalWithStoreSales = @"PERFORMANCE_MAX_CAMPAIGN_CANNOT_USE_CUSTOM_GOAL_WITH_STORE_SALES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionGoalCampaignConfigError_StoreSaleStoreVisitCannotBeBothIncluded = @"STORE_SALE_STORE_VISIT_CANNOT_BE_BOTH_INCLUDED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionGoalCampaignConfigError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionGoalCampaignConfigError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.conversionUploadError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_CallConversionAlreadyExists = @"CALL_CONVERSION_ALREADY_EXISTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_CallNotFound = @"CALL_NOT_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_ClickConversionAlreadyExists = @"CLICK_CONVERSION_ALREADY_EXISTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_ClickNotFound = @"CLICK_NOT_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_ConversionNotCompliantWithAttPolicy = @"CONVERSION_NOT_COMPLIANT_WITH_ATT_POLICY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_ConversionPrecedesCall = @"CONVERSION_PRECEDES_CALL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_ConversionPrecedesEvent = @"CONVERSION_PRECEDES_EVENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_ConversionTrackingNotEnabledAtCallTime = @"CONVERSION_TRACKING_NOT_ENABLED_AT_CALL_TIME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_ConversionTrackingNotEnabledAtImpressionTime = @"CONVERSION_TRACKING_NOT_ENABLED_AT_IMPRESSION_TIME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_CustomerDataPolicyProhibitsEnhancedConversions = @"CUSTOMER_DATA_POLICY_PROHIBITS_ENHANCED_CONVERSIONS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_CustomerNotAcceptedCustomerDataTerms = @"CUSTOMER_NOT_ACCEPTED_CUSTOMER_DATA_TERMS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_CustomerNotEnabledEnhancedConversionsForLeads = @"CUSTOMER_NOT_ENABLED_ENHANCED_CONVERSIONS_FOR_LEADS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_CustomVariableNotEnabled = @"CUSTOM_VARIABLE_NOT_ENABLED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_CustomVariableValueContainsPii = @"CUSTOM_VARIABLE_VALUE_CONTAINS_PII";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_DuplicateCallConversionInRequest = @"DUPLICATE_CALL_CONVERSION_IN_REQUEST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_DuplicateClickConversionInRequest = @"DUPLICATE_CLICK_CONVERSION_IN_REQUEST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_DuplicateOrderId = @"DUPLICATE_ORDER_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_EventNotFound = @"EVENT_NOT_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_ExpiredCall = @"EXPIRED_CALL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_ExpiredEvent = @"EXPIRED_EVENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_ExternalAttributionDataNotSetForExternallyAttributedConversionAction = @"EXTERNAL_ATTRIBUTION_DATA_NOT_SET_FOR_EXTERNALLY_ATTRIBUTED_CONVERSION_ACTION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_ExternalAttributionDataSetForNonExternallyAttributedConversionAction = @"EXTERNAL_ATTRIBUTION_DATA_SET_FOR_NON_EXTERNALLY_ATTRIBUTED_CONVERSION_ACTION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_ExternallyAttributedConversionActionNotPermittedWithUserIdentifier = @"EXTERNALLY_ATTRIBUTED_CONVERSION_ACTION_NOT_PERMITTED_WITH_USER_IDENTIFIER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_GbraidWbraidBothSet = @"GBRAID_WBRAID_BOTH_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_InvalidConversionActionType = @"INVALID_CONVERSION_ACTION_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_InvalidCustomerForCall = @"INVALID_CUSTOMER_FOR_CALL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_InvalidCustomerForClick = @"INVALID_CUSTOMER_FOR_CLICK";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_InvalidJobId = @"INVALID_JOB_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_InvalidUserIdentifier = @"INVALID_USER_IDENTIFIER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_NoConversionActionFound = @"NO_CONVERSION_ACTION_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_OnePerClickConversionActionNotPermittedWithBraid = @"ONE_PER_CLICK_CONVERSION_ACTION_NOT_PERMITTED_WITH_BRAID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_OrderIdAlreadyInUse = @"ORDER_ID_ALREADY_IN_USE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_OrderIdContainsPii = @"ORDER_ID_CONTAINS_PII";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_OrderIdNotPermittedForExternallyAttributedConversionAction = @"ORDER_ID_NOT_PERMITTED_FOR_EXTERNALLY_ATTRIBUTED_CONVERSION_ACTION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_TooManyConversionsInRequest = @"TOO_MANY_CONVERSIONS_IN_REQUEST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_TooRecentCall = @"TOO_RECENT_CALL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_TooRecentConversionAction = @"TOO_RECENT_CONVERSION_ACTION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_TooRecentEvent = @"TOO_RECENT_EVENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_UnauthorizedCustomer = @"UNAUTHORIZED_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_UnparseableCallersPhoneNumber = @"UNPARSEABLE_CALLERS_PHONE_NUMBER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_UnparseableGbraid = @"UNPARSEABLE_GBRAID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_UnparseableGclid = @"UNPARSEABLE_GCLID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_UnparseableWbraid = @"UNPARSEABLE_WBRAID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionUploadError_UnsupportedUserIdentifier = @"UNSUPPORTED_USER_IDENTIFIER";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.conversionValueRuleError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleError_CannotAddRuleWithStatusRemoved = @"CANNOT_ADD_RULE_WITH_STATUS_REMOVED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleError_CannotPauseUnlessValueRuleSetIsPaused = @"CANNOT_PAUSE_UNLESS_VALUE_RULE_SET_IS_PAUSED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleError_CannotRemoveIfIncludedInValueRuleSet = @"CANNOT_REMOVE_IF_INCLUDED_IN_VALUE_RULE_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleError_ConditionNotAllowed = @"CONDITION_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleError_ConflictingConditions = @"CONFLICTING_CONDITIONS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleError_ConflictingIncludedAndExcludedGeoTarget = @"CONFLICTING_INCLUDED_AND_EXCLUDED_GEO_TARGET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleError_FieldMustBeUnset = @"FIELD_MUST_BE_UNSET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleError_InaccessibleUserList = @"INACCESSIBLE_USER_LIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleError_InvalidAudienceUserInterest = @"INVALID_AUDIENCE_USER_INTEREST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleError_InvalidAudienceUserList = @"INVALID_AUDIENCE_USER_LIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleError_InvalidGeoTargetConstant = @"INVALID_GEO_TARGET_CONSTANT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleError_NoDayOfWeekSelected = @"NO_DAY_OF_WEEK_SELECTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleError_UntargetableGeoTarget = @"UNTARGETABLE_GEO_TARGET";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.conversionValueRuleSetError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleSetError_CannotPauseUnlessAllValueRulesArePaused = @"CANNOT_PAUSE_UNLESS_ALL_VALUE_RULES_ARE_PAUSED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleSetError_ConditionTypeNotAllowed = @"CONDITION_TYPE_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleSetError_ConflictingValueRuleConditions = @"CONFLICTING_VALUE_RULE_CONDITIONS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleSetError_DimensionNoConditionNotAllowed = @"DIMENSION_NO_CONDITION_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleSetError_DimensionNoConditionUsedWithOtherDimensions = @"DIMENSION_NO_CONDITION_USED_WITH_OTHER_DIMENSIONS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleSetError_DimensionNotSupportedForCampaignType = @"DIMENSION_NOT_SUPPORTED_FOR_CAMPAIGN_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleSetError_DimensionsUpdateOnlyAllowAppend = @"DIMENSIONS_UPDATE_ONLY_ALLOW_APPEND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleSetError_DuplicateDimensions = @"DUPLICATE_DIMENSIONS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleSetError_IneligibleConversionActionCategories = @"INELIGIBLE_CONVERSION_ACTION_CATEGORIES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleSetError_InvalidCampaignId = @"INVALID_CAMPAIGN_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleSetError_InvalidValueRule = @"INVALID_VALUE_RULE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleSetError_ShouldPauseWhenAllValueRulesArePaused = @"SHOULD_PAUSE_WHEN_ALL_VALUE_RULES_ARE_PAUSED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleSetError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleSetError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleSetError_UnsupportedConversionActionCategories = @"UNSUPPORTED_CONVERSION_ACTION_CATEGORIES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ConversionValueRuleSetError_ValueRulesNotSupportedForCampaignType = @"VALUE_RULES_NOT_SUPPORTED_FOR_CAMPAIGN_TYPE";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.countryCodeError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CountryCodeError_InvalidCountryCode = @"INVALID_COUNTRY_CODE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CountryCodeError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CountryCodeError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.criterionError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_AccountIneligibleForCriteriaType = @"ACCOUNT_INELIGIBLE_FOR_CRITERIA_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_AdScheduleCriterionIdMismatchingFields = @"AD_SCHEDULE_CRITERION_ID_MISMATCHING_FIELDS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_AdScheduleExceededIntervalsPerDayLimit = @"AD_SCHEDULE_EXCEEDED_INTERVALS_PER_DAY_LIMIT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_AdScheduleIntervalCannotSpanMultipleDays = @"AD_SCHEDULE_INTERVAL_CANNOT_SPAN_MULTIPLE_DAYS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_AdScheduleInvalidTimeInterval = @"AD_SCHEDULE_INVALID_TIME_INTERVAL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_AdScheduleTimeIntervalsOverlap = @"AD_SCHEDULE_TIME_INTERVALS_OVERLAP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_AdvanceBookingWindowOverlapsWithExistingCriterion = @"ADVANCE_BOOKING_WINDOW_OVERLAPS_WITH_EXISTING_CRITERION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_AdvertiserNotOnAllowlistForCombinedAudienceOnDisplay = @"ADVERTISER_NOT_ON_ALLOWLIST_FOR_COMBINED_AUDIENCE_ON_DISPLAY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_AiMaxMustBeEnabled = @"AI_MAX_MUST_BE_ENABLED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_AudienceNotAllowedToAttachWhenAudienceGroupedSetToFalse = @"AUDIENCE_NOT_ALLOWED_TO_ATTACH_WHEN_AUDIENCE_GROUPED_SET_TO_FALSE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_AudienceNotEligibleForCampaignType = @"AUDIENCE_NOT_ELIGIBLE_FOR_CAMPAIGN_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_BidModifierAlreadyExists = @"BID_MODIFIER_ALREADY_EXISTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_BrandSharedSetDoesNotExist = @"BRAND_SHARED_SET_DOES_NOT_EXIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_BroadMatchModifierKeywordNotAllowed = @"BROAD_MATCH_MODIFIER_KEYWORD_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotAddAudienceSegmentCriterionWhenAudienceGroupedIsSet = @"CANNOT_ADD_AUDIENCE_SEGMENT_CRITERION_WHEN_AUDIENCE_GROUPED_IS_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotAddClosedUserList = @"CANNOT_ADD_CLOSED_USER_LIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotAddCriteriaType = @"CANNOT_ADD_CRITERIA_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotAddDisplayOnlyListsToSearchCampaigns = @"CANNOT_ADD_DISPLAY_ONLY_LISTS_TO_SEARCH_CAMPAIGNS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotAddDisplayOnlyListsToSearchOnlyCampaigns = @"CANNOT_ADD_DISPLAY_ONLY_LISTS_TO_SEARCH_ONLY_CAMPAIGNS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotAddDisplayOnlyListsToShoppingCampaigns = @"CANNOT_ADD_DISPLAY_ONLY_LISTS_TO_SHOPPING_CAMPAIGNS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotAddRemovedBrandSharedSet = @"CANNOT_ADD_REMOVED_BRAND_SHARED_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotAddRemovedNegativeKeywordSharedSet = @"CANNOT_ADD_REMOVED_NEGATIVE_KEYWORD_SHARED_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotAddRemovedPlacementListSharedSet = @"CANNOT_ADD_REMOVED_PLACEMENT_LIST_SHARED_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotAddRemovedVerticalAdsItemGroupRuleListSharedSet = @"CANNOT_ADD_REMOVED_VERTICAL_ADS_ITEM_GROUP_RULE_LIST_SHARED_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotAddUrlsToCriterionTypeForCampaignType = @"CANNOT_ADD_URLS_TO_CRITERION_TYPE_FOR_CAMPAIGN_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotAddUserInterestsToSearchCampaigns = @"CANNOT_ADD_USER_INTERESTS_TO_SEARCH_CAMPAIGNS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotAddUserListPendingPrivacyReview = @"CANNOT_ADD_USER_LIST_PENDING_PRIVACY_REVIEW";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotAttachCriteriaAtCampaignAndAdgroup = @"CANNOT_ATTACH_CRITERIA_AT_CAMPAIGN_AND_ADGROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotBidModifyCriterionCampaignOptedOut = @"CANNOT_BID_MODIFY_CRITERION_CAMPAIGN_OPTED_OUT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotBidModifyCriterionType = @"CANNOT_BID_MODIFY_CRITERION_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotBidModifyNegativeCriterion = @"CANNOT_BID_MODIFY_NEGATIVE_CRITERION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotExcludeAllTargets = @"CANNOT_EXCLUDE_ALL_TARGETS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotExcludeCriteriaType = @"CANNOT_EXCLUDE_CRITERIA_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotExcludeCriterion = @"CANNOT_EXCLUDE_CRITERION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotExcludeSimilarUserList = @"CANNOT_EXCLUDE_SIMILAR_USER_LIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotHaveMultipleNegativeKeywordListPerAccount = @"CANNOT_HAVE_MULTIPLE_NEGATIVE_KEYWORD_LIST_PER_ACCOUNT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotRecognizeBrand = @"CANNOT_RECOGNIZE_BRAND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotRemoveCriterion = @"CANNOT_REMOVE_CRITERION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotSetAssetSetFieldForCustomer = @"CANNOT_SET_ASSET_SET_FIELD_FOR_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotSetAssetSetsWithFeedItemSets = @"CANNOT_SET_ASSET_SETS_WITH_FEED_ITEM_SETS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotSetBidsOnCriterionTypeInSearchCampaigns = @"CANNOT_SET_BIDS_ON_CRITERION_TYPE_IN_SEARCH_CAMPAIGNS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotSetBidsOnListingGroupSubdivision = @"CANNOT_SET_BIDS_ON_LISTING_GROUP_SUBDIVISION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotSetBothAssetSetAndFeed = @"CANNOT_SET_BOTH_ASSET_SET_AND_FEED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotSetFeedOrFeedItemSetsForCustomer = @"CANNOT_SET_FEED_OR_FEED_ITEM_SETS_FOR_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotSetGeoTargetConstantsWithAssetSets = @"CANNOT_SET_GEO_TARGET_CONSTANTS_WITH_ASSET_SETS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotSetGeoTargetConstantsWithFeedItemSets = @"CANNOT_SET_GEO_TARGET_CONSTANTS_WITH_FEED_ITEM_SETS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotTargetCriterion = @"CANNOT_TARGET_CRITERION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotTargetCustomerMatchUserList = @"CANNOT_TARGET_CUSTOMER_MATCH_USER_LIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotTargetLanguage = @"CANNOT_TARGET_LANGUAGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotTargetObsoleteCriterion = @"CANNOT_TARGET_OBSOLETE_CRITERION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotTargetOnlyUndetermined = @"CANNOT_TARGET_ONLY_UNDETERMINED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotTargetPlacementsForSearchCampaigns = @"CANNOT_TARGET_PLACEMENTS_FOR_SEARCH_CAMPAIGNS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotTargetRemovedCombinedAudience = @"CANNOT_TARGET_REMOVED_COMBINED_AUDIENCE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotTargetRemovedCustomAudience = @"CANNOT_TARGET_REMOVED_CUSTOM_AUDIENCE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotTargetSimilarUserList = @"CANNOT_TARGET_SIMILAR_USER_LIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CannotTargetUserListForSmartDisplayCampaigns = @"CANNOT_TARGET_USER_LIST_FOR_SMART_DISPLAY_CAMPAIGNS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_ConcreteTypeRequired = @"CONCRETE_TYPE_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CriteriaTypeInvalidForBiddingStrategy = @"CRITERIA_TYPE_INVALID_FOR_BIDDING_STRATEGY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CriterionIdAndTypeMismatch = @"CRITERION_ID_AND_TYPE_MISMATCH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CriterionParameterTooLong = @"CRITERION_PARAMETER_TOO_LONG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_CustomerCannotAddCriterionOfThisType = @"CUSTOMER_CANNOT_ADD_CRITERION_OF_THIS_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_DuplicateListingDimensionType = @"DUPLICATE_LISTING_DIMENSION_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_DuplicateListingDimensionValue = @"DUPLICATE_LISTING_DIMENSION_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_FeedIdNotAllowed = @"FEED_ID_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_FieldIncompatibleWithNegativeTargeting = @"FIELD_INCOMPATIBLE_WITH_NEGATIVE_TARGETING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidCampaignTypeForThirdPartyPartnerDataList = @"INVALID_CAMPAIGN_TYPE_FOR_THIRD_PARTY_PARTNER_DATA_LIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidCitynameLength = @"INVALID_CITYNAME_LENGTH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidCombinedAudience = @"INVALID_COMBINED_AUDIENCE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidCombinedAudienceId = @"INVALID_COMBINED_AUDIENCE_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidCountryCode = @"INVALID_COUNTRY_CODE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidCriterionId = @"INVALID_CRITERION_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidCustomAffinity = @"INVALID_CUSTOM_AFFINITY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidCustomAudience = @"INVALID_CUSTOM_AUDIENCE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidCustomIntent = @"INVALID_CUSTOM_INTENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidDetailedDemographic = @"INVALID_DETAILED_DEMOGRAPHIC";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidExcludedCategory = @"INVALID_EXCLUDED_CATEGORY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidFeedForLocationFilter = @"INVALID_FEED_FOR_LOCATION_FILTER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidFormatForPlacementUrl = @"INVALID_FORMAT_FOR_PLACEMENT_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidIpAddress = @"INVALID_IP_ADDRESS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidIpFormat = @"INVALID_IP_FORMAT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidKeywordText = @"INVALID_KEYWORD_TEXT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidLatitude = @"INVALID_LATITUDE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidListingDimension = @"INVALID_LISTING_DIMENSION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidListingDimensionType = @"INVALID_LISTING_DIMENSION_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidListingGroupHierarchy = @"INVALID_LISTING_GROUP_HIERARCHY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidListingGroupType = @"INVALID_LISTING_GROUP_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidLocationGroupAssetSet = @"INVALID_LOCATION_GROUP_ASSET_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidLocationGroupRadius = @"INVALID_LOCATION_GROUP_RADIUS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidLocationGroupRadiusUnit = @"INVALID_LOCATION_GROUP_RADIUS_UNIT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidLongitude = @"INVALID_LONGITUDE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidMatchingFunction = @"INVALID_MATCHING_FUNCTION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidMobileApp = @"INVALID_MOBILE_APP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidMobileAppCategory = @"INVALID_MOBILE_APP_CATEGORY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidPlacementUrl = @"INVALID_PLACEMENT_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidPostalcodeLength = @"INVALID_POSTALCODE_LENGTH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidProductBiddingCategory = @"INVALID_PRODUCT_BIDDING_CATEGORY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidProximityAddress = @"INVALID_PROXIMITY_ADDRESS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidProximityRadius = @"INVALID_PROXIMITY_RADIUS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidProximityRadiusUnits = @"INVALID_PROXIMITY_RADIUS_UNITS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidRegioncodeLength = @"INVALID_REGIONCODE_LENGTH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidRegionnameLength = @"INVALID_REGIONNAME_LENGTH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidStreetaddressLength = @"INVALID_STREETADDRESS_LENGTH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidTopicPath = @"INVALID_TOPIC_PATH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidUserDomainName = @"INVALID_USER_DOMAIN_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidUserInterest = @"INVALID_USER_INTEREST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidUserList = @"INVALID_USER_LIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidWebpageCondition = @"INVALID_WEBPAGE_CONDITION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidWebpageConditionUrl = @"INVALID_WEBPAGE_CONDITION_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidYoutubeChannelId = @"INVALID_YOUTUBE_CHANNEL_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_InvalidYoutubeVideoId = @"INVALID_YOUTUBE_VIDEO_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_KeywordHasInvalidChars = @"KEYWORD_HAS_INVALID_CHARS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_KeywordHasTooManyWords = @"KEYWORD_HAS_TOO_MANY_WORDS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_KeywordTextTooLong = @"KEYWORD_TEXT_TOO_LONG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_LengthOfBookingOverlapsWithExistingCriterion = @"LENGTH_OF_BOOKING_OVERLAPS_WITH_EXISTING_CRITERION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_ListingGroupAddMayOnlyUseTempId = @"LISTING_GROUP_ADD_MAY_ONLY_USE_TEMP_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_ListingGroupAlreadyExists = @"LISTING_GROUP_ALREADY_EXISTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_ListingGroupCannotBeRemoved = @"LISTING_GROUP_CANNOT_BE_REMOVED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_ListingGroupDoesNotExist = @"LISTING_GROUP_DOES_NOT_EXIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_ListingGroupErrorInAnotherOperation = @"LISTING_GROUP_ERROR_IN_ANOTHER_OPERATION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_ListingGroupRequiresSameDimensionTypeAsSiblings = @"LISTING_GROUP_REQUIRES_SAME_DIMENSION_TYPE_AS_SIBLINGS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_ListingGroupSubdivisionRequiresOthersCase = @"LISTING_GROUP_SUBDIVISION_REQUIRES_OTHERS_CASE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_ListingGroupTooLong = @"LISTING_GROUP_TOO_LONG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_ListingGroupTreeTooDeep = @"LISTING_GROUP_TREE_TOO_DEEP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_ListingGroupTreeWasInvalidBeforeMutation = @"LISTING_GROUP_TREE_WAS_INVALID_BEFORE_MUTATION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_ListingGroupUnitCannotHaveChildren = @"LISTING_GROUP_UNIT_CANNOT_HAVE_CHILDREN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_ListingScopeInOperatorNotSupported = @"LISTING_SCOPE_IN_OPERATOR_NOT_SUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_ListingScopeTooLong = @"LISTING_SCOPE_TOO_LONG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_ListingScopeTooManyDimensions = @"LISTING_SCOPE_TOO_MANY_DIMENSIONS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_ListingScopeTooManyDimensionTypes = @"LISTING_SCOPE_TOO_MANY_DIMENSION_TYPES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_ListingScopeTooManyInOperators = @"LISTING_SCOPE_TOO_MANY_IN_OPERATORS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_LocationFilterInvalid = @"LOCATION_FILTER_INVALID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_LocationFilterNotAllowed = @"LOCATION_FILTER_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_LocationTargetingNotEligibleForRestrictedCampaign = @"LOCATION_TARGETING_NOT_ELIGIBLE_FOR_RESTRICTED_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_MissingEuPoliticalAdvertisingSelfDeclaration = @"MISSING_EU_POLITICAL_ADVERTISING_SELF_DECLARATION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_MissingShoppingSetting = @"MISSING_SHOPPING_SETTING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_NegativeKeywordSharedSetDoesNotExist = @"NEGATIVE_KEYWORD_SHARED_SET_DOES_NOT_EXIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_NotAvailableForAiMaxCampaigns = @"NOT_AVAILABLE_FOR_AI_MAX_CAMPAIGNS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_OneAudienceAllowedPerAdGroup = @"ONE_AUDIENCE_ALLOWED_PER_AD_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_OneAudienceAllowedPerAssetGroup = @"ONE_AUDIENCE_ALLOWED_PER_ASSET_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_OnlyExclusionBrandListAllowedForCampaignType = @"ONLY_EXCLUSION_BRAND_LIST_ALLOWED_FOR_CAMPAIGN_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_OnlyInclusionBrandListAllowedForAdGroups = @"ONLY_INCLUSION_BRAND_LIST_ALLOWED_FOR_AD_GROUPS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_PlacementIsNotAvailableForTargetingOrExclusion = @"PLACEMENT_IS_NOT_AVAILABLE_FOR_TARGETING_OR_EXCLUSION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_PlacementListSharedSetDoesNotExist = @"PLACEMENT_LIST_SHARED_SET_DOES_NOT_EXIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_PlacementUrlHasIllegalChar = @"PLACEMENT_URL_HAS_ILLEGAL_CHAR";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_PlacementUrlHasMultipleSitesInLine = @"PLACEMENT_URL_HAS_MULTIPLE_SITES_IN_LINE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_PlacementUrlIsTooLong = @"PLACEMENT_URL_IS_TOO_LONG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_ProximityGeopointAndAddressBothCannotBeNull = @"PROXIMITY_GEOPOINT_AND_ADDRESS_BOTH_CANNOT_BE_NULL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_StartDateRangeEndDateTooLate = @"START_DATE_RANGE_END_DATE_TOO_LATE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_StartDateRangeOverlapsWithExistingCriterion = @"START_DATE_RANGE_OVERLAPS_WITH_EXISTING_CRITERION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_StartDateRangeReversed = @"START_DATE_RANGE_REVERSED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_StartDateRangeStartDateTooEarly = @"START_DATE_RANGE_START_DATE_TOO_EARLY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_VerticalAdsItemGroupRuleListDoesNotExist = @"VERTICAL_ADS_ITEM_GROUP_RULE_LIST_DOES_NOT_EXIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_VerticalAdsItemGroupRuleListNotSupportedForCampaignsWithoutAiMax = @"VERTICAL_ADS_ITEM_GROUP_RULE_LIST_NOT_SUPPORTED_FOR_CAMPAIGNS_WITHOUT_AI_MAX";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_VerticalAdsItemGroupRuleListNotSupportedForCampaignsWithoutEnabledTravelFeed = @"VERTICAL_ADS_ITEM_GROUP_RULE_LIST_NOT_SUPPORTED_FOR_CAMPAIGNS_WITHOUT_ENABLED_TRAVEL_FEED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_VerticalAdsItemGroupRuleNotSupportedForTheVerticalType = @"VERTICAL_ADS_ITEM_GROUP_RULE_NOT_SUPPORTED_FOR_THE_VERTICAL_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_WebpageConditionUrlCannotBeEmpty = @"WEBPAGE_CONDITION_URL_CANNOT_BE_EMPTY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_WebpageConditionUrlCannotBeIpAddress = @"WEBPAGE_CONDITION_URL_CANNOT_BE_IP_ADDRESS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_WebpageConditionUrlCannotBePublicSuffix = @"WEBPAGE_CONDITION_URL_CANNOT_BE_PUBLIC_SUFFIX";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_WebpageConditionUrlDomainNotConsistentWithCampaignSetting = @"WEBPAGE_CONDITION_URL_DOMAIN_NOT_CONSISTENT_WITH_CAMPAIGN_SETTING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_WebpageConditionUrlInvalidPublicSuffix = @"WEBPAGE_CONDITION_URL_INVALID_PUBLIC_SUFFIX";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_WebpageConditionUrlUnsupportedProtocol = @"WEBPAGE_CONDITION_URL_UNSUPPORTED_PROTOCOL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_WebpageConditionUrlValueTrackValueNotSupported = @"WEBPAGE_CONDITION_URL_VALUE_TRACK_VALUE_NOT_SUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_WebpageCriterionNotSupportedOnNonDsaAdGroup = @"WEBPAGE_CRITERION_NOT_SUPPORTED_ON_NON_DSA_AD_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_WebpageCriterionUrlEqualsCanHaveOnlyOneCondition = @"WEBPAGE_CRITERION_URL_EQUALS_CAN_HAVE_ONLY_ONE_CONDITION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_YoutubeDemographicChannelDeprecated = @"YOUTUBE_DEMOGRAPHIC_CHANNEL_DEPRECATED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_YoutubeUrlUnsupported = @"YOUTUBE_URL_UNSUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CriterionError_YoutubeVerticalChannelDeprecated = @"YOUTUBE_VERTICAL_CHANNEL_DEPRECATED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.currencyCodeError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CurrencyCodeError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CurrencyCodeError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CurrencyCodeError_Unsupported = @"UNSUPPORTED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.currencyError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CurrencyError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CurrencyError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CurrencyError_ValueNotMultipleOfBillableUnit = @"VALUE_NOT_MULTIPLE_OF_BILLABLE_UNIT";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.customAudienceError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomAudienceError_CannotRemoveWhileInUse = @"CANNOT_REMOVE_WHILE_IN_USE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomAudienceError_InvalidMemberType = @"INVALID_MEMBER_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomAudienceError_InvalidTypeChange = @"INVALID_TYPE_CHANGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomAudienceError_MemberTypeAndParameterAlreadyExisted = @"MEMBER_TYPE_AND_PARAMETER_ALREADY_EXISTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomAudienceError_MemberTypeAndValueDoesNotMatch = @"MEMBER_TYPE_AND_VALUE_DOES_NOT_MATCH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomAudienceError_NameAlreadyUsed = @"NAME_ALREADY_USED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomAudienceError_PolicyViolation = @"POLICY_VIOLATION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomAudienceError_ResourceAlreadyRemoved = @"RESOURCE_ALREADY_REMOVED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomAudienceError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomAudienceError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.customColumnError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomColumnError_CustomColumnNotAvailable = @"CUSTOM_COLUMN_NOT_AVAILABLE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomColumnError_CustomColumnNotFound = @"CUSTOM_COLUMN_NOT_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomColumnError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomColumnError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.customConversionGoalError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomConversionGoalError_CannotRemoveLinkedCustomConversionGoal = @"CANNOT_REMOVE_LINKED_CUSTOM_CONVERSION_GOAL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomConversionGoalError_ConversionActionNotEnabled = @"CONVERSION_ACTION_NOT_ENABLED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomConversionGoalError_CustomGoalDuplicateName = @"CUSTOM_GOAL_DUPLICATE_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomConversionGoalError_DuplicateConversionActionList = @"DUPLICATE_CONVERSION_ACTION_LIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomConversionGoalError_InvalidConversionAction = @"INVALID_CONVERSION_ACTION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomConversionGoalError_NonBiddableConversionActionNotEligibleForCustomGoal = @"NON_BIDDABLE_CONVERSION_ACTION_NOT_ELIGIBLE_FOR_CUSTOM_GOAL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomConversionGoalError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomConversionGoalError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.customerClientLinkError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerClientLinkError_AccountCreationPolicyViolation = @"ACCOUNT_CREATION_POLICY_VIOLATION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerClientLinkError_CannotHideOrUnhideManagerAccounts = @"CANNOT_HIDE_OR_UNHIDE_MANAGER_ACCOUNTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerClientLinkError_ClientAlreadyInvitedByThisManager = @"CLIENT_ALREADY_INVITED_BY_THIS_MANAGER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerClientLinkError_ClientAlreadyManagedInHierarchy = @"CLIENT_ALREADY_MANAGED_IN_HIERARCHY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerClientLinkError_ClientHasTooManyInvitations = @"CLIENT_HAS_TOO_MANY_INVITATIONS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerClientLinkError_ClientHasTooManyManagers = @"CLIENT_HAS_TOO_MANY_MANAGERS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerClientLinkError_CustomerHasTooManyAccounts = @"CUSTOMER_HAS_TOO_MANY_ACCOUNTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerClientLinkError_CustomerHasTooManyAccountsAtManager = @"CUSTOMER_HAS_TOO_MANY_ACCOUNTS_AT_MANAGER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerClientLinkError_CyclicLinkNotAllowed = @"CYCLIC_LINK_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerClientLinkError_MaxCustomerLimitReached = @"MAX_CUSTOMER_LIMIT_REACHED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerClientLinkError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerClientLinkError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.customerCustomizerError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerCustomizerError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerCustomizerError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.customerError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerError_AccountNotSetUp = @"ACCOUNT_NOT_SET_UP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerError_CreationDeniedForPolicyViolation = @"CREATION_DENIED_FOR_POLICY_VIOLATION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerError_CreationDeniedIneligibleMcc = @"CREATION_DENIED_INELIGIBLE_MCC";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerError_StatusChangeDisallowed = @"STATUS_CHANGE_DISALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.customerFeedError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerFeedError_CannotCreateAlreadyExistingCustomerFeed = @"CANNOT_CREATE_ALREADY_EXISTING_CUSTOMER_FEED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerFeedError_CannotCreateForRemovedFeed = @"CANNOT_CREATE_FOR_REMOVED_FEED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerFeedError_CannotModifyRemovedCustomerFeed = @"CANNOT_MODIFY_REMOVED_CUSTOMER_FEED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerFeedError_FeedAlreadyExistsForPlaceholderType = @"FEED_ALREADY_EXISTS_FOR_PLACEHOLDER_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerFeedError_InvalidPlaceholderType = @"INVALID_PLACEHOLDER_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerFeedError_MissingFeedmappingForPlaceholderType = @"MISSING_FEEDMAPPING_FOR_PLACEHOLDER_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerFeedError_PlaceholderTypeNotAllowedOnCustomerFeed = @"PLACEHOLDER_TYPE_NOT_ALLOWED_ON_CUSTOMER_FEED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerFeedError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerFeedError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.customerManagerLinkError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerManagerLinkError_CannotChangeRoleByNonAccountOwner = @"CANNOT_CHANGE_ROLE_BY_NON_ACCOUNT_OWNER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerManagerLinkError_CannotChangeRoleForNonActiveLinkAccount = @"CANNOT_CHANGE_ROLE_FOR_NON_ACTIVE_LINK_ACCOUNT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerManagerLinkError_CannotRemoveLastClientAccountOwner = @"CANNOT_REMOVE_LAST_CLIENT_ACCOUNT_OWNER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerManagerLinkError_CannotUnlinkAccountWithoutActiveUser = @"CANNOT_UNLINK_ACCOUNT_WITHOUT_ACTIVE_USER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerManagerLinkError_DuplicateChildFound = @"DUPLICATE_CHILD_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerManagerLinkError_ManagerHasMaxNumberOfLinkedAccounts = @"MANAGER_HAS_MAX_NUMBER_OF_LINKED_ACCOUNTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerManagerLinkError_NoPendingInvite = @"NO_PENDING_INVITE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerManagerLinkError_SameClientMoreThanOncePerCall = @"SAME_CLIENT_MORE_THAN_ONCE_PER_CALL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerManagerLinkError_TestAccountLinksTooManyChildAccounts = @"TEST_ACCOUNT_LINKS_TOO_MANY_CHILD_ACCOUNTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerManagerLinkError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerManagerLinkError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.customerSkAdNetworkConversionValueSchemaError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerSkAdNetworkConversionValueSchemaError_InvalidAppId = @"INVALID_APP_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerSkAdNetworkConversionValueSchemaError_InvalidEventCounter = @"INVALID_EVENT_COUNTER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerSkAdNetworkConversionValueSchemaError_InvalidEventName = @"INVALID_EVENT_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerSkAdNetworkConversionValueSchemaError_InvalidLinkId = @"INVALID_LINK_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerSkAdNetworkConversionValueSchemaError_InvalidSchema = @"INVALID_SCHEMA";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerSkAdNetworkConversionValueSchemaError_LinkCodeNotFound = @"LINK_CODE_NOT_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerSkAdNetworkConversionValueSchemaError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerSkAdNetworkConversionValueSchemaError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.customerUserAccessError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerUserAccessError_DisallowedAccessRole = @"DISALLOWED_ACCESS_ROLE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerUserAccessError_InvalidUserId = @"INVALID_USER_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerUserAccessError_LastAdminUserOfManager = @"LAST_ADMIN_USER_OF_MANAGER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerUserAccessError_LastAdminUserOfServingCustomer = @"LAST_ADMIN_USER_OF_SERVING_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerUserAccessError_RemovalDisallowed = @"REMOVAL_DISALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerUserAccessError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomerUserAccessError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.customInterestError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomInterestError_CannotChangeType = @"CANNOT_CHANGE_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomInterestError_CannotRemoveWhileInUse = @"CANNOT_REMOVE_WHILE_IN_USE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomInterestError_CustomInterestMemberIdAndTypeParameterNotPresentInRemove = @"CUSTOM_INTEREST_MEMBER_ID_AND_TYPE_PARAMETER_NOT_PRESENT_IN_REMOVE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomInterestError_InvalidCustomInterestMemberType = @"INVALID_CUSTOM_INTEREST_MEMBER_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomInterestError_NameAlreadyUsed = @"NAME_ALREADY_USED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomInterestError_TypeAndParameterAlreadyExisted = @"TYPE_AND_PARAMETER_ALREADY_EXISTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomInterestError_TypeAndParameterNotFound = @"TYPE_AND_PARAMETER_NOT_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomInterestError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomInterestError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.customizerAttributeError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomizerAttributeError_DuplicateCustomizerAttributeName = @"DUPLICATE_CUSTOMIZER_ATTRIBUTE_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomizerAttributeError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_CustomizerAttributeError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.databaseError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DatabaseError_ConcurrentModification = @"CONCURRENT_MODIFICATION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DatabaseError_DataConstraintViolation = @"DATA_CONSTRAINT_VIOLATION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DatabaseError_RequestTooLarge = @"REQUEST_TOO_LARGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DatabaseError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DatabaseError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.dataLinkError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DataLinkError_InvalidResourceName = @"INVALID_RESOURCE_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DataLinkError_InvalidStatus = @"INVALID_STATUS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DataLinkError_InvalidUpdateStatus = @"INVALID_UPDATE_STATUS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DataLinkError_PermissionDenied = @"PERMISSION_DENIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DataLinkError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DataLinkError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DataLinkError_YoutubeChannelIdInvalid = @"YOUTUBE_CHANNEL_ID_INVALID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DataLinkError_YoutubeVideoFromDifferentChannel = @"YOUTUBE_VIDEO_FROM_DIFFERENT_CHANNEL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DataLinkError_YoutubeVideoIdInvalid = @"YOUTUBE_VIDEO_ID_INVALID";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.dateError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DateError_DateRangeErrorEndTimeMustBeTheEndOfADay = @"DATE_RANGE_ERROR_END_TIME_MUST_BE_THE_END_OF_A_DAY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DateError_DateRangeErrorStartTimeMustBeTheStartOfADay = @"DATE_RANGE_ERROR_START_TIME_MUST_BE_THE_START_OF_A_DAY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DateError_DateRangeMinimumAndMaximumDatesBothNull = @"DATE_RANGE_MINIMUM_AND_MAXIMUM_DATES_BOTH_NULL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DateError_DateRangeMinimumDateLaterThanMaximumDate = @"DATE_RANGE_MINIMUM_DATE_LATER_THAN_MAXIMUM_DATE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DateError_EarlierThanMinimumDate = @"EARLIER_THAN_MINIMUM_DATE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DateError_InvalidFieldValuesInDate = @"INVALID_FIELD_VALUES_IN_DATE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DateError_InvalidFieldValuesInDateTime = @"INVALID_FIELD_VALUES_IN_DATE_TIME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DateError_InvalidStringDate = @"INVALID_STRING_DATE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DateError_InvalidStringDateTimeMicros = @"INVALID_STRING_DATE_TIME_MICROS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DateError_InvalidStringDateTimeSeconds = @"INVALID_STRING_DATE_TIME_SECONDS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DateError_InvalidStringDateTimeSecondsWithOffset = @"INVALID_STRING_DATE_TIME_SECONDS_WITH_OFFSET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DateError_LaterThanMaximumDate = @"LATER_THAN_MAXIMUM_DATE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DateError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DateError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.dateRangeError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DateRangeError_AfterMaximumAllowableDate = @"AFTER_MAXIMUM_ALLOWABLE_DATE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DateRangeError_CannotModifyStartDateIfAlreadyStarted = @"CANNOT_MODIFY_START_DATE_IF_ALREADY_STARTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DateRangeError_CannotSetDateToPast = @"CANNOT_SET_DATE_TO_PAST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DateRangeError_InvalidDate = @"INVALID_DATE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DateRangeError_RequestedDateGranularityNotSupported = @"REQUESTED_DATE_GRANULARITY_NOT_SUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DateRangeError_StartDateAfterEndDate = @"START_DATE_AFTER_END_DATE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DateRangeError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DateRangeError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.distinctError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DistinctError_DuplicateElement = @"DUPLICATE_ELEMENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DistinctError_DuplicateType = @"DUPLICATE_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DistinctError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_DistinctError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.enumError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_EnumError_EnumValueNotPermitted = @"ENUM_VALUE_NOT_PERMITTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_EnumError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_EnumError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.experimentArmError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentArmError_AdoptAiMaxCampaignAlreadyEnabled = @"ADOPT_AI_MAX_CAMPAIGN_ALREADY_ENABLED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentArmError_AdoptAiMaxCampaignMissingPerformanceSearchEnabled = @"ADOPT_AI_MAX_CAMPAIGN_MISSING_PERFORMANCE_SEARCH_ENABLED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentArmError_BiddingStrategyNotSupportedInExperiments = @"BIDDING_STRATEGY_NOT_SUPPORTED_IN_EXPERIMENTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentArmError_BudgetMustNotBeShared = @"BUDGET_MUST_NOT_BE_SHARED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentArmError_CannotAddBaseCampaignWithDateRange = @"CANNOT_ADD_BASE_CAMPAIGN_WITH_DATE_RANGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentArmError_CannotAddCampaignsWithDynamicAssetsEnabled = @"CANNOT_ADD_CAMPAIGNS_WITH_DYNAMIC_ASSETS_ENABLED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentArmError_CannotAddCampaignWithCustomBudget = @"CANNOT_ADD_CAMPAIGN_WITH_CUSTOM_BUDGET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentArmError_CannotAddCampaignWithSharedBudget = @"CANNOT_ADD_CAMPAIGN_WITH_SHARED_BUDGET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentArmError_CannotAddCampaignWithTargetRoasTolerancePercentMillis = @"CANNOT_ADD_CAMPAIGN_WITH_TARGET_ROAS_TOLERANCE_PERCENT_MILLIS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentArmError_CannotHaveSameCampaignCrossArmsInOneExperiment = @"CANNOT_HAVE_SAME_CAMPAIGN_CROSS_ARMS_IN_ONE_EXPERIMENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentArmError_CannotModifyCampaignIds = @"CANNOT_MODIFY_CAMPAIGN_IDS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentArmError_CannotModifyCampaignWithoutSuffixSet = @"CANNOT_MODIFY_CAMPAIGN_WITHOUT_SUFFIX_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentArmError_CannotMutateTrafficSplitAfterStart = @"CANNOT_MUTATE_TRAFFIC_SPLIT_AFTER_START";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentArmError_CannotSetTreatmentArmCampaign = @"CANNOT_SET_TREATMENT_ARM_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentArmError_DuplicateAssetGroupAssetsBetweenArms = @"DUPLICATE_ASSET_GROUP_ASSETS_BETWEEN_ARMS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentArmError_DuplicateAssetGroupAssetsInOneArm = @"DUPLICATE_ASSET_GROUP_ASSETS_IN_ONE_ARM";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentArmError_DuplicateExperimentArmName = @"DUPLICATE_EXPERIMENT_ARM_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentArmError_ExperimentArmCountLimitExceeded = @"EXPERIMENT_ARM_COUNT_LIMIT_EXCEEDED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentArmError_InvalidCampaignStatus = @"INVALID_CAMPAIGN_STATUS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentArmError_SearchPlusCampaignNotAllowed = @"SEARCH_PLUS_CAMPAIGN_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentArmError_TooManyCampaignsInExperimentArm = @"TOO_MANY_CAMPAIGNS_IN_EXPERIMENT_ARM";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentArmError_TrafficSplitNotSupportedForChannelType = @"TRAFFIC_SPLIT_NOT_SUPPORTED_FOR_CHANNEL_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentArmError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentArmError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentArmError_UnsupportedCampaignAdvertisingChannelSubType = @"UNSUPPORTED_CAMPAIGN_ADVERTISING_CHANNEL_SUB_TYPE";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.experimentError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_CannotAddCampaignWithDeprecatedAdTypes = @"CANNOT_ADD_CAMPAIGN_WITH_DEPRECATED_AD_TYPES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_CannotCreateExperimentCampaignWithCustomBudget = @"CANNOT_CREATE_EXPERIMENT_CAMPAIGN_WITH_CUSTOM_BUDGET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_CannotCreateExperimentCampaignWithSharedBudget = @"CANNOT_CREATE_EXPERIMENT_CAMPAIGN_WITH_SHARED_BUDGET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_CannotEnableSyncForUnsupportedExperimentType = @"CANNOT_ENABLE_SYNC_FOR_UNSUPPORTED_EXPERIMENT_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_CannotHaveMultipleControlArms = @"CANNOT_HAVE_MULTIPLE_CONTROL_ARMS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_CannotModifyPastEndDate = @"CANNOT_MODIFY_PAST_END_DATE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_CannotModifyRemovedExperiment = @"CANNOT_MODIFY_REMOVED_EXPERIMENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_CannotModifyTrafficSplitAfterStart = @"CANNOT_MODIFY_TRAFFIC_SPLIT_AFTER_START";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_CannotRemoveInCreationExperiment = @"CANNOT_REMOVE_IN_CREATION_EXPERIMENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_CannotSetEndDateInPast = @"CANNOT_SET_END_DATE_IN_PAST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_CannotSetStartDateInPast = @"CANNOT_SET_START_DATE_IN_PAST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_CannotSetStatusToGraduated = @"CANNOT_SET_STATUS_TO_GRADUATED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_CannotSetStatusToRemoved = @"CANNOT_SET_STATUS_TO_REMOVED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_DuplicateExperimentCampaignName = @"DUPLICATE_EXPERIMENT_CAMPAIGN_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_DuplicateExperimentName = @"DUPLICATE_EXPERIMENT_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_EndDateBeforeStartDate = @"END_DATE_BEFORE_START_DATE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_ExperimentNotFound = @"EXPERIMENT_NOT_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_ExperimentNotYetStarted = @"EXPERIMENT_NOT_YET_STARTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_InDesignCampaignsNotSet = @"IN_DESIGN_CAMPAIGNS_NOT_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_InvalidCampaignChannelType = @"INVALID_CAMPAIGN_CHANNEL_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_InvalidDurationForAnExperiment = @"INVALID_DURATION_FOR_AN_EXPERIMENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_InvalidStatus = @"INVALID_STATUS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_InvalidTrialArmTrafficSplit = @"INVALID_TRIAL_ARM_TRAFFIC_SPLIT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_MissingEuPoliticalAdvertisingSelfDeclaration = @"MISSING_EU_POLITICAL_ADVERTISING_SELF_DECLARATION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_MissingExperimentArms = @"MISSING_EXPERIMENT_ARMS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_MissingVideoExperimentSubtype = @"MISSING_VIDEO_EXPERIMENT_SUBTYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_OverlappingMembersAndDateRange = @"OVERLAPPING_MEMBERS_AND_DATE_RANGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_StartDateAlreadyPassed = @"START_DATE_ALREADY_PASSED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_StartDateTooFarInFuture = @"START_DATE_TOO_FAR_IN_FUTURE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_StatusTransitionInvalid = @"STATUS_TRANSITION_INVALID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_SumTrialArmTrafficUnequalsToTrialTrafficSplitDenominator = @"SUM_TRIAL_ARM_TRAFFIC_UNEQUALS_TO_TRIAL_TRAFFIC_SPLIT_DENOMINATOR";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_TrafficSplitOverlapping = @"TRAFFIC_SPLIT_OVERLAPPING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExperimentError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.extensionFeedItemError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_CalltrackingNotSupportedForCountry = @"CALLTRACKING_NOT_SUPPORTED_FOR_COUNTRY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_CannotHaveRestrictionOnEmptyGeoTargeting = @"CANNOT_HAVE_RESTRICTION_ON_EMPTY_GEO_TARGETING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_CannotOperateOnFeedWithKeyAttributes = @"CANNOT_OPERATE_ON_FEED_WITH_KEY_ATTRIBUTES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_CannotOperateOnFeedWithMultipleMappings = @"CANNOT_OPERATE_ON_FEED_WITH_MULTIPLE_MAPPINGS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_CannotOperateOnRemovedFeedItem = @"CANNOT_OPERATE_ON_REMOVED_FEED_ITEM";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_CannotSetWithFinalUrls = @"CANNOT_SET_WITH_FINAL_URLS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_CannotSetWithoutFinalUrls = @"CANNOT_SET_WITHOUT_FINAL_URLS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_CarrierSpecificShortNumberNotAllowed = @"CARRIER_SPECIFIC_SHORT_NUMBER_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_ConcreteExtensionTypeRequired = @"CONCRETE_EXTENSION_TYPE_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_ConflictingCallConversionSettings = @"CONFLICTING_CALL_CONVERSION_SETTINGS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_CustomerConsentForCallRecordingRequired = @"CUSTOMER_CONSENT_FOR_CALL_RECORDING_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_CustomerNotOnAllowlistForCalltracking = @"CUSTOMER_NOT_ON_ALLOWLIST_FOR_CALLTRACKING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_DateTimeMustBeInAccountTimeZone = @"DATE_TIME_MUST_BE_IN_ACCOUNT_TIME_ZONE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_DisallowedNumberType = @"DISALLOWED_NUMBER_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_ExtensionSubtypeRequired = @"EXTENSION_SUBTYPE_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_ExtensionTypeMismatch = @"EXTENSION_TYPE_MISMATCH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_ExtensionTypeUnsupported = @"EXTENSION_TYPE_UNSUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_HyphensInReviewExtensionSnippet = @"HYPHENS_IN_REVIEW_EXTENSION_SNIPPET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_InconsistentCurrencyCodes = @"INCONSISTENT_CURRENCY_CODES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_InvalidAppId = @"INVALID_APP_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_InvalidCallConversionAction = @"INVALID_CALL_CONVERSION_ACTION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_InvalidDevicePreference = @"INVALID_DEVICE_PREFERENCE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_InvalidDomesticPhoneNumberFormat = @"INVALID_DOMESTIC_PHONE_NUMBER_FORMAT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_InvalidPhoneNumber = @"INVALID_PHONE_NUMBER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_InvalidPriceFormat = @"INVALID_PRICE_FORMAT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_InvalidScheduleEnd = @"INVALID_SCHEDULE_END";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_InvalidSnippetsHeader = @"INVALID_SNIPPETS_HEADER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_PhoneNumberNotSupportedForCountry = @"PHONE_NUMBER_NOT_SUPPORTED_FOR_COUNTRY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_PhoneNumberNotSupportedWithCalltrackingForCountry = @"PHONE_NUMBER_NOT_SUPPORTED_WITH_CALLTRACKING_FOR_COUNTRY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_PremiumRateNumberNotAllowed = @"PREMIUM_RATE_NUMBER_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_PriceExtensionHasDuplicatedHeaders = @"PRICE_EXTENSION_HAS_DUPLICATED_HEADERS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_PriceExtensionHasTooFewItems = @"PRICE_EXTENSION_HAS_TOO_FEW_ITEMS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_PriceExtensionHasTooManyItems = @"PRICE_EXTENSION_HAS_TOO_MANY_ITEMS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_PriceItemHasDuplicatedHeaderAndDescription = @"PRICE_ITEM_HAS_DUPLICATED_HEADER_AND_DESCRIPTION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_PromotionInvalidTime = @"PROMOTION_INVALID_TIME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_QuotesInReviewExtensionSnippet = @"QUOTES_IN_REVIEW_EXTENSION_SNIPPET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_ReviewExtensionSourceIneligible = @"REVIEW_EXTENSION_SOURCE_INELIGIBLE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_ScheduleEndNotAfterStart = @"SCHEDULE_END_NOT_AFTER_START";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_SourceNameInReviewExtensionText = @"SOURCE_NAME_IN_REVIEW_EXTENSION_TEXT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_TooManyDecimalPlacesSpecified = @"TOO_MANY_DECIMAL_PLACES_SPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_UnsupportedValue = @"UNSUPPORTED_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_UnsupportedValueInSelectedLanguage = @"UNSUPPORTED_VALUE_IN_SELECTED_LANGUAGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_UrlListTooLong = @"URL_LIST_TOO_LONG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_ValueOutOfRange = @"VALUE_OUT_OF_RANGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionFeedItemError_VanityPhoneNumberNotAllowed = @"VANITY_PHONE_NUMBER_NOT_ALLOWED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.extensionSettingError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_AdGroupExtensionSettingAlreadyExists = @"AD_GROUP_EXTENSION_SETTING_ALREADY_EXISTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_AdGroupFeedAlreadyExistsForPlaceholderType = @"AD_GROUP_FEED_ALREADY_EXISTS_FOR_PLACEHOLDER_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_CalltrackingNotSupportedForCountry = @"CALLTRACKING_NOT_SUPPORTED_FOR_COUNTRY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_CampaignExtensionSettingAlreadyExists = @"CAMPAIGN_EXTENSION_SETTING_ALREADY_EXISTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_CampaignFeedAlreadyExistsForPlaceholderType = @"CAMPAIGN_FEED_ALREADY_EXISTS_FOR_PLACEHOLDER_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_CampaignTargetingMismatch = @"CAMPAIGN_TARGETING_MISMATCH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_CannotChangeFeedItemOnCreate = @"CANNOT_CHANGE_FEED_ITEM_ON_CREATE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_CannotOperateOnRemovedFeed = @"CANNOT_OPERATE_ON_REMOVED_FEED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_CannotSetFieldWithFinalUrls = @"CANNOT_SET_FIELD_WITH_FINAL_URLS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_CannotUpdateNewlyCreatedExtension = @"CANNOT_UPDATE_NEWLY_CREATED_EXTENSION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_CarrierSpecificShortNumberNotAllowed = @"CARRIER_SPECIFIC_SHORT_NUMBER_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_CustomerConsentForCallRecordingRequired = @"CUSTOMER_CONSENT_FOR_CALL_RECORDING_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_CustomerExtensionSettingAlreadyExists = @"CUSTOMER_EXTENSION_SETTING_ALREADY_EXISTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_CustomerFeedAlreadyExistsForPlaceholderType = @"CUSTOMER_FEED_ALREADY_EXISTS_FOR_PLACEHOLDER_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_CustomerNotInAllowlistForCalltracking = @"CUSTOMER_NOT_IN_ALLOWLIST_FOR_CALLTRACKING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_DateTimeMustBeInAccountTimeZone = @"DATE_TIME_MUST_BE_IN_ACCOUNT_TIME_ZONE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_DisallowedNumberType = @"DISALLOWED_NUMBER_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_DisallowedText = @"DISALLOWED_TEXT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_DuplicateExtensionFeedItemEdit = @"DUPLICATE_EXTENSION_FEED_ITEM_EDIT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_ExtensionSettingUpdateIsANoop = @"EXTENSION_SETTING_UPDATE_IS_A_NOOP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_ExtensionsRequired = @"EXTENSIONS_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_ExtensionTypeRequired = @"EXTENSION_TYPE_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_FeedTypeExtensionTypeMismatch = @"FEED_TYPE_EXTENSION_TYPE_MISMATCH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_FinalUrlsNotSet = @"FINAL_URLS_NOT_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_HyphensInReviewExtensionSnippet = @"HYPHENS_IN_REVIEW_EXTENSION_SNIPPET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_IncompatibleUnderlyingMatchingFunction = @"INCOMPATIBLE_UNDERLYING_MATCHING_FUNCTION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_InconsistentCurrencyCodes = @"INCONSISTENT_CURRENCY_CODES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_InvalidAppId = @"INVALID_APP_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_InvalidCallConversionTypeId = @"INVALID_CALL_CONVERSION_TYPE_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_InvalidCountryCode = @"INVALID_COUNTRY_CODE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_InvalidDevicePreference = @"INVALID_DEVICE_PREFERENCE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_InvalidDomesticPhoneNumberFormat = @"INVALID_DOMESTIC_PHONE_NUMBER_FORMAT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_InvalidFeedType = @"INVALID_FEED_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_InvalidFeedTypeForCustomerExtensionSetting = @"INVALID_FEED_TYPE_FOR_CUSTOMER_EXTENSION_SETTING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_InvalidLanguageCode = @"INVALID_LANGUAGE_CODE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_InvalidPhoneNumber = @"INVALID_PHONE_NUMBER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_InvalidPriceFormat = @"INVALID_PRICE_FORMAT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_InvalidScheduleEnd = @"INVALID_SCHEDULE_END";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_InvalidSnippetsHeader = @"INVALID_SNIPPETS_HEADER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_MissingField = @"MISSING_FIELD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_NoExistingAdGroupExtensionSettingForType = @"NO_EXISTING_AD_GROUP_EXTENSION_SETTING_FOR_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_NoExistingCampaignExtensionSettingForType = @"NO_EXISTING_CAMPAIGN_EXTENSION_SETTING_FOR_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_NoExistingCustomerExtensionSettingForType = @"NO_EXISTING_CUSTOMER_EXTENSION_SETTING_FOR_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_OverlappingSchedulesNotAllowed = @"OVERLAPPING_SCHEDULES_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_PhoneNumberNotSupportedForCountry = @"PHONE_NUMBER_NOT_SUPPORTED_FOR_COUNTRY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_PhoneNumberNotSupportedWithCalltrackingForCountry = @"PHONE_NUMBER_NOT_SUPPORTED_WITH_CALLTRACKING_FOR_COUNTRY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_PremiumRateNumberNotAllowed = @"PREMIUM_RATE_NUMBER_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_PriceExtensionHasDuplicatedHeaders = @"PRICE_EXTENSION_HAS_DUPLICATED_HEADERS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_PriceExtensionHasTooFewItems = @"PRICE_EXTENSION_HAS_TOO_FEW_ITEMS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_PriceExtensionHasTooManyItems = @"PRICE_EXTENSION_HAS_TOO_MANY_ITEMS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_PriceItemHasDuplicatedHeaderAndDescription = @"PRICE_ITEM_HAS_DUPLICATED_HEADER_AND_DESCRIPTION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_PromotionCannotSetPercentDiscountAndMoneyDiscount = @"PROMOTION_CANNOT_SET_PERCENT_DISCOUNT_AND_MONEY_DISCOUNT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_PromotionCannotSetPromotionCodeAndOrdersOverAmount = @"PROMOTION_CANNOT_SET_PROMOTION_CODE_AND_ORDERS_OVER_AMOUNT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_PromotionInvalidTime = @"PROMOTION_INVALID_TIME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_QuotesInReviewExtensionSnippet = @"QUOTES_IN_REVIEW_EXTENSION_SNIPPET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_ReviewExtensionSourceNotEligible = @"REVIEW_EXTENSION_SOURCE_NOT_ELIGIBLE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_ScheduleEndNotAfterStart = @"SCHEDULE_END_NOT_AFTER_START";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_SourceNameInReviewExtensionText = @"SOURCE_NAME_IN_REVIEW_EXTENSION_TEXT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_StartDateAfterEndDate = @"START_DATE_AFTER_END_DATE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_TooManyDecimalPlacesSpecified = @"TOO_MANY_DECIMAL_PLACES_SPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_TooManySchedulesPerDay = @"TOO_MANY_SCHEDULES_PER_DAY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_UnsupportedLanguage = @"UNSUPPORTED_LANGUAGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_UnsupportedValue = @"UNSUPPORTED_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_ValueOutOfRange = @"VALUE_OUT_OF_RANGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ExtensionSettingError_VanityPhoneNumberNotAllowed = @"VANITY_PHONE_NUMBER_NOT_ALLOWED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.feedAttributeReferenceError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedAttributeReferenceError_CannotReferenceRemovedFeed = @"CANNOT_REFERENCE_REMOVED_FEED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedAttributeReferenceError_InvalidFeedAttributeName = @"INVALID_FEED_ATTRIBUTE_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedAttributeReferenceError_InvalidFeedName = @"INVALID_FEED_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedAttributeReferenceError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedAttributeReferenceError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.feedError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedError_AttributeNamesNotUnique = @"ATTRIBUTE_NAMES_NOT_UNIQUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedError_AttributesDoNotMatchExistingAttributes = @"ATTRIBUTES_DO_NOT_MATCH_EXISTING_ATTRIBUTES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedError_BusinessAccountCannotAccessLocationAccount = @"BUSINESS_ACCOUNT_CANNOT_ACCESS_LOCATION_ACCOUNT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedError_CannotHaveLocationAndAffiliateLocationFeeds = @"CANNOT_HAVE_LOCATION_AND_AFFILIATE_LOCATION_FEEDS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedError_CannotSpecifyFeedAttributesForSystemFeed = @"CANNOT_SPECIFY_FEED_ATTRIBUTES_FOR_SYSTEM_FEED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedError_CannotSpecifyGoogleOriginForNonSystemFeed = @"CANNOT_SPECIFY_GOOGLE_ORIGIN_FOR_NON_SYSTEM_FEED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedError_CannotSpecifyUserOriginForSystemFeed = @"CANNOT_SPECIFY_USER_ORIGIN_FOR_SYSTEM_FEED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedError_CannotUpdateFeedAttributesWithOriginGoogle = @"CANNOT_UPDATE_FEED_ATTRIBUTES_WITH_ORIGIN_GOOGLE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedError_DuplicateFeedName = @"DUPLICATE_FEED_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedError_DuplicateSystemFeed = @"DUPLICATE_SYSTEM_FEED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedError_FeedOriginIsNotUser = @"FEED_ORIGIN_IS_NOT_USER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedError_FeedRemoved = @"FEED_REMOVED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedError_GmbAccessError = @"GMB_ACCESS_ERROR";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedError_InvalidAffiliateChainId = @"INVALID_AFFILIATE_CHAIN_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedError_InvalidAuthTokenForEmail = @"INVALID_AUTH_TOKEN_FOR_EMAIL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedError_InvalidBusinessAccount = @"INVALID_BUSINESS_ACCOUNT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedError_InvalidEmail = @"INVALID_EMAIL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedError_InvalidFeedName = @"INVALID_FEED_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedError_InvalidOriginValue = @"INVALID_ORIGIN_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedError_LegacyExtensionTypeReadOnly = @"LEGACY_EXTENSION_TYPE_READ_ONLY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedError_MissingOauthInfo = @"MISSING_OAUTH_INFO";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedError_NewAttributeCannotBePartOfUniqueKey = @"NEW_ATTRIBUTE_CANNOT_BE_PART_OF_UNIQUE_KEY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedError_TooManyAttributes = @"TOO_MANY_ATTRIBUTES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.feedItemError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemError_CannotConvertAttributeValueFromString = @"CANNOT_CONVERT_ATTRIBUTE_VALUE_FROM_STRING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemError_CannotModifyKeyAttributeValue = @"CANNOT_MODIFY_KEY_ATTRIBUTE_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemError_CannotOperateOnRemovedFeedItem = @"CANNOT_OPERATE_ON_REMOVED_FEED_ITEM";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemError_DateTimeMustBeInAccountTimeZone = @"DATE_TIME_MUST_BE_IN_ACCOUNT_TIME_ZONE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemError_InvalidUrl = @"INVALID_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemError_KeyAttributesNotFound = @"KEY_ATTRIBUTES_NOT_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemError_KeyAttributesNotUnique = @"KEY_ATTRIBUTES_NOT_UNIQUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemError_LegacyFeedTypeReadOnly = @"LEGACY_FEED_TYPE_READ_ONLY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemError_MissingKeyAttributes = @"MISSING_KEY_ATTRIBUTES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemError_SizeTooLargeForMultiValueAttribute = @"SIZE_TOO_LARGE_FOR_MULTI_VALUE_ATTRIBUTE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.feedItemSetError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemSetError_CannotClearDynamicFilter = @"CANNOT_CLEAR_DYNAMIC_FILTER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemSetError_CannotCreateDynamicFilter = @"CANNOT_CREATE_DYNAMIC_FILTER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemSetError_DuplicateName = @"DUPLICATE_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemSetError_DynamicFilterInvalidChainIds = @"DYNAMIC_FILTER_INVALID_CHAIN_IDS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemSetError_FeedItemSetRemoved = @"FEED_ITEM_SET_REMOVED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemSetError_InvalidFeedType = @"INVALID_FEED_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemSetError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemSetError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemSetError_WrongDynamicFilterForFeedType = @"WRONG_DYNAMIC_FILTER_FOR_FEED_TYPE";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.feedItemSetLinkError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemSetLinkError_FeedIdMismatch = @"FEED_ID_MISMATCH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemSetLinkError_NoMutateAllowedForDynamicSet = @"NO_MUTATE_ALLOWED_FOR_DYNAMIC_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemSetLinkError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemSetLinkError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.feedItemTargetError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemTargetError_CannotHaveEnabledCampaignAndEnabledAdGroupTargets = @"CANNOT_HAVE_ENABLED_CAMPAIGN_AND_ENABLED_AD_GROUP_TARGETS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemTargetError_DuplicateAdSchedule = @"DUPLICATE_AD_SCHEDULE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemTargetError_DuplicateKeyword = @"DUPLICATE_KEYWORD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemTargetError_FeedItemSchedulesCannotOverlap = @"FEED_ITEM_SCHEDULES_CANNOT_OVERLAP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemTargetError_FeedItemTargetAlreadyExists = @"FEED_ITEM_TARGET_ALREADY_EXISTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemTargetError_MustSetTargetOneofOnCreate = @"MUST_SET_TARGET_ONEOF_ON_CREATE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemTargetError_TargetLimitExceededForGivenType = @"TARGET_LIMIT_EXCEEDED_FOR_GIVEN_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemTargetError_TooManySchedulesPerDay = @"TOO_MANY_SCHEDULES_PER_DAY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemTargetError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemTargetError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.feedItemValidationError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_AdCustomizersNotAllowed = @"AD_CUSTOMIZERS_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_AddressNotFound = @"ADDRESS_NOT_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_AddressNotTargetable = @"ADDRESS_NOT_TARGETABLE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_AppIdDoesntExistInAppStore = @"APP_ID_DOESNT_EXIST_IN_APP_STORE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_AutoReplyNotAvailableInCountry = @"AUTO_REPLY_NOT_AVAILABLE_IN_COUNTRY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_CalltrackingNotSupportedForCountry = @"CALLTRACKING_NOT_SUPPORTED_FOR_COUNTRY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_CannotSetWithoutFinalUrls = @"CANNOT_SET_WITHOUT_FINAL_URLS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_CarrierSpecificShortNumberNotAllowed = @"CARRIER_SPECIFIC_SHORT_NUMBER_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_CustomerConsentForCallRecordingRequired = @"CUSTOMER_CONSENT_FOR_CALL_RECORDING_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_CustomerNotInAllowlistForCalltracking = @"CUSTOMER_NOT_IN_ALLOWLIST_FOR_CALLTRACKING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_DisallowedNumberType = @"DISALLOWED_NUMBER_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_DoubleQuotesInReviewExtensionSnippet = @"DOUBLE_QUOTES_IN_REVIEW_EXTENSION_SNIPPET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_DuplicateOptionLabels = @"DUPLICATE_OPTION_LABELS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_DuplicateOptionPrefills = @"DUPLICATE_OPTION_PREFILLS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_DuplicateValues = @"DUPLICATE_VALUES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_EmailDeliveryNotAvailableInCountry = @"EMAIL_DELIVERY_NOT_AVAILABLE_IN_COUNTRY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_HyphensInReviewExtensionSnippet = @"HYPHENS_IN_REVIEW_EXTENSION_SNIPPET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_IfFunctionNotAllowed = @"IF_FUNCTION_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_ImageErrorAspectRatioNotAllowed = @"IMAGE_ERROR_ASPECT_RATIO_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_ImageErrorConstraintsViolated = @"IMAGE_ERROR_CONSTRAINTS_VIOLATED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_ImageErrorFileTooLarge = @"IMAGE_ERROR_FILE_TOO_LARGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_ImageErrorFormatNotAllowed = @"IMAGE_ERROR_FORMAT_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_ImageErrorServerError = @"IMAGE_ERROR_SERVER_ERROR";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_ImageErrorUnexpectedSize = @"IMAGE_ERROR_UNEXPECTED_SIZE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_ImageSizeWrong = @"IMAGE_SIZE_WRONG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_IncompatibleAssetType = @"INCOMPATIBLE_ASSET_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InconsistentCurrencyCodes = @"INCONSISTENT_CURRENCY_CODES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidAndroidAppLink = @"INVALID_ANDROID_APP_LINK";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidAppId = @"INVALID_APP_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidAssetId = @"INVALID_ASSET_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidAttributesCombination = @"INVALID_ATTRIBUTES_COMBINATION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidCallConversionActionId = @"INVALID_CALL_CONVERSION_ACTION_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidConversionReportingState = @"INVALID_CONVERSION_REPORTING_STATE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidCountryCode = @"INVALID_COUNTRY_CODE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidDateFormat = @"INVALID_DATE_FORMAT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidDomesticPhoneNumberFormat = @"INVALID_DOMESTIC_PHONE_NUMBER_FORMAT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidEmailAddress = @"INVALID_EMAIL_ADDRESS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidEventChangeStatus = @"INVALID_EVENT_CHANGE_STATUS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidFinalMobileUrl = @"INVALID_FINAL_MOBILE_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidFinalUrl = @"INVALID_FINAL_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidFinalUrlForAppDownloadUrl = @"INVALID_FINAL_URL_FOR_APP_DOWNLOAD_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidFinalUrlSuffix = @"INVALID_FINAL_URL_SUFFIX";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidFinalUrlSuffixFormat = @"INVALID_FINAL_URL_SUFFIX_FORMAT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidFormEncodedParams = @"INVALID_FORM_ENCODED_PARAMS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidHttpsUrl = @"INVALID_HTTPS_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidImageUrl = @"INVALID_IMAGE_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidIosAppLink = @"INVALID_IOS_APP_LINK";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidKeywordlessAdRuleLabel = @"INVALID_KEYWORDLESS_AD_RULE_LABEL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidLanguageCode = @"INVALID_LANGUAGE_CODE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidLatitudeValue = @"INVALID_LATITUDE_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidLongitudeValue = @"INVALID_LONGITUDE_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidNumberFormat = @"INVALID_NUMBER_FORMAT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidPhoneNumber = @"INVALID_PHONE_NUMBER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidPlaceholderFieldId = @"INVALID_PLACEHOLDER_FIELD_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidPriceFormat = @"INVALID_PRICE_FORMAT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidReviewExtensionSnippet = @"INVALID_REVIEW_EXTENSION_SNIPPET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidSnippetsHeader = @"INVALID_SNIPPETS_HEADER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidTagInFinalUrlSuffix = @"INVALID_TAG_IN_FINAL_URL_SUFFIX";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidTrackingUrl = @"INVALID_TRACKING_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidTypeId = @"INVALID_TYPE_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidTypeName = @"INVALID_TYPE_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidUrlParameterName = @"INVALID_URL_PARAMETER_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidUrlTag = @"INVALID_URL_TAG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_InvalidUserAction = @"INVALID_USER_ACTION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_ItemHasDuplicatedHeaderAndDescription = @"ITEM_HAS_DUPLICATED_HEADER_AND_DESCRIPTION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_ListTooLong = @"LIST_TOO_LONG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_ListTooShort = @"LIST_TOO_SHORT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_MissingAttributesForFields = @"MISSING_ATTRIBUTES_FOR_FIELDS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_MissingDeliveryAddress = @"MISSING_DELIVERY_ADDRESS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_MissingEnhancedSitelinkDescriptionLine = @"MISSING_ENHANCED_SITELINK_DESCRIPTION_LINE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_MissingFeedItemEndTime = @"MISSING_FEED_ITEM_END_TIME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_MissingFeedItemId = @"MISSING_FEED_ITEM_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_MissingFeedItemStartTime = @"MISSING_FEED_ITEM_START_TIME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_MissingIosAppLinkOrIosAppStoreId = @"MISSING_IOS_APP_LINK_OR_IOS_APP_STORE_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_MissingLatitudeValue = @"MISSING_LATITUDE_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_MissingLongitudeValue = @"MISSING_LONGITUDE_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_NoDeliveryOptionIsSet = @"NO_DELIVERY_OPTION_IS_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_NoGeocodingResult = @"NO_GEOCODING_RESULT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_NumberTypeWithCalltrackingNotSupportedForCountry = @"NUMBER_TYPE_WITH_CALLTRACKING_NOT_SUPPORTED_FOR_COUNTRY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_OnlyOneDeliveryOptionIsAllowed = @"ONLY_ONE_DELIVERY_OPTION_IS_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_PhoneNumberNotSupportedForCountry = @"PHONE_NUMBER_NOT_SUPPORTED_FOR_COUNTRY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_PremiumRateNumberNotAllowed = @"PREMIUM_RATE_NUMBER_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_PriceExtensionHasDuplicatedHeaders = @"PRICE_EXTENSION_HAS_DUPLICATED_HEADERS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_PriceExtensionHasTooFewItems = @"PRICE_EXTENSION_HAS_TOO_FEW_ITEMS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_PromotionCannotSetPercentOffAndMoneyAmountOff = @"PROMOTION_CANNOT_SET_PERCENT_OFF_AND_MONEY_AMOUNT_OFF";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_PromotionCannotSetPromotionCodeAndOrdersOverAmount = @"PROMOTION_CANNOT_SET_PROMOTION_CODE_AND_ORDERS_OVER_AMOUNT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_PromotionInvalidTime = @"PROMOTION_INVALID_TIME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_QuotesInReviewExtensionSnippet = @"QUOTES_IN_REVIEW_EXTENSION_SNIPPET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_ReservedKeywordOther = @"RESERVED_KEYWORD_OTHER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_ReviewExtensionSourceIneligible = @"REVIEW_EXTENSION_SOURCE_INELIGIBLE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_SourceNameInReviewExtensionText = @"SOURCE_NAME_IN_REVIEW_EXTENSION_TEXT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_StartDateAfterEndDate = @"START_DATE_AFTER_END_DATE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_StringTooLong = @"STRING_TOO_LONG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_StringTooShort = @"STRING_TOO_SHORT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_TooManyDecimalPlacesSpecified = @"TOO_MANY_DECIMAL_PLACES_SPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_TooManyLabels = @"TOO_MANY_LABELS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_UnequalListLengths = @"UNEQUAL_LIST_LENGTHS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_UnknownPlaceholderField = @"UNKNOWN_PLACEHOLDER_FIELD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_UnsupportedLanguage = @"UNSUPPORTED_LANGUAGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_UnsupportedValue = @"UNSUPPORTED_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_UnsupportedValueInSelectedLanguage = @"UNSUPPORTED_VALUE_IN_SELECTED_LANGUAGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_ValueNotSpecified = @"VALUE_NOT_SPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_ValueOutOfRange = @"VALUE_OUT_OF_RANGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_ValueTrackParameterNotSupported = @"VALUE_TRACK_PARAMETER_NOT_SUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedItemValidationError_VanityPhoneNumberNotAllowed = @"VANITY_PHONE_NUMBER_NOT_ALLOWED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.feedMappingError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedMappingError_AttributeFieldMappingMissingField = @"ATTRIBUTE_FIELD_MAPPING_MISSING_FIELD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedMappingError_CannotModifyMappingsForTypedFeed = @"CANNOT_MODIFY_MAPPINGS_FOR_TYPED_FEED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedMappingError_CannotOperateOnMappingsForSystemGeneratedFeed = @"CANNOT_OPERATE_ON_MAPPINGS_FOR_SYSTEM_GENERATED_FEED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedMappingError_FeedAttributeTypeMismatch = @"FEED_ATTRIBUTE_TYPE_MISMATCH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedMappingError_InvalidCriterionField = @"INVALID_CRITERION_FIELD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedMappingError_InvalidCriterionType = @"INVALID_CRITERION_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedMappingError_InvalidPlaceholderField = @"INVALID_PLACEHOLDER_FIELD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedMappingError_InvalidPlaceholderType = @"INVALID_PLACEHOLDER_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedMappingError_InvalidPlaceholderTypeForNonSystemGeneratedFeed = @"INVALID_PLACEHOLDER_TYPE_FOR_NON_SYSTEM_GENERATED_FEED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedMappingError_InvalidPlaceholderTypeForSystemGeneratedFeedType = @"INVALID_PLACEHOLDER_TYPE_FOR_SYSTEM_GENERATED_FEED_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedMappingError_LegacyFeedTypeReadOnly = @"LEGACY_FEED_TYPE_READ_ONLY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedMappingError_LocationPlaceholderOnlyForPlacesFeeds = @"LOCATION_PLACEHOLDER_ONLY_FOR_PLACES_FEEDS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedMappingError_MultipleMappingsForCriterionField = @"MULTIPLE_MAPPINGS_FOR_CRITERION_FIELD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedMappingError_MultipleMappingsForCriterionType = @"MULTIPLE_MAPPINGS_FOR_CRITERION_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedMappingError_MultipleMappingsForPlaceholderField = @"MULTIPLE_MAPPINGS_FOR_PLACEHOLDER_FIELD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedMappingError_MultipleMappingsForPlaceholderType = @"MULTIPLE_MAPPINGS_FOR_PLACEHOLDER_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedMappingError_NoAttributeFieldMappings = @"NO_ATTRIBUTE_FIELD_MAPPINGS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedMappingError_UnexpectedAttributeFieldMappings = @"UNEXPECTED_ATTRIBUTE_FIELD_MAPPINGS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedMappingError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FeedMappingError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.fieldError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FieldError_BlockedValue = @"BLOCKED_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FieldError_FieldCannotBeCleared = @"FIELD_CANNOT_BE_CLEARED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FieldError_FieldCanOnlyBeCleared = @"FIELD_CAN_ONLY_BE_CLEARED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FieldError_ImmutableField = @"IMMUTABLE_FIELD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FieldError_InvalidValue = @"INVALID_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FieldError_Required = @"REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FieldError_RequiredNonemptyList = @"REQUIRED_NONEMPTY_LIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FieldError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FieldError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FieldError_ValueMustBeUnset = @"VALUE_MUST_BE_UNSET";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.fieldMaskError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FieldMaskError_FieldHasSubfields = @"FIELD_HAS_SUBFIELDS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FieldMaskError_FieldMaskMissing = @"FIELD_MASK_MISSING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FieldMaskError_FieldMaskNotAllowed = @"FIELD_MASK_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FieldMaskError_FieldNotFound = @"FIELD_NOT_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FieldMaskError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FieldMaskError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.finalUrlExpansionAssetViewError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FinalUrlExpansionAssetViewError_CannotFilterByBothAdGroupAndAssetGroup = @"CANNOT_FILTER_BY_BOTH_AD_GROUP_AND_ASSET_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FinalUrlExpansionAssetViewError_CannotSelectAdGroup = @"CANNOT_SELECT_AD_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FinalUrlExpansionAssetViewError_CannotSelectAssetGroup = @"CANNOT_SELECT_ASSET_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FinalUrlExpansionAssetViewError_CannotSelectBothAdGroupAndAssetGroup = @"CANNOT_SELECT_BOTH_AD_GROUP_AND_ASSET_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FinalUrlExpansionAssetViewError_InvalidAdvertisingChannelTypeInFilter = @"INVALID_ADVERTISING_CHANNEL_TYPE_IN_FILTER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FinalUrlExpansionAssetViewError_MissingRequiredFilter = @"MISSING_REQUIRED_FILTER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FinalUrlExpansionAssetViewError_RequiresAdvertisingChannelTypeFilter = @"REQUIRES_ADVERTISING_CHANNEL_TYPE_FILTER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FinalUrlExpansionAssetViewError_RequiresFilterBySingleResource = @"REQUIRES_FILTER_BY_SINGLE_RESOURCE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FinalUrlExpansionAssetViewError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FinalUrlExpansionAssetViewError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.functionError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionError_DataTypeMismatch = @"DATA_TYPE_MISMATCH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionError_InvalidAttributeName = @"INVALID_ATTRIBUTE_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionError_InvalidConjunctionOperands = @"INVALID_CONJUNCTION_OPERANDS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionError_InvalidConstantOperandValue = @"INVALID_CONSTANT_OPERAND_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionError_InvalidFunctionForCallPlaceholder = @"INVALID_FUNCTION_FOR_CALL_PLACEHOLDER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionError_InvalidFunctionForFeedWithFixedSchema = @"INVALID_FUNCTION_FOR_FEED_WITH_FIXED_SCHEMA";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionError_InvalidFunctionFormat = @"INVALID_FUNCTION_FORMAT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionError_InvalidFunctionForPlaceholder = @"INVALID_FUNCTION_FOR_PLACEHOLDER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionError_InvalidNesting = @"INVALID_NESTING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionError_InvalidNumberOfOperands = @"INVALID_NUMBER_OF_OPERANDS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionError_InvalidOperand = @"INVALID_OPERAND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionError_InvalidOperandType = @"INVALID_OPERAND_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionError_InvalidOperator = @"INVALID_OPERATOR";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionError_InvalidRequestContextType = @"INVALID_REQUEST_CONTEXT_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionError_MissingConstantOperandValue = @"MISSING_CONSTANT_OPERAND_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionError_MultipleFeedIdsNotSupported = @"MULTIPLE_FEED_IDS_NOT_SUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.functionParsingError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionParsingError_ExpectedCharacter = @"EXPECTED_CHARACTER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionParsingError_FeedAttributeOperandArgumentNotInteger = @"FEED_ATTRIBUTE_OPERAND_ARGUMENT_NOT_INTEGER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionParsingError_InvalidOperatorName = @"INVALID_OPERATOR_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionParsingError_MissingRightHandOperand = @"MISSING_RIGHT_HAND_OPERAND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionParsingError_NoMoreInput = @"NO_MORE_INPUT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionParsingError_NoOperands = @"NO_OPERANDS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionParsingError_TooManyNestedFunctions = @"TOO_MANY_NESTED_FUNCTIONS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionParsingError_TooManyOperands = @"TOO_MANY_OPERANDS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionParsingError_UnexpectedSeparator = @"UNEXPECTED_SEPARATOR";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionParsingError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionParsingError_UnmatchedLeftBracket = @"UNMATCHED_LEFT_BRACKET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionParsingError_UnmatchedRightBracket = @"UNMATCHED_RIGHT_BRACKET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_FunctionParsingError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.geoTargetConstantSuggestionError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_GeoTargetConstantSuggestionError_InvalidCountryCode = @"INVALID_COUNTRY_CODE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_GeoTargetConstantSuggestionError_LocationNameLimit = @"LOCATION_NAME_LIMIT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_GeoTargetConstantSuggestionError_LocationNameSizeLimit = @"LOCATION_NAME_SIZE_LIMIT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_GeoTargetConstantSuggestionError_RequestParametersUnset = @"REQUEST_PARAMETERS_UNSET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_GeoTargetConstantSuggestionError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_GeoTargetConstantSuggestionError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.goalError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_GoalError_CustomerLifecycleOptimizationAccountTypeNotAllowed = @"CUSTOMER_LIFECYCLE_OPTIMIZATION_ACCOUNT_TYPE_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_GoalError_HighLifetimeValueLessThanOrEqualToValue = @"HIGH_LIFETIME_VALUE_LESS_THAN_OR_EQUAL_TO_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_GoalError_HighLifetimeValueMultiplierLessThanOrEqualToValueMultiplier = @"HIGH_LIFETIME_VALUE_MULTIPLIER_LESS_THAN_OR_EQUAL_TO_VALUE_MULTIPLIER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_GoalError_HighLifetimeValueMultiplierPresentButValueMultiplierAbsent = @"HIGH_LIFETIME_VALUE_MULTIPLIER_PRESENT_BUT_VALUE_MULTIPLIER_ABSENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_GoalError_HighLifetimeValuePresentButValueAbsent = @"HIGH_LIFETIME_VALUE_PRESENT_BUT_VALUE_ABSENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_GoalError_LoyaltyRetentionGoalAlreadyExists = @"LOYALTY_RETENTION_GOAL_ALREADY_EXISTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_GoalError_NewCustomerAcquisitionGoalAlreadyExists = @"NEW_CUSTOMER_ACQUISITION_GOAL_ALREADY_EXISTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_GoalError_RetentionGoalAlreadyExists = @"RETENTION_GOAL_ALREADY_EXISTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_GoalError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_GoalError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.headerError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_HeaderError_InvalidLinkedCustomerId = @"INVALID_LINKED_CUSTOMER_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_HeaderError_InvalidLoginCustomerId = @"INVALID_LOGIN_CUSTOMER_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_HeaderError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_HeaderError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.identityVerificationError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_IdentityVerificationError_BillingNotOnMonthlyInvoicing = @"BILLING_NOT_ON_MONTHLY_INVOICING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_IdentityVerificationError_NoEffectiveBilling = @"NO_EFFECTIVE_BILLING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_IdentityVerificationError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_IdentityVerificationError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_IdentityVerificationError_VerificationAlreadyStarted = @"VERIFICATION_ALREADY_STARTED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.idError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_IdError_NotFound = @"NOT_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_IdError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_IdError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.imageError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_AnimatedNotAllowed = @"ANIMATED_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_AnimatedVisualEffect = @"ANIMATED_VISUAL_EFFECT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_AnimationTooLong = @"ANIMATION_TOO_LONG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_AspectRatioNotAllowed = @"ASPECT_RATIO_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_BadRequest = @"BAD_REQUEST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_CmykJpegNotAllowed = @"CMYK_JPEG_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_ErrorStoringImage = @"ERROR_STORING_IMAGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_FailedToFixClickTagInFlash = @"FAILED_TO_FIX_CLICK_TAG_IN_FLASH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_FileTooLarge = @"FILE_TOO_LARGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_FlashAccessesNetworkResources = @"FLASH_ACCESSES_NETWORK_RESOURCES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_FlashBadGeturlTarget = @"FLASH_BAD_GETURL_TARGET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_FlashError = @"FLASH_ERROR";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_FlashErrorAfterFixingClickTag = @"FLASH_ERROR_AFTER_FIXING_CLICK_TAG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_FlashExternalFsCall = @"FLASH_EXTERNAL_FS_CALL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_FlashExternalJsCall = @"FLASH_EXTERNAL_JS_CALL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_FlashHasMouseTracking = @"FLASH_HAS_MOUSE_TRACKING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_FlashHasNetworkMethods = @"FLASH_HAS_NETWORK_METHODS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_FlashHasNetworkObjects = @"FLASH_HAS_NETWORK_OBJECTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_FlashHasRandomNum = @"FLASH_HAS_RANDOM_NUM";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_FlashHasUrl = @"FLASH_HAS_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_FlashNotAllowed = @"FLASH_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_FlashSelfTargets = @"FLASH_SELF_TARGETS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_FlashVersionNotSupported = @"FLASH_VERSION_NOT_SUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_FlashWithoutClicktag = @"FLASH_WITHOUT_CLICKTAG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_FlashWithoutHardCodedClickUrl = @"FLASH_WITHOUT_HARD_CODED_CLICK_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_FormatNotAllowed = @"FORMAT_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_ImageConstraintsViolated = @"IMAGE_CONSTRAINTS_VIOLATED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_ImageDataTooLarge = @"IMAGE_DATA_TOO_LARGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_ImageProcessingError = @"IMAGE_PROCESSING_ERROR";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_ImageTooSmall = @"IMAGE_TOO_SMALL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_InvalidFlashFile = @"INVALID_FLASH_FILE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_InvalidImage = @"INVALID_IMAGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_InvalidInput = @"INVALID_INPUT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_LayoutProblem = @"LAYOUT_PROBLEM";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_ProblemReadingFile = @"PROBLEM_READING_FILE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_ProblemReadingImageFile = @"PROBLEM_READING_IMAGE_FILE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_ServerError = @"SERVER_ERROR";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_StorageError = @"STORAGE_ERROR";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_UnexpectedSize = @"UNEXPECTED_SIZE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ImageError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.incentiveError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_IncentiveError_AccountTooOld = @"ACCOUNT_TOO_OLD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_IncentiveError_InvalidIncentiveId = @"INVALID_INCENTIVE_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_IncentiveError_MaxIncentivesRedeemed = @"MAX_INCENTIVES_REDEEMED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_IncentiveError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_IncentiveError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.internalError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_InternalError_DeadlineExceeded = @"DEADLINE_EXCEEDED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_InternalError_ErrorCodeNotPublished = @"ERROR_CODE_NOT_PUBLISHED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_InternalError_InternalError = @"INTERNAL_ERROR";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_InternalError_TransientError = @"TRANSIENT_ERROR";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_InternalError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_InternalError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.invalidParameterError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_InvalidParameterError_InvalidCurrencyCode = @"INVALID_CURRENCY_CODE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_InvalidParameterError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_InvalidParameterError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.invoiceError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_InvoiceError_BillingSetupNotApproved = @"BILLING_SETUP_NOT_APPROVED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_InvoiceError_BillingSetupNotOnMonthlyInvoicing = @"BILLING_SETUP_NOT_ON_MONTHLY_INVOICING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_InvoiceError_NonServingCustomer = @"NON_SERVING_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_InvoiceError_NotInvoicedCustomer = @"NOT_INVOICED_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_InvoiceError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_InvoiceError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_InvoiceError_YearMonthTooOld = @"YEAR_MONTH_TOO_OLD";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.keywordPlanAdGroupError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanAdGroupError_DuplicateName = @"DUPLICATE_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanAdGroupError_InvalidName = @"INVALID_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanAdGroupError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanAdGroupError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.keywordPlanAdGroupKeywordError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanAdGroupKeywordError_DuplicateKeyword = @"DUPLICATE_KEYWORD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanAdGroupKeywordError_InvalidKeywordMatchType = @"INVALID_KEYWORD_MATCH_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanAdGroupKeywordError_InvalidKeywordText = @"INVALID_KEYWORD_TEXT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanAdGroupKeywordError_KeywordHasInvalidChars = @"KEYWORD_HAS_INVALID_CHARS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanAdGroupKeywordError_KeywordHasTooManyWords = @"KEYWORD_HAS_TOO_MANY_WORDS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanAdGroupKeywordError_KeywordTextTooLong = @"KEYWORD_TEXT_TOO_LONG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanAdGroupKeywordError_NegativeKeywordHasCpcBid = @"NEGATIVE_KEYWORD_HAS_CPC_BID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanAdGroupKeywordError_NewBmmKeywordsNotAllowed = @"NEW_BMM_KEYWORDS_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanAdGroupKeywordError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanAdGroupKeywordError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.keywordPlanCampaignError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanCampaignError_DuplicateName = @"DUPLICATE_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanCampaignError_InvalidGeos = @"INVALID_GEOS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanCampaignError_InvalidLanguages = @"INVALID_LANGUAGES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanCampaignError_InvalidName = @"INVALID_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanCampaignError_MaxGeosExceeded = @"MAX_GEOS_EXCEEDED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanCampaignError_MaxLanguagesExceeded = @"MAX_LANGUAGES_EXCEEDED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanCampaignError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanCampaignError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.keywordPlanCampaignKeywordError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanCampaignKeywordError_CampaignKeywordIsPositive = @"CAMPAIGN_KEYWORD_IS_POSITIVE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanCampaignKeywordError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanCampaignKeywordError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.keywordPlanError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanError_BidMultiplierOutOfRange = @"BID_MULTIPLIER_OUT_OF_RANGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanError_BidTooHigh = @"BID_TOO_HIGH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanError_BidTooLow = @"BID_TOO_LOW";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanError_BidTooManyFractionalDigits = @"BID_TOO_MANY_FRACTIONAL_DIGITS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanError_DailyBudgetTooLow = @"DAILY_BUDGET_TOO_LOW";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanError_DailyBudgetTooManyFractionalDigits = @"DAILY_BUDGET_TOO_MANY_FRACTIONAL_DIGITS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanError_InvalidForecastDateRange = @"INVALID_FORECAST_DATE_RANGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanError_InvalidName = @"INVALID_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanError_InvalidValue = @"INVALID_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanError_KeywordPlanHasNoKeywords = @"KEYWORD_PLAN_HAS_NO_KEYWORDS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanError_KeywordPlanNotEnabled = @"KEYWORD_PLAN_NOT_ENABLED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanError_KeywordPlanNotFound = @"KEYWORD_PLAN_NOT_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanError_MissingBid = @"MISSING_BID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanError_MissingForecastPeriod = @"MISSING_FORECAST_PERIOD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.keywordPlanIdeaError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanIdeaError_InvalidValue = @"INVALID_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanIdeaError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanIdeaError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_KeywordPlanIdeaError_UrlCrawlError = @"URL_CRAWL_ERROR";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.labelError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_LabelError_CannotApplyInactiveLabel = @"CANNOT_APPLY_INACTIVE_LABEL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_LabelError_CannotApplyLabelToDisabledAdGroupCriterion = @"CANNOT_APPLY_LABEL_TO_DISABLED_AD_GROUP_CRITERION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_LabelError_CannotApplyLabelToNegativeAdGroupCriterion = @"CANNOT_APPLY_LABEL_TO_NEGATIVE_AD_GROUP_CRITERION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_LabelError_CannotAttachLabelToDraft = @"CANNOT_ATTACH_LABEL_TO_DRAFT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_LabelError_CannotAttachNonManagerLabelToCustomer = @"CANNOT_ATTACH_NON_MANAGER_LABEL_TO_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_LabelError_DuplicateName = @"DUPLICATE_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_LabelError_ExceededLabelLimitPerType = @"EXCEEDED_LABEL_LIMIT_PER_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_LabelError_InvalidLabelName = @"INVALID_LABEL_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_LabelError_InvalidResourceForManagerLabel = @"INVALID_RESOURCE_FOR_MANAGER_LABEL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_LabelError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_LabelError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.languageCodeError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_LanguageCodeError_InvalidLanguageCode = @"INVALID_LANGUAGE_CODE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_LanguageCodeError_LanguageCodeNotFound = @"LANGUAGE_CODE_NOT_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_LanguageCodeError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_LanguageCodeError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.listOperationError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ListOperationError_DuplicateValues = @"DUPLICATE_VALUES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ListOperationError_RequiredFieldMissing = @"REQUIRED_FIELD_MISSING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ListOperationError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ListOperationError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.managerLinkError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ManagerLinkError_AccountsNotCompatibleForLinking = @"ACCOUNTS_NOT_COMPATIBLE_FOR_LINKING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ManagerLinkError_AlreadyInvitedByThisManager = @"ALREADY_INVITED_BY_THIS_MANAGER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ManagerLinkError_AlreadyManagedByThisManager = @"ALREADY_MANAGED_BY_THIS_MANAGER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ManagerLinkError_AlreadyManagedInHierarchy = @"ALREADY_MANAGED_IN_HIERARCHY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ManagerLinkError_ClientHasNoAdminUser = @"CLIENT_HAS_NO_ADMIN_USER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ManagerLinkError_ClientOutsideTree = @"CLIENT_OUTSIDE_TREE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ManagerLinkError_CreatingEnabledLinkNotAllowed = @"CREATING_ENABLED_LINK_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ManagerLinkError_CustomerCannotManageSelf = @"CUSTOMER_CANNOT_MANAGE_SELF";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ManagerLinkError_CycleNotAllowed = @"CYCLE_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ManagerLinkError_DuplicateChildFound = @"DUPLICATE_CHILD_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ManagerLinkError_InvalidChange = @"INVALID_CHANGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ManagerLinkError_InvalidStatusChange = @"INVALID_STATUS_CHANGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ManagerLinkError_MaxDepthExceeded = @"MAX_DEPTH_EXCEEDED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ManagerLinkError_NonOwnerUserCannotModifyLink = @"NON_OWNER_USER_CANNOT_MODIFY_LINK";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ManagerLinkError_SuspendedAccountCannotAddClients = @"SUSPENDED_ACCOUNT_CANNOT_ADD_CLIENTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ManagerLinkError_TooManyAccounts = @"TOO_MANY_ACCOUNTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ManagerLinkError_TooManyAccountsAtManager = @"TOO_MANY_ACCOUNTS_AT_MANAGER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ManagerLinkError_TooManyInvites = @"TOO_MANY_INVITES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ManagerLinkError_TooManyManagers = @"TOO_MANY_MANAGERS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ManagerLinkError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ManagerLinkError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.mediaBundleError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaBundleError_BadRequest = @"BAD_REQUEST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaBundleError_CustomExitNotAllowed = @"CUSTOM_EXIT_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaBundleError_DoubleclickBundleNotAllowed = @"DOUBLECLICK_BUNDLE_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaBundleError_ExternalUrlNotAllowed = @"EXTERNAL_URL_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaBundleError_FileTooLarge = @"FILE_TOO_LARGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaBundleError_GoogleWebDesignerZipFileNotPublished = @"GOOGLE_WEB_DESIGNER_ZIP_FILE_NOT_PUBLISHED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaBundleError_InvalidInput = @"INVALID_INPUT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaBundleError_InvalidMediaBundle = @"INVALID_MEDIA_BUNDLE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaBundleError_InvalidMediaBundleEntry = @"INVALID_MEDIA_BUNDLE_ENTRY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaBundleError_InvalidMimeType = @"INVALID_MIME_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaBundleError_InvalidPath = @"INVALID_PATH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaBundleError_InvalidUrlReference = @"INVALID_URL_REFERENCE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaBundleError_MediaDataTooLarge = @"MEDIA_DATA_TOO_LARGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaBundleError_MissingPrimaryMediaBundleEntry = @"MISSING_PRIMARY_MEDIA_BUNDLE_ENTRY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaBundleError_ServerError = @"SERVER_ERROR";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaBundleError_StorageError = @"STORAGE_ERROR";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaBundleError_SwiffyBundleNotAllowed = @"SWIFFY_BUNDLE_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaBundleError_TooManyFiles = @"TOO_MANY_FILES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaBundleError_UnexpectedSize = @"UNEXPECTED_SIZE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaBundleError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaBundleError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaBundleError_UnsupportedGoogleWebDesignerEnvironment = @"UNSUPPORTED_GOOGLE_WEB_DESIGNER_ENVIRONMENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaBundleError_UnsupportedHtml5Feature = @"UNSUPPORTED_HTML5_FEATURE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaBundleError_UrlInMediaBundleNotSslCompliant = @"URL_IN_MEDIA_BUNDLE_NOT_SSL_COMPLIANT";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.mediaFileError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaFileError_CannotCreateStandardIcon = @"CANNOT_CREATE_STANDARD_ICON";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaFileError_CannotSelectStandardIconWithOtherTypes = @"CANNOT_SELECT_STANDARD_ICON_WITH_OTHER_TYPES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaFileError_CannotSpecifyMediaFileIdAndData = @"CANNOT_SPECIFY_MEDIA_FILE_ID_AND_DATA";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaFileError_DuplicateMedia = @"DUPLICATE_MEDIA";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaFileError_EmptyField = @"EMPTY_FIELD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaFileError_FieldNotSupportedForMediaSubType = @"FIELD_NOT_SUPPORTED_FOR_MEDIA_SUB_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaFileError_InvalidMediaFileId = @"INVALID_MEDIA_FILE_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaFileError_InvalidMediaFileType = @"INVALID_MEDIA_FILE_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaFileError_InvalidMediaSubType = @"INVALID_MEDIA_SUB_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaFileError_InvalidMimeType = @"INVALID_MIME_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaFileError_InvalidReferenceId = @"INVALID_REFERENCE_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaFileError_InvalidYouTubeId = @"INVALID_YOU_TUBE_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaFileError_MediaFileFailedTranscoding = @"MEDIA_FILE_FAILED_TRANSCODING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaFileError_MediaNotTranscoded = @"MEDIA_NOT_TRANSCODED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaFileError_MediaTypeDoesNotMatchMediaFileType = @"MEDIA_TYPE_DOES_NOT_MATCH_MEDIA_FILE_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaFileError_NoFieldsSpecified = @"NO_FIELDS_SPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaFileError_NullReferenceIdAndMediaId = @"NULL_REFERENCE_ID_AND_MEDIA_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaFileError_ResourceReferencedInMultipleOps = @"RESOURCE_REFERENCED_IN_MULTIPLE_OPS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaFileError_TooLong = @"TOO_LONG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaFileError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaFileError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaFileError_UnsupportedType = @"UNSUPPORTED_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaFileError_YouTubeServiceUnavailable = @"YOU_TUBE_SERVICE_UNAVAILABLE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaFileError_YouTubeVideoHasNonPositiveDuration = @"YOU_TUBE_VIDEO_HAS_NON_POSITIVE_DURATION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaFileError_YouTubeVideoNotFound = @"YOU_TUBE_VIDEO_NOT_FOUND";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.mediaUploadError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_AnimatedImageNotAllowed = @"ANIMATED_IMAGE_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_AnimatedVisualEffect = @"ANIMATED_VISUAL_EFFECT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_AnimationTooLong = @"ANIMATION_TOO_LONG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_AspectRatioNotAllowed = @"ASPECT_RATIO_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_AudioNotAllowedInMediaBundle = @"AUDIO_NOT_ALLOWED_IN_MEDIA_BUNDLE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_CannotUploadMediaTypeThroughApi = @"CANNOT_UPLOAD_MEDIA_TYPE_THROUGH_API";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_CmykJpegNotAllowed = @"CMYK_JPEG_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_DimensionsNotAllowed = @"DIMENSIONS_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_ExternalUrlNotAllowed = @"EXTERNAL_URL_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_FileTooBig = @"FILE_TOO_BIG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_FlashNotAllowed = @"FLASH_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_FormatNotAllowed = @"FORMAT_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_FrameRateTooHigh = @"FRAME_RATE_TOO_HIGH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_GoogleWebDesignerZipFileNotPublished = @"GOOGLE_WEB_DESIGNER_ZIP_FILE_NOT_PUBLISHED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_ImageConstraintsViolated = @"IMAGE_CONSTRAINTS_VIOLATED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_InvalidMediaBundle = @"INVALID_MEDIA_BUNDLE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_InvalidMediaBundleEntry = @"INVALID_MEDIA_BUNDLE_ENTRY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_InvalidMimeType = @"INVALID_MIME_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_InvalidPath = @"INVALID_PATH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_InvalidUrlReference = @"INVALID_URL_REFERENCE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_LayoutProblem = @"LAYOUT_PROBLEM";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_MalformedUrl = @"MALFORMED_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_MediaBundleNotAllowed = @"MEDIA_BUNDLE_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_MediaBundleNotCompatibleToProductType = @"MEDIA_BUNDLE_NOT_COMPATIBLE_TO_PRODUCT_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_MediaBundleRejectedByMultipleAssetSpecs = @"MEDIA_BUNDLE_REJECTED_BY_MULTIPLE_ASSET_SPECS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_MissingPrimaryMediaBundleEntry = @"MISSING_PRIMARY_MEDIA_BUNDLE_ENTRY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_TooManyFilesInMediaBundle = @"TOO_MANY_FILES_IN_MEDIA_BUNDLE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_UnparseableImage = @"UNPARSEABLE_IMAGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_UnsupportedGoogleWebDesignerEnvironment = @"UNSUPPORTED_GOOGLE_WEB_DESIGNER_ENVIRONMENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_UnsupportedHtml5Feature = @"UNSUPPORTED_HTML5_FEATURE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_UrlInMediaBundleNotSslCompliant = @"URL_IN_MEDIA_BUNDLE_NOT_SSL_COMPLIANT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_VideoFileNameTooLong = @"VIDEO_FILE_NAME_TOO_LONG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_VideoMultipleFilesWithSameName = @"VIDEO_MULTIPLE_FILES_WITH_SAME_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MediaUploadError_VideoNotAllowedInMediaBundle = @"VIDEO_NOT_ALLOWED_IN_MEDIA_BUNDLE";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.merchantCenterError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MerchantCenterError_CustomerNotAllowedForShoppingPerformanceMax = @"CUSTOMER_NOT_ALLOWED_FOR_SHOPPING_PERFORMANCE_MAX";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MerchantCenterError_MerchantIdCannotBeAccessed = @"MERCHANT_ID_CANNOT_BE_ACCESSED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MerchantCenterError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MerchantCenterError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.multiplierError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MultiplierError_BidLessThanMinAllowedBidWithMultiplier = @"BID_LESS_THAN_MIN_ALLOWED_BID_WITH_MULTIPLIER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MultiplierError_MultiplierAndBiddingStrategyTypeMismatch = @"MULTIPLIER_AND_BIDDING_STRATEGY_TYPE_MISMATCH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MultiplierError_MultiplierCausesBidToExceedCustomBudget = @"MULTIPLIER_CAUSES_BID_TO_EXCEED_CUSTOM_BUDGET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MultiplierError_MultiplierCausesBidToExceedDailyBudget = @"MULTIPLIER_CAUSES_BID_TO_EXCEED_DAILY_BUDGET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MultiplierError_MultiplierCausesBidToExceedMaxAllowedBid = @"MULTIPLIER_CAUSES_BID_TO_EXCEED_MAX_ALLOWED_BID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MultiplierError_MultiplierCausesBidToExceedMonthlyBudget = @"MULTIPLIER_CAUSES_BID_TO_EXCEED_MONTHLY_BUDGET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MultiplierError_MultiplierNotAllowedForBiddingStrategy = @"MULTIPLIER_NOT_ALLOWED_FOR_BIDDING_STRATEGY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MultiplierError_MultiplierNotAllowedWhenBaseBidIsMissing = @"MULTIPLIER_NOT_ALLOWED_WHEN_BASE_BID_IS_MISSING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MultiplierError_MultiplierTooHigh = @"MULTIPLIER_TOO_HIGH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MultiplierError_MultiplierTooLow = @"MULTIPLIER_TOO_LOW";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MultiplierError_NoMultiplierSpecified = @"NO_MULTIPLIER_SPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MultiplierError_TooManyFractionalDigits = @"TOO_MANY_FRACTIONAL_DIGITS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MultiplierError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MultiplierError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.mutateError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MutateError_EuPoliticalAdvertisingDeclarationRequired = @"EU_POLITICAL_ADVERTISING_DECLARATION_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MutateError_IdExistsInMultipleMutates = @"ID_EXISTS_IN_MULTIPLE_MUTATES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MutateError_InconsistentFieldValues = @"INCONSISTENT_FIELD_VALUES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MutateError_MutateNotAllowed = @"MUTATE_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MutateError_OperationDoesNotSupportPartialFailure = @"OPERATION_DOES_NOT_SUPPORT_PARTIAL_FAILURE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MutateError_ResourceAlreadyExists = @"RESOURCE_ALREADY_EXISTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MutateError_ResourceDoesNotSupportValidateOnly = @"RESOURCE_DOES_NOT_SUPPORT_VALIDATE_ONLY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MutateError_ResourceNotFound = @"RESOURCE_NOT_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MutateError_ResourceNotInGoogleAds = @"RESOURCE_NOT_IN_GOOGLE_ADS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MutateError_ResourceReadOnly = @"RESOURCE_READ_ONLY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MutateError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_MutateError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.newResourceCreationError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_NewResourceCreationError_CannotSetIdForCreate = @"CANNOT_SET_ID_FOR_CREATE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_NewResourceCreationError_DuplicateTempIds = @"DUPLICATE_TEMP_IDS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_NewResourceCreationError_TempIdResourceHadErrors = @"TEMP_ID_RESOURCE_HAD_ERRORS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_NewResourceCreationError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_NewResourceCreationError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.notAllowlistedError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_NotAllowlistedError_CustomerNotAllowlistedForThisFeature = @"CUSTOMER_NOT_ALLOWLISTED_FOR_THIS_FEATURE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_NotAllowlistedError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_NotAllowlistedError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.notEmptyError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_NotEmptyError_EmptyList = @"EMPTY_LIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_NotEmptyError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_NotEmptyError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.nullError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_NullError_NullContent = @"NULL_CONTENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_NullError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_NullError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.offlineUserDataJobError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_AttributesNotApplicableForCustomerMatchUserList = @"ATTRIBUTES_NOT_APPLICABLE_FOR_CUSTOMER_MATCH_USER_LIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_ConflictingOperation = @"CONFLICTING_OPERATION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_CustomerIdentifierNotAllowed = @"CUSTOMER_IDENTIFIER_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_CustomerNotAcceptedCustomerDataTerms = @"CUSTOMER_NOT_ACCEPTED_CUSTOMER_DATA_TERMS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_CustomKeyDisabled = @"CUSTOM_KEY_DISABLED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_CustomKeyNotPredefined = @"CUSTOM_KEY_NOT_PREDEFINED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_CustomKeyNotSet = @"CUSTOM_KEY_NOT_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_EventAttributeAllFieldsAreRequired = @"EVENT_ATTRIBUTE_ALL_FIELDS_ARE_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_ExternalUpdateIdAlreadyExists = @"EXTERNAL_UPDATE_ID_ALREADY_EXISTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_FirstPurchaseTimeGreaterThanLastPurchaseTime = @"FIRST_PURCHASE_TIME_GREATER_THAN_LAST_PURCHASE_TIME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_FutureTimeNotAllowed = @"FUTURE_TIME_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_FutureTransactionTime = @"FUTURE_TRANSACTION_TIME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_IncompatibleUploadKeyType = @"INCOMPATIBLE_UPLOAD_KEY_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_IncompatibleUserIdentifier = @"INCOMPATIBLE_USER_IDENTIFIER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_IncompatibleUserIdentifierForAttributes = @"INCOMPATIBLE_USER_IDENTIFIER_FOR_ATTRIBUTES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_InvalidConversionAction = @"INVALID_CONVERSION_ACTION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_InvalidCountryCode = @"INVALID_COUNTRY_CODE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_InvalidEncoding = @"INVALID_ENCODING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_InvalidEventValue = @"INVALID_EVENT_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_InvalidItemId = @"INVALID_ITEM_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_InvalidLifecycleStage = @"INVALID_LIFECYCLE_STAGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_InvalidMobileIdFormat = @"INVALID_MOBILE_ID_FORMAT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_InvalidOperationOrder = @"INVALID_OPERATION_ORDER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_InvalidPartnerId = @"INVALID_PARTNER_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_InvalidSha256Format = @"INVALID_SHA256_FORMAT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_InvalidUserListId = @"INVALID_USER_LIST_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_InvalidUserListType = @"INVALID_USER_LIST_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_JobAlreadyStarted = @"JOB_ALREADY_STARTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_LastPurchaseTimeLessThanAcquisitionTime = @"LAST_PURCHASE_TIME_LESS_THAN_ACQUISITION_TIME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_LifetimeValueBucketNotInRange = @"LIFETIME_VALUE_BUCKET_NOT_IN_RANGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_MissingUserIdentifier = @"MISSING_USER_IDENTIFIER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_MobileIdNotSupported = @"MOBILE_ID_NOT_SUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_NotOnAllowlistForStoreSalesDirect = @"NOT_ON_ALLOWLIST_FOR_STORE_SALES_DIRECT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_NotOnAllowlistForUnifiedStoreSales = @"NOT_ON_ALLOWLIST_FOR_UNIFIED_STORE_SALES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_NotOnAllowlistForUserId = @"NOT_ON_ALLOWLIST_FOR_USER_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_OperationLevelConsentProvided = @"OPERATION_LEVEL_CONSENT_PROVIDED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_RemoveAllNotSupported = @"REMOVE_ALL_NOT_SUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_RemoveNotSupported = @"REMOVE_NOT_SUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_TooManyUserIdentifiers = @"TOO_MANY_USER_IDENTIFIERS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OfflineUserDataJobError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.operationAccessDeniedError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OperationAccessDeniedError_ActionNotPermitted = @"ACTION_NOT_PERMITTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OperationAccessDeniedError_CreateAsRemovedNotPermitted = @"CREATE_AS_REMOVED_NOT_PERMITTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OperationAccessDeniedError_CreateOperationNotPermitted = @"CREATE_OPERATION_NOT_PERMITTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OperationAccessDeniedError_MutateActionNotPermittedForClient = @"MUTATE_ACTION_NOT_PERMITTED_FOR_CLIENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OperationAccessDeniedError_MutateNotPermittedForCustomer = @"MUTATE_NOT_PERMITTED_FOR_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OperationAccessDeniedError_OperationNotPermittedForAdGroupType = @"OPERATION_NOT_PERMITTED_FOR_AD_GROUP_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OperationAccessDeniedError_OperationNotPermittedForCampaignType = @"OPERATION_NOT_PERMITTED_FOR_CAMPAIGN_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OperationAccessDeniedError_OperationNotPermittedForRemovedResource = @"OPERATION_NOT_PERMITTED_FOR_REMOVED_RESOURCE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OperationAccessDeniedError_RemoveOperationNotPermitted = @"REMOVE_OPERATION_NOT_PERMITTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OperationAccessDeniedError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OperationAccessDeniedError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OperationAccessDeniedError_UpdateOperationNotPermitted = @"UPDATE_OPERATION_NOT_PERMITTED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.operatorError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OperatorError_OperatorNotSupported = @"OPERATOR_NOT_SUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OperatorError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_OperatorError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.partialFailureError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_PartialFailureError_PartialFailureModeRequired = @"PARTIAL_FAILURE_MODE_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_PartialFailureError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_PartialFailureError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.paymentsAccountError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_PaymentsAccountError_NotSupportedForManagerCustomer = @"NOT_SUPPORTED_FOR_MANAGER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_PaymentsAccountError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_PaymentsAccountError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.policyFindingError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_PolicyFindingError_PolicyFinding = @"POLICY_FINDING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_PolicyFindingError_PolicyTopicNotFound = @"POLICY_TOPIC_NOT_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_PolicyFindingError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_PolicyFindingError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.policyValidationParameterError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_PolicyValidationParameterError_CannotSetBothIgnorablePolicyTopicsAndExemptPolicyViolationKeys = @"CANNOT_SET_BOTH_IGNORABLE_POLICY_TOPICS_AND_EXEMPT_POLICY_VIOLATION_KEYS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_PolicyValidationParameterError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_PolicyValidationParameterError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_PolicyValidationParameterError_UnsupportedAdTypeForExemptPolicyViolationKeys = @"UNSUPPORTED_AD_TYPE_FOR_EXEMPT_POLICY_VIOLATION_KEYS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_PolicyValidationParameterError_UnsupportedAdTypeForIgnorablePolicyTopics = @"UNSUPPORTED_AD_TYPE_FOR_IGNORABLE_POLICY_TOPICS";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.policyViolationError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_PolicyViolationError_PolicyError = @"POLICY_ERROR";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_PolicyViolationError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_PolicyViolationError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.productLinkError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ProductLinkError_CreationNotPermitted = @"CREATION_NOT_PERMITTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ProductLinkError_InvalidOperation = @"INVALID_OPERATION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ProductLinkError_InvitationExists = @"INVITATION_EXISTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ProductLinkError_LinkExists = @"LINK_EXISTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ProductLinkError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ProductLinkError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.productLinkInvitationError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ProductLinkInvitationError_CustomerNotPermittedToCreateInvitation = @"CUSTOMER_NOT_PERMITTED_TO_CREATE_INVITATION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ProductLinkInvitationError_InvalidAdvertisingPartnerAllowedDomain = @"INVALID_ADVERTISING_PARTNER_ALLOWED_DOMAIN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ProductLinkInvitationError_InvalidStatus = @"INVALID_STATUS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ProductLinkInvitationError_NoInvitationRequired = @"NO_INVITATION_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ProductLinkInvitationError_PermissionDenied = @"PERMISSION_DENIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ProductLinkInvitationError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ProductLinkInvitationError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.queryError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_BadEnumConstant = @"BAD_ENUM_CONSTANT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_BadEscapeSequence = @"BAD_ESCAPE_SEQUENCE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_BadFieldName = @"BAD_FIELD_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_BadLimitValue = @"BAD_LIMIT_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_BadNumber = @"BAD_NUMBER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_BadOperator = @"BAD_OPERATOR";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_BadParameterName = @"BAD_PARAMETER_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_BadParameterValue = @"BAD_PARAMETER_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_BadResourceTypeInFromClause = @"BAD_RESOURCE_TYPE_IN_FROM_CLAUSE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_BadSymbol = @"BAD_SYMBOL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_BadValue = @"BAD_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_DateRangeTooNarrow = @"DATE_RANGE_TOO_NARROW";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_DateRangeTooWide = @"DATE_RANGE_TOO_WIDE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_ExpectedAnd = @"EXPECTED_AND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_ExpectedBy = @"EXPECTED_BY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_ExpectedDimensionFieldInSelectClause = @"EXPECTED_DIMENSION_FIELD_IN_SELECT_CLAUSE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_ExpectedFiltersOnDateRange = @"EXPECTED_FILTERS_ON_DATE_RANGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_ExpectedFrom = @"EXPECTED_FROM";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_ExpectedList = @"EXPECTED_LIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_ExpectedReferencedFieldInSelectClause = @"EXPECTED_REFERENCED_FIELD_IN_SELECT_CLAUSE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_ExpectedSelect = @"EXPECTED_SELECT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_ExpectedSingleValue = @"EXPECTED_SINGLE_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_ExpectedValueWithBetweenOperator = @"EXPECTED_VALUE_WITH_BETWEEN_OPERATOR";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_FilterHasTooManyValues = @"FILTER_HAS_TOO_MANY_VALUES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_InvalidDateFormat = @"INVALID_DATE_FORMAT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_InvalidStringValue = @"INVALID_STRING_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_InvalidValueWithBetweenOperator = @"INVALID_VALUE_WITH_BETWEEN_OPERATOR";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_InvalidValueWithDuringOperator = @"INVALID_VALUE_WITH_DURING_OPERATOR";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_InvalidValueWithLikeOperator = @"INVALID_VALUE_WITH_LIKE_OPERATOR";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_LimitValueTooLow = @"LIMIT_VALUE_TOO_LOW";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_MisalignedDateForFilter = @"MISALIGNED_DATE_FOR_FILTER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_OperatorFieldMismatch = @"OPERATOR_FIELD_MISMATCH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_ProhibitedEmptyListInCondition = @"PROHIBITED_EMPTY_LIST_IN_CONDITION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_ProhibitedEnumConstant = @"PROHIBITED_ENUM_CONSTANT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_ProhibitedFieldCombinationInSelectClause = @"PROHIBITED_FIELD_COMBINATION_IN_SELECT_CLAUSE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_ProhibitedFieldInOrderByClause = @"PROHIBITED_FIELD_IN_ORDER_BY_CLAUSE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_ProhibitedFieldInSelectClause = @"PROHIBITED_FIELD_IN_SELECT_CLAUSE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_ProhibitedFieldInWhereClause = @"PROHIBITED_FIELD_IN_WHERE_CLAUSE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_ProhibitedFieldOrSegmentWithMetric = @"PROHIBITED_FIELD_OR_SEGMENT_WITH_METRIC";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_ProhibitedMetricInSelectOrWhereClause = @"PROHIBITED_METRIC_IN_SELECT_OR_WHERE_CLAUSE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_ProhibitedNewlineInString = @"PROHIBITED_NEWLINE_IN_STRING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_ProhibitedResourceTypeInFromClause = @"PROHIBITED_RESOURCE_TYPE_IN_FROM_CLAUSE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_ProhibitedResourceTypeInSelectClause = @"PROHIBITED_RESOURCE_TYPE_IN_SELECT_CLAUSE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_ProhibitedResourceTypeInWhereClause = @"PROHIBITED_RESOURCE_TYPE_IN_WHERE_CLAUSE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_ProhibitedSegmentInSelectOrWhereClause = @"PROHIBITED_SEGMENT_IN_SELECT_OR_WHERE_CLAUSE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_ProhibitedSegmentWithMetricInSelectOrWhereClause = @"PROHIBITED_SEGMENT_WITH_METRIC_IN_SELECT_OR_WHERE_CLAUSE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_ProhibitedValueCombinationInList = @"PROHIBITED_VALUE_COMBINATION_IN_LIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_ProhibitedValueCombinationWithBetweenOperator = @"PROHIBITED_VALUE_COMBINATION_WITH_BETWEEN_OPERATOR";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_QueryError = @"QUERY_ERROR";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_RequestedMetricsForManager = @"REQUESTED_METRICS_FOR_MANAGER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_RequiredSegmentFieldMissing = @"REQUIRED_SEGMENT_FIELD_MISSING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_StringNotTerminated = @"STRING_NOT_TERMINATED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_TooManySegments = @"TOO_MANY_SEGMENTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_UnexpectedEndOfQuery = @"UNEXPECTED_END_OF_QUERY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_UnexpectedFromClause = @"UNEXPECTED_FROM_CLAUSE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_UnexpectedInput = @"UNEXPECTED_INPUT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_UnrecognizedField = @"UNRECOGNIZED_FIELD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QueryError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.quotaError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QuotaError_AccessProhibited = @"ACCESS_PROHIBITED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QuotaError_ExcessiveLongTermQueryResourceConsumption = @"EXCESSIVE_LONG_TERM_QUERY_RESOURCE_CONSUMPTION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QuotaError_ExcessiveShortTermQueryResourceConsumption = @"EXCESSIVE_SHORT_TERM_QUERY_RESOURCE_CONSUMPTION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QuotaError_PaymentsProfileActivationRateLimitExceeded = @"PAYMENTS_PROFILE_ACTIVATION_RATE_LIMIT_EXCEEDED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QuotaError_ResourceExhausted = @"RESOURCE_EXHAUSTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QuotaError_ResourceTemporarilyExhausted = @"RESOURCE_TEMPORARILY_EXHAUSTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QuotaError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_QuotaError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.rangeError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RangeError_TooHigh = @"TOO_HIGH";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RangeError_TooLow = @"TOO_LOW";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RangeError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RangeError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.reachPlanError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ReachPlanError_NotForecastableAccountNotEnabled = @"NOT_FORECASTABLE_ACCOUNT_NOT_ENABLED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ReachPlanError_NotForecastableMissingRate = @"NOT_FORECASTABLE_MISSING_RATE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ReachPlanError_NotForecastableNotEnoughInventory = @"NOT_FORECASTABLE_NOT_ENOUGH_INVENTORY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ReachPlanError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ReachPlanError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.recommendationError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_AdgroupKeywordLimit = @"ADGROUP_KEYWORD_LIMIT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_AdvertisingChannelTypeGenerateNotSupported = @"ADVERTISING_CHANNEL_TYPE_GENERATE_NOT_SUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_BudgetAmountTooLarge = @"BUDGET_AMOUNT_TOO_LARGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_BudgetAmountTooSmall = @"BUDGET_AMOUNT_TOO_SMALL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_CampaignBudgetRecommendationTypeInvalidCountryCodeForSearchChannel = @"CAMPAIGN_BUDGET_RECOMMENDATION_TYPE_INVALID_COUNTRY_CODE_FOR_SEARCH_CHANNEL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_CampaignBudgetRecommendationTypeRequiresAdGroupInfoForSearchChannel = @"CAMPAIGN_BUDGET_RECOMMENDATION_TYPE_REQUIRES_AD_GROUP_INFO_FOR_SEARCH_CHANNEL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_CampaignBudgetRecommendationTypeRequiresAssetGroupInfo = @"CAMPAIGN_BUDGET_RECOMMENDATION_TYPE_REQUIRES_ASSET_GROUP_INFO";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_CampaignBudgetRecommendationTypeRequiresAssetGroupInfoWithFinalUrl = @"CAMPAIGN_BUDGET_RECOMMENDATION_TYPE_REQUIRES_ASSET_GROUP_INFO_WITH_FINAL_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_CampaignBudgetRecommendationTypeRequiresBiddingInfo = @"CAMPAIGN_BUDGET_RECOMMENDATION_TYPE_REQUIRES_BIDDING_INFO";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_CampaignBudgetRecommendationTypeRequiresBiddingStrategyType = @"CAMPAIGN_BUDGET_RECOMMENDATION_TYPE_REQUIRES_BIDDING_STRATEGY_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_CampaignBudgetRecommendationTypeRequiresCountryCodesForSearchChannel = @"CAMPAIGN_BUDGET_RECOMMENDATION_TYPE_REQUIRES_COUNTRY_CODES_FOR_SEARCH_CHANNEL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_CampaignBudgetRecommendationTypeRequiresEitherPositiveOrNegativeLocationIdsForSearchChannel = @"CAMPAIGN_BUDGET_RECOMMENDATION_TYPE_REQUIRES_EITHER_POSITIVE_OR_NEGATIVE_LOCATION_IDS_FOR_SEARCH_CHANNEL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_CampaignBudgetRecommendationTypeRequiresKeywordsForSearchChannel = @"CAMPAIGN_BUDGET_RECOMMENDATION_TYPE_REQUIRES_KEYWORDS_FOR_SEARCH_CHANNEL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_CampaignBudgetRecommendationTypeRequiresLanguageCodesForSearchChannel = @"CAMPAIGN_BUDGET_RECOMMENDATION_TYPE_REQUIRES_LANGUAGE_CODES_FOR_SEARCH_CHANNEL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_CampaignBudgetRecommendationTypeTargetImpressionShareMicrosBetween1And1000000 = @"CAMPAIGN_BUDGET_RECOMMENDATION_TYPE_TARGET_IMPRESSION_SHARE_MICROS_BETWEEN_1_AND_1000000";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_CampaignBudgetRecommendationTypeWithChannelTypeSearchAndBiddingStrategyTypeTargetImpressionShareRequiresLocation = @"CAMPAIGN_BUDGET_RECOMMENDATION_TYPE_WITH_CHANNEL_TYPE_SEARCH_AND_BIDDING_STRATEGY_TYPE_TARGET_IMPRESSION_SHARE_REQUIRES_LOCATION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_CampaignBudgetRecommendationTypeWithChannelTypeSearchAndBiddingStrategyTypeTargetImpressionShareRequiresTargetImpressionShareInfo = @"CAMPAIGN_BUDGET_RECOMMENDATION_TYPE_WITH_CHANNEL_TYPE_SEARCH_AND_BIDDING_STRATEGY_TYPE_TARGET_IMPRESSION_SHARE_REQUIRES_TARGET_IMPRESSION_SHARE_INFO";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_CampaignBudgetRecommendationTypeWithChannelTypeSearchAndBiddingStrategyTypeTargetImpressionShareRequiresTargetImpressionShareMicros = @"CAMPAIGN_BUDGET_RECOMMENDATION_TYPE_WITH_CHANNEL_TYPE_SEARCH_AND_BIDDING_STRATEGY_TYPE_TARGET_IMPRESSION_SHARE_REQUIRES_TARGET_IMPRESSION_SHARE_MICROS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_DifferentTypesNotSupported = @"DIFFERENT_TYPES_NOT_SUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_DuplicateResourceName = @"DUPLICATE_RESOURCE_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_InvalidApplyRequest = @"INVALID_APPLY_REQUEST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_InvalidBidAmount = @"INVALID_BID_AMOUNT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_InvalidBudgetAmount = @"INVALID_BUDGET_AMOUNT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_InvalidMultiplier = @"INVALID_MULTIPLIER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_MerchantCenterAccountIdNotSupportedAdvertisingChannelType = @"MERCHANT_CENTER_ACCOUNT_ID_NOT_SUPPORTED_ADVERTISING_CHANNEL_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_NoOperations = @"NO_OPERATIONS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_PolicyError = @"POLICY_ERROR";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_RecommendationAlreadyApplied = @"RECOMMENDATION_ALREADY_APPLIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_RecommendationAlreadyDismissed = @"RECOMMENDATION_ALREADY_DISMISSED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_RecommendationInvalidated = @"RECOMMENDATION_INVALIDATED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_RecommendationTypeApplyNotSupported = @"RECOMMENDATION_TYPE_APPLY_NOT_SUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_RecommendationTypeGenerateNotSupported = @"RECOMMENDATION_TYPE_GENERATE_NOT_SUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_RecommendationTypesCannotBeEmpty = @"RECOMMENDATION_TYPES_CANNOT_BE_EMPTY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_TooManyOperations = @"TOO_MANY_OPERATIONS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.recommendationSubscriptionError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationSubscriptionError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RecommendationSubscriptionError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.regionCodeError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RegionCodeError_InvalidRegionCode = @"INVALID_REGION_CODE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RegionCodeError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RegionCodeError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.requestError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RequestError_BadResourceId = @"BAD_RESOURCE_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RequestError_CannotBeExecutedByManagerAccount = @"CANNOT_BE_EXECUTED_BY_MANAGER_ACCOUNT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RequestError_CannotModifyForeignField = @"CANNOT_MODIFY_FOREIGN_FIELD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RequestError_CannotReturnSummaryRowForRequestWithoutMetrics = @"CANNOT_RETURN_SUMMARY_ROW_FOR_REQUEST_WITHOUT_METRICS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RequestError_CannotReturnSummaryRowForValidateOnlyRequests = @"CANNOT_RETURN_SUMMARY_ROW_FOR_VALIDATE_ONLY_REQUESTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RequestError_CloudProjectNotFound = @"CLOUD_PROJECT_NOT_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RequestError_DeveloperTokenParameterMissing = @"DEVELOPER_TOKEN_PARAMETER_MISSING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RequestError_ExpiredPageToken = @"EXPIRED_PAGE_TOKEN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RequestError_ImmutableField = @"IMMUTABLE_FIELD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RequestError_InconsistentReturnSummaryRowValue = @"INCONSISTENT_RETURN_SUMMARY_ROW_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RequestError_InvalidCustomerId = @"INVALID_CUSTOMER_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RequestError_InvalidEnumValue = @"INVALID_ENUM_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RequestError_InvalidPageSize = @"INVALID_PAGE_SIZE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RequestError_InvalidPageToken = @"INVALID_PAGE_TOKEN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RequestError_LoginCustomerIdParameterMissing = @"LOGIN_CUSTOMER_ID_PARAMETER_MISSING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RequestError_OperationRequired = @"OPERATION_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RequestError_PageSizeNotSupported = @"PAGE_SIZE_NOT_SUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RequestError_RequiredFieldMissing = @"REQUIRED_FIELD_MISSING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RequestError_ResourceNameMalformed = @"RESOURCE_NAME_MALFORMED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RequestError_ResourceNameMissing = @"RESOURCE_NAME_MISSING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RequestError_ResourceNotFound = @"RESOURCE_NOT_FOUND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RequestError_RpcDeadlineTooShort = @"RPC_DEADLINE_TOO_SHORT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RequestError_TooManyActionOperations = @"TOO_MANY_ACTION_OPERATIONS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RequestError_TooManyMutateOperations = @"TOO_MANY_MUTATE_OPERATIONS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RequestError_TotalResultsCountNotOriginallyRequested = @"TOTAL_RESULTS_COUNT_NOT_ORIGINALLY_REQUESTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RequestError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RequestError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RequestError_UnsupportedVersion = @"UNSUPPORTED_VERSION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_RequestError_ValidateOnlyRequestHasPageToken = @"VALIDATE_ONLY_REQUEST_HAS_PAGE_TOKEN";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.resourceAccessDeniedError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ResourceAccessDeniedError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ResourceAccessDeniedError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ResourceAccessDeniedError_WriteAccessDenied = @"WRITE_ACCESS_DENIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.resourceCountLimitExceededError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ResourceCountLimitExceededError_AccountLimit = @"ACCOUNT_LIMIT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ResourceCountLimitExceededError_AdGroupAdLimit = @"AD_GROUP_AD_LIMIT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ResourceCountLimitExceededError_AdGroupCriterionLimit = @"AD_GROUP_CRITERION_LIMIT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ResourceCountLimitExceededError_AdgroupLimit = @"ADGROUP_LIMIT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ResourceCountLimitExceededError_CampaignLimit = @"CAMPAIGN_LIMIT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ResourceCountLimitExceededError_MatchingFunctionLimit = @"MATCHING_FUNCTION_LIMIT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ResourceCountLimitExceededError_ResourceLimit = @"RESOURCE_LIMIT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ResourceCountLimitExceededError_ResponseRowLimitExceeded = @"RESPONSE_ROW_LIMIT_EXCEEDED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ResourceCountLimitExceededError_SharedSetLimit = @"SHARED_SET_LIMIT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ResourceCountLimitExceededError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ResourceCountLimitExceededError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.searchTermInsightError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SearchTermInsightError_FilteringNotAllowedWithSegments = @"FILTERING_NOT_ALLOWED_WITH_SEGMENTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SearchTermInsightError_LimitNotAllowedWithSegments = @"LIMIT_NOT_ALLOWED_WITH_SEGMENTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SearchTermInsightError_MissingFieldInSelectClause = @"MISSING_FIELD_IN_SELECT_CLAUSE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SearchTermInsightError_RequiresFilterBySingleResource = @"REQUIRES_FILTER_BY_SINGLE_RESOURCE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SearchTermInsightError_SortingNotAllowedWithSegments = @"SORTING_NOT_ALLOWED_WITH_SEGMENTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SearchTermInsightError_SummaryRowNotAllowedWithSegments = @"SUMMARY_ROW_NOT_ALLOWED_WITH_SEGMENTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SearchTermInsightError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SearchTermInsightError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.settingError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SettingError_BidOnlyIsNotAllowedToBeModifiedWithCustomerMatchTargeting = @"BID_ONLY_IS_NOT_ALLOWED_TO_BE_MODIFIED_WITH_CUSTOMER_MATCH_TARGETING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SettingError_DynamicSearchAdsSettingAtLeastOneFeedIdMustBePresent = @"DYNAMIC_SEARCH_ADS_SETTING_AT_LEAST_ONE_FEED_ID_MUST_BE_PRESENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SettingError_DynamicSearchAdsSettingContainsInvalidDomainName = @"DYNAMIC_SEARCH_ADS_SETTING_CONTAINS_INVALID_DOMAIN_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SettingError_DynamicSearchAdsSettingContainsInvalidLanguageCode = @"DYNAMIC_SEARCH_ADS_SETTING_CONTAINS_INVALID_LANGUAGE_CODE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SettingError_DynamicSearchAdsSettingContainsSubdomainName = @"DYNAMIC_SEARCH_ADS_SETTING_CONTAINS_SUBDOMAIN_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SettingError_SettingTypeIsNotAvailable = @"SETTING_TYPE_IS_NOT_AVAILABLE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SettingError_SettingTypeIsNotCompatibleWithCampaign = @"SETTING_TYPE_IS_NOT_COMPATIBLE_WITH_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SettingError_SettingValueNotCompatibleWithCampaign = @"SETTING_VALUE_NOT_COMPATIBLE_WITH_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SettingError_TargetAllIsNotAllowedForPlacementInSearchCampaign = @"TARGET_ALL_IS_NOT_ALLOWED_FOR_PLACEMENT_IN_SEARCH_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SettingError_TargetingSettingCannotChangeTargetAllToFalseForDemographicCriterionTypeGroup = @"TARGETING_SETTING_CANNOT_CHANGE_TARGET_ALL_TO_FALSE_FOR_DEMOGRAPHIC_CRITERION_TYPE_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SettingError_TargetingSettingContainsInvalidCriterionTypeGroup = @"TARGETING_SETTING_CONTAINS_INVALID_CRITERION_TYPE_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SettingError_TargetingSettingDemographicCriterionTypeGroupsMustBeSetToTargetAll = @"TARGETING_SETTING_DEMOGRAPHIC_CRITERION_TYPE_GROUPS_MUST_BE_SET_TO_TARGET_ALL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SettingError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SettingError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.shareablePreviewError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ShareablePreviewError_AssetGroupDoesNotExistUnderThisCustomer = @"ASSET_GROUP_DOES_NOT_EXIST_UNDER_THIS_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ShareablePreviewError_TooManyAssetGroupsInRequest = @"TOO_MANY_ASSET_GROUPS_IN_REQUEST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ShareablePreviewError_TooManyResourcesInRequest = @"TOO_MANY_RESOURCES_IN_REQUEST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ShareablePreviewError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ShareablePreviewError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ShareablePreviewError_UnsupportedAdType = @"UNSUPPORTED_AD_TYPE";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.sharedCriterionError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SharedCriterionError_CriterionTypeNotAllowedForSharedSetType = @"CRITERION_TYPE_NOT_ALLOWED_FOR_SHARED_SET_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SharedCriterionError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SharedCriterionError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.sharedSetError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SharedSetError_CustomerCannotCreateSharedSetOfThisType = @"CUSTOMER_CANNOT_CREATE_SHARED_SET_OF_THIS_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SharedSetError_DuplicateName = @"DUPLICATE_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SharedSetError_SharedSetInUse = @"SHARED_SET_IN_USE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SharedSetError_SharedSetRemoved = @"SHARED_SET_REMOVED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SharedSetError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SharedSetError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.shoppingProductError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ShoppingProductError_MissingAdGroupFilter = @"MISSING_AD_GROUP_FILTER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ShoppingProductError_MissingCampaignFilter = @"MISSING_CAMPAIGN_FILTER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ShoppingProductError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ShoppingProductError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ShoppingProductError_UnsupportedDateSegmentation = @"UNSUPPORTED_DATE_SEGMENTATION";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.sizeLimitError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SizeLimitError_RequestSizeLimitExceeded = @"REQUEST_SIZE_LIMIT_EXCEEDED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SizeLimitError_ResponseSizeLimitExceeded = @"RESPONSE_SIZE_LIMIT_EXCEEDED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SizeLimitError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SizeLimitError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.smartCampaignError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SmartCampaignError_BusinessNameOrBusinessLocationIdMissing = @"BUSINESS_NAME_OR_BUSINESS_LOCATION_ID_MISSING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SmartCampaignError_CannotDetermineSuggestionLocale = @"CANNOT_DETERMINE_SUGGESTION_LOCALE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SmartCampaignError_CreationFailed = @"CREATION_FAILED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SmartCampaignError_FinalUrlNotCrawlable = @"FINAL_URL_NOT_CRAWLABLE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SmartCampaignError_GbpEnabledGeneratePmaxNotSupported = @"GBP_ENABLED_GENERATE_PMAX_NOT_SUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SmartCampaignError_GeneratePmaxConvertersFail = @"GENERATE_PMAX_CONVERTERS_FAIL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SmartCampaignError_GeoTargetsRequired = @"GEO_TARGETS_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SmartCampaignError_ImageEnabledGeneratePmaxNotSupported = @"IMAGE_ENABLED_GENERATE_PMAX_NOT_SUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SmartCampaignError_InvalidBusinessLocationId = @"INVALID_BUSINESS_LOCATION_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SmartCampaignError_InvalidCampaign = @"INVALID_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SmartCampaignError_RequiredSuggestionFieldMissing = @"REQUIRED_SUGGESTION_FIELD_MISSING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SmartCampaignError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SmartCampaignError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_SmartCampaignError_ValidateOnlyGeneratePmaxNotSupported = @"VALIDATE_ONLY_GENERATE_PMAX_NOT_SUPPORTED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.stringFormatError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_StringFormatError_IllegalChars = @"ILLEGAL_CHARS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_StringFormatError_InvalidFormat = @"INVALID_FORMAT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_StringFormatError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_StringFormatError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.stringLengthError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_StringLengthError_Empty = @"EMPTY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_StringLengthError_TooLong = @"TOO_LONG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_StringLengthError_TooShort = @"TOO_SHORT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_StringLengthError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_StringLengthError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.thirdPartyAppAnalyticsLinkError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ThirdPartyAppAnalyticsLinkError_CannotRegenerateShareableLinkIdForRemovedLink = @"CANNOT_REGENERATE_SHAREABLE_LINK_ID_FOR_REMOVED_LINK";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ThirdPartyAppAnalyticsLinkError_InvalidAnalyticsProviderId = @"INVALID_ANALYTICS_PROVIDER_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ThirdPartyAppAnalyticsLinkError_InvalidMobileAppId = @"INVALID_MOBILE_APP_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ThirdPartyAppAnalyticsLinkError_MobileAppIsNotEnabled = @"MOBILE_APP_IS_NOT_ENABLED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ThirdPartyAppAnalyticsLinkError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_ThirdPartyAppAnalyticsLinkError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.timeZoneError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_TimeZoneError_InvalidTimeZone = @"INVALID_TIME_ZONE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_TimeZoneError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_TimeZoneError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.urlFieldError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_DestinationUrlDeprecated = @"DESTINATION_URL_DEPRECATED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_DuplicateUrlId = @"DUPLICATE_URL_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_FinalUrlSuffixMalformed = @"FINAL_URL_SUFFIX_MALFORMED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_InvalidCharactersInUrlCustomParameterKey = @"INVALID_CHARACTERS_IN_URL_CUSTOM_PARAMETER_KEY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_InvalidCharactersInUrlCustomParameterValue = @"INVALID_CHARACTERS_IN_URL_CUSTOM_PARAMETER_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_InvalidFinalAppUrl = @"INVALID_FINAL_APP_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_InvalidFinalMobileUrl = @"INVALID_FINAL_MOBILE_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_InvalidFinalUrl = @"INVALID_FINAL_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_InvalidOstype = @"INVALID_OSTYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_InvalidPackageIdForAppUrl = @"INVALID_PACKAGE_ID_FOR_APP_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_InvalidProtocol = @"INVALID_PROTOCOL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_InvalidProtocolForAppUrl = @"INVALID_PROTOCOL_FOR_APP_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_InvalidProtocolInFinalMobileUrl = @"INVALID_PROTOCOL_IN_FINAL_MOBILE_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_InvalidProtocolInFinalUrl = @"INVALID_PROTOCOL_IN_FINAL_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_InvalidProtocolInTrackingUrlTemplate = @"INVALID_PROTOCOL_IN_TRACKING_URL_TEMPLATE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_InvalidTagInFinalAppUrl = @"INVALID_TAG_IN_FINAL_APP_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_InvalidTagInFinalMobileUrl = @"INVALID_TAG_IN_FINAL_MOBILE_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_InvalidTagInFinalUrl = @"INVALID_TAG_IN_FINAL_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_InvalidTagInFinalUrlSuffix = @"INVALID_TAG_IN_FINAL_URL_SUFFIX";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_InvalidTagInTrackingUrlTemplate = @"INVALID_TAG_IN_TRACKING_URL_TEMPLATE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_InvalidTagInUrl = @"INVALID_TAG_IN_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_InvalidTagInUrlCustomParameterValue = @"INVALID_TAG_IN_URL_CUSTOM_PARAMETER_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_InvalidTldInFinalMobileUrl = @"INVALID_TLD_IN_FINAL_MOBILE_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_InvalidTldInFinalUrl = @"INVALID_TLD_IN_FINAL_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_InvalidTldInTrackingUrlTemplate = @"INVALID_TLD_IN_TRACKING_URL_TEMPLATE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_InvalidTopLevelDomain = @"INVALID_TOP_LEVEL_DOMAIN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_InvalidTrackingUrlTemplate = @"INVALID_TRACKING_URL_TEMPLATE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_InvalidUrl = @"INVALID_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_InvalidUrlId = @"INVALID_URL_ID";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_MalformedFinalMobileUrl = @"MALFORMED_FINAL_MOBILE_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_MalformedFinalUrl = @"MALFORMED_FINAL_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_MalformedTopLevelDomain = @"MALFORMED_TOP_LEVEL_DOMAIN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_MalformedTrackingUrlTemplate = @"MALFORMED_TRACKING_URL_TEMPLATE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_MalformedUrl = @"MALFORMED_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_MissingHost = @"MISSING_HOST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_MissingHostInFinalMobileUrl = @"MISSING_HOST_IN_FINAL_MOBILE_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_MissingHostInFinalUrl = @"MISSING_HOST_IN_FINAL_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_MissingHostInTrackingUrlTemplate = @"MISSING_HOST_IN_TRACKING_URL_TEMPLATE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_MissingProtocol = @"MISSING_PROTOCOL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_MissingProtocolInFinalMobileUrl = @"MISSING_PROTOCOL_IN_FINAL_MOBILE_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_MissingProtocolInFinalUrl = @"MISSING_PROTOCOL_IN_FINAL_URL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_MissingProtocolInTrackingUrlTemplate = @"MISSING_PROTOCOL_IN_TRACKING_URL_TEMPLATE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_MissingTrackingUrlTemplateTag = @"MISSING_TRACKING_URL_TEMPLATE_TAG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_MissingUrlTag = @"MISSING_URL_TAG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_MultipleAppUrlsForOstype = @"MULTIPLE_APP_URLS_FOR_OSTYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_NullCustomParameterValue = @"NULL_CUSTOM_PARAMETER_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_RedundantNestedFinalAppUrlTag = @"REDUNDANT_NESTED_FINAL_APP_URL_TAG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_RedundantNestedFinalMobileUrlTag = @"REDUNDANT_NESTED_FINAL_MOBILE_URL_TAG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_RedundantNestedFinalUrlTag = @"REDUNDANT_NESTED_FINAL_URL_TAG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_RedundantNestedTrackingUrlTemplateTag = @"REDUNDANT_NESTED_TRACKING_URL_TEMPLATE_TAG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_RedundantNestedUrlCustomParameterTag = @"REDUNDANT_NESTED_URL_CUSTOM_PARAMETER_TAG";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_UnsupportedAppStore = @"UNSUPPORTED_APP_STORE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_UrlCustomParametersCountExceedsLimit = @"URL_CUSTOM_PARAMETERS_COUNT_EXCEEDS_LIMIT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UrlFieldError_ValueTrackParameterNotSupported = @"VALUE_TRACK_PARAMETER_NOT_SUPPORTED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.userDataError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserDataError_OperationsForCustomerMatchNotAllowed = @"OPERATIONS_FOR_CUSTOMER_MATCH_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserDataError_TooManyUserIdentifiers = @"TOO_MANY_USER_IDENTIFIERS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserDataError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserDataError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserDataError_UserListNotApplicable = @"USER_LIST_NOT_APPLICABLE";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.userListCustomerTypeError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListCustomerTypeError_ConflictingCustomerTypes = @"CONFLICTING_CUSTOMER_TYPES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListCustomerTypeError_ConversionTrackingNotEnabledOrNotMccManagerAccount = @"CONVERSION_TRACKING_NOT_ENABLED_OR_NOT_MCC_MANAGER_ACCOUNT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListCustomerTypeError_NoAccessToUserList = @"NO_ACCESS_TO_USER_LIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListCustomerTypeError_TooManyUserListsForTheCustomerType = @"TOO_MANY_USER_LISTS_FOR_THE_CUSTOMER_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListCustomerTypeError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListCustomerTypeError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListCustomerTypeError_UserlistNotEligible = @"USERLIST_NOT_ELIGIBLE";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.userListError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_AccountSettingTypeNotAllowed = @"ACCOUNT_SETTING_TYPE_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_AdvertiserNotAllowlistedForThirdPartyPartnerData = @"ADVERTISER_NOT_ALLOWLISTED_FOR_THIRD_PARTY_PARTNER_DATA";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_AdvertiserNotOnAllowlistForUsingUploadedData = @"ADVERTISER_NOT_ON_ALLOWLIST_FOR_USING_UPLOADED_DATA";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_AdvertiserPartnerLinkMissing = @"ADVERTISER_PARTNER_LINK_MISSING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_AdvertiserTosNotAccepted = @"ADVERTISER_TOS_NOT_ACCEPTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_AppIdNotAllowed = @"APP_ID_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_AppIdNotSet = @"APP_ID_NOT_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_CanNotAddASimilarUserlistAsLogicalListOperand = @"CAN_NOT_ADD_A_SIMILAR_USERLIST_AS_LOGICAL_LIST_OPERAND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_CanNotAddLogicalListAsLogicalListOperand = @"CAN_NOT_ADD_LOGICAL_LIST_AS_LOGICAL_LIST_OPERAND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_CanNotMixCrmBasedInLogicalListWithOtherLists = @"CAN_NOT_MIX_CRM_BASED_IN_LOGICAL_LIST_WITH_OTHER_LISTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_CannotModifyBillableRecordCount = @"CANNOT_MODIFY_BILLABLE_RECORD_COUNT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_CanNotMutateSensitiveUserlist = @"CAN_NOT_MUTATE_SENSITIVE_USERLIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_CannotMutateSystemList = @"CANNOT_MUTATE_SYSTEM_LIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_CommercePartnerNotAllowed = @"COMMERCE_PARTNER_NOT_ALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_ConcreteTypeRequired = @"CONCRETE_TYPE_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_ConversionTypeIdRequired = @"CONVERSION_TYPE_ID_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_ConversionTypeNameAlreadyUsed = @"CONVERSION_TYPE_NAME_ALREADY_USED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_DuplicateConversionTypes = @"DUPLICATE_CONVERSION_TYPES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_DuplicateLookalike = @"DUPLICATE_LOOKALIKE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_ExternalRemarketingUserListMutateNotSupported = @"EXTERNAL_REMARKETING_USER_LIST_MUTATE_NOT_SUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_InvalidConversionType = @"INVALID_CONVERSION_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_InvalidCountryCodes = @"INVALID_COUNTRY_CODES";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_InvalidDateRange = @"INVALID_DATE_RANGE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_InvalidDescription = @"INVALID_DESCRIPTION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_InvalidName = @"INVALID_NAME";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_InvalidRule = @"INVALID_RULE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_InvalidSeedListAccessReason = @"INVALID_SEED_LIST_ACCESS_REASON";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_InvalidSeedListType = @"INVALID_SEED_LIST_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_InvalidType = @"INVALID_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_InvalidUserListLogicalRuleOperand = @"INVALID_USER_LIST_LOGICAL_RULE_OPERAND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_MaxNumRulebasedUserlists = @"MAX_NUM_RULEBASED_USERLISTS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_MobileAppIsSensitive = @"MOBILE_APP_IS_SENSITIVE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_NameAlreadyUsed = @"NAME_ALREADY_USED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_NewConversionTypeNameRequired = @"NEW_CONVERSION_TYPE_NAME_REQUIRED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_OwnershipRequiredForSet = @"OWNERSHIP_REQUIRED_FOR_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_PartnerAudienceInfoNotSupportedForUserListType = @"PARTNER_AUDIENCE_INFO_NOT_SUPPORTED_FOR_USER_LIST_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_PartnerAudienceSourceNotSupportedForUserListType = @"PARTNER_AUDIENCE_SOURCE_NOT_SUPPORTED_FOR_USER_LIST_TYPE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_PartnerManagerAccountDisallowed = @"PARTNER_MANAGER_ACCOUNT_DISALLOWED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_PartnerNotAllowlistedForThirdPartyPartnerData = @"PARTNER_NOT_ALLOWLISTED_FOR_THIRD_PARTY_PARTNER_DATA";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_RuleTypeIsNotSupported = @"RULE_TYPE_IS_NOT_SUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_SeedListDoesNotExist = @"SEED_LIST_DOES_NOT_EXIST";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_UserListMutateNotSupported = @"USER_LIST_MUTATE_NOT_SUPPORTED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_UserListError_UserlistNameIsReservedForSystemList = @"USERLIST_NAME_IS_RESERVED_FOR_SYSTEM_LIST";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.videoCampaignError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_VideoCampaignError_MutateRequiresReservation = @"MUTATE_REQUIRES_RESERVATION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_VideoCampaignError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_VideoCampaignError_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode.youtubeVideoRegistrationError
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_YoutubeVideoRegistrationError_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_YoutubeVideoRegistrationError_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_YoutubeVideoRegistrationError_VideoNotAccessible = @"VIDEO_NOT_ACCESSIBLE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_YoutubeVideoRegistrationError_VideoNotEligible = @"VIDEO_NOT_ELIGIBLE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode_YoutubeVideoRegistrationError_VideoNotFound = @"VIDEO_NOT_FOUND";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsIncompatibleCloGoalsErrorDetails.cloGoalSubType1
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsIncompatibleCloGoalsErrorDetails_CloGoalSubType1_CustomerRetentionOnly = @"CUSTOMER_RETENTION_ONLY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsIncompatibleCloGoalsErrorDetails_CloGoalSubType1_CustomerRetentionValue = @"CUSTOMER_RETENTION_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsIncompatibleCloGoalsErrorDetails_CloGoalSubType1_LoyaltyRetentionBenefits = @"LOYALTY_RETENTION_BENEFITS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsIncompatibleCloGoalsErrorDetails_CloGoalSubType1_LoyaltyRetentionValue = @"LOYALTY_RETENTION_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsIncompatibleCloGoalsErrorDetails_CloGoalSubType1_NewCustomerAcquisitionOnly = @"NEW_CUSTOMER_ACQUISITION_ONLY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsIncompatibleCloGoalsErrorDetails_CloGoalSubType1_NewCustomerAcquisitionValue = @"NEW_CUSTOMER_ACQUISITION_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsIncompatibleCloGoalsErrorDetails_CloGoalSubType1_Prospecting = @"PROSPECTING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsIncompatibleCloGoalsErrorDetails_CloGoalSubType1_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsIncompatibleCloGoalsErrorDetails_CloGoalSubType1_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsIncompatibleCloGoalsErrorDetails.cloGoalSubType2
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsIncompatibleCloGoalsErrorDetails_CloGoalSubType2_CustomerRetentionOnly = @"CUSTOMER_RETENTION_ONLY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsIncompatibleCloGoalsErrorDetails_CloGoalSubType2_CustomerRetentionValue = @"CUSTOMER_RETENTION_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsIncompatibleCloGoalsErrorDetails_CloGoalSubType2_LoyaltyRetentionBenefits = @"LOYALTY_RETENTION_BENEFITS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsIncompatibleCloGoalsErrorDetails_CloGoalSubType2_LoyaltyRetentionValue = @"LOYALTY_RETENTION_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsIncompatibleCloGoalsErrorDetails_CloGoalSubType2_NewCustomerAcquisitionOnly = @"NEW_CUSTOMER_ACQUISITION_ONLY";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsIncompatibleCloGoalsErrorDetails_CloGoalSubType2_NewCustomerAcquisitionValue = @"NEW_CUSTOMER_ACQUISITION_VALUE";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsIncompatibleCloGoalsErrorDetails_CloGoalSubType2_Prospecting = @"PROSPECTING";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsIncompatibleCloGoalsErrorDetails_CloGoalSubType2_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsIncompatibleCloGoalsErrorDetails_CloGoalSubType2_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsQuotaErrorDetails.rateScope
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsQuotaErrorDetails_RateScope_Account = @"ACCOUNT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsQuotaErrorDetails_RateScope_Developer = @"DEVELOPER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsQuotaErrorDetails_RateScope_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsQuotaErrorDetails_RateScope_Unspecified = @"UNSPECIFIED";
+
+// GTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails.limitType
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_AccountLevelNegativeKeywordsPerSharedSet = @"ACCOUNT_LEVEL_NEGATIVE_KEYWORDS_PER_SHARED_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_AdGroupAdsPerCampaign = @"AD_GROUP_ADS_PER_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_AdGroupCriteriaPerCampaign = @"AD_GROUP_CRITERIA_PER_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_AdGroupCriteriaPerCustomer = @"AD_GROUP_CRITERIA_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_AdGroupFeedsPerCampaign = @"AD_GROUP_FEEDS_PER_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_AdGroupFeedsPerCustomer = @"AD_GROUP_FEEDS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_AdGroupsPerCampaign = @"AD_GROUPS_PER_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_AdGroupsPerHotelCampaign = @"AD_GROUPS_PER_HOTEL_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_AdGroupsPerShoppingCampaign = @"AD_GROUPS_PER_SHOPPING_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_AdImageAdGroupAssetsPerAdGroup = @"AD_IMAGE_AD_GROUP_ASSETS_PER_AD_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_AdImageCampaignAssetsPerCampaign = @"AD_IMAGE_CAMPAIGN_ASSETS_PER_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_AppAdsPerAdGroup = @"APP_ADS_PER_AD_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_AppEngagementAdsPerAdGroup = @"APP_ENGAGEMENT_ADS_PER_AD_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_AssetsPerDynamicCustomAssetSet = @"ASSETS_PER_DYNAMIC_CUSTOM_ASSET_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_AssetsPerDynamicEducationFeedAssetSet = @"ASSETS_PER_DYNAMIC_EDUCATION_FEED_ASSET_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_AssetsPerDynamicFlightsAssetSet = @"ASSETS_PER_DYNAMIC_FLIGHTS_ASSET_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_AssetsPerDynamicHotelsAndRentalsAssetSet = @"ASSETS_PER_DYNAMIC_HOTELS_AND_RENTALS_ASSET_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_AssetsPerDynamicJobsAssetSet = @"ASSETS_PER_DYNAMIC_JOBS_ASSET_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_AssetsPerDynamicLocalAssetSet = @"ASSETS_PER_DYNAMIC_LOCAL_ASSET_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_AssetsPerDynamicRealEstateAssetSet = @"ASSETS_PER_DYNAMIC_REAL_ESTATE_ASSET_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_AssetsPerDynamicTravelAssetSet = @"ASSETS_PER_DYNAMIC_TRAVEL_ASSET_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_AssetsPerPageFeedAssetSet = @"ASSETS_PER_PAGE_FEED_ASSET_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_BaseAdGroupAdsPerCustomer = @"BASE_AD_GROUP_ADS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_BaseAdGroupCriteriaPerCustomer = @"BASE_AD_GROUP_CRITERIA_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_BaseAdGroupFeedsPerCustomer = @"BASE_AD_GROUP_FEEDS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_BaseCampaignCriteriaPerCustomer = @"BASE_CAMPAIGN_CRITERIA_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_BaseCampaignFeedsPerCustomer = @"BASE_CAMPAIGN_FEEDS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_BaseCampaignsPerCustomer = @"BASE_CAMPAIGNS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_BaseWebpageCriteriaPerCustomer = @"BASE_WEBPAGE_CRITERIA_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_BasicUserListsPerCustomer = @"BASIC_USER_LISTS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_BatchJobOperationsPerJob = @"BATCH_JOB_OPERATIONS_PER_JOB";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_BatchJobsPerCustomer = @"BATCH_JOBS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_BiddingStrategiesPerCustomer = @"BIDDING_STRATEGIES_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_BrandListCriteriaPerAdGroup = @"BRAND_LIST_CRITERIA_PER_AD_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_BrandsPerSharedSet = @"BRANDS_PER_SHARED_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_BusinessLogoCampaignAssetsPerCampaign = @"BUSINESS_LOGO_CAMPAIGN_ASSETS_PER_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_BusinessMessageAssetLinksPerCustomer = @"BUSINESS_MESSAGE_ASSET_LINKS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_BusinessNameCampaignAssetsPerCampaign = @"BUSINESS_NAME_CAMPAIGN_ASSETS_PER_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_CallAdGroupAssetsPerAdGroup = @"CALL_AD_GROUP_ASSETS_PER_AD_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_CallCampaignAssetsPerCampaign = @"CALL_CAMPAIGN_ASSETS_PER_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_CallCustomerAssetsPerCustomer = @"CALL_CUSTOMER_ASSETS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_CalloutAdGroupAssetsPerAdGroup = @"CALLOUT_AD_GROUP_ASSETS_PER_AD_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_CalloutCampaignAssetsPerCampaign = @"CALLOUT_CAMPAIGN_ASSETS_PER_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_CalloutCustomerAssetsPerCustomer = @"CALLOUT_CUSTOMER_ASSETS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_CampaignCriteriaPerCustomer = @"CAMPAIGN_CRITERIA_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_CampaignExperimentsPerCustomer = @"CAMPAIGN_EXPERIMENTS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_CampaignFeedsPerCustomer = @"CAMPAIGN_FEEDS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_CampaignsPerCustomer = @"CAMPAIGNS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_CombinedAudienceCriteriaPerAdGroup = @"COMBINED_AUDIENCE_CRITERIA_PER_AD_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_CombinedAudienceCriteriaPerCampaign = @"COMBINED_AUDIENCE_CRITERIA_PER_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_ConversionActionsPerCustomer = @"CONVERSION_ACTIONS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_CriteriaPerAdGroup = @"CRITERIA_PER_AD_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_CustomerNegativePlacementCriteriaPerCustomer = @"CUSTOMER_NEGATIVE_PLACEMENT_CRITERIA_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_CustomerNegativeYoutubeChannelCriteriaPerCustomer = @"CUSTOMER_NEGATIVE_YOUTUBE_CHANNEL_CRITERIA_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_DynamicCustomAssetSetsPerCustomer = @"DYNAMIC_CUSTOM_ASSET_SETS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_DynamicEducationFeedAssetSetsPerCustomer = @"DYNAMIC_EDUCATION_FEED_ASSET_SETS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_DynamicFlightsAssetSetsPerCustomer = @"DYNAMIC_FLIGHTS_ASSET_SETS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_DynamicHotelsAndRentalsAssetSetsPerCustomer = @"DYNAMIC_HOTELS_AND_RENTALS_ASSET_SETS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_DynamicJobsAssetSetsPerCustomer = @"DYNAMIC_JOBS_ASSET_SETS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_DynamicLocalAssetSetsPerCustomer = @"DYNAMIC_LOCAL_ASSET_SETS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_DynamicRealEstateAssetSetsPerCustomer = @"DYNAMIC_REAL_ESTATE_ASSET_SETS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_DynamicTravelAssetSetsPerCustomer = @"DYNAMIC_TRAVEL_ASSET_SETS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_EnabledAssetPerHotelPropertyAssetSet = @"ENABLED_ASSET_PER_HOTEL_PROPERTY_ASSET_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_EnabledBrandListCriteriaPerCampaign = @"ENABLED_BRAND_LIST_CRITERIA_PER_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_EnabledHotelPropertyAssetLinksPerAssetGroup = @"ENABLED_HOTEL_PROPERTY_ASSET_LINKS_PER_ASSET_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_ExperimentAdGroupAdsPerCustomer = @"EXPERIMENT_AD_GROUP_ADS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_ExperimentAdGroupCriteriaPerCustomer = @"EXPERIMENT_AD_GROUP_CRITERIA_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_ExperimentAdGroupFeedsPerCustomer = @"EXPERIMENT_AD_GROUP_FEEDS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_ExperimentArmsPerVideoExperiment = @"EXPERIMENT_ARMS_PER_VIDEO_EXPERIMENT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_ExperimentCampaignCriteriaPerCustomer = @"EXPERIMENT_CAMPAIGN_CRITERIA_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_ExperimentCampaignFeedsPerCustomer = @"EXPERIMENT_CAMPAIGN_FEEDS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_ExperimentCampaignsPerCustomer = @"EXPERIMENT_CAMPAIGNS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_ExperimentWebpageCriteriaPerCustomer = @"EXPERIMENT_WEBPAGE_CRITERIA_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_ExplicitlySharedBudgetsPerCustomer = @"EXPLICITLY_SHARED_BUDGETS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_FeedAttributesPerFeed = @"FEED_ATTRIBUTES_PER_FEED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_FeedItemSetsPerCustomer = @"FEED_ITEM_SETS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_FeedItemsPerCustomer = @"FEED_ITEMS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_FeedItemsPerFeedItemSet = @"FEED_ITEMS_PER_FEED_ITEM_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_GeoTargetsPerCampaign = @"GEO_TARGETS_PER_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_HotelAdvanceBookingWindowBidModifiersPerAdGroup = @"HOTEL_ADVANCE_BOOKING_WINDOW_BID_MODIFIERS_PER_AD_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_HotelCalloutAdGroupAssetsPerAdGroup = @"HOTEL_CALLOUT_AD_GROUP_ASSETS_PER_AD_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_HotelCalloutCampaignAssetsPerCampaign = @"HOTEL_CALLOUT_CAMPAIGN_ASSETS_PER_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_HotelCalloutCustomerAssetsPerCustomer = @"HOTEL_CALLOUT_CUSTOMER_ASSETS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_HotelCampaignsPerCustomer = @"HOTEL_CAMPAIGNS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_HotelCheckInDateRangeBidModifiersPerAdGroup = @"HOTEL_CHECK_IN_DATE_RANGE_BID_MODIFIERS_PER_AD_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_ImageAdsPerAdGroup = @"IMAGE_ADS_PER_AD_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_ImplicitlySharedBudgetsPerCustomer = @"IMPLICITLY_SHARED_BUDGETS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_KeywordPlanAdGroupKeywordsPerKeywordPlan = @"KEYWORD_PLAN_AD_GROUP_KEYWORDS_PER_KEYWORD_PLAN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_KeywordPlanAdGroupsPerKeywordPlan = @"KEYWORD_PLAN_AD_GROUPS_PER_KEYWORD_PLAN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_KeywordPlanCampaignsPerKeywordPlan = @"KEYWORD_PLAN_CAMPAIGNS_PER_KEYWORD_PLAN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_KeywordPlanNegativeKeywordsPerKeywordPlan = @"KEYWORD_PLAN_NEGATIVE_KEYWORDS_PER_KEYWORD_PLAN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_KeywordPlansPerUserPerCustomer = @"KEYWORD_PLANS_PER_USER_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_LabelsPerAdGroup = @"LABELS_PER_AD_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_LabelsPerAdGroupAd = @"LABELS_PER_AD_GROUP_AD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_LabelsPerAdGroupCriterion = @"LABELS_PER_AD_GROUP_CRITERION";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_LabelsPerCampaign = @"LABELS_PER_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_LeadFormCampaignAssetsPerCampaign = @"LEAD_FORM_CAMPAIGN_ASSETS_PER_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_ListingGroupsPerAdGroup = @"LISTING_GROUPS_PER_AD_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_ListingScopesPerNonShoppingCampaign = @"LISTING_SCOPES_PER_NON_SHOPPING_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_ListingScopesPerShoppingCampaign = @"LISTING_SCOPES_PER_SHOPPING_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_LocalAdsPerAdGroup = @"LOCAL_ADS_PER_AD_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_LogicalUserListsPerCustomer = @"LOGICAL_USER_LISTS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_LogoCampaignAssetsPerCampaign = @"LOGO_CAMPAIGN_ASSETS_PER_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_LookalikeUserListsPerCustomer = @"LOOKALIKE_USER_LISTS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_ManagedAdGroupsPerSmartCampaign = @"MANAGED_AD_GROUPS_PER_SMART_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_MobileAppAdGroupAssetsPerAdGroup = @"MOBILE_APP_AD_GROUP_ASSETS_PER_AD_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_MobileAppCampaignAssetsPerCampaign = @"MOBILE_APP_CAMPAIGN_ASSETS_PER_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_MobileAppCustomerAssetsPerCustomer = @"MOBILE_APP_CUSTOMER_ASSETS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_NegativeIpBlocksPerCampaign = @"NEGATIVE_IP_BLOCKS_PER_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_NegativeKeywordsPerCampaign = @"NEGATIVE_KEYWORDS_PER_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_NegativeKeywordsPerSharedSet = @"NEGATIVE_KEYWORDS_PER_SHARED_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_NegativePlacementsPerCampaign = @"NEGATIVE_PLACEMENTS_PER_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_NegativePlacementsPerSharedSet = @"NEGATIVE_PLACEMENTS_PER_SHARED_SET";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_OwnedLabelsPerCustomer = @"OWNED_LABELS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_PageFeedAssetSetsPerCustomer = @"PAGE_FEED_ASSET_SETS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_PriceAdGroupAssetsPerAdGroup = @"PRICE_AD_GROUP_ASSETS_PER_AD_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_PriceCampaignAssetsPerCampaign = @"PRICE_CAMPAIGN_ASSETS_PER_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_PriceCustomerAssetsPerCustomer = @"PRICE_CUSTOMER_ASSETS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_PromotionAdGroupAssetsPerAdGroup = @"PROMOTION_AD_GROUP_ASSETS_PER_AD_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_PromotionCampaignAssetsPerCampaign = @"PROMOTION_CAMPAIGN_ASSETS_PER_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_PromotionCustomerAssetsPerCustomer = @"PROMOTION_CUSTOMER_ASSETS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_ProximitiesPerCampaign = @"PROXIMITIES_PER_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_ReportingAdGroupsPerAppCampaign = @"REPORTING_AD_GROUPS_PER_APP_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_ReportingAdGroupsPerLocalCampaign = @"REPORTING_AD_GROUPS_PER_LOCAL_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_ResponsiveSearchAdsPerAdGroup = @"RESPONSIVE_SEARCH_ADS_PER_AD_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_RuleBasedUserListsPerCustomer = @"RULE_BASED_USER_LISTS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_SharedSetsPerAccountForAccountLevelNegativeKeywords = @"SHARED_SETS_PER_ACCOUNT_FOR_ACCOUNT_LEVEL_NEGATIVE_KEYWORDS";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_SharedSetsPerAccountForBrand = @"SHARED_SETS_PER_ACCOUNT_FOR_BRAND";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_SharedSetsPerCustomerForNegativePlacementListLower = @"SHARED_SETS_PER_CUSTOMER_FOR_NEGATIVE_PLACEMENT_LIST_LOWER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_SharedSetsPerCustomerForTypeDefault = @"SHARED_SETS_PER_CUSTOMER_FOR_TYPE_DEFAULT";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_ShoppingSmartAdsPerAdGroup = @"SHOPPING_SMART_ADS_PER_AD_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_SitelinkAdGroupAssetsPerAdGroup = @"SITELINK_AD_GROUP_ASSETS_PER_AD_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_SitelinkCampaignAssetsPerCampaign = @"SITELINK_CAMPAIGN_ASSETS_PER_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_SitelinkCustomerAssetsPerCustomer = @"SITELINK_CUSTOMER_ASSETS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_SmartShoppingCampaignsPerCustomer = @"SMART_SHOPPING_CAMPAIGNS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_StructuredSnippetAdGroupAssetsPerAdGroup = @"STRUCTURED_SNIPPET_AD_GROUP_ASSETS_PER_AD_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_StructuredSnippetCampaignAssetsPerCampaign = @"STRUCTURED_SNIPPET_CAMPAIGN_ASSETS_PER_CAMPAIGN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_StructuredSnippetCustomerAssetsPerCustomer = @"STRUCTURED_SNIPPET_CUSTOMER_ASSETS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_SystemFeedsPerCustomer = @"SYSTEM_FEEDS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_TargetCustomersPerLabel = @"TARGET_CUSTOMERS_PER_LABEL";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_TextAndOtherAdsPerAdGroup = @"TEXT_AND_OTHER_ADS_PER_AD_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_Unspecified = @"UNSPECIFIED";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_UserFeedsPerCustomer = @"USER_FEEDS_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_VersionsPerAd = @"VERSIONS_PER_AD";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_VideoAdsPerAdGroup = @"VIDEO_ADS_PER_AD_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_WebpageCriteriaPerCustomer = @"WEBPAGE_CRITERIA_PER_CUSTOMER";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_WhatsappBusinessMessageAssetLinksPerAdGroup = @"WHATSAPP_BUSINESS_MESSAGE_ASSET_LINKS_PER_AD_GROUP";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails_LimitType_WhatsappBusinessMessageAssetLinksPerCampaign = @"WHATSAPP_BUSINESS_MESSAGE_ASSET_LINKS_PER_CAMPAIGN";
+
+// GTLRSA360_GoogleAdsSearchads360V26ResourcesOfflineUserDataJobMetadata.matchRateRange
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ResourcesOfflineUserDataJobMetadata_MatchRateRange_MatchRange20To30 = @"MATCH_RANGE_20_TO_30";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ResourcesOfflineUserDataJobMetadata_MatchRateRange_MatchRange31To40 = @"MATCH_RANGE_31_TO_40";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ResourcesOfflineUserDataJobMetadata_MatchRateRange_MatchRange41To50 = @"MATCH_RANGE_41_TO_50";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ResourcesOfflineUserDataJobMetadata_MatchRateRange_MatchRange51To60 = @"MATCH_RANGE_51_TO_60";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ResourcesOfflineUserDataJobMetadata_MatchRateRange_MatchRange61To70 = @"MATCH_RANGE_61_TO_70";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ResourcesOfflineUserDataJobMetadata_MatchRateRange_MatchRange71To80 = @"MATCH_RANGE_71_TO_80";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ResourcesOfflineUserDataJobMetadata_MatchRateRange_MatchRange81To90 = @"MATCH_RANGE_81_TO_90";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ResourcesOfflineUserDataJobMetadata_MatchRateRange_MatchRange91To100 = @"MATCH_RANGE_91_TO_100";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ResourcesOfflineUserDataJobMetadata_MatchRateRange_MatchRangeLessThan20 = @"MATCH_RANGE_LESS_THAN_20";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ResourcesOfflineUserDataJobMetadata_MatchRateRange_Unknown = @"UNKNOWN";
+NSString * const kGTLRSA360_GoogleAdsSearchads360V26ResourcesOfflineUserDataJobMetadata_MatchRateRange_Unspecified = @"UNSPECIFIED";
 
 // ----------------------------------------------------------------------------
 //
@@ -10181,16 +12690,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 @implementation GTLRSA360_GoogleAdsSearchads360V23CommonAdDemandGenCarouselCardAsset
 @dynamic asset;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23CommonAdditionalApplicationInfo
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonAdditionalApplicationInfo
-@dynamic applicationId, applicationInstance;
 @end
 
 
@@ -10486,80 +12985,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttribute
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttribute
-@dynamic ageRange, category, device, entity, gender, incomeRange, lineup,
-         location, parentalStatus, userInterest, userList, youtubeChannel,
-         youtubeVideo;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttributeMetadata
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttributeMetadata
-@dynamic attribute, dimension, displayInfo, displayName,
-         knowledgeGraphAttributeMetadata, lineupAttributeMetadata,
-         locationAttributeMetadata, potentialYoutubeReach, subscriberShare,
-         userInterestAttributeMetadata, userListAttributeMetadata, viewerShare,
-         youtubeChannelMetadata, youtubeVideoMetadata;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttributeMetadataGroup
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttributeMetadataGroup
-@dynamic attributes;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"attributes" : [GTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttributeMetadata class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsCategory
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsCategory
-@dynamic categoryId;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsEntity
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsEntity
-@dynamic knowledgeGraphMachineId;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsLineup
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsLineup
-@dynamic lineupId;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23CommonAudienceSegment
 //
 
@@ -10763,18 +13188,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23CommonCallFeedItem
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonCallFeedItem
-@dynamic callConversionAction, callConversionReportingState,
-         callConversionTrackingDisabled, callTrackingEnabled, countryCode,
-         phoneNumber;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23CommonCalloutAsset
 //
 
@@ -10788,16 +13201,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
   return map;
 }
 
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23CommonCalloutFeedItem
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonCalloutFeedItem
-@dynamic calloutText;
 @end
 
 
@@ -10997,16 +13400,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 @implementation GTLRSA360_GoogleAdsSearchads360V23CommonCommission
 @dynamic commissionRateMicros;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23CommonConceptGroup
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonConceptGroup
-@dynamic name, type;
 @end
 
 
@@ -11652,34 +14045,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23CommonEventAttribute
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonEventAttribute
-@dynamic event, eventDateTime, itemAttribute;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"itemAttribute" : [GTLRSA360_GoogleAdsSearchads360V23CommonEventItemAttribute class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23CommonEventItemAttribute
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonEventItemAttribute
-@dynamic itemId;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23CommonExclusionSegment
 //
 
@@ -11843,16 +14208,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 @implementation GTLRSA360_GoogleAdsSearchads360V23CommonGoalSettingRetentionGoal
 @dynamic valueSettings;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23CommonHistoricalMetricsOptions
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonHistoricalMetricsOptions
-@dynamic includeAverageCpc, yearMonthRange;
 @end
 
 
@@ -12067,49 +14422,11 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23CommonItemAttribute
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonItemAttribute
-@dynamic countryCode, itemId, languageCode, merchantId, quantity;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23CommonKeyword
 //
 
 @implementation GTLRSA360_GoogleAdsSearchads360V23CommonKeyword
 @dynamic adGroupCriterion, info;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23CommonKeywordAnnotations
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonKeywordAnnotations
-@dynamic concepts;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"concepts" : [GTLRSA360_GoogleAdsSearchads360V23CommonKeywordConcept class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23CommonKeywordConcept
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonKeywordConcept
-@dynamic conceptGroup, name;
 @end
 
 
@@ -12125,95 +14442,11 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23CommonKeywordPlanAggregateMetricResults
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonKeywordPlanAggregateMetricResults
-@dynamic deviceSearches;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"deviceSearches" : [GTLRSA360_GoogleAdsSearchads360V23CommonKeywordPlanDeviceSearches class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23CommonKeywordPlanAggregateMetrics
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonKeywordPlanAggregateMetrics
-@dynamic aggregateMetricTypes;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"aggregateMetricTypes" : [NSString class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23CommonKeywordPlanDeviceSearches
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonKeywordPlanDeviceSearches
-@dynamic device, searchCount;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23CommonKeywordPlanHistoricalMetrics
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonKeywordPlanHistoricalMetrics
-@dynamic averageCpcMicros, avgMonthlySearches, competition, competitionIndex,
-         highTopOfPageBidMicros, lowTopOfPageBidMicros, monthlySearchVolumes;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"monthlySearchVolumes" : [GTLRSA360_GoogleAdsSearchads360V23CommonMonthlySearchVolume class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23CommonKeywordThemeInfo
 //
 
 @implementation GTLRSA360_GoogleAdsSearchads360V23CommonKeywordThemeInfo
 @dynamic freeFormKeywordTheme, keywordThemeConstant;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23CommonKnowledgeGraphAttributeMetadata
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonKnowledgeGraphAttributeMetadata
-@dynamic entityCapabilities, relatedCategories;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"entityCapabilities" : [NSString class],
-    @"relatedCategories" : [GTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttributeMetadata class]
-  };
-  return map;
-}
-
 @end
 
 
@@ -12363,35 +14596,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23CommonLineupAttributeMetadata
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonLineupAttributeMetadata
-@dynamic channelCountLowerBound, channelCountUpperBound, inventoryCountry,
-         medianMonthlyInventory, sampleChannels;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"sampleChannels" : [GTLRSA360_GoogleAdsSearchads360V23CommonLineupAttributeMetadataSampleChannel class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23CommonLineupAttributeMetadataSampleChannel
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonLineupAttributeMetadataSampleChannel
-@dynamic displayName, youtubeChannel, youtubeChannelMetadata;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23CommonListingDimensionInfo
 //
 
@@ -12510,16 +14714,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
   return map;
 }
 
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23CommonLocationAttributeMetadata
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonLocationAttributeMetadata
-@dynamic countryLocation;
 @end
 
 
@@ -12724,27 +14918,56 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 //
 
 @implementation GTLRSA360_GoogleAdsSearchads360V23CommonMetrics
-@dynamic absoluteTopImpressionPercentage, allConversions,
+@dynamic absoluteTopImpressionPercentage, allAverageCartSize,
+         allAverageOrderValueMicros, allConversions,
          allConversionsByConversionDate, allConversionsFromClickToCall,
          allConversionsFromDirections, allConversionsFromInteractionsRate,
          allConversionsFromInteractionsValuePerInteraction,
-         allConversionsFromMenu, allConversionsFromOrder,
-         allConversionsFromOtherEngagement, allConversionsFromStoreVisit,
-         allConversionsFromStoreWebsite, allConversionsValue,
-         allConversionsValueByConversionDate, allConversionsValuePerCost,
+         allConversionsFromLocationAssetClickToCall,
+         allConversionsFromLocationAssetDirections,
+         allConversionsFromLocationAssetMenu,
+         allConversionsFromLocationAssetOrder,
+         allConversionsFromLocationAssetOtherEngagement,
+         allConversionsFromLocationAssetStoreVisits,
+         allConversionsFromLocationAssetWebsite, allConversionsFromMenu,
+         allConversionsFromOrder, allConversionsFromOtherEngagement,
+         allConversionsFromStoreVisit, allConversionsFromStoreWebsite,
+         allConversionsValue, allConversionsValueByConversionDate,
+         allConversionsValuePerCost, allCostOfGoodsSoldMicros,
+         allCrossSellCostOfGoodsSoldMicros, allCrossSellGrossProfitMicros,
+         allCrossSellRevenueMicros, allCrossSellUnitsSold, allGrossProfitMargin,
+         allGrossProfitMicros, allLeadCostOfGoodsSoldMicros,
+         allLeadGrossProfitMicros, allLeadRevenueMicros, allLeadUnitsSold,
+         allOrders, allRevenueMicros, allUnitsSold, allValueAdjustment,
          averageCartSize, averageCost, averageCpc, averageCpm,
          averageImpressionFrequencyPerUser, averageOrderValueMicros,
-         averageQualityScore, clicks, clientAccountConversions,
+         averageQualityScore, averageTargetCpaMicros, averageTargetRoas,
+         benchmarkAverageMaxCpc, benchmarkCtr, clicks,
+         clicksUniqueQueryClusters, clientAccountConversions,
+         clientAccountConversionsUniqueQueryClusters,
          clientAccountConversionsValue,
          clientAccountCrossSellCostOfGoodsSoldMicros,
          clientAccountCrossSellGrossProfitMicros,
          clientAccountCrossSellRevenueMicros, clientAccountCrossSellUnitsSold,
+         clientAccountCurrentModelAttributedConversions,
+         clientAccountCurrentModelAttributedConversionsValue,
+         clientAccountCurrentModelAttributedConversionsValuePerCost,
          clientAccountLeadCostOfGoodsSoldMicros,
          clientAccountLeadGrossProfitMicros, clientAccountLeadRevenueMicros,
-         clientAccountLeadUnitsSold, clientAccountViewThroughConversions,
+         clientAccountLeadUnitsSold,
+         clientAccountStoreVisitsLastClickModelAttributedConversions,
+         clientAccountValueAdjustment,
+         clientAccountValuePerCurrentModelAttributedConversion,
+         clientAccountViewThroughConversions,
+         clientAccountViewThroughConversionsFromLocationAssetDirections,
+         clientAccountViewThroughConversionsFromLocationAssetMenu,
+         clientAccountViewThroughConversionsFromLocationAssetOrder,
+         clientAccountViewThroughConversionsFromLocationAssetWebsite,
          contentBudgetLostImpressionShare, contentImpressionShare,
-         contentRankLostImpressionShare, conversionCustomMetrics, conversions,
-         conversionsByConversionDate, conversionsFromInteractionsRate,
+         contentRankLostImpressionShare, conversionCustomMetrics,
+         conversionLastConversionDate, conversionLastReceivedRequestDateTime,
+         conversions, conversionsByConversionDate,
+         conversionsFromInteractionsRate,
          conversionsFromInteractionsValuePerInteraction, conversionsValue,
          conversionsValueByConversionDate, conversionsValuePerCost, costMicros,
          costOfGoodsSoldMicros, costPerAllConversions, costPerConversion,
@@ -12753,24 +14976,29 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
          crossDeviceConversionsValueByConversionDate,
          crossSellCostOfGoodsSoldMicros, crossSellGrossProfitMicros,
          crossSellRevenueMicros, crossSellUnitsSold, ctr,
+         eligibleImpressionsFromLocationAssetStoreReach,
          generalInvalidClickRate, generalInvalidClicks, grossProfitMargin,
          grossProfitMicros, historicalCreativeQualityScore,
          historicalLandingPageQualityScore, historicalQualityScore,
-         historicalSearchPredictedCtr, impressions, interactionEventTypes,
-         interactionRate, interactions, invalidClickRate, invalidClicks,
+         historicalSearchPredictedCtr, impressions,
+         impressionsUniqueQueryClusters, interactionEventTypes, interactionRate,
+         interactions, invalidClickRate, invalidClicks,
          leadCostOfGoodsSoldMicros, leadGrossProfitMicros, leadRevenueMicros,
-         leadUnitsSold, mobileFriendlyClicksPercentage, orders,
-         rawEventConversionMetrics, revenueMicros,
-         searchAbsoluteTopImpressionShare,
+         leadUnitsSold, mobileFriendlyClicksPercentage, orders, phoneCalls,
+         phoneImpressions, phoneThroughRate, rawEventConversionMetrics,
+         revenueMicros, searchAbsoluteTopImpressionShare,
+         searchAds360AverageCartSize, searchAds360AverageOrderValueMicros,
+         searchAds360CostOfGoodsSoldMicros, searchAds360GrossProfitMicros,
+         searchAds360Orders, searchAds360RevenueMicros, searchAds360UnitsSold,
          searchBudgetLostAbsoluteTopImpressionShare,
          searchBudgetLostImpressionShare, searchBudgetLostTopImpressionShare,
          searchClickShare, searchExactMatchImpressionShare,
          searchImpressionShare, searchRankLostAbsoluteTopImpressionShare,
          searchRankLostImpressionShare, searchRankLostTopImpressionShare,
-         searchTopImpressionShare, topImpressionPercentage, uniqueUsers,
-         unitsSold, valuePerAllConversions,
-         valuePerAllConversionsByConversionDate, valuePerConversion,
-         valuePerConversionsByConversionDate, visits;
+         searchTopImpressionShare, speedScore, topImpressionPercentage,
+         uniqueUsers, unitsSold, validAcceleratedMobilePagesClicksPercentage,
+         valuePerAllConversions, valuePerAllConversionsByConversionDate,
+         valuePerConversion, valuePerConversionsByConversionDate, visits;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
@@ -12831,16 +15059,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 @implementation GTLRSA360_GoogleAdsSearchads360V23CommonMoney
 @dynamic amountMicros, currencyCode;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23CommonMonthlySearchVolume
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonMonthlySearchVolume
-@dynamic month, monthlySearches, year;
 @end
 
 
@@ -13545,18 +15763,22 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 //
 
 @implementation GTLRSA360_GoogleAdsSearchads360V23CommonSegments
-@dynamic adFormatType, adNetworkType, assetInteractionTarget, conversionAction,
+@dynamic adDestinationType, adFormatType, adNetworkType, adUsingProductData,
+         adUsingVideo, assetInteractionTarget, clickType, conversionAction,
          conversionActionCategory, conversionActionName,
-         conversionCustomDimensions, date, dayOfWeek, device, geoTargetCity,
-         geoTargetCountry, geoTargetMetro, geoTargetPostalCode, geoTargetRegion,
-         hour, keyword, mobileDevicePlatform, month,
-         productBiddingCategoryLevel1, productBiddingCategoryLevel2,
-         productBiddingCategoryLevel3, productBiddingCategoryLevel4,
-         productBiddingCategoryLevel5, productBrand, productChannel,
-         productChannelExclusivity, productCondition, productCountry,
-         productCustomAttribute0, productCustomAttribute1,
-         productCustomAttribute2, productCustomAttribute3,
-         productCustomAttribute4, productItemId, productLanguage,
+         conversionCustomDimensions, date, dayOfWeek, device, geoTargetAirport,
+         geoTargetCanton, geoTargetCity, geoTargetCountry, geoTargetCounty,
+         geoTargetDistrict, geoTargetMetro, geoTargetMostSpecificLocation,
+         geoTargetPostalCode, geoTargetProvince, geoTargetRegion,
+         geoTargetState, hour, keyword, matchType, mobileDevicePlatform, month,
+         monthOfYear, productAggregatorId, productBiddingCategoryLevel1,
+         productBiddingCategoryLevel2, productBiddingCategoryLevel3,
+         productBiddingCategoryLevel4, productBiddingCategoryLevel5,
+         productBrand, productChannel, productChannelExclusivity,
+         productCondition, productCountry, productCustomAttribute0,
+         productCustomAttribute1, productCustomAttribute2,
+         productCustomAttribute3, productCustomAttribute4, productFeedLabel,
+         productItemId, productLanguage, productMerchantId,
          productSoldBiddingCategoryLevel1, productSoldBiddingCategoryLevel2,
          productSoldBiddingCategoryLevel3, productSoldBiddingCategoryLevel4,
          productSoldBiddingCategoryLevel5, productSoldBrand,
@@ -13567,11 +15789,12 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
          productSoldTypeL2, productSoldTypeL3, productSoldTypeL4,
          productSoldTypeL5, productStoreId, productTitle, productTypeL1,
          productTypeL2, productTypeL3, productTypeL4, productTypeL5, quarter,
-         rawEventConversionDimensions, verticalAdsEventParticipantDisplayNames,
-         verticalAdsHotelClass, verticalAdsListing, verticalAdsListingBrand,
-         verticalAdsListingCity, verticalAdsListingCountry,
-         verticalAdsListingRegion, verticalAdsPartnerAccount,
-         verticalAdsVertical, week, year;
+         rawEventConversionDimensions, searchTermMatchType, slot,
+         verticalAdsEventParticipantDisplayNames, verticalAdsHotelClass,
+         verticalAdsListing, verticalAdsListingBrand, verticalAdsListingCity,
+         verticalAdsListingCountry, verticalAdsListingRegion,
+         verticalAdsListingUserRating, verticalAdsListingVenue,
+         verticalAdsPartnerAccount, verticalAdsVertical, webpage, week, year;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
@@ -13591,16 +15814,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 @implementation GTLRSA360_GoogleAdsSearchads360V23CommonShoppingComparisonListingAdInfo
 @dynamic headline;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23CommonShoppingLoyalty
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonShoppingLoyalty
-@dynamic loyaltyTier;
 @end
 
 
@@ -13653,27 +15866,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23CommonSitelinkFeedItem
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonSitelinkFeedItem
-@dynamic finalMobileUrls, finalUrls, finalUrlSuffix, line1, line2, linkText,
-         trackingUrlTemplate, urlCustomParameters;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"finalMobileUrls" : [NSString class],
-    @"finalUrls" : [NSString class],
-    @"urlCustomParameters" : [GTLRSA360_GoogleAdsSearchads360V23CommonCustomParameter class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23CommonSmartCampaignAdInfo
 //
 
@@ -13688,16 +15880,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
   return map;
 }
 
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23CommonStoreAttribute
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonStoreAttribute
-@dynamic storeCode;
 @end
 
 
@@ -14032,17 +16214,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23CommonTransactionAttribute
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonTransactionAttribute
-@dynamic conversionAction, currencyCode, customValue, itemAttribute, orderId,
-         storeAttribute, transactionAmountMicros, transactionDateTime;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23CommonTravelAdInfo
 //
 
@@ -14174,61 +16345,12 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23CommonUserAttribute
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonUserAttribute
-@dynamic acquisitionDateTime, averagePurchaseCount, averagePurchaseValueMicros,
-         eventAttribute, firstPurchaseDateTime, lastPurchaseDateTime,
-         lifecycleStage, lifetimeValueBucket, lifetimeValueMicros,
-         shoppingLoyalty;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"eventAttribute" : [GTLRSA360_GoogleAdsSearchads360V23CommonEventAttribute class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23CommonUserData
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonUserData
-@dynamic consent, transactionAttribute, userAttribute, userIdentifiers;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"userIdentifiers" : [GTLRSA360_GoogleAdsSearchads360V23CommonUserIdentifier class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23CommonUserIdentifier
 //
 
 @implementation GTLRSA360_GoogleAdsSearchads360V23CommonUserIdentifier
 @dynamic addressInfo, hashedEmail, hashedPhoneNumber, mobileId,
          thirdPartyUserId, userIdentifierSource;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23CommonUserInterestAttributeMetadata
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonUserInterestAttributeMetadata
-@dynamic userInterestDescription;
 @end
 
 
@@ -14259,16 +16381,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 @implementation GTLRSA360_GoogleAdsSearchads360V23CommonUserListActionInfo
 @dynamic conversionAction, remarketingAction;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23CommonUserListAttributeMetadata
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonUserListAttributeMetadata
-@dynamic userListType;
 @end
 
 
@@ -14529,36 +16641,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23CommonYearMonth
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonYearMonth
-@dynamic month, year;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23CommonYearMonthRange
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonYearMonthRange
-@dynamic end, start;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23CommonYouTubeChannelAttributeMetadata
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonYouTubeChannelAttributeMetadata
-@dynamic subscriberCount;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23CommonYouTubeChannelInfo
 //
 
@@ -14574,25 +16656,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 @implementation GTLRSA360_GoogleAdsSearchads360V23CommonYoutubeVideoAsset
 @dynamic youtubeVideoId, youtubeVideoTitle;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23CommonYouTubeVideoAttributeMetadata
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23CommonYouTubeVideoAttributeMetadata
-@dynamic commentsCount, likesCount, publishDate, thumbnailUrl, videoProperties,
-         videoUrl, viewsCount;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"videoProperties" : [NSString class]
-  };
-  return map;
-}
-
 @end
 
 
@@ -15927,11 +17990,11 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 //
 
 @implementation GTLRSA360_GoogleAdsSearchads360V23ResourcesBiddingStrategy
-@dynamic alignedCampaignBudgetId, campaignCount, currencyCode,
-         effectiveCurrencyCode, enhancedCpc, identifier, maximizeConversions,
-         maximizeConversionValue, name, nonRemovedCampaignCount, resourceName,
-         status, targetCpa, targetImpressionShare, targetRoas, targetSpend,
-         type;
+@dynamic alignedCampaignBudgetId, auctionTimeBiddingEnabled, campaignCount,
+         currencyCode, effectiveCurrencyCode, enhancedCpc, identifier,
+         maximizeConversions, maximizeConversionValue, name,
+         nonRemovedCampaignCount, portfolioGroupEnabled, resourceName, status,
+         targetCpa, targetImpressionShare, targetRoas, targetSpend, type;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"identifier" : @"id" };
@@ -17870,135 +19933,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23ResourcesInvoice
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ResourcesInvoice
-@dynamic accountBudgetSummaries, accountSummaries,
-         adjustmentsSubtotalAmountMicros, adjustmentsTaxAmountMicros,
-         adjustmentsTotalAmountMicros, billingSetup, correctedInvoice,
-         currencyCode, dueDate, exportChargeSubtotalAmountMicros,
-         exportChargeTaxAmountMicros, exportChargeTotalAmountMicros, identifier,
-         issueDate, paymentsAccountId, paymentsProfileId, pdfUrl,
-         regulatoryCostsSubtotalAmountMicros, regulatoryCostsTaxAmountMicros,
-         regulatoryCostsTotalAmountMicros, replacedInvoices, resourceName,
-         serviceDateRange, subtotalAmountMicros, taxAmountMicros,
-         totalAmountMicros, type;
-
-+ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
-  return @{ @"identifier" : @"id" };
-}
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"accountBudgetSummaries" : [GTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceAccountBudgetSummary class],
-    @"accountSummaries" : [GTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceAccountSummary class],
-    @"replacedInvoices" : [NSString class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceAccountBudgetSummary
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceAccountBudgetSummary
-@dynamic accountBudget, accountBudgetName, billableActivityDateRange,
-         billedAmountMicros, campaignSummaries, customer,
-         customerDescriptiveName, invalidActivityAmountMicros,
-         invalidActivitySummaries, overdeliveryAmountMicros,
-         purchaseOrderNumber, servedAmountMicros, subtotalAmountMicros,
-         taxAmountMicros, totalAmountMicros;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"campaignSummaries" : [GTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceCampaignSummary class],
-    @"invalidActivitySummaries" : [GTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceInvalidActivitySummary class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceAccountSummary
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceAccountSummary
-@dynamic adjustmentSummaries, billingCorrectionSubtotalAmountMicros,
-         billingCorrectionTaxAmountMicros, billingCorrectionTotalAmountMicros,
-         couponAdjustmentSubtotalAmountMicros, couponAdjustmentTaxAmountMicros,
-         couponAdjustmentTotalAmountMicros, customer,
-         excessCreditAdjustmentSubtotalAmountMicros,
-         excessCreditAdjustmentTaxAmountMicros,
-         excessCreditAdjustmentTotalAmountMicros,
-         exportChargeSubtotalAmountMicros, exportChargeTaxAmountMicros,
-         exportChargeTotalAmountMicros, regulatoryCostsSubtotalAmountMicros,
-         regulatoryCostsTaxAmountMicros, regulatoryCostsTotalAmountMicros,
-         regulatoryCostSummaries, subtotalAmountMicros, taxAmountMicros,
-         totalAmountMicros;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"adjustmentSummaries" : [GTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceAdjustmentSummary class],
-    @"regulatoryCostSummaries" : [GTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceRegulatoryCostSummary class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceAdjustmentSummary
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceAdjustmentSummary
-@dynamic adjustmentDescription, amountMicros;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceCampaignSummary
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceCampaignSummary
-@dynamic amountMicros, campaignDescription, quantity, unitOfMeasure;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceInvalidActivitySummary
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceInvalidActivitySummary
-@dynamic amountMicros, originalAccountBudgetName, originalInvoiceId,
-         originalMonthOfService, originalPurchaseOrderNumber,
-         originalYearOfService;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceRegulatoryCostSummary
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ResourcesInvoiceRegulatoryCostSummary
-@dynamic amountMicros, regulatoryFeeType;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23ResourcesKeywordPlan
 //
 
@@ -18772,17 +20706,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 @implementation GTLRSA360_GoogleAdsSearchads360V23ResourcesParentalStatusView
 @dynamic resourceName;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ResourcesPaymentsAccount
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ResourcesPaymentsAccount
-@dynamic currencyCode, name, payingManagerCustomer, paymentsAccountId,
-         paymentsProfileId, resourceName, secondaryPaymentsProfileId;
 @end
 
 
@@ -19603,6 +21526,16 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRSA360_GoogleAdsSearchads360V23ResourcesSearchAds360BiddingStrategy
+//
+
+@implementation GTLRSA360_GoogleAdsSearchads360V23ResourcesSearchAds360BiddingStrategy
+@dynamic portfolioGroupBiddingStrategy, resourceName;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRSA360_GoogleAdsSearchads360V23ResourcesSearchAds360Campaign
 //
 
@@ -19995,26 +21928,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesAccountBudgetProposalOperation
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesAccountBudgetProposalOperation
-@dynamic create, remove, updateMask;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesAccountLinkOperation
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesAccountLinkOperation
-@dynamic remove, update, updateMask;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23ServicesAddBatchJobOperationsRequest
 //
 
@@ -20038,34 +21951,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 @implementation GTLRSA360_GoogleAdsSearchads360V23ServicesAddBatchJobOperationsResponse
 @dynamic nextSequenceToken, totalOperations;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesAddOfflineUserDataJobOperationsRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesAddOfflineUserDataJobOperationsRequest
-@dynamic enablePartialFailure, enableWarnings, operations, validateOnly;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"operations" : [GTLRSA360_GoogleAdsSearchads360V23ServicesOfflineUserDataJobOperation class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesAddOfflineUserDataJobOperationsResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesAddOfflineUserDataJobOperationsResponse
-@dynamic partialFailureError, warning;
 @end
 
 
@@ -20169,17 +22054,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesAdGroupKeywordSuggestion
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesAdGroupKeywordSuggestion
-@dynamic keywordText, suggestedAdGroup, suggestedCampaign, suggestedKeywordText,
-         suggestedMatchType;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23ServicesAdGroupLabelOperation
 //
 
@@ -20220,17 +22094,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesAdvancedProductTargeting
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesAdvancedProductTargeting
-@dynamic surfaceTargetingSettings, targetFrequencySettings,
-         youtubeSelectSettings;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23ServicesAppendLeadConversationRequest
 //
 
@@ -20262,352 +22125,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
   return map;
 }
 
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesApplyIncentiveRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesApplyIncentiveRequest
-@dynamic countryCode;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesApplyIncentiveResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesApplyIncentiveResponse
-@dynamic couponCode, creationTime;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperation
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperation
-@dynamic callAsset, callExtension, calloutAsset, calloutExtension,
-         campaignBudget, forecastingSetTargetCpa, forecastingSetTargetRoas,
-         keyword, leadFormAsset, lowerTargetRoas, moveUnusedBudget,
-         raiseTargetCpa, raiseTargetCpaBidTooLow, resourceName,
-         responsiveSearchAd, responsiveSearchAdAsset,
-         responsiveSearchAdImproveAdStrength, setTargetCpa, setTargetRoas,
-         sitelinkAsset, sitelinkExtension, targetCpaOptIn, targetRoasOptIn,
-         textAd, useBroadMatchKeyword;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationAdAssetApplyParameters
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationAdAssetApplyParameters
-@dynamic existingAssets, newAssets, scope;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"existingAssets" : [NSString class],
-    @"newAssets" : [GTLRSA360_GoogleAdsSearchads360V23ResourcesAsset class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationCallAssetParameters
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationCallAssetParameters
-@dynamic adAssetApplyParameters;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationCallExtensionParameters
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationCallExtensionParameters
-@dynamic callExtensions;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"callExtensions" : [GTLRSA360_GoogleAdsSearchads360V23CommonCallFeedItem class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationCalloutAssetParameters
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationCalloutAssetParameters
-@dynamic adAssetApplyParameters;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationCalloutExtensionParameters
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationCalloutExtensionParameters
-@dynamic calloutExtensions;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"calloutExtensions" : [GTLRSA360_GoogleAdsSearchads360V23CommonCalloutFeedItem class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationCampaignBudgetParameters
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationCampaignBudgetParameters
-@dynamic newBudgetAmountMicros;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationForecastingSetTargetCpaParameters
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationForecastingSetTargetCpaParameters
-@dynamic campaignBudgetAmountMicros, targetCpaMicros;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationForecastingSetTargetRoasParameters
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationForecastingSetTargetRoasParameters
-@dynamic campaignBudgetAmountMicros, targetRoas;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationKeywordParameters
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationKeywordParameters
-@dynamic adGroup, cpcBidMicros, matchType;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationLeadFormAssetParameters
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationLeadFormAssetParameters
-@dynamic adAssetApplyParameters, setSubmitLeadFormAssetCampaignGoal;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationLowerTargetRoasParameters
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationLowerTargetRoasParameters
-@dynamic targetRoasMultiplier;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationMoveUnusedBudgetParameters
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationMoveUnusedBudgetParameters
-@dynamic budgetMicrosToMove;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationRaiseTargetCpaBidTooLowParameters
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationRaiseTargetCpaBidTooLowParameters
-@dynamic targetMultiplier;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationRaiseTargetCpaParameters
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationRaiseTargetCpaParameters
-@dynamic targetCpaMultiplier;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationResponsiveSearchAdAssetParameters
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationResponsiveSearchAdAssetParameters
-@dynamic updatedAd;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationResponsiveSearchAdImproveAdStrengthParameters
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationResponsiveSearchAdImproveAdStrengthParameters
-@dynamic updatedAd;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationResponsiveSearchAdParameters
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationResponsiveSearchAdParameters
-@dynamic ad;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationSitelinkAssetParameters
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationSitelinkAssetParameters
-@dynamic adAssetApplyParameters;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationSitelinkExtensionParameters
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationSitelinkExtensionParameters
-@dynamic sitelinkExtensions;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"sitelinkExtensions" : [GTLRSA360_GoogleAdsSearchads360V23CommonSitelinkFeedItem class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationTargetCpaOptInParameters
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationTargetCpaOptInParameters
-@dynamic newCampaignBudgetAmountMicros, targetCpaMicros;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationTargetRoasOptInParameters
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationTargetRoasOptInParameters
-@dynamic newCampaignBudgetAmountMicros, targetRoas;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationTextAdParameters
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationTextAdParameters
-@dynamic ad;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationUseBroadMatchKeywordParameters
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperationUseBroadMatchKeywordParameters
-@dynamic newBudgetAmountMicros;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationRequest
-@dynamic operations, partialFailure;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"operations" : [GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationOperation class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationResponse
-@dynamic partialFailureError, results;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"results" : [GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationResult class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationResult
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesApplyRecommendationResult
-@dynamic resourceName;
 @end
 
 
@@ -20701,115 +22218,11 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionAttribute
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionAttribute
-@dynamic attributeMetadata, metrics;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionAttributeCluster
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionAttributeCluster
-@dynamic attributes, clusterDisplayName, clusterMetrics;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"attributes" : [GTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionAttribute class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionMetrics
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionMetrics
-@dynamic audienceShare, baselineAudienceShare, index, score;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionSection
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionSection
-@dynamic clusteredAttributes, dimension, topAttributes;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"clusteredAttributes" : [GTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionAttributeCluster class],
-    @"topAttributes" : [GTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionAttribute class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesAudienceInsightsDimensions
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesAudienceInsightsDimensions
-@dynamic dimensions;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"dimensions" : [NSString class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23ServicesAudienceOperation
 //
 
 @implementation GTLRSA360_GoogleAdsSearchads360V23ServicesAudienceOperation
 @dynamic create, update, updateMask;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesAudienceOverlapItem
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesAudienceOverlapItem
-@dynamic attributeMetadata, potentialYoutubeReachIntersection;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesAudienceTargeting
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesAudienceTargeting
-@dynamic userInterest, userLists;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"userInterest" : [GTLRSA360_GoogleAdsSearchads360V23CommonUserInterestInfo class],
-    @"userLists" : [GTLRSA360_GoogleAdsSearchads360V23CommonUserListInfo class]
-  };
-  return map;
-}
-
 @end
 
 
@@ -20830,56 +22243,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 @implementation GTLRSA360_GoogleAdsSearchads360V23ServicesBatchJobResult
 @dynamic mutateOperationResponse, operationIndex, status;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesBenchmarksLocation
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesBenchmarksLocation
-@dynamic locationInfo, locationName, locationType;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesBenchmarksProductMetadata
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesBenchmarksProductMetadata
-@dynamic marketingObjective, productCode, productName;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesBenchmarksSource
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesBenchmarksSource
-@dynamic industryVerticalId;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesBenchmarksSourceMetadata
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesBenchmarksSourceMetadata
-@dynamic benchmarksSourceType, industryVerticalInfo;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesBiddableKeyword
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesBiddableKeyword
-@dynamic keyword, maxCpcBidMicros;
 @end
 
 
@@ -20910,16 +22273,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 @implementation GTLRSA360_GoogleAdsSearchads360V23ServicesBiddingStrategyOperation
 @dynamic create, remove, update, updateMask;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesBillingSetupOperation
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesBillingSetupOperation
-@dynamic create, remove;
 @end
 
 
@@ -21063,16 +22416,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesCampaignDuration
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesCampaignDuration
-@dynamic dateRange, durationInDays;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23ServicesCampaignGoalConfigOperation
 //
 
@@ -21128,39 +22471,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 @implementation GTLRSA360_GoogleAdsSearchads360V23ServicesCampaignSharedSetOperation
 @dynamic create, remove;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesCampaignToForecast
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesCampaignToForecast
-@dynamic adGroups, biddingStrategy, conversionRate, geoModifiers,
-         keywordPlanNetwork, languageConstants, negativeKeywords;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"adGroups" : [GTLRSA360_GoogleAdsSearchads360V23ServicesForecastAdGroup class],
-    @"geoModifiers" : [GTLRSA360_GoogleAdsSearchads360V23ServicesCriterionBidModifier class],
-    @"languageConstants" : [NSString class],
-    @"negativeKeywords" : [GTLRSA360_GoogleAdsSearchads360V23CommonKeywordInfo class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesCampaignToForecastCampaignBiddingStrategy
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesCampaignToForecastCampaignBiddingStrategy
-@dynamic manualCpcBiddingStrategy, maximizeClicksBiddingStrategy,
-         maximizeConversionsBiddingStrategy;
 @end
 
 
@@ -21408,17 +22718,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesConversionRateSuggestion
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesConversionRateSuggestion
-@dynamic conversionRate, conversionRateModel, plannableProductCode,
-         surfaceTargeting;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23ServicesConversionValueRuleOperation
 //
 
@@ -21439,26 +22738,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesCreateAccountLinkRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesCreateAccountLinkRequest
-@dynamic accountLink;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesCreateAccountLinkResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesCreateAccountLinkResponse
-@dynamic resourceName;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23ServicesCreateCustomerClientRequest
 //
 
@@ -21474,96 +22753,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 @implementation GTLRSA360_GoogleAdsSearchads360V23ServicesCreateCustomerClientResponse
 @dynamic invitationLink, resourceName;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesCreateDataLinkRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesCreateDataLinkRequest
-@dynamic dataLink;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesCreateDataLinkResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesCreateDataLinkResponse
-@dynamic resourceName;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesCreateOfflineUserDataJobRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesCreateOfflineUserDataJobRequest
-@dynamic enableMatchRateRangePreview, job, validateOnly;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesCreateOfflineUserDataJobResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesCreateOfflineUserDataJobResponse
-@dynamic resourceName;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesCreateProductLinkInvitationRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesCreateProductLinkInvitationRequest
-@dynamic productLinkInvitation;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesCreateProductLinkInvitationResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesCreateProductLinkInvitationResponse
-@dynamic resourceName;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesCreateProductLinkRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesCreateProductLinkRequest
-@dynamic productLink;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesCreateProductLinkResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesCreateProductLinkResponse
-@dynamic resourceName;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesCriterionBidModifier
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesCriterionBidModifier
-@dynamic bidModifier, geoTargetConstant;
 @end
 
 
@@ -21714,26 +22903,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesCustomerUserAccessInvitationOperation
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesCustomerUserAccessInvitationOperation
-@dynamic create, remove;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesCustomerUserAccessOperation
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesCustomerUserAccessOperation
-@dynamic remove, update, updateMask;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23ServicesCustomInterestOperation
 //
 
@@ -21759,111 +22928,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 @implementation GTLRSA360_GoogleAdsSearchads360V23ServicesCustomVariable
 @dynamic conversionCustomVariable, value;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesCyoIncentives
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesCyoIncentives
-@dynamic highOffer, lowOffer, mediumOffer;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesDimensionOverlapResult
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesDimensionOverlapResult
-@dynamic dimension, items;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"items" : [GTLRSA360_GoogleAdsSearchads360V23ServicesAudienceOverlapItem class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesDismissRecommendationRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesDismissRecommendationRequest
-@dynamic operations, partialFailure;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"operations" : [GTLRSA360_GoogleAdsSearchads360V23ServicesDismissRecommendationRequestDismissRecommendationOperation class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesDismissRecommendationRequestDismissRecommendationOperation
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesDismissRecommendationRequestDismissRecommendationOperation
-@dynamic resourceName;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesDismissRecommendationResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesDismissRecommendationResponse
-@dynamic partialFailureError, results;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"results" : [GTLRSA360_GoogleAdsSearchads360V23ServicesDismissRecommendationResponseDismissRecommendationResult class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesDismissRecommendationResponseDismissRecommendationResult
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesDismissRecommendationResponseDismissRecommendationResult
-@dynamic resourceName;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesEffectiveFrequencyBreakdown
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesEffectiveFrequencyBreakdown
-@dynamic effectiveCoviewReach, effectiveFrequency, onTargetEffectiveCoviewReach,
-         onTargetReach, totalReach;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesEffectiveFrequencyLimit
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesEffectiveFrequencyLimit
-@dynamic effectiveFrequencyBreakdownLimit;
 @end
 
 
@@ -21966,663 +23030,11 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesFetchIncentiveResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesFetchIncentiveResponse
-@dynamic incentiveOffer;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesForecast
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesForecast
-@dynamic conversions, effectiveFrequencyBreakdowns, onTargetCoviewImpressions,
-         onTargetCoviewReach, onTargetImpressions, onTargetReach,
-         totalCoviewImpressions, totalCoviewReach, totalImpressions, totalReach,
-         trueviewViews, viewableImpressions;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"effectiveFrequencyBreakdowns" : [GTLRSA360_GoogleAdsSearchads360V23ServicesEffectiveFrequencyBreakdown class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesForecastAdGroup
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesForecastAdGroup
-@dynamic biddableKeywords, maxCpcBidMicros, negativeKeywords;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"biddableKeywords" : [GTLRSA360_GoogleAdsSearchads360V23ServicesBiddableKeyword class],
-    @"negativeKeywords" : [GTLRSA360_GoogleAdsSearchads360V23CommonKeywordInfo class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesForecastMetricOptions
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesForecastMetricOptions
-@dynamic includeCoview;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesFrequencyCap
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesFrequencyCap
-@dynamic impressions, timeUnit;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23ServicesGclidDateTimePair
 //
 
 @implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGclidDateTimePair
 @dynamic conversionDateTime, gclid;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAdGroupThemesRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAdGroupThemesRequest
-@dynamic adGroups, keywords;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"adGroups" : [NSString class],
-    @"keywords" : [NSString class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAdGroupThemesResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAdGroupThemesResponse
-@dynamic adGroupKeywordSuggestions, unusableAdGroups;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"adGroupKeywordSuggestions" : [GTLRSA360_GoogleAdsSearchads360V23ServicesAdGroupKeywordSuggestion class],
-    @"unusableAdGroups" : [GTLRSA360_GoogleAdsSearchads360V23ServicesUnusableAdGroup class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceCompositionInsightsRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceCompositionInsightsRequest
-@dynamic audience, baselineAudience, customerInsightsGroup, dataMonth,
-         dimensions, insightsApplicationInfo;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"dimensions" : [NSString class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceCompositionInsightsResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceCompositionInsightsResponse
-@dynamic sections;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"sections" : [GTLRSA360_GoogleAdsSearchads360V23ServicesAudienceCompositionSection class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceDefinitionRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceDefinitionRequest
-@dynamic audienceDescription, customerInsightsGroup, insightsApplicationInfo;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceDefinitionResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceDefinitionResponse
-@dynamic highRelevanceAttributes, mediumRelevanceAttributes;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"highRelevanceAttributes" : [GTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttributeMetadata class],
-    @"mediumRelevanceAttributes" : [GTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttributeMetadata class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceOverlapInsightsRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceOverlapInsightsRequest
-@dynamic countryLocation, customerInsightsGroup, dimensions,
-         insightsApplicationInfo, primaryAttribute;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"dimensions" : [NSString class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceOverlapInsightsResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateAudienceOverlapInsightsResponse
-@dynamic dimensionResults, primaryAttributeMetadata;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"dimensionResults" : [GTLRSA360_GoogleAdsSearchads360V23ServicesDimensionOverlapResult class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateBenchmarksMetricsRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateBenchmarksMetricsRequest
-@dynamic applicationInfo, benchmarksSource, currencyCode,
-         customerBenchmarksGroup, dateRange, location, productFilter;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateBenchmarksMetricsResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateBenchmarksMetricsResponse
-@dynamic averageBenchmarksMetrics, customerMetrics;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateConversionRatesRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateConversionRatesRequest
-@dynamic customerId, customerReachGroup, reachApplicationInfo;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateConversionRatesResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateConversionRatesResponse
-@dynamic conversionRateSuggestions;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"conversionRateSuggestions" : [GTLRSA360_GoogleAdsSearchads360V23ServicesConversionRateSuggestion class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateInsightsFinderReportRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateInsightsFinderReportRequest
-@dynamic baselineAudience, customerInsightsGroup, insightsApplicationInfo,
-         specificAudience;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateInsightsFinderReportResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateInsightsFinderReportResponse
-@dynamic savedReportUrl;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordForecastMetricsRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordForecastMetricsRequest
-@dynamic campaign, currencyCode, forecastPeriod;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordForecastMetricsResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordForecastMetricsResponse
-@dynamic campaignForecastMetrics;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordHistoricalMetricsRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordHistoricalMetricsRequest
-@dynamic aggregateMetrics, geoTargetConstants, historicalMetricsOptions,
-         includeAdultKeywords, keywordPlanNetwork, keywords, language;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"geoTargetConstants" : [NSString class],
-    @"keywords" : [NSString class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordHistoricalMetricsResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordHistoricalMetricsResponse
-@dynamic aggregateMetricResults, results;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"results" : [GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordHistoricalMetricsResult class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordHistoricalMetricsResult
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordHistoricalMetricsResult
-@dynamic closeVariants, keywordMetrics, text;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"closeVariants" : [NSString class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordIdeaResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordIdeaResponse
-@dynamic aggregateMetricResults, nextPageToken, results, totalSize;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"results" : [GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordIdeaResult class]
-  };
-  return map;
-}
-
-+ (NSString *)collectionItemsKey {
-  return @"results";
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordIdeaResult
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordIdeaResult
-@dynamic closeVariants, keywordAnnotations, keywordIdeaMetrics, text;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"closeVariants" : [NSString class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordIdeasRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateKeywordIdeasRequest
-@dynamic aggregateMetrics, geoTargetConstants, historicalMetricsOptions,
-         includeAdultKeywords, keywordAndUrlSeed, keywordAnnotation,
-         keywordPlanNetwork, keywordSeed, language, pageSize, pageToken,
-         siteSeed, urlSeed;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"geoTargetConstants" : [NSString class],
-    @"keywordAnnotation" : [NSString class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateReachForecastRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateReachForecastRequest
-@dynamic campaignDuration, cookieFrequencyCap, cookieFrequencyCapSetting,
-         currencyCode, customerReachGroup, effectiveFrequencyLimit,
-         forecastMetricOptions, minEffectiveFrequency, plannedProducts,
-         reachApplicationInfo, targeting;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"plannedProducts" : [GTLRSA360_GoogleAdsSearchads360V23ServicesPlannedProduct class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateReachForecastResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateReachForecastResponse
-@dynamic onTargetAudienceMetrics, reachCurve;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequest
-@dynamic adGroupInfo, advertisingChannelType, assetGroupInfo, biddingInfo,
-         budgetInfo, campaignCallAssetCount, campaignImageAssetCount,
-         campaignSitelinkCount, conversionTrackingStatus, countryCodes,
-         isNewCustomer, languageCodes, merchantCenterAccountId,
-         negativeLocationsIds, positiveLocationsIds, recommendationTypes,
-         seedInfo, targetContentNetwork, targetPartnerSearchNetwork;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"adGroupInfo" : [GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestAdGroupInfo class],
-    @"assetGroupInfo" : [GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestAssetGroupInfo class],
-    @"countryCodes" : [NSString class],
-    @"languageCodes" : [NSString class],
-    @"negativeLocationsIds" : [NSNumber class],
-    @"positiveLocationsIds" : [NSNumber class],
-    @"recommendationTypes" : [NSString class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestAdGroupInfo
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestAdGroupInfo
-@dynamic adGroupType, keywords;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"keywords" : [GTLRSA360_GoogleAdsSearchads360V23CommonKeywordInfo class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestAssetGroupInfo
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestAssetGroupInfo
-@dynamic descriptionProperty, finalUrl, headline;
-
-+ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
-  return @{ @"descriptionProperty" : @"description" };
-}
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"description" : [NSString class],
-    @"headline" : [NSString class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestBiddingInfo
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestBiddingInfo
-@dynamic biddingStrategyType, targetCpaMicros, targetImpressionShareInfo,
-         targetRoas;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestBudgetInfo
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestBudgetInfo
-@dynamic currentBudget;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestSeedInfo
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestSeedInfo
-@dynamic keywordSeeds, urlSeed;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"keywordSeeds" : [NSString class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestTargetImpressionShareInfo
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsRequestTargetImpressionShareInfo
-@dynamic location, maxCpcBidCeiling, targetImpressionShareMicros;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateRecommendationsResponse
-@dynamic recommendations;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"recommendations" : [GTLRSA360_GoogleAdsSearchads360V23ResourcesRecommendation class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateSuggestedTargetingInsightsRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateSuggestedTargetingInsightsRequest
-@dynamic audienceDefinition, audienceDescription, customerInsightsGroup,
-         insightsApplicationInfo;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateSuggestedTargetingInsightsResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateSuggestedTargetingInsightsResponse
-@dynamic suggestions;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"suggestions" : [GTLRSA360_GoogleAdsSearchads360V23ServicesTargetingSuggestionMetrics class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateTargetingSuggestionMetricsRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateTargetingSuggestionMetricsRequest
-@dynamic audiences, customerInsightsGroup, insightsApplicationInfo;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"audiences" : [GTLRSA360_GoogleAdsSearchads360V23ServicesInsightsAudience class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateTargetingSuggestionMetricsResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGenerateTargetingSuggestionMetricsResponse
-@dynamic suggestions;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"suggestions" : [GTLRSA360_GoogleAdsSearchads360V23ServicesTargetingSuggestionMetrics class]
-  };
-  return map;
-}
-
 @end
 
 
@@ -22641,35 +23053,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
   return map;
 }
 
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGetIdentityVerificationResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGetIdentityVerificationResponse
-@dynamic identityVerification;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"identityVerification" : [GTLRSA360_GoogleAdsSearchads360V23ServicesIdentityVerification class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesGetSmartCampaignStatusResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesGetSmartCampaignStatusResponse
-@dynamic eligibleDetails, endedDetails, notEligibleDetails, pausedDetails,
-         removedDetails, smartCampaignStatus;
 @end
 
 
@@ -22743,256 +23126,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesIdentityVerification
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesIdentityVerification
-@dynamic identityVerificationRequirement, verificationProgram,
-         verificationProgress;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesIdentityVerificationProgress
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesIdentityVerificationProgress
-@dynamic actionUrl, invitationLinkExpirationTime, programStatus;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesIdentityVerificationRequirement
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesIdentityVerificationRequirement
-@dynamic verificationCompletionDeadlineTime, verificationStartDeadlineTime;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesIncentive
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesIncentive
-@dynamic incentiveId, incentiveTermsAndConditionsUrl, requirement, type;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesIncentiveOffer
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesIncentiveOffer
-@dynamic consolidatedTermsAndConditionsUrl, cyoIncentives, type;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesIncentiveRequirement
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesIncentiveRequirement
-@dynamic spend;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesIncentiveRequirementSpend
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesIncentiveRequirementSpend
-@dynamic awardAmount, requiredAmount;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesIndustryVerticalInfo
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesIndustryVerticalInfo
-@dynamic industryVerticalId, industryVerticalName, parentIndustryVerticalId;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesInsightsAudience
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesInsightsAudience
-@dynamic ageRanges, countryLocations, gender, incomeRanges, lineups,
-         parentalStatus, subCountryLocations, topicAudienceCombinations,
-         userList;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"ageRanges" : [GTLRSA360_GoogleAdsSearchads360V23CommonAgeRangeInfo class],
-    @"countryLocations" : [GTLRSA360_GoogleAdsSearchads360V23CommonLocationInfo class],
-    @"incomeRanges" : [GTLRSA360_GoogleAdsSearchads360V23CommonIncomeRangeInfo class],
-    @"lineups" : [GTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsLineup class],
-    @"subCountryLocations" : [GTLRSA360_GoogleAdsSearchads360V23CommonLocationInfo class],
-    @"topicAudienceCombinations" : [GTLRSA360_GoogleAdsSearchads360V23ServicesInsightsAudienceAttributeGroup class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesInsightsAudienceAttributeGroup
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesInsightsAudienceAttributeGroup
-@dynamic attributes;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"attributes" : [GTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttribute class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesInsightsAudienceDefinition
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesInsightsAudienceDefinition
-@dynamic audience, baselineAudience, dataMonth;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesInsightsAudienceDescription
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesInsightsAudienceDescription
-@dynamic audienceDescription, audienceDimensions, countryLocations,
-         marketingObjective;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"countryLocations" : [GTLRSA360_GoogleAdsSearchads360V23CommonLocationInfo class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesKeywordAndUrlSeed
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesKeywordAndUrlSeed
-@dynamic keywords, url;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"keywords" : [NSString class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesKeywordForecastMetrics
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesKeywordForecastMetrics
-@dynamic averageCpaMicros, averageCpcMicros, clicks, clickThroughRate,
-         conversionRate, conversions, costMicros, impressions;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesKeywordPlanAdGroupKeywordOperation
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesKeywordPlanAdGroupKeywordOperation
-@dynamic create, remove, update, updateMask;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesKeywordPlanAdGroupOperation
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesKeywordPlanAdGroupOperation
-@dynamic create, remove, update, updateMask;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesKeywordPlanCampaignKeywordOperation
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesKeywordPlanCampaignKeywordOperation
-@dynamic create, remove, update, updateMask;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesKeywordPlanCampaignOperation
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesKeywordPlanCampaignOperation
-@dynamic create, remove, update, updateMask;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesKeywordPlanOperation
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesKeywordPlanOperation
-@dynamic create, remove, update, updateMask;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesKeywordSeed
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesKeywordSeed
-@dynamic keywords;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"keywords" : [NSString class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23ServicesLabelOperation
 //
 
@@ -23021,44 +23154,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesListAudienceInsightsAttributesRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesListAudienceInsightsAttributesRequest
-@dynamic customerInsightsGroup, dimensions, insightsApplicationInfo,
-         locationCountryFilters, queryText, youtubeReachLocation;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"dimensions" : [NSString class],
-    @"locationCountryFilters" : [GTLRSA360_GoogleAdsSearchads360V23CommonLocationInfo class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesListAudienceInsightsAttributesResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesListAudienceInsightsAttributesResponse
-@dynamic attributes;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"attributes" : [GTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttributeMetadata class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23ServicesListBatchJobResultsResponse
 //
 
@@ -23074,118 +23169,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 + (NSString *)collectionItemsKey {
   return @"results";
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesListBenchmarksAvailableDatesRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesListBenchmarksAvailableDatesRequest
-@dynamic applicationInfo;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesListBenchmarksAvailableDatesResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesListBenchmarksAvailableDatesResponse
-@dynamic supportedDates;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesListBenchmarksLocationsRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesListBenchmarksLocationsRequest
-@dynamic applicationInfo;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesListBenchmarksLocationsResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesListBenchmarksLocationsResponse
-@dynamic benchmarksLocations;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"benchmarksLocations" : [GTLRSA360_GoogleAdsSearchads360V23ServicesBenchmarksLocation class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesListBenchmarksProductsRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesListBenchmarksProductsRequest
-@dynamic applicationInfo;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesListBenchmarksProductsResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesListBenchmarksProductsResponse
-@dynamic benchmarksProducts;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"benchmarksProducts" : [GTLRSA360_GoogleAdsSearchads360V23ServicesBenchmarksProductMetadata class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesListBenchmarksSourcesRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesListBenchmarksSourcesRequest
-@dynamic applicationInfo, benchmarksSources;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"benchmarksSources" : [NSString class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesListBenchmarksSourcesResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesListBenchmarksSourcesResponse
-@dynamic benchmarksSources;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"benchmarksSources" : [GTLRSA360_GoogleAdsSearchads360V23ServicesBenchmarksSourceMetadata class]
-  };
-  return map;
 }
 
 @end
@@ -23255,221 +23238,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesListInsightsEligibleDatesRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesListInsightsEligibleDatesRequest
-@dynamic insightsApplicationInfo;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesListInsightsEligibleDatesResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesListInsightsEligibleDatesResponse
-@dynamic dataMonths, lastThirtyDays;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"dataMonths" : [NSString class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesListInvoicesResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesListInvoicesResponse
-@dynamic invoices;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"invoices" : [GTLRSA360_GoogleAdsSearchads360V23ResourcesInvoice class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesListPaymentsAccountsResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesListPaymentsAccountsResponse
-@dynamic paymentsAccounts;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"paymentsAccounts" : [GTLRSA360_GoogleAdsSearchads360V23ResourcesPaymentsAccount class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesListPlannableLocationsRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesListPlannableLocationsRequest
-@dynamic reachApplicationInfo;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesListPlannableLocationsResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesListPlannableLocationsResponse
-@dynamic plannableLocations;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"plannableLocations" : [GTLRSA360_GoogleAdsSearchads360V23ServicesPlannableLocation class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesListPlannableProductsRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesListPlannableProductsRequest
-@dynamic plannableLocationId, reachApplicationInfo;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesListPlannableProductsResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesListPlannableProductsResponse
-@dynamic productMetadata;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"productMetadata" : [GTLRSA360_GoogleAdsSearchads360V23ServicesProductMetadata class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesListPlannableUserInterestsRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesListPlannableUserInterestsRequest
-@dynamic customerId, nameQuery, pathQuery, reachApplicationInfo,
-         userInterestTaxonomyTypes;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"userInterestTaxonomyTypes" : [NSString class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesListPlannableUserInterestsResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesListPlannableUserInterestsResponse
-@dynamic plannableUserInterests;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"plannableUserInterests" : [GTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserInterest class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesListPlannableUserListsRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesListPlannableUserListsRequest
-@dynamic customerId, customerReachGroup, reachApplicationInfo;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesListPlannableUserListsResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesListPlannableUserListsResponse
-@dynamic plannableUserLists;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"plannableUserLists" : [GTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserList class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesManualCpcBiddingStrategy
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesManualCpcBiddingStrategy
-@dynamic dailyBudgetMicros, maxCpcBidMicros;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMaximizeClicksBiddingStrategy
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMaximizeClicksBiddingStrategy
-@dynamic dailyTargetSpendMicros, maxCpcBidCeilingMicros;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMaximizeConversionsBiddingStrategy
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMaximizeConversionsBiddingStrategy
-@dynamic dailyTargetSpendMicros;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23ServicesMetricAttributes
 //
 
@@ -23498,16 +23266,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMetrics
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMetrics
-@dynamic averageRateMetrics;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23ServicesMoveManagerLinkRequest
 //
 
@@ -23522,66 +23280,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 //
 
 @implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMoveManagerLinkResponse
-@dynamic resourceName;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateAccountBudgetProposalRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateAccountBudgetProposalRequest
-@dynamic operation, validateOnly;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateAccountBudgetProposalResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateAccountBudgetProposalResponse
-@dynamic result;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateAccountBudgetProposalResult
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateAccountBudgetProposalResult
-@dynamic resourceName;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateAccountLinkRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateAccountLinkRequest
-@dynamic operation, partialFailure, validateOnly;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateAccountLinkResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateAccountLinkResponse
-@dynamic partialFailureError, result;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateAccountLinkResult
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateAccountLinkResult
 @dynamic resourceName;
 @end
 
@@ -24717,36 +24415,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 @implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateBiddingStrategyResult
 @dynamic biddingStrategy, resourceName;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateBillingSetupRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateBillingSetupRequest
-@dynamic operation;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateBillingSetupResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateBillingSetupResponse
-@dynamic result;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateBillingSetupResult
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateBillingSetupResult
-@dynamic resourceName;
 @end
 
 
@@ -26084,66 +25752,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateCustomerUserAccessInvitationRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateCustomerUserAccessInvitationRequest
-@dynamic operation;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateCustomerUserAccessInvitationResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateCustomerUserAccessInvitationResponse
-@dynamic result;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateCustomerUserAccessInvitationResult
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateCustomerUserAccessInvitationResult
-@dynamic resourceName;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateCustomerUserAccessRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateCustomerUserAccessRequest
-@dynamic operation;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateCustomerUserAccessResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateCustomerUserAccessResponse
-@dynamic result;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateCustomerUserAccessResult
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateCustomerUserAccessResult
-@dynamic resourceName;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateCustomInterestResult
 //
 
@@ -26374,236 +25982,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlanAdGroupKeywordResult
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlanAdGroupKeywordResult
-@dynamic resourceName;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlanAdGroupKeywordsRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlanAdGroupKeywordsRequest
-@dynamic operations, partialFailure, validateOnly;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"operations" : [GTLRSA360_GoogleAdsSearchads360V23ServicesKeywordPlanAdGroupKeywordOperation class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlanAdGroupKeywordsResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlanAdGroupKeywordsResponse
-@dynamic partialFailureError, results;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"results" : [GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlanAdGroupKeywordResult class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlanAdGroupResult
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlanAdGroupResult
-@dynamic resourceName;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlanAdGroupsRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlanAdGroupsRequest
-@dynamic operations, partialFailure, validateOnly;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"operations" : [GTLRSA360_GoogleAdsSearchads360V23ServicesKeywordPlanAdGroupOperation class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlanAdGroupsResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlanAdGroupsResponse
-@dynamic partialFailureError, results;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"results" : [GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlanAdGroupResult class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlanCampaignKeywordResult
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlanCampaignKeywordResult
-@dynamic resourceName;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlanCampaignKeywordsRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlanCampaignKeywordsRequest
-@dynamic operations, partialFailure, validateOnly;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"operations" : [GTLRSA360_GoogleAdsSearchads360V23ServicesKeywordPlanCampaignKeywordOperation class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlanCampaignKeywordsResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlanCampaignKeywordsResponse
-@dynamic partialFailureError, results;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"results" : [GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlanCampaignKeywordResult class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlanCampaignResult
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlanCampaignResult
-@dynamic resourceName;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlanCampaignsRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlanCampaignsRequest
-@dynamic operations, partialFailure, validateOnly;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"operations" : [GTLRSA360_GoogleAdsSearchads360V23ServicesKeywordPlanCampaignOperation class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlanCampaignsResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlanCampaignsResponse
-@dynamic partialFailureError, results;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"results" : [GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlanCampaignResult class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlansRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlansRequest
-@dynamic operations, partialFailure, validateOnly;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"operations" : [GTLRSA360_GoogleAdsSearchads360V23ServicesKeywordPlanOperation class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlansResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlansResponse
-@dynamic partialFailureError, results;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"results" : [GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlansResult class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlansResult
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateKeywordPlansResult
-@dynamic resourceName;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateLabelResult
 //
 
@@ -26676,12 +26054,10 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
          customerCustomizerOperation, customerLabelOperation,
          customerNegativeCriterionOperation, customerOperation,
          customizerAttributeOperation, experimentArmOperation,
-         experimentOperation, keywordPlanAdGroupKeywordOperation,
-         keywordPlanAdGroupOperation, keywordPlanCampaignKeywordOperation,
-         keywordPlanCampaignOperation, keywordPlanOperation, labelOperation,
+         experimentOperation, labelOperation,
          recommendationSubscriptionOperation, remarketingActionOperation,
-         searchAds360CampaignOperation, sharedCriterionOperation,
-         sharedSetOperation, smartCampaignSettingOperation, userListOperation;
+         searchAds360BiddingStrategyOperation, searchAds360CampaignOperation,
+         sharedCriterionOperation, sharedSetOperation, userListOperation;
 @end
 
 
@@ -26711,12 +26087,9 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
          customerConversionGoalResult, customerCustomizerResult,
          customerLabelResult, customerNegativeCriterionResult, customerResult,
          customizerAttributeResult, experimentArmResult, experimentResult,
-         keywordPlanAdGroupKeywordResult, keywordPlanAdGroupResult,
-         keywordPlanCampaignKeywordResult, keywordPlanCampaignResult,
-         keywordPlanResult, labelResult, recommendationSubscriptionResult,
-         remarketingActionResult, searchAds360CampaignResult,
-         sharedCriterionResult, sharedSetResult, smartCampaignSettingResult,
-         userListResult;
+         labelResult, recommendationSubscriptionResult, remarketingActionResult,
+         searchAds360BiddingStrategyResult, searchAds360CampaignResult,
+         sharedCriterionResult, sharedSetResult, userListResult;
 @end
 
 
@@ -26809,6 +26182,16 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
   return map;
 }
 
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateSearchAds360BiddingStrategyResult
+//
+
+@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateSearchAds360BiddingStrategyResult
+@dynamic resourceName, searchAds360BiddingStrategy;
 @end
 
 
@@ -26988,52 +26371,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateSmartCampaignSettingResult
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateSmartCampaignSettingResult
-@dynamic resourceName, smartCampaignSetting;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateSmartCampaignSettingsRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateSmartCampaignSettingsRequest
-@dynamic operations, partialFailure, responseContentType, validateOnly;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"operations" : [GTLRSA360_GoogleAdsSearchads360V23ServicesSmartCampaignSettingOperation class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateSmartCampaignSettingsResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesMutateSmartCampaignSettingsResponse
-@dynamic partialFailureError, results;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"results" : [GTLRSA360_GoogleAdsSearchads360V23ServicesMutateSmartCampaignSettingResult class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23ServicesMutateUserListCustomerTypeResult
 //
 
@@ -27126,186 +26463,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesOfflineUserDataJobOperation
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesOfflineUserDataJobOperation
-@dynamic create, remove, removeAll;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesOnTargetAudienceMetrics
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesOnTargetAudienceMetrics
-@dynamic censusAudienceSize, youtubeAudienceSize;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesPlannableLocation
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesPlannableLocation
-@dynamic countryCode, identifier, locationType, name, parentCountryId;
-
-+ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
-  return @{ @"identifier" : @"id" };
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesPlannableTargeting
-@dynamic ageRanges, devices, genders, networks, surfaceTargeting,
-         youtubeSelectLineups;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"ageRanges" : [NSString class],
-    @"devices" : [GTLRSA360_GoogleAdsSearchads360V23CommonDeviceInfo class],
-    @"genders" : [GTLRSA360_GoogleAdsSearchads360V23CommonGenderInfo class],
-    @"networks" : [NSString class],
-    @"youtubeSelectLineups" : [GTLRSA360_GoogleAdsSearchads360V23ServicesYouTubeSelectLineUp class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserInterest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserInterest
-@dynamic userInterest, userInterestDisplayName, userInterestPath,
-         userInterestType;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserList
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserList
-@dynamic displayName, plannableStatus, plannableUserListMetadata, userListInfo,
-         userListType;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserListMetadata
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesPlannableUserListMetadata
-@dynamic userListCrmDataSourceType;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesPlannedProduct
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesPlannedProduct
-@dynamic advancedProductTargeting, budgetMicros, conversionRate,
-         plannableProductCode;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesPlannedProductForecast
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesPlannedProductForecast
-@dynamic averageFrequency, conversions, onTargetCoviewImpressions,
-         onTargetCoviewReach, onTargetImpressions, onTargetReach,
-         totalCoviewImpressions, totalCoviewReach, totalImpressions, totalReach,
-         trueviewViews, viewableImpressions;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesPlannedProductReachForecast
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesPlannedProductReachForecast
-@dynamic costMicros, plannableProductCode, plannedProductForecast;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesProductFilter
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesProductFilter
-@dynamic marketingObjectiveList, productList;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesProductFilterMarketingObjectiveList
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesProductFilterMarketingObjectiveList
-@dynamic marketingObjectives;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"marketingObjectives" : [NSString class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesProductFilterProductList
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesProductFilterProductList
-@dynamic productCodes;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"productCodes" : [NSString class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesProductMetadata
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesProductMetadata
-@dynamic plannableProductCode, plannableProductName, plannableTargeting;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23ServicesPromoteCampaignDraftRequest
 //
 
@@ -27356,20 +26513,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesRateMetrics
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesRateMetrics
-@dynamic activeViewViewability, averageActiveViewCpm, averageCpc, averageCpe,
-         averageCpi, averageCpm, clickThroughRate, engagementRate,
-         interactionRate, trueviewAverageCpv, trueviewViewRate,
-         videoCompletionP100Rate, videoCompletionP25Rate,
-         videoCompletionP50Rate, videoCompletionP75Rate;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23ServicesRawEventConversionDimensionHeader
 //
 
@@ -27400,65 +26543,11 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesReachCurve
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesReachCurve
-@dynamic reachForecasts;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"reachForecasts" : [GTLRSA360_GoogleAdsSearchads360V23ServicesReachForecast class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesReachForecast
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesReachForecast
-@dynamic costMicros, forecast, plannedProductReachForecasts;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"plannedProductReachForecasts" : [GTLRSA360_GoogleAdsSearchads360V23ServicesPlannedProductReachForecast class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23ServicesRecommendationSubscriptionOperation
 //
 
 @implementation GTLRSA360_GoogleAdsSearchads360V23ServicesRecommendationSubscriptionOperation
 @dynamic create, update, updateMask;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesRegenerateShareableLinkIdRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesRegenerateShareableLinkIdRequest
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesRegenerateShareableLinkIdResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesRegenerateShareableLinkIdResponse
 @end
 
 
@@ -27530,66 +26619,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesRemoveDataLinkRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesRemoveDataLinkRequest
-@dynamic resourceName;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesRemoveDataLinkResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesRemoveDataLinkResponse
-@dynamic resourceName;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesRemoveProductLinkInvitationRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesRemoveProductLinkInvitationRequest
-@dynamic resourceName;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesRemoveProductLinkInvitationResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesRemoveProductLinkInvitationResponse
-@dynamic resourceName;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesRemoveProductLinkRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesRemoveProductLinkRequest
-@dynamic resourceName, validateOnly;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesRemoveProductLinkResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesRemoveProductLinkResponse
-@dynamic resourceName;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23ServicesRestatementValue
 //
 
@@ -27604,16 +26633,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 //
 
 @implementation GTLRSA360_GoogleAdsSearchads360V23ServicesRunBatchJobRequest
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesRunOfflineUserDataJobRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesRunOfflineUserDataJobRequest
-@dynamic validateOnly;
 @end
 
 
@@ -27634,6 +26653,16 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 @implementation GTLRSA360_GoogleAdsSearchads360V23ServicesScheduleExperimentRequest
 @dynamic validateOnly;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSA360_GoogleAdsSearchads360V23ServicesSearchAds360BiddingStrategyOperation
+//
+
+@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesSearchAds360BiddingStrategyOperation
+@dynamic update, updateMask;
 @end
 
 
@@ -27709,14 +26738,14 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
          parentalStatusView, performanceMaxPlacementView, perStoreView,
          productCategoryConstant, productGroupView, productLink,
          productLinkInvitation, qualifyingQuestion, recommendation,
-         recommendationSubscription, remarketingAction, searchAds360Campaign,
-         searchTermView, segments, sharedCriterion, sharedSet,
-         shoppingPerformanceView, shoppingProduct, smartCampaignSearchTermView,
-         smartCampaignSetting, targetingExpansionView,
-         thirdPartyAppAnalyticsLink, topicConstant, topicView,
-         travelActivityGroupView, travelActivityPerformanceView, userInterest,
-         userList, userListCustomerType, userLocationView, video, visit,
-         webpageView;
+         recommendationSubscription, remarketingAction,
+         searchAds360BiddingStrategy, searchAds360Campaign, searchTermView,
+         segments, sharedCriterion, sharedSet, shoppingPerformanceView,
+         shoppingProduct, smartCampaignSearchTermView, smartCampaignSetting,
+         targetingExpansionView, thirdPartyAppAnalyticsLink, topicConstant,
+         topicView, travelActivityGroupView, travelActivityPerformanceView,
+         userInterest, userList, userListCustomerType, userLocationView, video,
+         visit, webpageView;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
   NSDictionary<NSString *, Class> *map = @{
@@ -27858,134 +26887,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesSiteSeed
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesSiteSeed
-@dynamic site;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesSmartCampaignEligibleDetails
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesSmartCampaignEligibleDetails
-@dynamic endDateTime, lastImpressionDateTime;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesSmartCampaignEndedDetails
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesSmartCampaignEndedDetails
-@dynamic endDateTime;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesSmartCampaignNotEligibleDetails
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesSmartCampaignNotEligibleDetails
-@dynamic notEligibleReason;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesSmartCampaignPausedDetails
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesSmartCampaignPausedDetails
-@dynamic pausedDateTime;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesSmartCampaignRemovedDetails
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesSmartCampaignRemovedDetails
-@dynamic removedDateTime;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesSmartCampaignSettingOperation
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesSmartCampaignSettingOperation
-@dynamic update, updateMask;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesSmartCampaignSuggestionInfo
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesSmartCampaignSuggestionInfo
-@dynamic adSchedules, businessContext, businessProfileLocation, finalUrl,
-         keywordThemes, languageCode, locationList, proximity;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"adSchedules" : [GTLRSA360_GoogleAdsSearchads360V23CommonAdScheduleInfo class],
-    @"keywordThemes" : [GTLRSA360_GoogleAdsSearchads360V23CommonKeywordThemeInfo class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesSmartCampaignSuggestionInfoBusinessContext
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesSmartCampaignSuggestionInfoBusinessContext
-@dynamic businessName;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesSmartCampaignSuggestionInfoLocationList
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesSmartCampaignSuggestionInfoLocationList
-@dynamic locations;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"locations" : [GTLRSA360_GoogleAdsSearchads360V23CommonLocationInfo class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesStartIdentityVerificationRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesStartIdentityVerificationRequest
-@dynamic verificationProgram;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23ServicesSuggestGeoTargetConstantsRequest
 //
 
@@ -28050,132 +26951,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesSuggestKeywordThemeConstantsRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesSuggestKeywordThemeConstantsRequest
-@dynamic countryCode, languageCode, queryText;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesSuggestKeywordThemeConstantsResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesSuggestKeywordThemeConstantsResponse
-@dynamic keywordThemeConstants;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"keywordThemeConstants" : [GTLRSA360_GoogleAdsSearchads360V23ResourcesKeywordThemeConstant class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesSuggestKeywordThemesRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesSuggestKeywordThemesRequest
-@dynamic suggestionInfo;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesSuggestKeywordThemesResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesSuggestKeywordThemesResponse
-@dynamic keywordThemes;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"keywordThemes" : [GTLRSA360_GoogleAdsSearchads360V23ServicesSuggestKeywordThemesResponseKeywordTheme class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesSuggestKeywordThemesResponseKeywordTheme
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesSuggestKeywordThemesResponseKeywordTheme
-@dynamic freeFormKeywordTheme, keywordThemeConstant;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesSuggestSmartCampaignAdRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesSuggestSmartCampaignAdRequest
-@dynamic suggestionInfo;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesSuggestSmartCampaignAdResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesSuggestSmartCampaignAdResponse
-@dynamic adInfo;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesSuggestSmartCampaignBudgetOptionsRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesSuggestSmartCampaignBudgetOptionsRequest
-@dynamic campaign, suggestionInfo;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesSuggestSmartCampaignBudgetOptionsResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesSuggestSmartCampaignBudgetOptionsResponse
-@dynamic high, low, recommended;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesSuggestSmartCampaignBudgetOptionsResponseBudgetOption
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesSuggestSmartCampaignBudgetOptionsResponseBudgetOption
-@dynamic dailyAmountMicros, metrics;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesSuggestSmartCampaignBudgetOptionsResponseMetrics
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesSuggestSmartCampaignBudgetOptionsResponseMetrics
-@dynamic maxDailyClicks, minDailyClicks;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23ServicesSuggestTravelAssetsRequest
 //
 
@@ -28212,42 +26987,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesSurfaceTargeting
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesSurfaceTargeting
-@dynamic surfaces;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"surfaces" : [NSString class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesSurfaceTargetingCombinations
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesSurfaceTargetingCombinations
-@dynamic availableTargetingCombinations, defaultTargeting;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"availableTargetingCombinations" : [GTLRSA360_GoogleAdsSearchads360V23ServicesSurfaceTargeting class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23ServicesSurveyDissatisfied
 //
 
@@ -28263,108 +27002,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 @implementation GTLRSA360_GoogleAdsSearchads360V23ServicesSurveySatisfied
 @dynamic otherReasonComment, surveySatisfiedReason;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesTargetFrequencySettings
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesTargetFrequencySettings
-@dynamic targetFrequency, timeUnit;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesTargeting
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesTargeting
-@dynamic ageRange, audienceTargeting, devices, genders, network,
-         plannableLocationId, plannableLocationIds;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"devices" : [GTLRSA360_GoogleAdsSearchads360V23CommonDeviceInfo class],
-    @"genders" : [GTLRSA360_GoogleAdsSearchads360V23CommonGenderInfo class],
-    @"plannableLocationIds" : [NSString class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesTargetingSuggestionMetrics
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesTargetingSuggestionMetrics
-@dynamic ageRanges, coverage, gender, index, locations, parentalStatus,
-         potentialYoutubeReach, userInterests;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"ageRanges" : [GTLRSA360_GoogleAdsSearchads360V23CommonAgeRangeInfo class],
-    @"locations" : [GTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttributeMetadata class],
-    @"userInterests" : [GTLRSA360_GoogleAdsSearchads360V23CommonAudienceInsightsAttributeMetadataGroup class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesUnusableAdGroup
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesUnusableAdGroup
-@dynamic adGroup, campaign;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesUpdateDataLinkRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesUpdateDataLinkRequest
-@dynamic dataLinkStatus, resourceName;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesUpdateDataLinkResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesUpdateDataLinkResponse
-@dynamic resourceName;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInvitationRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInvitationRequest
-@dynamic productLinkInvitationStatus, resourceName;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInvitationResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInvitationResponse
-@dynamic resourceName;
 @end
 
 
@@ -28478,54 +27115,6 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesUploadUserDataRequest
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesUploadUserDataRequest
-@dynamic customerMatchUserListMetadata, operations;
-
-+ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
-  NSDictionary<NSString *, Class> *map = @{
-    @"operations" : [GTLRSA360_GoogleAdsSearchads360V23ServicesUserDataOperation class]
-  };
-  return map;
-}
-
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesUploadUserDataResponse
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesUploadUserDataResponse
-@dynamic receivedOperationsCount, uploadDateTime;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesUrlSeed
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesUrlSeed
-@dynamic url;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesUserDataOperation
-//
-
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesUserDataOperation
-@dynamic create, remove;
-@end
-
-
-// ----------------------------------------------------------------------------
-//
 //   GTLRSA360_GoogleAdsSearchads360V23ServicesUserListCustomerTypeOperation
 //
 
@@ -28546,21 +27135,427 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesYouTubeSelectLineUp
+//   GTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicConstraint
 //
 
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesYouTubeSelectLineUp
-@dynamic lineupId, lineupName;
+@implementation GTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicConstraint
+@dynamic certificateDomainMismatchInCountryList,
+         certificateMissingInCountryList, countryConstraintList,
+         resellerConstraint;
 @end
 
 
 // ----------------------------------------------------------------------------
 //
-//   GTLRSA360_GoogleAdsSearchads360V23ServicesYouTubeSelectSettings
+//   GTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicConstraintCountryConstraint
 //
 
-@implementation GTLRSA360_GoogleAdsSearchads360V23ServicesYouTubeSelectSettings
-@dynamic lineupId;
+@implementation GTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicConstraintCountryConstraint
+@dynamic countryCriterion;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicConstraintCountryConstraintList
+//
+
+@implementation GTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicConstraintCountryConstraintList
+@dynamic countries, totalTargetedCountries;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"countries" : [GTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicConstraintCountryConstraint class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicConstraintResellerConstraint
+//
+
+@implementation GTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicConstraintResellerConstraint
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEntry
+//
+
+@implementation GTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEntry
+@dynamic constraints, evidences, topic, type;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"constraints" : [GTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicConstraint class],
+    @"evidences" : [GTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidence class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidence
+//
+
+@implementation GTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidence
+@dynamic destinationMismatch, destinationNotWorking, destinationTextList,
+         languageCode, textList, websiteList;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidenceDestinationMismatch
+//
+
+@implementation GTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidenceDestinationMismatch
+@dynamic urlTypes;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"urlTypes" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidenceDestinationNotWorking
+//
+
+@implementation GTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidenceDestinationNotWorking
+@dynamic device, dnsErrorType, expandedUrl, httpErrorCode, lastCheckedDateTime;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidenceDestinationTextList
+//
+
+@implementation GTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidenceDestinationTextList
+@dynamic destinationTexts;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"destinationTexts" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidenceTextList
+//
+
+@implementation GTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidenceTextList
+@dynamic texts;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"texts" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidenceWebsiteList
+//
+
+@implementation GTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEvidenceWebsiteList
+@dynamic websites;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"websites" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSA360_GoogleAdsSearchads360V26CommonPolicyViolationKey
+//
+
+@implementation GTLRSA360_GoogleAdsSearchads360V26CommonPolicyViolationKey
+@dynamic policyName, violatingText;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSA360_GoogleAdsSearchads360V26CommonValue
+//
+
+@implementation GTLRSA360_GoogleAdsSearchads360V26CommonValue
+@dynamic booleanValue, doubleValue, floatValue, int64Value, stringValue;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSA360_GoogleAdsSearchads360V26ErrorsBudgetPerDayMinimumErrorDetails
+//
+
+@implementation GTLRSA360_GoogleAdsSearchads360V26ErrorsBudgetPerDayMinimumErrorDetails
+@dynamic budgetPerDayMinimumMicros, currencyCode, failedBudgetAmountMicros,
+         failedBudgetTotalAmountMicros, minimumBudgetAmountMicros,
+         minimumBudgetTotalAmountMicros;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode
+//
+
+@implementation GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorCode
+@dynamic accessInvitationError, accountBudgetProposalError, accountLinkError,
+         actionError, adCustomizerError, adError, adGroupAdError,
+         adGroupBidModifierError, adGroupCriterionCustomizerError,
+         adGroupCriterionError, adGroupCustomizerError, adGroupError,
+         adGroupFeedError, adParameterError, adSharingError, adxError,
+         assetError, assetGenerationError, assetGroupAssetError,
+         assetGroupError, assetGroupListingGroupFilterError,
+         assetGroupSignalError, assetLinkError, assetSetAssetError,
+         assetSetError, assetSetLinkError, audienceError, audienceInsightsError,
+         authenticationError, authorizationError,
+         automaticallyCreatedAssetRemovalError, batchJobError, benchmarksError,
+         biddingError, biddingStrategyError, billingSetupError,
+         brandGuidelinesMigrationError, businessProfileLocationSyncError,
+         campaignBudgetError, campaignConversionGoalError,
+         campaignCriterionError, campaignCustomizerError, campaignDraftError,
+         campaignError, campaignExperimentError, campaignFeedError,
+         campaignGoalConfigError, campaignSharedSetError, changeEventError,
+         changeStatusError, clickViewError, collectionSizeError,
+         contentCreatorInsightsError, contextError, conversionActionError,
+         conversionAdjustmentUploadError, conversionCustomVariableError,
+         conversionGoalCampaignConfigError, conversionUploadError,
+         conversionValueRuleError, conversionValueRuleSetError,
+         countryCodeError, criterionError, currencyCodeError, currencyError,
+         customAudienceError, customColumnError, customConversionGoalError,
+         customerClientLinkError, customerCustomizerError, customerError,
+         customerFeedError, customerManagerLinkError,
+         customerSkAdNetworkConversionValueSchemaError, customerUserAccessError,
+         customInterestError, customizerAttributeError, databaseError,
+         dataLinkError, dateError, dateRangeError, distinctError, enumError,
+         experimentArmError, experimentError, extensionFeedItemError,
+         extensionSettingError, feedAttributeReferenceError, feedError,
+         feedItemError, feedItemSetError, feedItemSetLinkError,
+         feedItemTargetError, feedItemValidationError, feedMappingError,
+         fieldError, fieldMaskError, finalUrlExpansionAssetViewError,
+         functionError, functionParsingError, geoTargetConstantSuggestionError,
+         goalError, headerError, identityVerificationError, idError, imageError,
+         incentiveError, internalError, invalidParameterError, invoiceError,
+         keywordPlanAdGroupError, keywordPlanAdGroupKeywordError,
+         keywordPlanCampaignError, keywordPlanCampaignKeywordError,
+         keywordPlanError, keywordPlanIdeaError, labelError, languageCodeError,
+         listOperationError, managerLinkError, mediaBundleError, mediaFileError,
+         mediaUploadError, merchantCenterError, multiplierError, mutateError,
+         newResourceCreationError, notAllowlistedError, notEmptyError,
+         nullError, offlineUserDataJobError, operationAccessDeniedError,
+         operatorError, partialFailureError, paymentsAccountError,
+         policyFindingError, policyValidationParameterError,
+         policyViolationError, productLinkError, productLinkInvitationError,
+         queryError, quotaError, rangeError, reachPlanError,
+         recommendationError, recommendationSubscriptionError, regionCodeError,
+         requestError, resourceAccessDeniedError,
+         resourceCountLimitExceededError, searchTermInsightError, settingError,
+         shareablePreviewError, sharedCriterionError, sharedSetError,
+         shoppingProductError, sizeLimitError, smartCampaignError,
+         stringFormatError, stringLengthError, thirdPartyAppAnalyticsLinkError,
+         timeZoneError, urlFieldError, userDataError, userListCustomerTypeError,
+         userListError, videoCampaignError, youtubeVideoRegistrationError;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorDetails
+//
+
+@implementation GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorDetails
+@dynamic budgetPerDayMinimumErrorDetails, incompatibleCloGoalErrorDetails,
+         policyFindingDetails, policyViolationDetails, quotaErrorDetails,
+         resourceCountDetails, unpublishedErrorCode;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorLocation
+//
+
+@implementation GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorLocation
+@dynamic fieldPathElements;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"fieldPathElements" : [GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorLocationFieldPathElement class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorLocationFieldPathElement
+//
+
+@implementation GTLRSA360_GoogleAdsSearchads360V26ErrorsErrorLocationFieldPathElement
+@dynamic fieldName, index;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSA360_GoogleAdsSearchads360V26ErrorsIncompatibleCloGoalsErrorDetails
+//
+
+@implementation GTLRSA360_GoogleAdsSearchads360V26ErrorsIncompatibleCloGoalsErrorDetails
+@dynamic cloGoalSubType1, cloGoalSubType2;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSA360_GoogleAdsSearchads360V26ErrorsPolicyFindingDetails
+//
+
+@implementation GTLRSA360_GoogleAdsSearchads360V26ErrorsPolicyFindingDetails
+@dynamic policyTopicEntries;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"policyTopicEntries" : [GTLRSA360_GoogleAdsSearchads360V26CommonPolicyTopicEntry class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSA360_GoogleAdsSearchads360V26ErrorsPolicyViolationDetails
+//
+
+@implementation GTLRSA360_GoogleAdsSearchads360V26ErrorsPolicyViolationDetails
+@dynamic externalPolicyDescription, externalPolicyName, isExemptible, key;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSA360_GoogleAdsSearchads360V26ErrorsQuotaErrorDetails
+//
+
+@implementation GTLRSA360_GoogleAdsSearchads360V26ErrorsQuotaErrorDetails
+@dynamic rateName, rateScope, retryDelay;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails
+//
+
+@implementation GTLRSA360_GoogleAdsSearchads360V26ErrorsResourceCountDetails
+@dynamic enclosingId, enclosingResource, existingCount, limit, limitType;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSA360_GoogleAdsSearchads360V26ErrorsSearchAds360Error
+//
+
+@implementation GTLRSA360_GoogleAdsSearchads360V26ErrorsSearchAds360Error
+@dynamic details, errorCode, location, message, trigger;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSA360_GoogleAdsSearchads360V26ErrorsSearchAds360Failure
+//
+
+@implementation GTLRSA360_GoogleAdsSearchads360V26ErrorsSearchAds360Failure
+@dynamic errors, requestId;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"errors" : [GTLRSA360_GoogleAdsSearchads360V26ErrorsSearchAds360Error class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSA360_GoogleAdsSearchads360V26ResourcesBatchJobBatchJobMetadata
+//
+
+@implementation GTLRSA360_GoogleAdsSearchads360V26ResourcesBatchJobBatchJobMetadata
+@dynamic completionDateTime, creationDateTime, estimatedCompletionRatio,
+         executedOperationCount, executionLimitSeconds, operationCount,
+         startDateTime;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSA360_GoogleAdsSearchads360V26ResourcesOfflineUserDataJobMetadata
+//
+
+@implementation GTLRSA360_GoogleAdsSearchads360V26ResourcesOfflineUserDataJobMetadata
+@dynamic matchRateRange;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSA360_GoogleAdsSearchads360V26ServicesPromoteExperimentMetadata
+//
+
+@implementation GTLRSA360_GoogleAdsSearchads360V26ServicesPromoteExperimentMetadata
+@dynamic experiment;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRSA360_GoogleAdsSearchads360V26ServicesScheduleExperimentMetadata
+//
+
+@implementation GTLRSA360_GoogleAdsSearchads360V26ServicesScheduleExperimentMetadata
+@dynamic experiment;
 @end
 
 
@@ -28640,14 +27635,4 @@ NSString * const kGTLRSA360_GoogleAdsSearchads360V23ServicesUpdateProductLinkInv
   return [NSObject class];
 }
 
-@end
-
-
-// ----------------------------------------------------------------------------
-//
-//   GTLRSA360_GoogleTypeMoney
-//
-
-@implementation GTLRSA360_GoogleTypeMoney
-@dynamic currencyCode, nanos, units;
 @end

@@ -20,8 +20,15 @@
 NS_ASSUME_NONNULL_BEGIN
 
 // ----------------------------------------------------------------------------
-// Authorization scope
+// Authorization scopes
 
+/**
+ *  Authorization scope: See, edit, configure, and delete your Google Cloud API
+ *  Gateway data and see the email address for your Google Account
+ *
+ *  Value "https://www.googleapis.com/auth/apigateway"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAuthScopeAPIGateway;
 /**
  *  Authorization scope: See, edit, configure, and delete your Google Cloud data
  *  and see the email address for your Google Account.
@@ -29,6 +36,13 @@ NS_ASSUME_NONNULL_BEGIN
  *  Value "https://www.googleapis.com/auth/cloud-platform"
  */
 FOUNDATION_EXTERN NSString * const kGTLRAuthScopeAPIGatewayCloudPlatform;
+/**
+ *  Authorization scope: See your Google Cloud API Gateway data and the email
+ *  address of your Google Account
+ *
+ *  Value "https://www.googleapis.com/auth/apigateway.readonly"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAuthScopeAPIGatewayReadonly;
 
 // ----------------------------------------------------------------------------
 //   GTLRAPIGatewayService

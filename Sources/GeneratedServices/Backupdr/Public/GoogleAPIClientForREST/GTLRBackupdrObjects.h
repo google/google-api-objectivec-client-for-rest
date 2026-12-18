@@ -3473,8 +3473,8 @@ FOUNDATION_EXTERN NSString * const kGTLRBackupdr_WeekDayOfMonth_WeekOfMonth_Week
 @property(nonatomic, copy, nullable) NSString *descriptionProperty;
 
 /**
- *  Optional. Output only. The etag for the binding. If this is provided on
- *  update, it must match the server's etag.
+ *  Output only. The etag for the binding. If this is provided on update, it
+ *  must match the server's etag.
  */
 @property(nonatomic, copy, nullable) NSString *ETag;
 
@@ -4759,14 +4759,15 @@ FOUNDATION_EXTERN NSString * const kGTLRBackupdr_WeekDayOfMonth_WeekOfMonth_Week
 @property(nonatomic, strong, nullable) GTLRDateTime *lastEvaluationTime;
 
 /**
- *  Identifier. The resource name of the `BindingMatchingResource`. Format:
+ *  Output only. Identifier. The resource name of the `BindingMatchingResource`.
+ *  Format:
  *  `projects/{project}/locations/{location}/autoProtectionPolicies/{auto_protection_policy}/bindings/{binding}/matchingResources/{matching_resource}`
  */
 @property(nonatomic, copy, nullable) NSString *name;
 
 /**
- *  Required. Immutable. Resource name of the workload that matches the criteria
- *  of the binding. The format can be either a relative resource name (e.g.,
+ *  Output only. Resource name of the workload that matches the criteria of the
+ *  binding. The format can be either a relative resource name (e.g.,
  *  `projects/my-project/zones/us-central1-a/instances/my-instance`) or a
  *  schemeless full resource name (e.g.,
  *  `//compute.googleapis.com/projects/my-project/zones/us-central1-a/instances/my-instance`).
@@ -6929,6 +6930,15 @@ FOUNDATION_EXTERN NSString * const kGTLRBackupdr_WeekDayOfMonth_WeekOfMonth_Week
 @property(nonatomic, copy, nullable) NSString *resourceType;
 
 /**
+ *  Optional. If set to `true`, only provisions the Backup and DR service agent
+ *  for the project and skips creating the default BackupVault and BackupPlan
+ *  resources. When set to `true`, `validate_only` must also be set to `true`.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *serviceAgentOnly;
+
+/**
  *  Optional. If set, validates the request and returns the result, but does not
  *  actually run it.
  *
@@ -7142,7 +7152,7 @@ FOUNDATION_EXTERN NSString * const kGTLRBackupdr_WeekDayOfMonth_WeekOfMonth_Week
  */
 @property(nonatomic, copy, nullable) NSString *nextPageToken;
 
-/** Locations that could not be reached. */
+/** Unordered list. Locations that could not be reached. */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *unreachable;
 
 @end
@@ -9161,9 +9171,9 @@ FOUNDATION_EXTERN NSString * const kGTLRBackupdr_WeekDayOfMonth_WeekOfMonth_Week
 
 /**
  *  A `RestoreVerificationPlan` specifies the scheduling and clean-up template
- *  for automated restore verification. It contains a
- *  `RestoreVerificationSchedule` to dictate when the verifications should run,
- *  and a `CleanupConfig` for post-verification resource deletion.
+ *  for automated restore verification. It contains a `schedule` to dictate when
+ *  the verifications should run, and a `RestoreVerificationCleanupRule` for
+ *  post-verification resource deletion.
  */
 @interface GTLRBackupdr_RestoreVerificationPlan : GTLRObject
 
@@ -9275,9 +9285,9 @@ FOUNDATION_EXTERN NSString * const kGTLRBackupdr_WeekDayOfMonth_WeekOfMonth_Week
 @property(nonatomic, strong, nullable) GTLRBackupdr_RestoreVerificationPlanAssociation_Labels *labels;
 
 /**
- *  Output only. Identifier. The resource name of
- *  RestoreVerificationPlanAssociation in below format Format :
- *  projects/{project}/locations/{location}/restoreVerificationPlans/{restore_verification_plan}/associations/{association}
+ *  Output only. Identifier. The resource name of the
+ *  `RestoreVerificationPlanAssociation`. Format:
+ *  `projects/{project}/locations/{location}/restoreVerificationPlans/{restore_verification_plan}/associations/{association}`
  */
 @property(nonatomic, copy, nullable) NSString *name;
 

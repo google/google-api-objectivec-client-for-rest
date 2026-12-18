@@ -352,6 +352,9 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudNumberRegistry_SearchIpResourcesReq
 
 /**
  *  A key-value pair representing a custom attribute associated with a resource.
+ *  Attributes are resource metadata used to organize and search for resources.
+ *  Do not include sensitive information, such as personally identifiable
+ *  information or credentials, in attribute `key` or `value`.
  */
 @interface GTLRCloudNumberRegistry_Attribute : GTLRObject
 
@@ -415,7 +418,9 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudNumberRegistry_SearchIpResourcesReq
 @property(nonatomic, strong, nullable) NSArray<GTLRCloudNumberRegistry_Attribute *> *attributes;
 
 /**
- *  Optional. The description of the CustomRange.
+ *  Optional. The description of the CustomRange. Do not include sensitive
+ *  information, such as personally identifiable information or credentials, in
+ *  the `description` field.
  *
  *  Remapped to 'descriptionProperty' to avoid NSObject's 'description'.
  */
@@ -809,7 +814,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudNumberRegistry_SearchIpResourcesReq
  */
 @property(nonatomic, copy, nullable) NSString *nextPageToken;
 
-/** Locations that could not be reached. */
+/** Unordered list. Locations that could not be reached. */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *unreachable;
 
 @end
@@ -839,7 +844,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudNumberRegistry_SearchIpResourcesReq
  */
 @property(nonatomic, copy, nullable) NSString *nextPageToken;
 
-/** Locations that could not be reached. */
+/** Unordered list. Locations that could not be reached. */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *unreachable;
 
 @end
@@ -869,7 +874,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudNumberRegistry_SearchIpResourcesReq
  */
 @property(nonatomic, copy, nullable) NSString *nextPageToken;
 
-/** Locations that could not be reached. */
+/** Unordered list. Locations that could not be reached. */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *unreachable;
 
 @end
@@ -955,7 +960,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudNumberRegistry_SearchIpResourcesReq
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRCloudNumberRegistry_OrgNumberRegistry *> *orgNumberRegistries;
 
-/** Locations that could not be reached. */
+/** Unordered list. Locations that could not be reached. */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *unreachable;
 
 @end
@@ -982,7 +987,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudNumberRegistry_SearchIpResourcesReq
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRCloudNumberRegistry_Realm *> *realms;
 
-/** Locations that could not be reached. */
+/** Unordered list. Locations that could not be reached. */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *unreachable;
 
 @end
@@ -1009,7 +1014,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudNumberRegistry_SearchIpResourcesReq
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRCloudNumberRegistry_RegistryBook *> *registryBooks;
 
-/** Locations that could not be reached. */
+/** Unordered list. Locations that could not be reached. */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *unreachable;
 
 @end
@@ -1487,9 +1492,11 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudNumberRegistry_SearchIpResourcesReq
  *  Optional. Hint for how to order the results. Supported sort fields are: -
  *  `name`: Sort alphabetically by the resource name. - `create_time`: Sort by
  *  the creation timestamp of the resource. - `update_time`: Sort by the last
- *  update timestamp of the resource. Supported directions are `asc` (ascending)
- *  and `desc` (descending). If unspecified, direction defaults to `asc`. Only
- *  sorting by a single field is supported.
+ *  update timestamp of the resource. - `ip`: Sort Ranges numerically by network
+ *  address, then by prefix length. IPv4 Ranges sort before IPv6 Ranges. Only
+ *  supported for Ranges. Supported directions are `asc` (ascending) and `desc`
+ *  (descending). If unspecified, direction defaults to `asc`. Only sorting by a
+ *  single field is supported.
  */
 @property(nonatomic, copy, nullable) NSString *orderBy;
 
@@ -1564,7 +1571,7 @@ FOUNDATION_EXTERN NSString * const kGTLRCloudNumberRegistry_SearchIpResourcesReq
 /** The list of results matching the search query. */
 @property(nonatomic, strong, nullable) NSArray<GTLRCloudNumberRegistry_SearchIpResourcesResult *> *results;
 
-/** Locations that could not be reached. */
+/** Unordered list. Locations that could not be reached. */
 @property(nonatomic, strong, nullable) NSArray<NSString *> *unreachable;
 
 @end

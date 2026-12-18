@@ -62,6 +62,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIGatewayViewFull;
  *  Method: apigateway.projects.locations.apis.configs.create
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAPIGateway
  *    @c kGTLRAuthScopeAPIGatewayCloudPlatform
  */
 @interface GTLRAPIGatewayQuery_ProjectsLocationsApisConfigsCreate : GTLRAPIGatewayQuery
@@ -100,6 +101,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIGatewayViewFull;
  *  Method: apigateway.projects.locations.apis.configs.delete
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAPIGateway
  *    @c kGTLRAuthScopeAPIGatewayCloudPlatform
  */
 @interface GTLRAPIGatewayQuery_ProjectsLocationsApisConfigsDelete : GTLRAPIGatewayQuery
@@ -130,7 +132,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIGatewayViewFull;
  *  Method: apigateway.projects.locations.apis.configs.get
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAPIGateway
  *    @c kGTLRAuthScopeAPIGatewayCloudPlatform
+ *    @c kGTLRAuthScopeAPIGatewayReadonly
  */
 @interface GTLRAPIGatewayQuery_ProjectsLocationsApisConfigsGet : GTLRAPIGatewayQuery
 
@@ -175,7 +179,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIGatewayViewFull;
  *  Method: apigateway.projects.locations.apis.configs.getIamPolicy
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAPIGateway
  *    @c kGTLRAuthScopeAPIGatewayCloudPlatform
+ *    @c kGTLRAuthScopeAPIGatewayReadonly
  */
 @interface GTLRAPIGatewayQuery_ProjectsLocationsApisConfigsGetIamPolicy : GTLRAPIGatewayQuery
 
@@ -223,7 +229,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIGatewayViewFull;
  *  Method: apigateway.projects.locations.apis.configs.list
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAPIGateway
  *    @c kGTLRAuthScopeAPIGatewayCloudPlatform
+ *    @c kGTLRAuthScopeAPIGatewayReadonly
  */
 @interface GTLRAPIGatewayQuery_ProjectsLocationsApisConfigsList : GTLRAPIGatewayQuery
 
@@ -269,6 +277,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIGatewayViewFull;
  *  Method: apigateway.projects.locations.apis.configs.patch
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAPIGateway
  *    @c kGTLRAuthScopeAPIGatewayCloudPlatform
  */
 @interface GTLRAPIGatewayQuery_ProjectsLocationsApisConfigsPatch : GTLRAPIGatewayQuery
@@ -314,6 +323,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIGatewayViewFull;
  *  Method: apigateway.projects.locations.apis.configs.setIamPolicy
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAPIGateway
  *    @c kGTLRAuthScopeAPIGatewayCloudPlatform
  */
 @interface GTLRAPIGatewayQuery_ProjectsLocationsApisConfigsSetIamPolicy : GTLRAPIGatewayQuery
@@ -356,7 +366,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIGatewayViewFull;
  *  Method: apigateway.projects.locations.apis.configs.testIamPermissions
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAPIGateway
  *    @c kGTLRAuthScopeAPIGatewayCloudPlatform
+ *    @c kGTLRAuthScopeAPIGatewayReadonly
  */
 @interface GTLRAPIGatewayQuery_ProjectsLocationsApisConfigsTestIamPermissions : GTLRAPIGatewayQuery
 
@@ -396,6 +408,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIGatewayViewFull;
  *  Method: apigateway.projects.locations.apis.create
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAPIGateway
  *    @c kGTLRAuthScopeAPIGatewayCloudPlatform
  */
 @interface GTLRAPIGatewayQuery_ProjectsLocationsApisCreate : GTLRAPIGatewayQuery
@@ -434,6 +447,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIGatewayViewFull;
  *  Method: apigateway.projects.locations.apis.delete
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAPIGateway
  *    @c kGTLRAuthScopeAPIGatewayCloudPlatform
  */
 @interface GTLRAPIGatewayQuery_ProjectsLocationsApisDelete : GTLRAPIGatewayQuery
@@ -463,7 +477,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIGatewayViewFull;
  *  Method: apigateway.projects.locations.apis.get
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAPIGateway
  *    @c kGTLRAuthScopeAPIGatewayCloudPlatform
+ *    @c kGTLRAuthScopeAPIGatewayReadonly
  */
 @interface GTLRAPIGatewayQuery_ProjectsLocationsApisGet : GTLRAPIGatewayQuery
 
@@ -493,7 +509,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIGatewayViewFull;
  *  Method: apigateway.projects.locations.apis.getIamPolicy
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAPIGateway
  *    @c kGTLRAuthScopeAPIGatewayCloudPlatform
+ *    @c kGTLRAuthScopeAPIGatewayReadonly
  */
 @interface GTLRAPIGatewayQuery_ProjectsLocationsApisGetIamPolicy : GTLRAPIGatewayQuery
 
@@ -541,7 +559,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIGatewayViewFull;
  *  Method: apigateway.projects.locations.apis.list
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAPIGateway
  *    @c kGTLRAuthScopeAPIGatewayCloudPlatform
+ *    @c kGTLRAuthScopeAPIGatewayReadonly
  */
 @interface GTLRAPIGatewayQuery_ProjectsLocationsApisList : GTLRAPIGatewayQuery
 
@@ -587,6 +607,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIGatewayViewFull;
  *  Method: apigateway.projects.locations.apis.patch
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAPIGateway
  *    @c kGTLRAuthScopeAPIGatewayCloudPlatform
  */
 @interface GTLRAPIGatewayQuery_ProjectsLocationsApisPatch : GTLRAPIGatewayQuery
@@ -632,6 +653,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIGatewayViewFull;
  *  Method: apigateway.projects.locations.apis.setIamPolicy
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAPIGateway
  *    @c kGTLRAuthScopeAPIGatewayCloudPlatform
  */
 @interface GTLRAPIGatewayQuery_ProjectsLocationsApisSetIamPolicy : GTLRAPIGatewayQuery
@@ -674,7 +696,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIGatewayViewFull;
  *  Method: apigateway.projects.locations.apis.testIamPermissions
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAPIGateway
  *    @c kGTLRAuthScopeAPIGatewayCloudPlatform
+ *    @c kGTLRAuthScopeAPIGatewayReadonly
  */
 @interface GTLRAPIGatewayQuery_ProjectsLocationsApisTestIamPermissions : GTLRAPIGatewayQuery
 
@@ -714,6 +738,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIGatewayViewFull;
  *  Method: apigateway.projects.locations.gateways.create
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAPIGateway
  *    @c kGTLRAuthScopeAPIGatewayCloudPlatform
  */
 @interface GTLRAPIGatewayQuery_ProjectsLocationsGatewaysCreate : GTLRAPIGatewayQuery
@@ -752,6 +777,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIGatewayViewFull;
  *  Method: apigateway.projects.locations.gateways.delete
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAPIGateway
  *    @c kGTLRAuthScopeAPIGatewayCloudPlatform
  */
 @interface GTLRAPIGatewayQuery_ProjectsLocationsGatewaysDelete : GTLRAPIGatewayQuery
@@ -782,7 +808,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIGatewayViewFull;
  *  Method: apigateway.projects.locations.gateways.get
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAPIGateway
  *    @c kGTLRAuthScopeAPIGatewayCloudPlatform
+ *    @c kGTLRAuthScopeAPIGatewayReadonly
  */
 @interface GTLRAPIGatewayQuery_ProjectsLocationsGatewaysGet : GTLRAPIGatewayQuery
 
@@ -813,7 +841,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIGatewayViewFull;
  *  Method: apigateway.projects.locations.gateways.getIamPolicy
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAPIGateway
  *    @c kGTLRAuthScopeAPIGatewayCloudPlatform
+ *    @c kGTLRAuthScopeAPIGatewayReadonly
  */
 @interface GTLRAPIGatewayQuery_ProjectsLocationsGatewaysGetIamPolicy : GTLRAPIGatewayQuery
 
@@ -861,7 +891,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIGatewayViewFull;
  *  Method: apigateway.projects.locations.gateways.list
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAPIGateway
  *    @c kGTLRAuthScopeAPIGatewayCloudPlatform
+ *    @c kGTLRAuthScopeAPIGatewayReadonly
  */
 @interface GTLRAPIGatewayQuery_ProjectsLocationsGatewaysList : GTLRAPIGatewayQuery
 
@@ -907,6 +939,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIGatewayViewFull;
  *  Method: apigateway.projects.locations.gateways.patch
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAPIGateway
  *    @c kGTLRAuthScopeAPIGatewayCloudPlatform
  */
 @interface GTLRAPIGatewayQuery_ProjectsLocationsGatewaysPatch : GTLRAPIGatewayQuery
@@ -952,6 +985,7 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIGatewayViewFull;
  *  Method: apigateway.projects.locations.gateways.setIamPolicy
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAPIGateway
  *    @c kGTLRAuthScopeAPIGatewayCloudPlatform
  */
 @interface GTLRAPIGatewayQuery_ProjectsLocationsGatewaysSetIamPolicy : GTLRAPIGatewayQuery
@@ -994,7 +1028,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIGatewayViewFull;
  *  Method: apigateway.projects.locations.gateways.testIamPermissions
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAPIGateway
  *    @c kGTLRAuthScopeAPIGatewayCloudPlatform
+ *    @c kGTLRAuthScopeAPIGatewayReadonly
  */
 @interface GTLRAPIGatewayQuery_ProjectsLocationsGatewaysTestIamPermissions : GTLRAPIGatewayQuery
 
@@ -1214,7 +1250,9 @@ FOUNDATION_EXTERN NSString * const kGTLRAPIGatewayViewFull;
  *  Method: apigateway.projects.locations.operations.get
  *
  *  Authorization scope(s):
+ *    @c kGTLRAuthScopeAPIGateway
  *    @c kGTLRAuthScopeAPIGatewayCloudPlatform
+ *    @c kGTLRAuthScopeAPIGatewayReadonly
  */
 @interface GTLRAPIGatewayQuery_ProjectsLocationsOperationsGet : GTLRAPIGatewayQuery
 

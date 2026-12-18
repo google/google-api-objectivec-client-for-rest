@@ -97,8 +97,6 @@ FOUNDATION_EXTERN NSString * const kGTLRApiKeysServiceCheckExistingUsageSkip;
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeApiKeysService
  *    @c kGTLRAuthScopeApiKeysServiceCloudPlatform
- *    @c kGTLRAuthScopeApiKeysServiceCloudPlatformReadOnly
- *    @c kGTLRAuthScopeApiKeysServiceReadonly
  */
 @interface GTLRApiKeysServiceQuery_OperationsGet : GTLRApiKeysServiceQuery
 
@@ -121,8 +119,10 @@ FOUNDATION_EXTERN NSString * const kGTLRApiKeysServiceCheckExistingUsageSkip;
 @end
 
 /**
- *  Creates a new API key. NOTE: Key is a global resource; hence the only
- *  supported value for location is `global`.
+ *  Creates a new API key. The key string of the API key is included in the
+ *  response and can afterward only be retrieved through the `GetKeyString`
+ *  method. NOTE: Key is a global resource; hence the only supported value for
+ *  location is `global`.
  *
  *  Method: apikeys.projects.locations.keys.create
  *
@@ -151,8 +151,10 @@ FOUNDATION_EXTERN NSString * const kGTLRApiKeysServiceCheckExistingUsageSkip;
 /**
  *  Fetches a @c GTLRApiKeysService_Operation.
  *
- *  Creates a new API key. NOTE: Key is a global resource; hence the only
- *  supported value for location is `global`.
+ *  Creates a new API key. The key string of the API key is included in the
+ *  response and can afterward only be retrieved through the `GetKeyString`
+ *  method. NOTE: Key is a global resource; hence the only supported value for
+ *  location is `global`.
  *
  *  @param object The @c GTLRApiKeysService_V2Key to include in the query.
  *  @param parent Required. The project in which the API key is created. The
@@ -167,8 +169,10 @@ FOUNDATION_EXTERN NSString * const kGTLRApiKeysServiceCheckExistingUsageSkip;
 
 /**
  *  Deletes an API key. Deleted key can be retrieved within 30 days of deletion.
- *  Afterward, key will be purged from the project. NOTE: Key is a global
- *  resource; hence the only supported value for location is `global`.
+ *  Afterward, key will be purged from the project. The key string of the API
+ *  key isn't included in the response and can only be retrieved through the
+ *  `GetKeyString` method. NOTE: Key is a global resource; hence the only
+ *  supported value for location is `global`.
  *
  *  Method: apikeys.projects.locations.keys.delete
  *
@@ -208,8 +212,10 @@ FOUNDATION_EXTERN NSString * const kGTLRApiKeysServiceCheckExistingUsageSkip;
  *  Fetches a @c GTLRApiKeysService_Operation.
  *
  *  Deletes an API key. Deleted key can be retrieved within 30 days of deletion.
- *  Afterward, key will be purged from the project. NOTE: Key is a global
- *  resource; hence the only supported value for location is `global`.
+ *  Afterward, key will be purged from the project. The key string of the API
+ *  key isn't included in the response and can only be retrieved through the
+ *  `GetKeyString` method. NOTE: Key is a global resource; hence the only
+ *  supported value for location is `global`.
  *
  *  @param name Required. The resource name of the API key to be deleted.
  *
@@ -262,7 +268,6 @@ FOUNDATION_EXTERN NSString * const kGTLRApiKeysServiceCheckExistingUsageSkip;
  *    @c kGTLRAuthScopeApiKeysService
  *    @c kGTLRAuthScopeApiKeysServiceCloudPlatform
  *    @c kGTLRAuthScopeApiKeysServiceCloudPlatformReadOnly
- *    @c kGTLRAuthScopeApiKeysServiceReadonly
  */
 @interface GTLRApiKeysServiceQuery_ProjectsLocationsKeysGetKeyString : GTLRApiKeysServiceQuery
 
@@ -340,8 +345,9 @@ FOUNDATION_EXTERN NSString * const kGTLRApiKeysServiceCheckExistingUsageSkip;
 
 /**
  *  Patches the modifiable fields of an API key. The key string of the API key
- *  isn't included in the response. NOTE: Key is a global resource; hence the
- *  only supported value for location is `global`.
+ *  isn't included in the response and can only be retrieved through the
+ *  `GetKeyString` method. NOTE: Key is a global resource; hence the only
+ *  supported value for location is `global`.
  *
  *  Method: apikeys.projects.locations.keys.patch
  *
@@ -393,8 +399,9 @@ FOUNDATION_EXTERN NSString * const kGTLRApiKeysServiceCheckExistingUsageSkip;
  *  Fetches a @c GTLRApiKeysService_Operation.
  *
  *  Patches the modifiable fields of an API key. The key string of the API key
- *  isn't included in the response. NOTE: Key is a global resource; hence the
- *  only supported value for location is `global`.
+ *  isn't included in the response and can only be retrieved through the
+ *  `GetKeyString` method. NOTE: Key is a global resource; hence the only
+ *  supported value for location is `global`.
  *
  *  @param object The @c GTLRApiKeysService_V2Key to include in the query.
  *  @param name Identifier. The resource name of the key. The `name` has the
@@ -411,8 +418,10 @@ FOUNDATION_EXTERN NSString * const kGTLRApiKeysServiceCheckExistingUsageSkip;
 @end
 
 /**
- *  Undeletes an API key which was deleted within 30 days. NOTE: Key is a global
- *  resource; hence the only supported value for location is `global`.
+ *  Undeletes an API key which was deleted within 30 days. The key string of the
+ *  API key isn't included in the response and can only be retrieved through the
+ *  `GetKeyString` method. NOTE: Key is a global resource; hence the only
+ *  supported value for location is `global`.
  *
  *  Method: apikeys.projects.locations.keys.undelete
  *
@@ -428,8 +437,10 @@ FOUNDATION_EXTERN NSString * const kGTLRApiKeysServiceCheckExistingUsageSkip;
 /**
  *  Fetches a @c GTLRApiKeysService_Operation.
  *
- *  Undeletes an API key which was deleted within 30 days. NOTE: Key is a global
- *  resource; hence the only supported value for location is `global`.
+ *  Undeletes an API key which was deleted within 30 days. The key string of the
+ *  API key isn't included in the response and can only be retrieved through the
+ *  `GetKeyString` method. NOTE: Key is a global resource; hence the only
+ *  supported value for location is `global`.
  *
  *  @param object The @c GTLRApiKeysService_V2UndeleteKeyRequest to include in
  *    the query.

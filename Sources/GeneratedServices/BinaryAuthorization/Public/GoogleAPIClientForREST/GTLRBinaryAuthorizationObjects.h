@@ -1734,8 +1734,8 @@ FOUNDATION_EXTERN NSString * const kGTLRBinaryAuthorization_VulnerabilityCheck_M
 @property(nonatomic, strong, nullable) GTLRBinaryAuthorization_Policy_KubernetesServiceAccountAdmissionRules *kubernetesServiceAccountAdmissionRules;
 
 /**
- *  Output only. The resource name, in the format `projects/ * /policy`. There
- *  is at most one policy per project.
+ *  Identifier. The resource name, in the format `projects/ * /policy`. There is
+ *  at most one policy per project.
  */
 @property(nonatomic, copy, nullable) NSString *name;
 

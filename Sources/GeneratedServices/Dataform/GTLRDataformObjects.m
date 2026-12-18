@@ -27,11 +27,21 @@ NSString * const kGTLRDataform_GitRemoteSettings_TokenStatus_NotFound = @"NOT_FO
 NSString * const kGTLRDataform_GitRemoteSettings_TokenStatus_TokenStatusUnspecified = @"TOKEN_STATUS_UNSPECIFIED";
 NSString * const kGTLRDataform_GitRemoteSettings_TokenStatus_Valid = @"VALID";
 
+// GTLRDataform_InvocationConfig.effectiveLineageEmissionMode
+NSString * const kGTLRDataform_InvocationConfig_EffectiveLineageEmissionMode_Disabled = @"DISABLED";
+NSString * const kGTLRDataform_InvocationConfig_EffectiveLineageEmissionMode_Enabled = @"ENABLED";
+NSString * const kGTLRDataform_InvocationConfig_EffectiveLineageEmissionMode_LineageEmissionModeUnspecified = @"LINEAGE_EMISSION_MODE_UNSPECIFIED";
+
 // GTLRDataform_InvocationConfig.executionMode
 NSString * const kGTLRDataform_InvocationConfig_ExecutionMode_AllExceptUnitTests = @"ALL_EXCEPT_UNIT_TESTS";
 NSString * const kGTLRDataform_InvocationConfig_ExecutionMode_Default = @"DEFAULT";
 NSString * const kGTLRDataform_InvocationConfig_ExecutionMode_ExecutionModeUnspecified = @"EXECUTION_MODE_UNSPECIFIED";
 NSString * const kGTLRDataform_InvocationConfig_ExecutionMode_UnitTestsOnly = @"UNIT_TESTS_ONLY";
+
+// GTLRDataform_InvocationConfig.lineageEmissionMode
+NSString * const kGTLRDataform_InvocationConfig_LineageEmissionMode_Disabled = @"DISABLED";
+NSString * const kGTLRDataform_InvocationConfig_LineageEmissionMode_Enabled = @"ENABLED";
+NSString * const kGTLRDataform_InvocationConfig_LineageEmissionMode_LineageEmissionModeUnspecified = @"LINEAGE_EMISSION_MODE_UNSPECIFIED";
 
 // GTLRDataform_InvocationConfig.queryPriority
 NSString * const kGTLRDataform_InvocationConfig_QueryPriority_Batch = @"BATCH";
@@ -247,7 +257,8 @@ NSString * const kGTLRDataform_WorkflowInvocationAction_State_Succeeded = @"SUCC
 @implementation GTLRDataform_CodeCompilationConfig
 @dynamic assertionSchema, builtinAssertionNamePrefix, databaseSuffix,
          defaultDatabase, defaultLocation, defaultNotebookRuntimeOptions,
-         defaultSchema, pipelineConfig, schemaSuffix, tablePrefix, vars;
+         defaultSchema, lineageEnabled, pipelineConfig, schemaSuffix,
+         tablePrefix, vars;
 @end
 
 
@@ -419,7 +430,7 @@ NSString * const kGTLRDataform_WorkflowInvocationAction_State_Succeeded = @"SUCC
 @implementation GTLRDataform_CompilationResultAction
 @dynamic assertion, bigqueryUnitTest, canonicalTarget, dataPreparation,
          declaration, filePath, internalMetadata, notebook, operations,
-         relation, target;
+         propertyGraph, relation, target;
 @end
 
 
@@ -758,6 +769,110 @@ NSString * const kGTLRDataform_WorkflowInvocationAction_State_Succeeded = @"SUCC
 
 // ----------------------------------------------------------------------------
 //
+//   GTLRDataform_GraphEdgeTable
+//
+
+@implementation GTLRDataform_GraphEdgeTable
+@dynamic dataSource, destination, edgeName, keys, labels, source;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"keys" : [NSString class],
+    @"labels" : [GTLRDataform_GraphLabel class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRDataform_GraphEndpoint
+//
+
+@implementation GTLRDataform_GraphEndpoint
+@dynamic edgeColumns, node, nodeColumns;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"edgeColumns" : [NSString class],
+    @"nodeColumns" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRDataform_GraphField
+//
+
+@implementation GTLRDataform_GraphField
+@dynamic descriptionProperty, expression, fieldName, synonyms;
+
++ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
+  return @{ @"descriptionProperty" : @"description" };
+}
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"synonyms" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRDataform_GraphLabel
+//
+
+@implementation GTLRDataform_GraphLabel
+@dynamic allColumns, descriptionProperty, excludedColumns, fields, isDefault,
+         labelName, synonyms;
+
++ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
+  return @{ @"descriptionProperty" : @"description" };
+}
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"excludedColumns" : [NSString class],
+    @"fields" : [GTLRDataform_GraphField class],
+    @"synonyms" : [NSString class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRDataform_GraphNodeTable
+//
+
+@implementation GTLRDataform_GraphNodeTable
+@dynamic dataSource, keys, labels, nodeName;
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"keys" : [NSString class],
+    @"labels" : [GTLRDataform_GraphLabel class]
+  };
+  return map;
+}
+
+@end
+
+
+// ----------------------------------------------------------------------------
+//
 //   GTLRDataform_IamPolicyOverrideView
 //
 
@@ -833,9 +948,10 @@ NSString * const kGTLRDataform_WorkflowInvocationAction_State_Succeeded = @"SUCC
 //
 
 @implementation GTLRDataform_InvocationConfig
-@dynamic concurrentActionsLimit, endUserAuthConfig, executionMode,
-         fullyRefreshIncrementalTablesEnabled, includedTags, includedTargets,
-         queryPriority, serviceAccount, transitiveDependenciesIncluded,
+@dynamic concurrentActionsLimit, effectiveLineageEmissionMode,
+         endUserAuthConfig, executionMode, fullyRefreshIncrementalTablesEnabled,
+         includedTags, includedTargets, lineageEmissionMode, queryPriority,
+         serviceAccount, transitiveDependenciesIncluded,
          transitiveDependentsIncluded;
 
 + (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
@@ -1339,6 +1455,31 @@ NSString * const kGTLRDataform_WorkflowInvocationAction_State_Succeeded = @"SUCC
 
 @implementation GTLRDataform_PrivateResourceMetadata
 @dynamic userScoped;
+@end
+
+
+// ----------------------------------------------------------------------------
+//
+//   GTLRDataform_PropertyGraph
+//
+
+@implementation GTLRDataform_PropertyGraph
+@dynamic dependencyTargets, descriptionProperty, disabled, edges, graphBody,
+         nodes;
+
++ (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
+  return @{ @"descriptionProperty" : @"description" };
+}
+
++ (NSDictionary<NSString *, Class> *)arrayPropertyToClassMap {
+  NSDictionary<NSString *, Class> *map = @{
+    @"dependencyTargets" : [GTLRDataform_Target class],
+    @"edges" : [GTLRDataform_GraphEdgeTable class],
+    @"nodes" : [GTLRDataform_GraphNodeTable class]
+  };
+  return map;
+}
+
 @end
 
 

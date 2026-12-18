@@ -1125,7 +1125,7 @@ NS_ASSUME_NONNULL_BEGIN
 @property(nonatomic, copy, nullable) NSString *email;
 
 /**
- *  Output only. The system-generated name of the provisioning config. This
+ *  Identifier. The system-generated name of the provisioning config. This
  *  follows the UUID format.
  */
 @property(nonatomic, copy, nullable) NSString *name;
@@ -1144,7 +1144,7 @@ NS_ASSUME_NONNULL_BEGIN
  *
  *  @param object The @c GTLRBareMetalSolution_ProvisioningConfig to include in
  *    the query.
- *  @param name Output only. The system-generated name of the provisioning
+ *  @param name Identifier. The system-generated name of the provisioning
  *    config. This follows the UUID format.
  *
  *  @return GTLRBareMetalSolutionQuery_ProjectsLocationsProvisioningConfigsPatch

@@ -75,6 +75,7 @@
 @class GTLRBigquery_DoubleHparamSearchSpace;
 @class GTLRBigquery_DoubleRange;
 @class GTLRBigquery_EncryptionConfiguration;
+@class GTLRBigquery_EndpointGenAiStats;
 @class GTLRBigquery_Entry;
 @class GTLRBigquery_ErrorProto;
 @class GTLRBigquery_EvaluationMetrics;
@@ -114,6 +115,7 @@
 @class GTLRBigquery_IndexPruningStats;
 @class GTLRBigquery_IndexUnusedReason;
 @class GTLRBigquery_InputDataChange;
+@class GTLRBigquery_InstalledPackage;
 @class GTLRBigquery_IntArray;
 @class GTLRBigquery_IntArrayHparamSearchSpace;
 @class GTLRBigquery_IntCandidates;
@@ -152,6 +154,7 @@
 @class GTLRBigquery_MetadataCacheStalenessInsight;
 @class GTLRBigquery_MetadataCacheStatistics;
 @class GTLRBigquery_MlStatistics;
+@class GTLRBigquery_ModalityTokenCount;
 @class GTLRBigquery_Model;
 @class GTLRBigquery_Model_Labels;
 @class GTLRBigquery_ModelDefinition;
@@ -191,6 +194,9 @@
 @class GTLRBigquery_RemoteFunctionOptions;
 @class GTLRBigquery_RemoteFunctionOptions_UserDefinedContext;
 @class GTLRBigquery_RemoteModelInfo;
+@class GTLRBigquery_Replica;
+@class GTLRBigquery_ReplicaOptions;
+@class GTLRBigquery_ResourcePolicyMember;
 @class GTLRBigquery_RestrictionConfig;
 @class GTLRBigquery_Routine;
 @class GTLRBigquery_RoutineBuildStatus;
@@ -202,6 +208,7 @@
 @class GTLRBigquery_ScriptOptions;
 @class GTLRBigquery_ScriptStackFrame;
 @class GTLRBigquery_ScriptStatistics;
+@class GTLRBigquery_SearchIndexingStats;
 @class GTLRBigquery_SearchStatistics;
 @class GTLRBigquery_SecureContext;
 @class GTLRBigquery_SecureContext_SecureParameterEntries;
@@ -261,6 +268,7 @@
 @class GTLRBigquery_TransactionInfo;
 @class GTLRBigquery_TransformColumn;
 @class GTLRBigquery_UserDefinedFunctionResource;
+@class GTLRBigquery_VectorSearchIndexingStats;
 @class GTLRBigquery_VectorSearchStatistics;
 @class GTLRBigquery_ViewDefinition;
 
@@ -555,7 +563,7 @@ FOUNDATION_EXTERN NSString * const kGTLRBigquery_ArimaSingleModelForecastingMetr
  */
 FOUNDATION_EXTERN NSString * const kGTLRBigquery_ArrowSerializationOptions_BufferCompression_CompressionUnspecified;
 /**
- *  LZ4 Frame (https://github.com/lz4/lz4/blob/dev/doc/lz4_Frame_format.md)
+ *  [LZ4 Frame](https://github.com/lz4/lz4/blob/dev/doc/lz4_Frame_format.md)
  *
  *  Value: "LZ4_FRAME"
  */
@@ -758,6 +766,28 @@ FOUNDATION_EXTERN NSString * const kGTLRBigquery_BigLakeConfiguration_FileFormat
 FOUNDATION_EXTERN NSString * const kGTLRBigquery_BigLakeConfiguration_FileFormat_Parquet;
 
 // ----------------------------------------------------------------------------
+// GTLRBigquery_BigLakeConfiguration.metadataExportMode
+
+/**
+ *  Async export mode.
+ *
+ *  Value: "ASYNC"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigquery_BigLakeConfiguration_MetadataExportMode_Async;
+/**
+ *  Manual metadata export.
+ *
+ *  Value: "MANUAL"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigquery_BigLakeConfiguration_MetadataExportMode_Manual;
+/**
+ *  No export type specified. This will default to ASYNC.
+ *
+ *  Value: "METADATA_EXPORT_MODE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigquery_BigLakeConfiguration_MetadataExportMode_MetadataExportModeUnspecified;
+
+// ----------------------------------------------------------------------------
 // GTLRBigquery_BigLakeConfiguration.tableFormat
 
 /**
@@ -922,6 +952,28 @@ FOUNDATION_EXTERN NSString * const kGTLRBigquery_DmlStatistics_FineGrainedDmlUnu
  *  Value: "TABLE_NOT_ENROLLED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRBigquery_DmlStatistics_FineGrainedDmlUnusedReason_TableNotEnrolled;
+
+// ----------------------------------------------------------------------------
+// GTLRBigquery_EndpointGenAiStats.trafficType
+
+/**
+ *  Type for Pay-As-You-Go traffic.
+ *
+ *  Value: "ON_DEMAND"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigquery_EndpointGenAiStats_TrafficType_OnDemand;
+/**
+ *  Type for Provisioned Throughput traffic.
+ *
+ *  Value: "PROVISIONED_THROUGHPUT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigquery_EndpointGenAiStats_TrafficType_ProvisionedThroughput;
+/**
+ *  Unspecified request traffic type.
+ *
+ *  Value: "TRAFFIC_TYPE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigquery_EndpointGenAiStats_TrafficType_TrafficTypeUnspecified;
 
 // ----------------------------------------------------------------------------
 // GTLRBigquery_ExplainQueryStage.computeMode
@@ -1868,6 +1920,46 @@ FOUNDATION_EXTERN NSString * const kGTLRBigquery_MlStatistics_TrainingType_Singl
 FOUNDATION_EXTERN NSString * const kGTLRBigquery_MlStatistics_TrainingType_TrainingTypeUnspecified;
 
 // ----------------------------------------------------------------------------
+// GTLRBigquery_ModalityTokenCount.modality
+
+/**
+ *  Audio.
+ *
+ *  Value: "AUDIO"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigquery_ModalityTokenCount_Modality_Audio;
+/**
+ *  Document, e.g. PDF.
+ *
+ *  Value: "DOCUMENT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigquery_ModalityTokenCount_Modality_Document;
+/**
+ *  Image.
+ *
+ *  Value: "IMAGE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigquery_ModalityTokenCount_Modality_Image;
+/**
+ *  Unspecified modality.
+ *
+ *  Value: "MODALITY_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigquery_ModalityTokenCount_Modality_ModalityUnspecified;
+/**
+ *  Plain text.
+ *
+ *  Value: "TEXT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigquery_ModalityTokenCount_Modality_Text;
+/**
+ *  Video.
+ *
+ *  Value: "VIDEO"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigquery_ModalityTokenCount_Modality_Video;
+
+// ----------------------------------------------------------------------------
 // GTLRBigquery_Model.modelType
 
 /**
@@ -2104,8 +2196,8 @@ FOUNDATION_EXTERN NSString * const kGTLRBigquery_QueryRequest_JobCreationMode_Jo
 // GTLRBigquery_QueryRequest.queryResultsFormat
 
 /**
- *  Arrow is a standard open source column-based message format. See
- *  https://arrow.apache.org/ for more details.
+ *  Arrow is a standard open source column-based message format. See the Apache
+ *  Arrow documentation for more details.
  *
  *  Value: "ARROW"
  */
@@ -2161,6 +2253,52 @@ FOUNDATION_EXTERN NSString * const kGTLRBigquery_RemoteModelInfo_RemoteServiceTy
  *  Value: "REMOTE_SERVICE_TYPE_UNSPECIFIED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRBigquery_RemoteModelInfo_RemoteServiceType_RemoteServiceTypeUnspecified;
+
+// ----------------------------------------------------------------------------
+// GTLRBigquery_Replica.replicaState
+
+/**
+ *  The replica where the new primary is going to be. At most one replica can
+ *  have this value, and it's only present when the dataset has a primary switch
+ *  in progress.
+ *
+ *  Value: "ASSIGNED_PRIMARY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigquery_Replica_ReplicaState_AssignedPrimary;
+/**
+ *  The replica is not queryable yet since it's still backfilling.
+ *
+ *  Value: "BACKFILLING"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigquery_Replica_ReplicaState_Backfilling;
+/**
+ *  The replica that was previously the primary, but is no longer assigned as
+ *  the primary. All routing still goes to this replica, but it is no longer
+ *  writable. Only set on the old primary during a primary switch. At most one
+ *  replica at any moment can have this value.
+ *
+ *  Value: "PREVIOUSLY_ASSIGNED_PRIMARY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigquery_Replica_ReplicaState_PreviouslyAssignedPrimary;
+/**
+ *  The replica is the primary. All routing by default goes to the primary, and
+ *  only the primary is writable.
+ *
+ *  Value: "PRIMARY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigquery_Replica_ReplicaState_Primary;
+/**
+ *  Should never be set.
+ *
+ *  Value: "REPLICA_STATE_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigquery_Replica_ReplicaState_ReplicaStateUnspecified;
+/**
+ *  The replica is the secondary and is read-only.
+ *
+ *  Value: "SECONDARY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigquery_Replica_ReplicaState_Secondary;
 
 // ----------------------------------------------------------------------------
 // GTLRBigquery_RestrictionConfig.type
@@ -4607,7 +4745,8 @@ FOUNDATION_EXTERN NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsa
 
 
 /**
- *  Arrow RecordBatch. This feature is not yet available.
+ *  Arrow RecordBatch.
+ *  [Preview](https://cloud.google.com/products/#product-launch-stages)
  */
 @interface GTLRBigquery_ArrowRecordBatch : GTLRObject
 
@@ -4627,8 +4766,8 @@ FOUNDATION_EXTERN NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsa
  *  https://arrow.apache.org/docs/python/api/datatypes.html and serialized to
  *  bytes using IPC:
  *  https://arrow.apache.org/docs/format/Columnar.html#serialization-and-interprocess-communication-ipc
- *  See code samples on how this message can be deserialized. This feature is
- *  not yet available.
+ *  See code samples on how this message can be deserialized.
+ *  [Preview](https://cloud.google.com/products/#product-launch-stages)
  */
 @interface GTLRBigquery_ArrowSchema : GTLRObject
 
@@ -4644,8 +4783,8 @@ FOUNDATION_EXTERN NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsa
 
 
 /**
- *  Contains options specific to Arrow Serialization. This feature is not yet
- *  available.
+ *  Contains options specific to Arrow Serialization.
+ *  [Preview](https://cloud.google.com/products/#product-launch-stages)
  */
 @interface GTLRBigquery_ArrowSerializationOptions : GTLRObject
 
@@ -4657,9 +4796,9 @@ FOUNDATION_EXTERN NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsa
  *        If unspecified no compression will be used. (Value:
  *        "COMPRESSION_UNSPECIFIED")
  *    @arg @c kGTLRBigquery_ArrowSerializationOptions_BufferCompression_Lz4Frame
- *        LZ4 Frame
- *        (https://github.com/lz4/lz4/blob/dev/doc/lz4_Frame_format.md) (Value:
- *        "LZ4_FRAME")
+ *        [LZ4
+ *        Frame](https://github.com/lz4/lz4/blob/dev/doc/lz4_Frame_format.md)
+ *        (Value: "LZ4_FRAME")
  *    @arg @c kGTLRBigquery_ArrowSerializationOptions_BufferCompression_Zstd
  *        Zstandard compression. (Value: "ZSTD")
  */
@@ -4920,6 +5059,20 @@ FOUNDATION_EXTERN NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsa
 @property(nonatomic, copy, nullable) NSString *fileFormat;
 
 /**
+ *  Optional. The type of Metadata Export for BigLake Managed Tables.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRBigquery_BigLakeConfiguration_MetadataExportMode_Async Async
+ *        export mode. (Value: "ASYNC")
+ *    @arg @c kGTLRBigquery_BigLakeConfiguration_MetadataExportMode_Manual
+ *        Manual metadata export. (Value: "MANUAL")
+ *    @arg @c kGTLRBigquery_BigLakeConfiguration_MetadataExportMode_MetadataExportModeUnspecified
+ *        No export type specified. This will default to ASYNC. (Value:
+ *        "METADATA_EXPORT_MODE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *metadataExportMode;
+
+/**
  *  Optional. The fully qualified location prefix of the external folder where
  *  table data is stored. The '*' wildcard character is not allowed. The URI
  *  should be in the format `gs://bucket/path_to_table/`
@@ -4936,6 +5089,12 @@ FOUNDATION_EXTERN NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsa
  *        Default Value. (Value: "TABLE_FORMAT_UNSPECIFIED")
  */
 @property(nonatomic, copy, nullable) NSString *tableFormat;
+
+/**
+ *  Optional. The format version of the table. ICEBERG supported format
+ *  versions: "2" (Default), "3".
+ */
+@property(nonatomic, copy, nullable) NSString *tableFormatVersion;
 
 @end
 
@@ -5987,6 +6146,14 @@ FOUNDATION_EXTERN NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsa
  */
 @property(nonatomic, strong, nullable) GTLRBigquery_ExternalDatasetReference *externalDatasetReference;
 
+/**
+ *  Optional. The failover reservation associated with the dataset, in
+ *  regionless format. For example, `{admin_project}.{failover_reservation}`. To
+ *  learn about failover reservations, see [Managed disaster recovery
+ *  overview](https://cloud.google.com/bigquery/docs/managed-disaster-recovery#overview).
+ */
+@property(nonatomic, copy, nullable) NSString *failoverReservationId;
+
 /** Optional. A descriptive name for the dataset. */
 @property(nonatomic, copy, nullable) NSString *friendlyName;
 
@@ -6058,6 +6225,12 @@ FOUNDATION_EXTERN NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsa
  *  Uses NSNumber of longLongValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *maxTimeTravelHours;
+
+/**
+ *  Optional. The list of replicas in a cross region replicated or disaster
+ *  recovery dataset.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRBigquery_Replica *> *replicas;
 
 /**
  *  Optional. The [tags](https://cloud.google.com/bigquery/docs/tags) attached
@@ -6749,6 +6922,63 @@ FOUNDATION_EXTERN NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsa
  *  with your project requires access to this encryption key.
  */
 @property(nonatomic, copy, nullable) NSString *kmsKeyName;
+
+@end
+
+
+/**
+ *  GenAi stats for a single model endpoint and traffic type.
+ */
+@interface GTLRBigquery_EndpointGenAiStats : GTLRObject
+
+/**
+ *  List of modalities that were cached in the request input. There will be one
+ *  ModalityTokenCount per modality and hence cache_tokens_details will be at
+ *  most size N where N is the number of supported modalities.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRBigquery_ModalityTokenCount *> *cacheTokensDetails;
+
+/**
+ *  List of modalities that were returned in the response. There will be one
+ *  ModalityTokenCount per modality and hence candidates_tokens_details will be
+ *  at most size N where N is the number of supported modalities.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRBigquery_ModalityTokenCount *> *candidatesTokensDetails;
+
+/**
+ *  Name of model endpoint that returns token information. e.g.
+ *  gemini-2.0-flash, text-embedding-004, etc
+ */
+@property(nonatomic, copy, nullable) NSString *endpoint;
+
+/**
+ *  List of modalities that were processed in the request input. There will be
+ *  one ModalityTokenCount per modality and hence prompt_tokens_details will be
+ *  at most size N where N is the number of supported modalities.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRBigquery_ModalityTokenCount *> *promptTokensDetails;
+
+/**
+ *  Total number of tokens present in thoughts output.
+ *
+ *  Uses NSNumber of longLongValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *thoughtsTokenCount;
+
+/**
+ *  Traffic type. This shows whether a request consumes Pay-As-You-Go or
+ *  Provisioned Throughput quota.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRBigquery_EndpointGenAiStats_TrafficType_OnDemand Type for
+ *        Pay-As-You-Go traffic. (Value: "ON_DEMAND")
+ *    @arg @c kGTLRBigquery_EndpointGenAiStats_TrafficType_ProvisionedThroughput
+ *        Type for Provisioned Throughput traffic. (Value:
+ *        "PROVISIONED_THROUGHPUT")
+ *    @arg @c kGTLRBigquery_EndpointGenAiStats_TrafficType_TrafficTypeUnspecified
+ *        Unspecified request traffic type. (Value: "TRAFFIC_TYPE_UNSPECIFIED")
+ */
+@property(nonatomic, copy, nullable) NSString *trafficType;
 
 @end
 
@@ -7834,6 +8064,13 @@ FOUNDATION_EXTERN NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsa
  */
 @interface GTLRBigquery_GenAiStats : GTLRObject
 
+/**
+ *  List of GenAiStats for the query job. Each item in the list represents the
+ *  token consumption for each model endpoint and traffic type that the query
+ *  was inferencing against. We only reports up to 50 items.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRBigquery_EndpointGenAiStats *> *endpointStats;
+
 /** Job level error stats across all GenAi functions */
 @property(nonatomic, strong, nullable) GTLRBigquery_GenAiErrorStats *errorStats;
 
@@ -8584,6 +8821,28 @@ FOUNDATION_EXTERN NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsa
  *  Uses NSNumber of floatValue.
  */
 @property(nonatomic, strong, nullable) NSNumber *recordsReadDiffPercentage;
+
+@end
+
+
+/**
+ *  Information about a package installed in the routine execution environment.
+ */
+@interface GTLRBigquery_InstalledPackage : GTLRObject
+
+/** Output only. The name of the installed package. */
+@property(nonatomic, copy, nullable) NSString *name;
+
+/**
+ *  Output only. The source repository from which this package was installed.
+ *  Populated only when the package was installed from an additional package
+ *  repository. E.g.
+ *  'https://my-region-python.pkg.dev/my-project/my-repo/simple'
+ */
+@property(nonatomic, copy, nullable) NSString *sourceRepository;
+
+/** Output only. The version of the installed package. */
+@property(nonatomic, copy, nullable) NSString *version;
 
 @end
 
@@ -9744,6 +10003,16 @@ FOUNDATION_EXTERN NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsa
  */
 @property(nonatomic, copy, nullable) NSString *operationType;
 
+/**
+ *  Optional. Optional. Indicates whether to recover a table from fail-safe
+ *  storage when copying from a source table with a time-travel decorator
+ *  (`table\@`). Only supported for single-region `COPY` operations
+ *  (`operation_type` is `COPY` or `OPERATION_TYPE_UNSPECIFIED`).
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *recoverFromFailsafeStorage;
+
 /** [Pick one] Source table to copy. */
 @property(nonatomic, strong, nullable) GTLRBigquery_TableReference *sourceTable;
 
@@ -10313,6 +10582,9 @@ FOUNDATION_EXTERN NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsa
  */
 @property(nonatomic, strong, nullable) GTLRBigquery_TableSchema *schema;
 
+/** Output only. Search indexing specific statistics. */
+@property(nonatomic, strong, nullable) GTLRBigquery_SearchIndexingStats *searchIndexingStats;
+
 /** Output only. Search query specific statistics. */
 @property(nonatomic, strong, nullable) GTLRBigquery_SearchStatistics *searchStatistics;
 
@@ -10556,6 +10828,9 @@ FOUNDATION_EXTERN NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsa
  *  during a dry run validation.
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRBigquery_QueryParameter *> *undeclaredQueryParameters;
+
+/** Output only. Vector Search indexing specific statistics. */
+@property(nonatomic, strong, nullable) GTLRBigquery_VectorSearchIndexingStats *vectorSearchIndexingStats;
 
 /** Output only. Vector Search query specific statistics. */
 @property(nonatomic, strong, nullable) GTLRBigquery_VectorSearchStatistics *vectorSearchStatistics;
@@ -11279,6 +11554,40 @@ FOUNDATION_EXTERN NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsa
  *        Unspecified training type. (Value: "TRAINING_TYPE_UNSPECIFIED")
  */
 @property(nonatomic, copy, nullable) NSString *trainingType;
+
+@end
+
+
+/**
+ *  Modality token count for a single modality.
+ */
+@interface GTLRBigquery_ModalityTokenCount : GTLRObject
+
+/**
+ *  The modality associated with this token count.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRBigquery_ModalityTokenCount_Modality_Audio Audio. (Value:
+ *        "AUDIO")
+ *    @arg @c kGTLRBigquery_ModalityTokenCount_Modality_Document Document, e.g.
+ *        PDF. (Value: "DOCUMENT")
+ *    @arg @c kGTLRBigquery_ModalityTokenCount_Modality_Image Image. (Value:
+ *        "IMAGE")
+ *    @arg @c kGTLRBigquery_ModalityTokenCount_Modality_ModalityUnspecified
+ *        Unspecified modality. (Value: "MODALITY_UNSPECIFIED")
+ *    @arg @c kGTLRBigquery_ModalityTokenCount_Modality_Text Plain text. (Value:
+ *        "TEXT")
+ *    @arg @c kGTLRBigquery_ModalityTokenCount_Modality_Video Video. (Value:
+ *        "VIDEO")
+ */
+@property(nonatomic, copy, nullable) NSString *modality;
+
+/**
+ *  Number of tokens.
+ *
+ *  Uses NSNumber of longLongValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *tokenCount;
 
 @end
 
@@ -12053,10 +12362,28 @@ FOUNDATION_EXTERN NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsa
 @interface GTLRBigquery_PythonOptions : GTLRObject
 
 /**
+ *  Optional. Fully qualified name of the connection whose service account will
+ *  be used to authenticate to private package repositories during build-time.
+ *  Format:
+ *  "projects/{project_id}/locations/{location_id}/connections/{connection_id}"
+ */
+@property(nonatomic, copy, nullable) NSString *buildConnection;
+
+/**
  *  Required. The name of the function defined in Python code as the entry point
  *  when the Python UDF is invoked.
  */
 @property(nonatomic, copy, nullable) NSString *entryPoint;
+
+/**
+ *  Optional. The list of additional package repositories to search when
+ *  resolving Python packages. These repositories are searched in addition to
+ *  the default public PyPI. Only repositories hosted in Artifact Registry
+ *  (.pkg.dev) are supported. Only pre-compiled Wheel (.whl) packages are
+ *  supported from these repositories. E.g.
+ *  ['https://my-region-python.pkg.dev/my-project/my-repo/simple']
+ */
+@property(nonatomic, strong, nullable) NSArray<NSString *> *extraPackageRepositories;
 
 /**
  *  Optional. A list of Python package names along with versions to be
@@ -12360,17 +12687,18 @@ FOUNDATION_EXTERN NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsa
 
 /**
  *  Optional. The query results format. If the value is anything other than
- *  `STRUCT_ENCODING` or unspecified: * The schema of the results will be
- *  provided in `QueryResponse.results_schema` field. * The results of the first
- *  page will be provided in `QueryResponse.results` field. * The
- *  `QueryResponse.rows` will not be populated. * The `QueryResponse.schema` for
- *  `QueryResponse.rows` will also not be populated since it is the schema of
- *  the `QueryResponse.rows`. This feature is not yet available.
+ *  `STRUCT_ENCODING` or unspecified: * The schema of the results is provided in
+ *  the `QueryResponse.results_schema` field. * The results of the first page
+ *  are provided in the `QueryResponse.results` field. * The
+ *  `QueryResponse.rows` is not populated. * The `QueryResponse.schema` for
+ *  `QueryResponse.rows` is not populated since it is the schema of the
+ *  `QueryResponse.rows`.
+ *  [Preview](https://cloud.google.com/products/#product-launch-stages)
  *
  *  Likely values:
  *    @arg @c kGTLRBigquery_QueryRequest_QueryResultsFormat_Arrow Arrow is a
- *        standard open source column-based message format. See
- *        https://arrow.apache.org/ for more details. (Value: "ARROW")
+ *        standard open source column-based message format. See the Apache Arrow
+ *        documentation for more details. (Value: "ARROW")
  *    @arg @c kGTLRBigquery_QueryRequest_QueryResultsFormat_QueryResultsFormatUnspecified
  *        If unspecified it will default to struct `QueryResponse.rows`
  *        (`STRUCT_ENCODING`) (Value: "QUERY_RESULTS_FORMAT_UNSPECIFIED")
@@ -12583,7 +12911,8 @@ FOUNDATION_EXTERN NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsa
 
 /**
  *  Output only. The number of rows out of `total_rows` returned in this
- *  response. This feature is not yet available.
+ *  response.
+ *  [Preview](https://cloud.google.com/products/#product-launch-stages)
  *
  *  Uses NSNumber of longLongValue.
  */
@@ -13166,6 +13495,142 @@ FOUNDATION_EXTERN NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsa
 
 
 /**
+ *  The replica metadata of the dataset. If the dataset has two or more
+ *  replicas, it's considered a cross-region replicated (CRR) dataset.
+ */
+@interface GTLRBigquery_Replica : GTLRObject
+
+/**
+ *  Output only. The time when the backfill was completed and the replica is
+ *  ready to use.
+ */
+@property(nonatomic, strong, nullable) GTLRDateTime *backfillCompletionTime;
+
+/**
+ *  Output only. The timestamp when the replica was created. For any dataset's
+ *  first replica, this matches the dataset's `creation_time`.
+ */
+@property(nonatomic, strong, nullable) GTLRDateTime *creationTime;
+
+/**
+ *  Output only. The failover reservation resource name for the replica's region
+ *  if this replica is used for disaster recovery (DR). Fully-qualified format,
+ *  for example:
+ *  "projects/{project}/locations/{location}/reservations/{reservation}". The
+ *  location portion of the format is uppercase if "US" or "EU", otherwise a
+ *  lowercase cloud region like "asia-northeast1".
+ */
+@property(nonatomic, copy, nullable) NSString *failoverReservationUri;
+
+/**
+ *  Required. The user-visible string identifier for this dataset replica. For
+ *  example, `us-east4-replica`.
+ *
+ *  identifier property maps to 'id' in JSON (to avoid Objective C's 'id').
+ */
+@property(nonatomic, copy, nullable) NSString *identifier;
+
+/**
+ *  Required. The logical BigQuery region where this replica is located. This is
+ *  uppercase if "US" or "EU", otherwise a lowercase cloud region like
+ *  "asia-northeast1". For more information, see [Dataset
+ *  locations](https://cloud.google.com/bigquery/docs/locations).
+ */
+@property(nonatomic, copy, nullable) NSString *location;
+
+/**
+ *  Output only. After a new primary assignment is made, this is the time that
+ *  the dataset's data has been fully replicated to the replica, and after which
+ *  the system uses current reads in the new primary replica.
+ */
+@property(nonatomic, strong, nullable) GTLRDateTime *primaryAssignmentCompletionTime;
+
+/**
+ *  Output only. The time at which the replica was assigned primary. Only one
+ *  replica has this field populated at any point.
+ */
+@property(nonatomic, strong, nullable) GTLRDateTime *primaryAssignmentTime;
+
+/**
+ *  Optional. Contains modification options for the replica, such as setting a
+ *  Cloud KMS key.
+ */
+@property(nonatomic, strong, nullable) GTLRBigquery_ReplicaOptions *replicaOptions;
+
+/**
+ *  Output only. The current replication state of the replica.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRBigquery_Replica_ReplicaState_AssignedPrimary The replica
+ *        where the new primary is going to be. At most one replica can have
+ *        this value, and it's only present when the dataset has a primary
+ *        switch in progress. (Value: "ASSIGNED_PRIMARY")
+ *    @arg @c kGTLRBigquery_Replica_ReplicaState_Backfilling The replica is not
+ *        queryable yet since it's still backfilling. (Value: "BACKFILLING")
+ *    @arg @c kGTLRBigquery_Replica_ReplicaState_PreviouslyAssignedPrimary The
+ *        replica that was previously the primary, but is no longer assigned as
+ *        the primary. All routing still goes to this replica, but it is no
+ *        longer writable. Only set on the old primary during a primary switch.
+ *        At most one replica at any moment can have this value. (Value:
+ *        "PREVIOUSLY_ASSIGNED_PRIMARY")
+ *    @arg @c kGTLRBigquery_Replica_ReplicaState_Primary The replica is the
+ *        primary. All routing by default goes to the primary, and only the
+ *        primary is writable. (Value: "PRIMARY")
+ *    @arg @c kGTLRBigquery_Replica_ReplicaState_ReplicaStateUnspecified Should
+ *        never be set. (Value: "REPLICA_STATE_UNSPECIFIED")
+ *    @arg @c kGTLRBigquery_Replica_ReplicaState_Secondary The replica is the
+ *        secondary and is read-only. (Value: "SECONDARY")
+ */
+@property(nonatomic, copy, nullable) NSString *replicaState;
+
+@end
+
+
+/**
+ *  Options set by the user when creating the replica. These include
+ *  region-specific dataset values, for example default KMS key name. When a
+ *  resource is replicated, the destination region's replica contains values
+ *  that should be overwritten in the destination region.
+ */
+@interface GTLRBigquery_ReplicaOptions : GTLRObject
+
+/**
+ *  Optional. The default Cloud KMS encryption key resource name for the
+ *  replica.
+ */
+@property(nonatomic, copy, nullable) NSString *defaultKmsKeyName;
+
+@end
+
+
+/**
+ *  Output-only policy member strings of a Google Cloud resource's built-in
+ *  identity.
+ */
+@interface GTLRBigquery_ResourcePolicyMember : GTLRObject
+
+/**
+ *  Output only. IAM policy binding member referring to a Google Cloud resource
+ *  by user-assigned name (https://google.aip.dev/122). If a resource is deleted
+ *  and recreated with the same name, the binding will be applicable to the new
+ *  resource. Example:
+ *  `principal://parametermanager.googleapis.com/projects/12345/name/locations/us-central1-a/parameters/my-parameter`
+ */
+@property(nonatomic, copy, nullable) NSString *iamPolicyNamePrincipal;
+
+/**
+ *  Output only. IAM policy binding member referring to a Google Cloud resource
+ *  by system-assigned unique identifier (https://google.aip.dev/148#uid). If a
+ *  resource is deleted and recreated with the same name, the binding will not
+ *  be applicable to the new resource Example:
+ *  `principal://parametermanager.googleapis.com/projects/12345/uid/locations/us-central1-a/parameters/a918fed5`
+ */
+@property(nonatomic, copy, nullable) NSString *iamPolicyUidPrincipal;
+
+@end
+
+
+/**
  *  GTLRBigquery_RestrictionConfig
  */
 @interface GTLRBigquery_RestrictionConfig : GTLRObject
@@ -13442,6 +13907,12 @@ FOUNDATION_EXTERN NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsa
  */
 @property(nonatomic, strong, nullable) NSNumber *imageSizeBytes;
 
+/**
+ *  Output only. The list of installed packages in the routine's execution
+ *  environment. Populated only after the build succeeds.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRBigquery_InstalledPackage *> *installedPackages;
+
 @end
 
 
@@ -13697,6 +14168,23 @@ FOUNDATION_EXTERN NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsa
  *  first, the primary script is last. Never empty.
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRBigquery_ScriptStackFrame *> *stackFrames;
+
+@end
+
+
+/**
+ *  Statistics for a search indexing job. Populated as part of JobStatistics2.
+ */
+@interface GTLRBigquery_SearchIndexingStats : GTLRObject
+
+/**
+ *  Output only. The base table for which the search index is being created or
+ *  refreshed.
+ */
+@property(nonatomic, strong, nullable) GTLRBigquery_TableReference *baseTable;
+
+/** Output only. The name of the search index. */
+@property(nonatomic, copy, nullable) NSString *indexName;
 
 @end
 
@@ -14709,6 +15197,13 @@ FOUNDATION_EXTERN NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsa
  *  partitioned tables. For other table formats, this is an output only field.
  */
 @property(nonatomic, strong, nullable) GTLRBigquery_PartitioningDefinition *partitionDefinition;
+
+/**
+ *  Output only. Contains the resource identity token of the view that users can
+ *  use to include in their policy bindings for authorization. This should be
+ *  set only for views.
+ */
+@property(nonatomic, strong, nullable) GTLRBigquery_ResourcePolicyMember *policyMember;
 
 /** If specified, configures range partitioning for this table. */
 @property(nonatomic, strong, nullable) GTLRBigquery_RangePartitioning *rangePartitioning;
@@ -16831,6 +17326,24 @@ FOUNDATION_EXTERN NSString * const kGTLRBigquery_VectorSearchStatistics_IndexUsa
  *  (gs://bucket/path).
  */
 @property(nonatomic, copy, nullable) NSString *resourceUri;
+
+@end
+
+
+/**
+ *  Statistics for a vector search indexing job. Populated as part of
+ *  JobStatistics2.
+ */
+@interface GTLRBigquery_VectorSearchIndexingStats : GTLRObject
+
+/**
+ *  Output only. The base table for which the vector index is being created or
+ *  refreshed.
+ */
+@property(nonatomic, strong, nullable) GTLRBigquery_TableReference *baseTable;
+
+/** Output only. The name of the vector index. */
+@property(nonatomic, copy, nullable) NSString *indexName;
 
 @end
 

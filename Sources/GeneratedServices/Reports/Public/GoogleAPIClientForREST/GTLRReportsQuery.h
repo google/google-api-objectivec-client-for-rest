@@ -125,7 +125,8 @@ FOUNDATION_EXTERN NSString * const kGTLRReportsApplicationNameContacts;
 FOUNDATION_EXTERN NSString * const kGTLRReportsApplicationNameContextAwareAccess;
 /**
  *  The Data Migration application's activity reports return information about
- *  various types of data migration activity events.
+ *  various types of [Data Migration activity
+ *  events](https://developers.google.com/workspace/admin/reports/v1/appendix/activity/data-migration).
  *
  *  Value: "data_migration"
  */
@@ -486,7 +487,9 @@ FOUNDATION_EXTERN NSString * const kGTLRReportsEntityTypeGplusCommunities;
  *        events. (Value: "tasks")
  *    @arg @c kGTLRReportsApplicationNameDataMigration The Data Migration
  *        application's activity reports return information about various types
- *        of data migration activity events. (Value: "data_migration")
+ *        of [Data Migration activity
+ *        events](https://developers.google.com/workspace/admin/reports/v1/appendix/activity/data-migration).
+ *        (Value: "data_migration")
  *    @arg @c kGTLRReportsApplicationNameMeetHardware The Meet Hardware
  *        application's activity reports return information about various types
  *        of Meet Hardware activity events. (Value: "meet_hardware")
@@ -846,7 +849,9 @@ FOUNDATION_EXTERN NSString * const kGTLRReportsEntityTypeGplusCommunities;
  *        events. (Value: "tasks")
  *    @arg @c kGTLRReportsApplicationNameDataMigration The Data Migration
  *        application's activity reports return information about various types
- *        of data migration activity events. (Value: "data_migration")
+ *        of [Data Migration activity
+ *        events](https://developers.google.com/workspace/admin/reports/v1/appendix/activity/data-migration).
+ *        (Value: "data_migration")
  *    @arg @c kGTLRReportsApplicationNameMeetHardware The Meet Hardware
  *        application's activity reports return information about various types
  *        of Meet Hardware activity events. (Value: "meet_hardware")

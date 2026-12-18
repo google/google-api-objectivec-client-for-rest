@@ -238,6 +238,10 @@ let package = Package(
             targets: ["GoogleAPIClientForREST_BusinessProfilePerformance"]
         ),
         .library(
+            name: "GoogleAPIClientForREST_BusinessProfileReviews",
+            targets: ["GoogleAPIClientForREST_BusinessProfileReviews"]
+        ),
+        .library(
             name: "GoogleAPIClientForREST_Calendar",
             targets: ["GoogleAPIClientForREST_Calendar"]
         ),
@@ -1242,6 +1246,10 @@ let package = Package(
             targets: ["GoogleAPIClientForREST_Walletobjects"]
         ),
         .library(
+            name: "GoogleAPIClientForREST_Weather",
+            targets: ["GoogleAPIClientForREST_Weather"]
+        ),
+        .library(
             name: "GoogleAPIClientForREST_WebContentPublisher",
             targets: ["GoogleAPIClientForREST_WebContentPublisher"]
         ),
@@ -1648,6 +1656,12 @@ let package = Package(
             name: "GoogleAPIClientForREST_BusinessProfilePerformance",
             dependencies: ["GoogleAPIClientForRESTCore"],
             path: "Sources/GeneratedServices/BusinessProfilePerformance",
+            publicHeadersPath: "Public"
+        ),
+        .target(
+            name: "GoogleAPIClientForREST_BusinessProfileReviews",
+            dependencies: ["GoogleAPIClientForRESTCore"],
+            path: "Sources/GeneratedServices/BusinessProfileReviews",
             publicHeadersPath: "Public"
         ),
         .target(
@@ -3154,6 +3168,12 @@ let package = Package(
             name: "GoogleAPIClientForREST_Walletobjects",
             dependencies: ["GoogleAPIClientForRESTCore"],
             path: "Sources/GeneratedServices/Walletobjects",
+            publicHeadersPath: "Public"
+        ),
+        .target(
+            name: "GoogleAPIClientForREST_Weather",
+            dependencies: ["GoogleAPIClientForRESTCore"],
+            path: "Sources/GeneratedServices/Weather",
             publicHeadersPath: "Public"
         ),
         .target(

@@ -248,6 +248,49 @@ NS_ASSUME_NONNULL_BEGIN
 @end
 
 /**
+ *  Lists phone numbers allocated to a single ContactCenter.
+ *
+ *  Method: contactcenteraiplatform.projects.locations.contactCenters.phoneNumbers.list
+ *
+ *  Authorization scope(s):
+ *    @c kGTLRAuthScopeCCAIPlatformCloudPlatform
+ */
+@interface GTLRCCAIPlatformQuery_ProjectsLocationsContactCentersPhoneNumbersList : GTLRCCAIPlatformQuery
+
+/**
+ *  Optional. Requested page size. The maximum value is 1000; values above 1000
+ *  will be coerced to 1000. If unspecified, the default page size is 500.
+ */
+@property(nonatomic, assign) NSInteger pageSize;
+
+/** Optional. Page token from a previous ListPhoneNumbers call. */
+@property(nonatomic, copy, nullable) NSString *pageToken;
+
+/**
+ *  Required. The parent ContactCenter resource name. Format:
+ *  projects/{project}/locations/{location}/contactCenters/{contact_center}
+ */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  Fetches a @c GTLRCCAIPlatform_ListPhoneNumbersResponse.
+ *
+ *  Lists phone numbers allocated to a single ContactCenter.
+ *
+ *  @param parent Required. The parent ContactCenter resource name. Format:
+ *    projects/{project}/locations/{location}/contactCenters/{contact_center}
+ *
+ *  @return GTLRCCAIPlatformQuery_ProjectsLocationsContactCentersPhoneNumbersList
+ *
+ *  @note Automatic pagination will be done when @c shouldFetchNextPages is
+ *        enabled. See @c shouldFetchNextPages on @c GTLRService for more
+ *        information.
+ */
++ (instancetype)queryWithParent:(NSString *)parent;
+
+@end
+
+/**
  *  Generates shifts constrained by various parameters.
  *
  *  Method: contactcenteraiplatform.projects.locations.generateShifts

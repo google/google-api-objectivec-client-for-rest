@@ -37,13 +37,27 @@ NS_ASSUME_NONNULL_BEGIN
  */
 FOUNDATION_EXTERN NSString * const kGTLRBigqueryDatasetViewAcl;
 /**
- *  The default value. Default to the FULL view.
+ *  View both dataset metadata and ACL information.
+ *
+ *  Value: "BASIC"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigqueryDatasetViewBasic;
+/**
+ *  Includes everything from the BASIC view plus basic replication metadata,
+ *  excluding fields that require cross-region requests.
+ *
+ *  Value: "BASIC_REPLICA_METADATA_VIEW"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRBigqueryDatasetViewBasicReplicaMetadataView;
+/**
+ *  The default value. Defaults to the BASIC view.
  *
  *  Value: "DATASET_VIEW_UNSPECIFIED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRBigqueryDatasetViewDatasetViewUnspecified;
 /**
- *  View both dataset metadata and ACL information.
+ *  Includes everything from BASIC_REPLICA_METADATA_VIEW plus full replica
+ *  information.
  *
  *  Value: "FULL"
  */
@@ -287,14 +301,21 @@ FOUNDATION_EXTERN NSString * const kGTLRBigqueryViewTableMetadataViewUnspecified
  *
  *  Likely values:
  *    @arg @c kGTLRBigqueryDatasetViewDatasetViewUnspecified The default value.
- *        Default to the FULL view. (Value: "DATASET_VIEW_UNSPECIFIED")
+ *        Defaults to the BASIC view. (Value: "DATASET_VIEW_UNSPECIFIED")
  *    @arg @c kGTLRBigqueryDatasetViewMetadata View metadata information for the
  *        dataset, such as friendlyName, description, labels, etc. (Value:
  *        "METADATA")
  *    @arg @c kGTLRBigqueryDatasetViewAcl View ACL information for the dataset,
  *        which defines dataset access for one or more entities. (Value: "ACL")
- *    @arg @c kGTLRBigqueryDatasetViewFull View both dataset metadata and ACL
- *        information. (Value: "FULL")
+ *    @arg @c kGTLRBigqueryDatasetViewFull Includes everything from
+ *        BASIC_REPLICA_METADATA_VIEW plus full replica information. (Value:
+ *        "FULL")
+ *    @arg @c kGTLRBigqueryDatasetViewBasic View both dataset metadata and ACL
+ *        information. (Value: "BASIC")
+ *    @arg @c kGTLRBigqueryDatasetViewBasicReplicaMetadataView Includes
+ *        everything from the BASIC view plus basic replication metadata,
+ *        excluding fields that require cross-region requests. (Value:
+ *        "BASIC_REPLICA_METADATA_VIEW")
  */
 @property(nonatomic, copy, nullable) NSString *datasetView;
 

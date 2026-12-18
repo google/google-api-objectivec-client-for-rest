@@ -59,6 +59,25 @@ FOUNDATION_EXTERN NSString * const kGTLRAuthScopeGmailAddonsCurrentMessageReadon
  */
 FOUNDATION_EXTERN NSString * const kGTLRAuthScopeGmailCompose;
 /**
+ *  Authorization scope: Read, compose, send, update, and permanently delete
+ *  your draft emails
+ *
+ *  Value "https://www.googleapis.com/auth/gmail.drafts"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAuthScopeGmailDrafts;
+/**
+ *  Authorization scope: Compose new draft emails
+ *
+ *  Value "https://www.googleapis.com/auth/gmail.drafts.create"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAuthScopeGmailDraftsCreate;
+/**
+ *  Authorization scope: Read your draft emails
+ *
+ *  Value "https://www.googleapis.com/auth/gmail.drafts.readonly"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAuthScopeGmailDraftsReadonly;
+/**
  *  Authorization scope: Add emails into your Gmail mailbox
  *
  *  Value "https://www.googleapis.com/auth/gmail.insert"
@@ -71,12 +90,48 @@ FOUNDATION_EXTERN NSString * const kGTLRAuthScopeGmailInsert;
  */
 FOUNDATION_EXTERN NSString * const kGTLRAuthScopeGmailLabels;
 /**
+ *  Authorization scope: Create new email labels
+ *
+ *  Value "https://www.googleapis.com/auth/gmail.labels.create"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAuthScopeGmailLabelsCreate;
+/**
+ *  Authorization scope: Read your email labels
+ *
+ *  Value "https://www.googleapis.com/auth/gmail.labels.readonly"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAuthScopeGmailLabelsReadonly;
+/**
  *  Authorization scope: Read, compose, send, and permanently delete all your
  *  email from Gmail
  *
  *  Value "https://mail.google.com/"
  */
 FOUNDATION_EXTERN NSString * const kGTLRAuthScopeGmailMailGoogleCom;
+/**
+ *  Authorization scope: Read, update, and permanently delete all your emails
+ *
+ *  Value "https://www.googleapis.com/auth/gmail.messages"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAuthScopeGmailMessages;
+/**
+ *  Authorization scope: Permanently delete all your emails
+ *
+ *  Value "https://www.googleapis.com/auth/gmail.messages.delete"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAuthScopeGmailMessagesDelete;
+/**
+ *  Authorization scope: Update but not delete your emails
+ *
+ *  Value "https://www.googleapis.com/auth/gmail.messages.modify"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAuthScopeGmailMessagesModify;
+/**
+ *  Authorization scope: Read your emails
+ *
+ *  Value "https://www.googleapis.com/auth/gmail.messages.readonly"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAuthScopeGmailMessagesReadonly;
 /**
  *  Authorization scope: View your email message metadata such as labels and
  *  headers, but not the email body
@@ -103,12 +158,30 @@ FOUNDATION_EXTERN NSString * const kGTLRAuthScopeGmailReadonly;
  */
 FOUNDATION_EXTERN NSString * const kGTLRAuthScopeGmailSend;
 /**
+ *  Authorization scope: Send email to yourself
+ *
+ *  Value "https://www.googleapis.com/auth/gmail.send.self"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAuthScopeGmailSendSelf;
+/**
  *  Authorization scope: See, edit, create, or change your email settings and
  *  filters in Gmail
  *
  *  Value "https://www.googleapis.com/auth/gmail.settings.basic"
  */
 FOUNDATION_EXTERN NSString * const kGTLRAuthScopeGmailSettingsBasic;
+/**
+ *  Authorization scope: Read, create, and delete your filters
+ *
+ *  Value "https://www.googleapis.com/auth/gmail.settings.filters"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAuthScopeGmailSettingsFilters;
+/**
+ *  Authorization scope: Read your filters
+ *
+ *  Value "https://www.googleapis.com/auth/gmail.settings.filters.readonly"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAuthScopeGmailSettingsFiltersReadonly;
 /**
  *  Authorization scope: Manage your sensitive mail settings, including who can
  *  manage your mail

@@ -241,7 +241,7 @@
 
 @implementation GTLRWebContentPublisherQuery_PublicationsCheckProgramAccess
 
-@dynamic name, productId, swgUserToken;
+@dynamic canonicalUrl, name, productId, swgUserToken;
 
 + (instancetype)queryWithName:(NSString *)name {
   NSArray *pathParams = @[ @"name" ];

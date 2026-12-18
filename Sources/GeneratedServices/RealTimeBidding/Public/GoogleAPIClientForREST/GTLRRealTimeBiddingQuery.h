@@ -30,6 +30,40 @@ NS_ASSUME_NONNULL_BEGIN
 // Constants - For some of the query classes' properties below.
 
 // ----------------------------------------------------------------------------
+// adCategoryTaxonomyOverride
+
+/**
+ *  Default value that should never be used.
+ *
+ *  Value: "AD_CATEGORY_TAXONOMY_UNSPECIFIED"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRRealTimeBiddingAdCategoryTaxonomyOverrideAdCategoryTaxonomyUnspecified;
+/**
+ *  Google ad categories taxonomy, including product categories and sensitive
+ *  categories. Find the category lists at
+ *  https://developers.google.com/authorized-buyers/rtb/data#reference-data
+ *
+ *  Value: "GOOGLE_AD_CATEGORY_TAXONOMY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRRealTimeBiddingAdCategoryTaxonomyOverrideGoogleAdCategoryTaxonomy;
+/**
+ *  IAB Content Taxonomy 1.0. See [Content Taxonomy
+ *  1.0.tsv](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/main/Content%20Taxonomies/Content%20Taxonomy%201.0.tsv)
+ *  for more details.
+ *
+ *  Value: "IAB_CONTENT_1_0"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRRealTimeBiddingAdCategoryTaxonomyOverrideIabContent10;
+/**
+ *  IAB Content Taxonomy 2.2. See [Content Taxonomy
+ *  2.2.tsv](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/main/Content%20Taxonomies/Content%20Taxonomy%202.2.tsv)
+ *  for more details.
+ *
+ *  Value: "IAB_CONTENT_2_2"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRRealTimeBiddingAdCategoryTaxonomyOverrideIabContent22;
+
+// ----------------------------------------------------------------------------
 // view
 
 /**
@@ -80,6 +114,30 @@ FOUNDATION_EXTERN NSString * const kGTLRRealTimeBiddingViewServingDecisionOnly;
  *    @c kGTLRAuthScopeRealTimeBiddingRealtimeBidding
  */
 @interface GTLRRealTimeBiddingQuery_BiddersCreativesList : GTLRRealTimeBiddingQuery
+
+/**
+ *  Optional. The category taxonomy to use for the response. Overrides the
+ *  default category taxonomy for the bidder.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRRealTimeBiddingAdCategoryTaxonomyOverrideAdCategoryTaxonomyUnspecified
+ *        Default value that should never be used. (Value:
+ *        "AD_CATEGORY_TAXONOMY_UNSPECIFIED")
+ *    @arg @c kGTLRRealTimeBiddingAdCategoryTaxonomyOverrideGoogleAdCategoryTaxonomy
+ *        Google ad categories taxonomy, including product categories and
+ *        sensitive categories. Find the category lists at
+ *        https://developers.google.com/authorized-buyers/rtb/data#reference-data
+ *        (Value: "GOOGLE_AD_CATEGORY_TAXONOMY")
+ *    @arg @c kGTLRRealTimeBiddingAdCategoryTaxonomyOverrideIabContent10 IAB
+ *        Content Taxonomy 1.0. See [Content Taxonomy
+ *        1.0.tsv](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/main/Content%20Taxonomies/Content%20Taxonomy%201.0.tsv)
+ *        for more details. (Value: "IAB_CONTENT_1_0")
+ *    @arg @c kGTLRRealTimeBiddingAdCategoryTaxonomyOverrideIabContent22 IAB
+ *        Content Taxonomy 2.2. See [Content Taxonomy
+ *        2.2.tsv](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/main/Content%20Taxonomies/Content%20Taxonomy%202.2.tsv)
+ *        for more details. (Value: "IAB_CONTENT_2_2")
+ */
+@property(nonatomic, copy, nullable) NSString *adCategoryTaxonomyOverride;
 
 /**
  *  Query string to filter creatives. If no filter is specified, all active
@@ -1123,6 +1181,30 @@ FOUNDATION_EXTERN NSString * const kGTLRRealTimeBiddingViewServingDecisionOnly;
  */
 @interface GTLRRealTimeBiddingQuery_BuyersCreativesGet : GTLRRealTimeBiddingQuery
 
+/**
+ *  Optional. The category taxonomy to use for the response. Overrides the
+ *  default category taxonomy for the bidder.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRRealTimeBiddingAdCategoryTaxonomyOverrideAdCategoryTaxonomyUnspecified
+ *        Default value that should never be used. (Value:
+ *        "AD_CATEGORY_TAXONOMY_UNSPECIFIED")
+ *    @arg @c kGTLRRealTimeBiddingAdCategoryTaxonomyOverrideGoogleAdCategoryTaxonomy
+ *        Google ad categories taxonomy, including product categories and
+ *        sensitive categories. Find the category lists at
+ *        https://developers.google.com/authorized-buyers/rtb/data#reference-data
+ *        (Value: "GOOGLE_AD_CATEGORY_TAXONOMY")
+ *    @arg @c kGTLRRealTimeBiddingAdCategoryTaxonomyOverrideIabContent10 IAB
+ *        Content Taxonomy 1.0. See [Content Taxonomy
+ *        1.0.tsv](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/main/Content%20Taxonomies/Content%20Taxonomy%201.0.tsv)
+ *        for more details. (Value: "IAB_CONTENT_1_0")
+ *    @arg @c kGTLRRealTimeBiddingAdCategoryTaxonomyOverrideIabContent22 IAB
+ *        Content Taxonomy 2.2. See [Content Taxonomy
+ *        2.2.tsv](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/main/Content%20Taxonomies/Content%20Taxonomy%202.2.tsv)
+ *        for more details. (Value: "IAB_CONTENT_2_2")
+ */
+@property(nonatomic, copy, nullable) NSString *adCategoryTaxonomyOverride;
+
 /** Required. Name of the creative to retrieve. See creative.name. */
 @property(nonatomic, copy, nullable) NSString *name;
 
@@ -1172,6 +1254,30 @@ FOUNDATION_EXTERN NSString * const kGTLRRealTimeBiddingViewServingDecisionOnly;
  *    @c kGTLRAuthScopeRealTimeBiddingRealtimeBidding
  */
 @interface GTLRRealTimeBiddingQuery_BuyersCreativesList : GTLRRealTimeBiddingQuery
+
+/**
+ *  Optional. The category taxonomy to use for the response. Overrides the
+ *  default category taxonomy for the bidder.
+ *
+ *  Likely values:
+ *    @arg @c kGTLRRealTimeBiddingAdCategoryTaxonomyOverrideAdCategoryTaxonomyUnspecified
+ *        Default value that should never be used. (Value:
+ *        "AD_CATEGORY_TAXONOMY_UNSPECIFIED")
+ *    @arg @c kGTLRRealTimeBiddingAdCategoryTaxonomyOverrideGoogleAdCategoryTaxonomy
+ *        Google ad categories taxonomy, including product categories and
+ *        sensitive categories. Find the category lists at
+ *        https://developers.google.com/authorized-buyers/rtb/data#reference-data
+ *        (Value: "GOOGLE_AD_CATEGORY_TAXONOMY")
+ *    @arg @c kGTLRRealTimeBiddingAdCategoryTaxonomyOverrideIabContent10 IAB
+ *        Content Taxonomy 1.0. See [Content Taxonomy
+ *        1.0.tsv](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/main/Content%20Taxonomies/Content%20Taxonomy%201.0.tsv)
+ *        for more details. (Value: "IAB_CONTENT_1_0")
+ *    @arg @c kGTLRRealTimeBiddingAdCategoryTaxonomyOverrideIabContent22 IAB
+ *        Content Taxonomy 2.2. See [Content Taxonomy
+ *        2.2.tsv](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/main/Content%20Taxonomies/Content%20Taxonomy%202.2.tsv)
+ *        for more details. (Value: "IAB_CONTENT_2_2")
+ */
+@property(nonatomic, copy, nullable) NSString *adCategoryTaxonomyOverride;
 
 /**
  *  Query string to filter creatives. If no filter is specified, all active

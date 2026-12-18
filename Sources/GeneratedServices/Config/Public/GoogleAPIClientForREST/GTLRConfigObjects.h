@@ -214,22 +214,22 @@ FOUNDATION_EXTERN NSString * const kGTLRConfig_Deployment_LockState_Unlocking;
 // GTLRConfig_Deployment.quotaValidation
 
 /**
- *  Enable computing quotas for resources in terraform configuration files to
- *  get visibility on resources with insufficient quotas.
+ *  Enable computing quotas for resources in configuration files to get
+ *  visibility on resources with insufficient quotas.
  *
  *  Value: "ENABLED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRConfig_Deployment_QuotaValidation_Enabled;
 /**
  *  Enforce quota checks so deployment fails if there isn't sufficient quotas
- *  available to deploy resources in terraform configuration files.
+ *  available to deploy resources in configuration files.
  *
  *  Value: "ENFORCED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRConfig_Deployment_QuotaValidation_Enforced;
 /**
- *  The default value. QuotaValidation on terraform configuration files will be
- *  disabled in this case.
+ *  The default value. QuotaValidation on configuration files will be disabled
+ *  in this case.
  *
  *  Value: "QUOTA_VALIDATION_UNSPECIFIED"
  */
@@ -416,6 +416,36 @@ FOUNDATION_EXTERN NSString * const kGTLRConfig_DeploymentOperationMetadata_Step_
  */
 FOUNDATION_EXTERN NSString * const kGTLRConfig_DeploymentOperationMetadata_Step_PreparingStorageBucket;
 /**
+ *  Actuating resources using the actuation engine.
+ *
+ *  Value: "RUNNING_ENGINE_APPLY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConfig_DeploymentOperationMetadata_Step_RunningEngineApply;
+/**
+ *  Destroying resources using the actuation engine.
+ *
+ *  Value: "RUNNING_ENGINE_DESTROY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConfig_DeploymentOperationMetadata_Step_RunningEngineDestroy;
+/**
+ *  Initializing the actuation engine.
+ *
+ *  Value: "RUNNING_ENGINE_INIT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConfig_DeploymentOperationMetadata_Step_RunningEngineInit;
+/**
+ *  Generating an execution plan using the actuation engine.
+ *
+ *  Value: "RUNNING_ENGINE_PLAN"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConfig_DeploymentOperationMetadata_Step_RunningEnginePlan;
+/**
+ *  Validating the uploaded state file when unlocking a deployment.
+ *
+ *  Value: "RUNNING_ENGINE_VALIDATE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConfig_DeploymentOperationMetadata_Step_RunningEngineValidate;
+/**
  *  Running quota validation
  *
  *  Value: "RUNNING_QUOTA_VALIDATION"
@@ -498,6 +528,36 @@ FOUNDATION_EXTERN NSString * const kGTLRConfig_DeploymentOperationSummary_Deploy
  *  Value: "PREPARING_STORAGE_BUCKET"
  */
 FOUNDATION_EXTERN NSString * const kGTLRConfig_DeploymentOperationSummary_DeploymentStep_PreparingStorageBucket;
+/**
+ *  Actuating resources using the actuation engine.
+ *
+ *  Value: "RUNNING_ENGINE_APPLY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConfig_DeploymentOperationSummary_DeploymentStep_RunningEngineApply;
+/**
+ *  Destroying resources using the actuation engine.
+ *
+ *  Value: "RUNNING_ENGINE_DESTROY"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConfig_DeploymentOperationSummary_DeploymentStep_RunningEngineDestroy;
+/**
+ *  Initializing the actuation engine.
+ *
+ *  Value: "RUNNING_ENGINE_INIT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConfig_DeploymentOperationSummary_DeploymentStep_RunningEngineInit;
+/**
+ *  Generating an execution plan using the actuation engine.
+ *
+ *  Value: "RUNNING_ENGINE_PLAN"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConfig_DeploymentOperationSummary_DeploymentStep_RunningEnginePlan;
+/**
+ *  Validating the uploaded state file when unlocking a deployment.
+ *
+ *  Value: "RUNNING_ENGINE_VALIDATE"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConfig_DeploymentOperationSummary_DeploymentStep_RunningEngineValidate;
 /**
  *  Running quota validation
  *
@@ -850,6 +910,18 @@ FOUNDATION_EXTERN NSString * const kGTLRConfig_PreviewOperationMetadata_Step_Pre
  */
 FOUNDATION_EXTERN NSString * const kGTLRConfig_PreviewOperationMetadata_Step_PreviewStepUnspecified;
 /**
+ *  Initializing the engine.
+ *
+ *  Value: "RUNNING_ENGINE_INIT"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConfig_PreviewOperationMetadata_Step_RunningEngineInit;
+/**
+ *  Generating an execution plan using the engine.
+ *
+ *  Value: "RUNNING_ENGINE_PLAN"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRConfig_PreviewOperationMetadata_Step_RunningEnginePlan;
+/**
  *  Initializing Terraform using `terraform init`.
  *
  *  Value: "RUNNING_TF_INIT"
@@ -1126,8 +1198,7 @@ FOUNDATION_EXTERN NSString * const kGTLRConfig_Revision_ErrorCode_ErrorCodeUnspe
  */
 FOUNDATION_EXTERN NSString * const kGTLRConfig_Revision_ErrorCode_ExternalValueSourceImportFailed;
 /**
- *  quota validation failed for one or more resources in terraform configuration
- *  files.
+ *  Quota validation failed for one or more resources in configuration files.
  *
  *  Value: "QUOTA_VALIDATION_FAILED"
  */
@@ -1137,22 +1208,22 @@ FOUNDATION_EXTERN NSString * const kGTLRConfig_Revision_ErrorCode_QuotaValidatio
 // GTLRConfig_Revision.quotaValidation
 
 /**
- *  Enable computing quotas for resources in terraform configuration files to
- *  get visibility on resources with insufficient quotas.
+ *  Enable computing quotas for resources in configuration files to get
+ *  visibility on resources with insufficient quotas.
  *
  *  Value: "ENABLED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRConfig_Revision_QuotaValidation_Enabled;
 /**
  *  Enforce quota checks so deployment fails if there isn't sufficient quotas
- *  available to deploy resources in terraform configuration files.
+ *  available to deploy resources in configuration files.
  *
  *  Value: "ENFORCED"
  */
 FOUNDATION_EXTERN NSString * const kGTLRConfig_Revision_QuotaValidation_Enforced;
 /**
- *  The default value. QuotaValidation on terraform configuration files will be
- *  disabled in this case.
+ *  The default value. QuotaValidation on configuration files will be disabled
+ *  in this case.
  *
  *  Value: "QUOTA_VALIDATION_UNSPECIFIED"
  */
@@ -1520,16 +1591,16 @@ FOUNDATION_EXTERN NSString * const kGTLRConfig_TerraformVersion_State_StateUnspe
 @property(nonatomic, copy, nullable) NSString *errorCode;
 
 /**
- *  Output only. Location of Terraform error logs in Google Cloud Storage.
- *  Format: `gs://{bucket}/{object}`.
+ *  Output only. Location of actuation engine error logs in Google Cloud
+ *  Storage. Format: `gs://{bucket}/{object}`.
  */
 @property(nonatomic, copy, nullable) NSString *errorLogs;
 
 /**
- *  By default, Infra Manager will return a failure when Terraform encounters a
- *  409 code (resource conflict error) during actuation. If this flag is set to
- *  true, Infra Manager will instead attempt to automatically import the
- *  resource into the Terraform state (for supported resource types) and
+ *  By default, Infra Manager will return a failure when the actuation engine
+ *  encounters a 409 code (resource conflict error) during actuation. If this
+ *  flag is set to true, Infra Manager will instead attempt to automatically
+ *  import the resource into the state (for supported resource types) and
  *  continue actuation. Not all resource types are supported, refer to
  *  documentation.
  *
@@ -1579,21 +1650,19 @@ FOUNDATION_EXTERN NSString * const kGTLRConfig_TerraformVersion_State_StateUnspe
 @property(nonatomic, strong, nullable) GTLRConfig_ProviderConfig *providerConfig;
 
 /**
- *  Optional. Input to control quota checks for resources in terraform
- *  configuration files. There are limited resources on which quota validation
- *  applies.
+ *  Optional. Input to control quota checks for resources in configuration
+ *  files. There are limited resources on which quota validation applies.
  *
  *  Likely values:
  *    @arg @c kGTLRConfig_Deployment_QuotaValidation_Enabled Enable computing
- *        quotas for resources in terraform configuration files to get
- *        visibility on resources with insufficient quotas. (Value: "ENABLED")
+ *        quotas for resources in configuration files to get visibility on
+ *        resources with insufficient quotas. (Value: "ENABLED")
  *    @arg @c kGTLRConfig_Deployment_QuotaValidation_Enforced Enforce quota
  *        checks so deployment fails if there isn't sufficient quotas available
- *        to deploy resources in terraform configuration files. (Value:
- *        "ENFORCED")
+ *        to deploy resources in configuration files. (Value: "ENFORCED")
  *    @arg @c kGTLRConfig_Deployment_QuotaValidation_QuotaValidationUnspecified
- *        The default value. QuotaValidation on terraform configuration files
- *        will be disabled in this case. (Value: "QUOTA_VALIDATION_UNSPECIFIED")
+ *        The default value. QuotaValidation on configuration files will be
+ *        disabled in this case. (Value: "QUOTA_VALIDATION_UNSPECIFIED")
  */
 @property(nonatomic, copy, nullable) NSString *quotaValidation;
 
@@ -1890,6 +1959,20 @@ FOUNDATION_EXTERN NSString * const kGTLRConfig_TerraformVersion_State_StateUnspe
  *        Infra Manager is creating a Google Cloud Storage bucket to store
  *        artifacts and metadata about the deployment and revision (Value:
  *        "PREPARING_STORAGE_BUCKET")
+ *    @arg @c kGTLRConfig_DeploymentOperationMetadata_Step_RunningEngineApply
+ *        Actuating resources using the actuation engine. (Value:
+ *        "RUNNING_ENGINE_APPLY")
+ *    @arg @c kGTLRConfig_DeploymentOperationMetadata_Step_RunningEngineDestroy
+ *        Destroying resources using the actuation engine. (Value:
+ *        "RUNNING_ENGINE_DESTROY")
+ *    @arg @c kGTLRConfig_DeploymentOperationMetadata_Step_RunningEngineInit
+ *        Initializing the actuation engine. (Value: "RUNNING_ENGINE_INIT")
+ *    @arg @c kGTLRConfig_DeploymentOperationMetadata_Step_RunningEnginePlan
+ *        Generating an execution plan using the actuation engine. (Value:
+ *        "RUNNING_ENGINE_PLAN")
+ *    @arg @c kGTLRConfig_DeploymentOperationMetadata_Step_RunningEngineValidate
+ *        Validating the uploaded state file when unlocking a deployment.
+ *        (Value: "RUNNING_ENGINE_VALIDATE")
  *    @arg @c kGTLRConfig_DeploymentOperationMetadata_Step_RunningQuotaValidation
  *        Running quota validation (Value: "RUNNING_QUOTA_VALIDATION")
  *    @arg @c kGTLRConfig_DeploymentOperationMetadata_Step_RunningTfApply
@@ -1953,6 +2036,20 @@ FOUNDATION_EXTERN NSString * const kGTLRConfig_TerraformVersion_State_StateUnspe
  *        Infra Manager is creating a Google Cloud Storage bucket to store
  *        artifacts and metadata about the deployment and revision (Value:
  *        "PREPARING_STORAGE_BUCKET")
+ *    @arg @c kGTLRConfig_DeploymentOperationSummary_DeploymentStep_RunningEngineApply
+ *        Actuating resources using the actuation engine. (Value:
+ *        "RUNNING_ENGINE_APPLY")
+ *    @arg @c kGTLRConfig_DeploymentOperationSummary_DeploymentStep_RunningEngineDestroy
+ *        Destroying resources using the actuation engine. (Value:
+ *        "RUNNING_ENGINE_DESTROY")
+ *    @arg @c kGTLRConfig_DeploymentOperationSummary_DeploymentStep_RunningEngineInit
+ *        Initializing the actuation engine. (Value: "RUNNING_ENGINE_INIT")
+ *    @arg @c kGTLRConfig_DeploymentOperationSummary_DeploymentStep_RunningEnginePlan
+ *        Generating an execution plan using the actuation engine. (Value:
+ *        "RUNNING_ENGINE_PLAN")
+ *    @arg @c kGTLRConfig_DeploymentOperationSummary_DeploymentStep_RunningEngineValidate
+ *        Validating the uploaded state file when unlocking a deployment.
+ *        (Value: "RUNNING_ENGINE_VALIDATE")
  *    @arg @c kGTLRConfig_DeploymentOperationSummary_DeploymentStep_RunningQuotaValidation
  *        Running quota validation (Value: "RUNNING_QUOTA_VALIDATION")
  *    @arg @c kGTLRConfig_DeploymentOperationSummary_DeploymentStep_RunningTfApply
@@ -1996,7 +2093,9 @@ FOUNDATION_EXTERN NSString * const kGTLRConfig_TerraformVersion_State_StateUnspe
  *  Required. The resource name of the source Deployment to import the output
  *  from. Format:
  *  projects/{project}/locations/{location}/deployments/{deployment} The source
- *  deployment must be in the same project and location.
+ *  deployment must be in the same project and location. A request that sets or
+ *  applies this reference requires the `config.deployments.get` and
+ *  `config.revisions.get` IAM permissions on the source deployment.
  */
 @property(nonatomic, copy, nullable) NSString *deployment;
 
@@ -2735,10 +2834,10 @@ FOUNDATION_EXTERN NSString * const kGTLRConfig_TerraformVersion_State_StateUnspe
  */
 @property(nonatomic, strong, nullable) NSNumber *lockId;
 
-/** Terraform operation, provided by the caller. */
+/** Actuation engine operation, provided by the caller. */
 @property(nonatomic, copy, nullable) NSString *operation;
 
-/** Terraform version */
+/** Actuation engine version */
 @property(nonatomic, copy, nullable) NSString *version;
 
 /** user\@hostname when available */
@@ -3035,9 +3134,8 @@ FOUNDATION_EXTERN NSString * const kGTLRConfig_TerraformVersion_State_StateUnspe
 @property(nonatomic, copy, nullable) NSString *errorCode;
 
 /**
- *  Output only. Link to tf-error.ndjson file, which contains the full list of
- *  the errors encountered during a Terraform preview. Format:
- *  `gs://{bucket}/{object}`.
+ *  Output only. Link to the error log file, which contains the full list of the
+ *  errors encountered during a preview. Format: `gs://{bucket}/{object}`.
  */
 @property(nonatomic, copy, nullable) NSString *errorLogs;
 
@@ -3223,6 +3321,11 @@ FOUNDATION_EXTERN NSString * const kGTLRConfig_TerraformVersion_State_StateUnspe
  *        "PREPARING_STORAGE_BUCKET")
  *    @arg @c kGTLRConfig_PreviewOperationMetadata_Step_PreviewStepUnspecified
  *        Unspecified preview step. (Value: "PREVIEW_STEP_UNSPECIFIED")
+ *    @arg @c kGTLRConfig_PreviewOperationMetadata_Step_RunningEngineInit
+ *        Initializing the engine. (Value: "RUNNING_ENGINE_INIT")
+ *    @arg @c kGTLRConfig_PreviewOperationMetadata_Step_RunningEnginePlan
+ *        Generating an execution plan using the engine. (Value:
+ *        "RUNNING_ENGINE_PLAN")
  *    @arg @c kGTLRConfig_PreviewOperationMetadata_Step_RunningTfInit
  *        Initializing Terraform using `terraform init`. (Value:
  *        "RUNNING_TF_INIT")
@@ -3699,25 +3802,25 @@ FOUNDATION_EXTERN NSString * const kGTLRConfig_TerraformVersion_State_StateUnspe
  *    @arg @c kGTLRConfig_Revision_ErrorCode_ExternalValueSourceImportFailed
  *        Failed to import values from an external source. (Value:
  *        "EXTERNAL_VALUE_SOURCE_IMPORT_FAILED")
- *    @arg @c kGTLRConfig_Revision_ErrorCode_QuotaValidationFailed quota
- *        validation failed for one or more resources in terraform configuration
- *        files. (Value: "QUOTA_VALIDATION_FAILED")
+ *    @arg @c kGTLRConfig_Revision_ErrorCode_QuotaValidationFailed Quota
+ *        validation failed for one or more resources in configuration files.
+ *        (Value: "QUOTA_VALIDATION_FAILED")
  */
 @property(nonatomic, copy, nullable) NSString *errorCode;
 
 /**
- *  Output only. Location of Terraform error logs in Google Cloud Storage.
- *  Format: `gs://{bucket}/{object}`.
+ *  Output only. Location of actuation engine error logs in Google Cloud
+ *  Storage. Format: `gs://{bucket}/{object}`.
  */
 @property(nonatomic, copy, nullable) NSString *errorLogs;
 
 /**
- *  Output only. By default, Infra Manager will return a failure when Terraform
- *  encounters a 409 code (resource conflict error) during actuation. If this
- *  flag is set to true, Infra Manager will instead attempt to automatically
- *  import the resource into the Terraform state (for supported resource types)
- *  and continue actuation. Not all resource types are supported, refer to
- *  documentation.
+ *  Output only. By default, Infra Manager will return a failure when the
+ *  actuation engine encounters a 409 code (resource conflict error) during
+ *  actuation. If this flag is set to true, Infra Manager will instead attempt
+ *  to automatically import the resource into the state (for supported resource
+ *  types) and continue actuation. Not all resource types are supported, refer
+ *  to documentation.
  *
  *  Uses NSNumber of boolValue.
  */
@@ -3740,20 +3843,19 @@ FOUNDATION_EXTERN NSString * const kGTLRConfig_TerraformVersion_State_StateUnspe
 @property(nonatomic, strong, nullable) GTLRConfig_ProviderConfig *providerConfig;
 
 /**
- *  Optional. Input to control quota checks for resources in terraform
- *  configuration files. There are limited resources on which quota validation
- *  applies.
+ *  Optional. Input to control quota checks for resources in configuration
+ *  files. There are limited resources on which quota validation applies.
  *
  *  Likely values:
  *    @arg @c kGTLRConfig_Revision_QuotaValidation_Enabled Enable computing
- *        quotas for resources in terraform configuration files to get
- *        visibility on resources with insufficient quotas. (Value: "ENABLED")
+ *        quotas for resources in configuration files to get visibility on
+ *        resources with insufficient quotas. (Value: "ENABLED")
  *    @arg @c kGTLRConfig_Revision_QuotaValidation_Enforced Enforce quota checks
  *        so deployment fails if there isn't sufficient quotas available to
- *        deploy resources in terraform configuration files. (Value: "ENFORCED")
+ *        deploy resources in configuration files. (Value: "ENFORCED")
  *    @arg @c kGTLRConfig_Revision_QuotaValidation_QuotaValidationUnspecified
- *        The default value. QuotaValidation on terraform configuration files
- *        will be disabled in this case. (Value: "QUOTA_VALIDATION_UNSPECIFIED")
+ *        The default value. QuotaValidation on configuration files will be
+ *        disabled in this case. (Value: "QUOTA_VALIDATION_UNSPECIFIED")
  */
 @property(nonatomic, copy, nullable) NSString *quotaValidation;
 
@@ -3798,8 +3900,8 @@ FOUNDATION_EXTERN NSString * const kGTLRConfig_TerraformVersion_State_StateUnspe
 
 /**
  *  Output only. Errors encountered when creating or updating this deployment.
- *  Errors are truncated to 10 entries, see `delete_results` and `error_logs`
- *  for full details.
+ *  Errors are truncated to 10 entries, see `apply_results` and `error_logs` for
+ *  full details.
  */
 @property(nonatomic, strong, nullable) NSArray<GTLRConfig_TerraformError *> *tfErrors;
 
@@ -3854,7 +3956,7 @@ FOUNDATION_EXTERN NSString * const kGTLRConfig_TerraformVersion_State_StateUnspe
 
 
 /**
- *  Contains info about a Terraform state file
+ *  Contains info about a state file.
  */
 @interface GTLRConfig_Statefile : GTLRObject
 
@@ -3966,7 +4068,7 @@ FOUNDATION_EXTERN NSString * const kGTLRConfig_TerraformVersion_State_StateUnspe
 
 
 /**
- *  Errors encountered during actuation using Terraform
+ *  Errors encountered during actuation using Terraform.
  */
 @interface GTLRConfig_TerraformError : GTLRObject
 

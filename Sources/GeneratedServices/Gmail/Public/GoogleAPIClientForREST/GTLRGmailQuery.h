@@ -124,6 +124,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGmailInternalDateSourceReceivedTime;
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeGmailAddonsCurrentActionCompose
  *    @c kGTLRAuthScopeGmailCompose
+ *    @c kGTLRAuthScopeGmailDrafts
+ *    @c kGTLRAuthScopeGmailDraftsCreate
  *    @c kGTLRAuthScopeGmailMailGoogleCom
  *    @c kGTLRAuthScopeGmailModify
  */
@@ -166,8 +168,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGmailInternalDateSourceReceivedTime;
  *  Method: gmail.users.drafts.delete
  *
  *  Authorization scope(s):
- *    @c kGTLRAuthScopeGmailAddonsCurrentActionCompose
  *    @c kGTLRAuthScopeGmailCompose
+ *    @c kGTLRAuthScopeGmailDrafts
  *    @c kGTLRAuthScopeGmailMailGoogleCom
  *    @c kGTLRAuthScopeGmailModify
  */
@@ -215,6 +217,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGmailInternalDateSourceReceivedTime;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeGmailCompose
+ *    @c kGTLRAuthScopeGmailDrafts
+ *    @c kGTLRAuthScopeGmailDraftsReadonly
  *    @c kGTLRAuthScopeGmailMailGoogleCom
  *    @c kGTLRAuthScopeGmailModify
  *    @c kGTLRAuthScopeGmailReadonly
@@ -285,6 +289,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGmailInternalDateSourceReceivedTime;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeGmailCompose
+ *    @c kGTLRAuthScopeGmailDrafts
+ *    @c kGTLRAuthScopeGmailDraftsReadonly
  *    @c kGTLRAuthScopeGmailMailGoogleCom
  *    @c kGTLRAuthScopeGmailModify
  *    @c kGTLRAuthScopeGmailReadonly
@@ -352,7 +358,6 @@ FOUNDATION_EXTERN NSString * const kGTLRGmailInternalDateSourceReceivedTime;
  *  Method: gmail.users.drafts.send
  *
  *  Authorization scope(s):
- *    @c kGTLRAuthScopeGmailAddonsCurrentActionCompose
  *    @c kGTLRAuthScopeGmailCompose
  *    @c kGTLRAuthScopeGmailMailGoogleCom
  *    @c kGTLRAuthScopeGmailModify
@@ -395,8 +400,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGmailInternalDateSourceReceivedTime;
  *  Method: gmail.users.drafts.update
  *
  *  Authorization scope(s):
- *    @c kGTLRAuthScopeGmailAddonsCurrentActionCompose
  *    @c kGTLRAuthScopeGmailCompose
+ *    @c kGTLRAuthScopeGmailDrafts
  *    @c kGTLRAuthScopeGmailMailGoogleCom
  *    @c kGTLRAuthScopeGmailModify
  */
@@ -485,6 +490,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGmailInternalDateSourceReceivedTime;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeGmailMailGoogleCom
+ *    @c kGTLRAuthScopeGmailMessages
+ *    @c kGTLRAuthScopeGmailMessagesReadonly
  *    @c kGTLRAuthScopeGmailMetadata
  *    @c kGTLRAuthScopeGmailModify
  *    @c kGTLRAuthScopeGmailReadonly
@@ -568,6 +575,7 @@ FOUNDATION_EXTERN NSString * const kGTLRGmailInternalDateSourceReceivedTime;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeGmailLabels
+ *    @c kGTLRAuthScopeGmailLabelsCreate
  *    @c kGTLRAuthScopeGmailMailGoogleCom
  *    @c kGTLRAuthScopeGmailModify
  */
@@ -656,6 +664,7 @@ FOUNDATION_EXTERN NSString * const kGTLRGmailInternalDateSourceReceivedTime;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeGmailLabels
+ *    @c kGTLRAuthScopeGmailLabelsReadonly
  *    @c kGTLRAuthScopeGmailMailGoogleCom
  *    @c kGTLRAuthScopeGmailMetadata
  *    @c kGTLRAuthScopeGmailModify
@@ -703,6 +712,7 @@ FOUNDATION_EXTERN NSString * const kGTLRGmailInternalDateSourceReceivedTime;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeGmailLabels
+ *    @c kGTLRAuthScopeGmailLabelsReadonly
  *    @c kGTLRAuthScopeGmailMailGoogleCom
  *    @c kGTLRAuthScopeGmailMetadata
  *    @c kGTLRAuthScopeGmailModify
@@ -836,6 +846,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGmailInternalDateSourceReceivedTime;
  *    @c kGTLRAuthScopeGmailAddonsCurrentMessageAction
  *    @c kGTLRAuthScopeGmailAddonsCurrentMessageReadonly
  *    @c kGTLRAuthScopeGmailMailGoogleCom
+ *    @c kGTLRAuthScopeGmailMessages
+ *    @c kGTLRAuthScopeGmailMessagesReadonly
  *    @c kGTLRAuthScopeGmailModify
  *    @c kGTLRAuthScopeGmailReadonly
  */
@@ -885,6 +897,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGmailInternalDateSourceReceivedTime;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeGmailMailGoogleCom
+ *    @c kGTLRAuthScopeGmailMessages
+ *    @c kGTLRAuthScopeGmailMessagesDelete
  */
 @interface GTLRGmailQuery_UsersMessagesBatchDelete : GTLRGmailQuery
 
@@ -929,6 +943,9 @@ FOUNDATION_EXTERN NSString * const kGTLRGmailInternalDateSourceReceivedTime;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeGmailMailGoogleCom
+ *    @c kGTLRAuthScopeGmailMessages
+ *    @c kGTLRAuthScopeGmailMessagesDelete
+ *    @c kGTLRAuthScopeGmailMessagesModify
  *    @c kGTLRAuthScopeGmailModify
  */
 @interface GTLRGmailQuery_UsersMessagesBatchModify : GTLRGmailQuery
@@ -974,6 +991,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGmailInternalDateSourceReceivedTime;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeGmailMailGoogleCom
+ *    @c kGTLRAuthScopeGmailMessages
+ *    @c kGTLRAuthScopeGmailMessagesDelete
  */
 @interface GTLRGmailQuery_UsersMessagesDelete : GTLRGmailQuery
 
@@ -1020,6 +1039,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGmailInternalDateSourceReceivedTime;
  *    @c kGTLRAuthScopeGmailAddonsCurrentMessageMetadata
  *    @c kGTLRAuthScopeGmailAddonsCurrentMessageReadonly
  *    @c kGTLRAuthScopeGmailMailGoogleCom
+ *    @c kGTLRAuthScopeGmailMessages
+ *    @c kGTLRAuthScopeGmailMessagesReadonly
  *    @c kGTLRAuthScopeGmailMetadata
  *    @c kGTLRAuthScopeGmailModify
  *    @c kGTLRAuthScopeGmailReadonly
@@ -1251,6 +1272,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGmailInternalDateSourceReceivedTime;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeGmailMailGoogleCom
+ *    @c kGTLRAuthScopeGmailMessages
+ *    @c kGTLRAuthScopeGmailMessagesReadonly
  *    @c kGTLRAuthScopeGmailMetadata
  *    @c kGTLRAuthScopeGmailModify
  *    @c kGTLRAuthScopeGmailReadonly
@@ -1333,6 +1356,9 @@ FOUNDATION_EXTERN NSString * const kGTLRGmailInternalDateSourceReceivedTime;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeGmailMailGoogleCom
+ *    @c kGTLRAuthScopeGmailMessages
+ *    @c kGTLRAuthScopeGmailMessagesDelete
+ *    @c kGTLRAuthScopeGmailMessagesModify
  *    @c kGTLRAuthScopeGmailModify
  */
 @interface GTLRGmailQuery_UsersMessagesModify : GTLRGmailQuery
@@ -1390,6 +1416,7 @@ FOUNDATION_EXTERN NSString * const kGTLRGmailInternalDateSourceReceivedTime;
  *    @c kGTLRAuthScopeGmailMailGoogleCom
  *    @c kGTLRAuthScopeGmailModify
  *    @c kGTLRAuthScopeGmailSend
+ *    @c kGTLRAuthScopeGmailSendSelf
  */
 @interface GTLRGmailQuery_UsersMessagesSend : GTLRGmailQuery
 
@@ -1429,6 +1456,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGmailInternalDateSourceReceivedTime;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeGmailMailGoogleCom
+ *    @c kGTLRAuthScopeGmailMessages
+ *    @c kGTLRAuthScopeGmailMessagesDelete
  *    @c kGTLRAuthScopeGmailModify
  */
 @interface GTLRGmailQuery_UsersMessagesTrash : GTLRGmailQuery
@@ -1471,6 +1500,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGmailInternalDateSourceReceivedTime;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeGmailMailGoogleCom
+ *    @c kGTLRAuthScopeGmailMessages
+ *    @c kGTLRAuthScopeGmailMessagesDelete
  *    @c kGTLRAuthScopeGmailModify
  */
 @interface GTLRGmailQuery_UsersMessagesUntrash : GTLRGmailQuery
@@ -2470,6 +2501,7 @@ FOUNDATION_EXTERN NSString * const kGTLRGmailInternalDateSourceReceivedTime;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeGmailSettingsBasic
+ *    @c kGTLRAuthScopeGmailSettingsFilters
  */
 @interface GTLRGmailQuery_UsersSettingsFiltersCreate : GTLRGmailQuery
 
@@ -2508,6 +2540,7 @@ FOUNDATION_EXTERN NSString * const kGTLRGmailInternalDateSourceReceivedTime;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeGmailSettingsBasic
+ *    @c kGTLRAuthScopeGmailSettingsFilters
  */
 @interface GTLRGmailQuery_UsersSettingsFiltersDelete : GTLRGmailQuery
 
@@ -2556,6 +2589,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGmailInternalDateSourceReceivedTime;
  *    @c kGTLRAuthScopeGmailModify
  *    @c kGTLRAuthScopeGmailReadonly
  *    @c kGTLRAuthScopeGmailSettingsBasic
+ *    @c kGTLRAuthScopeGmailSettingsFilters
+ *    @c kGTLRAuthScopeGmailSettingsFiltersReadonly
  */
 @interface GTLRGmailQuery_UsersSettingsFiltersGet : GTLRGmailQuery
 
@@ -2603,6 +2638,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGmailInternalDateSourceReceivedTime;
  *    @c kGTLRAuthScopeGmailModify
  *    @c kGTLRAuthScopeGmailReadonly
  *    @c kGTLRAuthScopeGmailSettingsBasic
+ *    @c kGTLRAuthScopeGmailSettingsFilters
+ *    @c kGTLRAuthScopeGmailSettingsFiltersReadonly
  */
 @interface GTLRGmailQuery_UsersSettingsFiltersList : GTLRGmailQuery
 
@@ -3856,6 +3893,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGmailInternalDateSourceReceivedTime;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeGmailMailGoogleCom
+ *    @c kGTLRAuthScopeGmailMessages
+ *    @c kGTLRAuthScopeGmailMessagesDelete
  */
 @interface GTLRGmailQuery_UsersThreadsDelete : GTLRGmailQuery
 
@@ -3905,6 +3944,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGmailInternalDateSourceReceivedTime;
  *    @c kGTLRAuthScopeGmailAddonsCurrentMessageMetadata
  *    @c kGTLRAuthScopeGmailAddonsCurrentMessageReadonly
  *    @c kGTLRAuthScopeGmailMailGoogleCom
+ *    @c kGTLRAuthScopeGmailMessages
+ *    @c kGTLRAuthScopeGmailMessagesReadonly
  *    @c kGTLRAuthScopeGmailMetadata
  *    @c kGTLRAuthScopeGmailModify
  *    @c kGTLRAuthScopeGmailReadonly
@@ -3973,6 +4014,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGmailInternalDateSourceReceivedTime;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeGmailMailGoogleCom
+ *    @c kGTLRAuthScopeGmailMessages
+ *    @c kGTLRAuthScopeGmailMessagesReadonly
  *    @c kGTLRAuthScopeGmailMetadata
  *    @c kGTLRAuthScopeGmailModify
  *    @c kGTLRAuthScopeGmailReadonly
@@ -4046,6 +4089,9 @@ FOUNDATION_EXTERN NSString * const kGTLRGmailInternalDateSourceReceivedTime;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeGmailMailGoogleCom
+ *    @c kGTLRAuthScopeGmailMessages
+ *    @c kGTLRAuthScopeGmailMessagesDelete
+ *    @c kGTLRAuthScopeGmailMessagesModify
  *    @c kGTLRAuthScopeGmailModify
  */
 @interface GTLRGmailQuery_UsersThreadsModify : GTLRGmailQuery
@@ -4094,6 +4140,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGmailInternalDateSourceReceivedTime;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeGmailMailGoogleCom
+ *    @c kGTLRAuthScopeGmailMessages
+ *    @c kGTLRAuthScopeGmailMessagesDelete
  *    @c kGTLRAuthScopeGmailModify
  */
 @interface GTLRGmailQuery_UsersThreadsTrash : GTLRGmailQuery
@@ -4140,6 +4188,8 @@ FOUNDATION_EXTERN NSString * const kGTLRGmailInternalDateSourceReceivedTime;
  *
  *  Authorization scope(s):
  *    @c kGTLRAuthScopeGmailMailGoogleCom
+ *    @c kGTLRAuthScopeGmailMessages
+ *    @c kGTLRAuthScopeGmailMessagesDelete
  *    @c kGTLRAuthScopeGmailModify
  */
 @interface GTLRGmailQuery_UsersThreadsUntrash : GTLRGmailQuery

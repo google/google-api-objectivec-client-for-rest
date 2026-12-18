@@ -38,6 +38,7 @@
 @class GTLRVMMigrationService_AzureVmDetails;
 @class GTLRVMMigrationService_AzureVmDetails_Tags;
 @class GTLRVMMigrationService_AzureVmsDetails;
+@class GTLRVMMigrationService_BatchOperationMetadata_FailedRequests;
 @class GTLRVMMigrationService_BootDiskDefaults;
 @class GTLRVMMigrationService_ClientSecretCredentials;
 @class GTLRVMMigrationService_CloneJob;
@@ -53,6 +54,9 @@
 @class GTLRVMMigrationService_ComputeEngineTargetDetails_Metadata;
 @class GTLRVMMigrationService_ComputeScheduling;
 @class GTLRVMMigrationService_CopyingSourceDiskSnapshotStep;
+@class GTLRVMMigrationService_CreateCloneJobRequest;
+@class GTLRVMMigrationService_CreateCutoverJobRequest;
+@class GTLRVMMigrationService_CreateMigratingVmRequest;
 @class GTLRVMMigrationService_CreatingImageStep;
 @class GTLRVMMigrationService_CreatingSourceDiskSnapshotStep;
 @class GTLRVMMigrationService_CutoverForecast;
@@ -77,6 +81,7 @@
 @class GTLRVMMigrationService_DisksMigrationVmTargetDetails;
 @class GTLRVMMigrationService_Encryption;
 @class GTLRVMMigrationService_Expiration;
+@class GTLRVMMigrationService_FinalizeMigrationRequest;
 @class GTLRVMMigrationService_Group;
 @class GTLRVMMigrationService_ImageImport;
 @class GTLRVMMigrationService_ImageImportJob;
@@ -121,6 +126,7 @@
 @class GTLRVMMigrationService_Source;
 @class GTLRVMMigrationService_Source_Labels;
 @class GTLRVMMigrationService_SourceStorageResource;
+@class GTLRVMMigrationService_StartMigrationRequest;
 @class GTLRVMMigrationService_Status;
 @class GTLRVMMigrationService_Status_Details_Item;
 @class GTLRVMMigrationService_Tag;
@@ -2584,6 +2590,179 @@ FOUNDATION_EXTERN NSString * const kGTLRVMMigrationService_VmwareVmDetails_Power
 
 
 /**
+ *  Request message for 'BatchCreateCloneJobs' request.
+ */
+@interface GTLRVMMigrationService_BatchCreateCloneJobsRequest : GTLRObject
+
+/**
+ *  Optional. A request ID to identify the batch request. Specify a unique
+ *  request ID so that if you must retry your request, the server will know to
+ *  ignore the request if it has already been completed. It is also used to
+ *  derive request IDs for the individual requests in the batch that do not set
+ *  one. The request ID must be a valid UUID with the exception that the zero
+ *  UUID `00000000-0000-0000-0000-000000000000` is not supported.
+ */
+@property(nonatomic, copy, nullable) NSString *requestId;
+
+/**
+ *  Required. The request messages specifying the CloneJobs to create. A maximum
+ *  of 50 requests can be sent in a batch.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRVMMigrationService_CreateCloneJobRequest *> *requests;
+
+@end
+
+
+/**
+ *  Request message for 'BatchCreateCutoverJobs' request.
+ */
+@interface GTLRVMMigrationService_BatchCreateCutoverJobsRequest : GTLRObject
+
+/**
+ *  Optional. A request ID to identify the batch request. Specify a unique
+ *  request ID so that if you must retry your request, the server will know to
+ *  ignore the request if it has already been completed. It is also used to
+ *  derive request IDs for the individual requests in the batch that do not set
+ *  one. The request ID must be a valid UUID with the exception that the zero
+ *  UUID `00000000-0000-0000-0000-000000000000` is not supported.
+ */
+@property(nonatomic, copy, nullable) NSString *requestId;
+
+/**
+ *  Required. The request messages specifying the CutoverJobs to create. A
+ *  maximum of 50 requests can be sent in a batch.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRVMMigrationService_CreateCutoverJobRequest *> *requests;
+
+@end
+
+
+/**
+ *  Request message for 'BatchCreateMigratingVms' request.
+ */
+@interface GTLRVMMigrationService_BatchCreateMigratingVmsRequest : GTLRObject
+
+/**
+ *  Optional. A request ID to identify the batch request. Specify a unique
+ *  request ID so that if you must retry your request, the server will know to
+ *  ignore the request if it has already been completed. It is also used to
+ *  derive request IDs for the individual requests in the batch that do not set
+ *  one. The request ID must be a valid UUID with the exception that the zero
+ *  UUID `00000000-0000-0000-0000-000000000000` is not supported.
+ */
+@property(nonatomic, copy, nullable) NSString *requestId;
+
+/**
+ *  Required. The request messages specifying the MigratingVms to create. A
+ *  maximum of 50 requests can be sent in a batch.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRVMMigrationService_CreateMigratingVmRequest *> *requests;
+
+@end
+
+
+/**
+ *  Request message for 'BatchFinalizeMigrations' request.
+ */
+@interface GTLRVMMigrationService_BatchFinalizeMigrationsRequest : GTLRObject
+
+/**
+ *  Optional. A request ID to identify the batch request. Specify a unique
+ *  request ID so that if you must retry your request, the server will know to
+ *  ignore the request if it has already been completed. The request ID must be
+ *  a valid UUID with the exception that the zero UUID
+ *  `00000000-0000-0000-0000-000000000000` is not supported.
+ */
+@property(nonatomic, copy, nullable) NSString *requestId;
+
+/**
+ *  Required. The request messages specifying the MigratingVms to finalize
+ *  migration for. A maximum of 50 requests can be sent in a batch.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRVMMigrationService_FinalizeMigrationRequest *> *requests;
+
+@end
+
+
+/**
+ *  Represents the metadata of a long-running batch operation.
+ */
+@interface GTLRVMMigrationService_BatchOperationMetadata : GTLRObject
+
+/** Output only. API version used to start the operation. */
+@property(nonatomic, copy, nullable) NSString *apiVersion;
+
+/** Output only. The time the operation was created. */
+@property(nonatomic, strong, nullable) GTLRDateTime *createTime;
+
+/** Output only. The time the operation finished running. */
+@property(nonatomic, strong, nullable) GTLRDateTime *endTime;
+
+/**
+ *  Output only. Partial errors for the requests in the batch, keyed by the
+ *  zero-based index of the failed item in `requests`.
+ */
+@property(nonatomic, strong, nullable) GTLRVMMigrationService_BatchOperationMetadata_FailedRequests *failedRequests;
+
+/**
+ *  Output only. Identifies whether the user has requested cancellation of the
+ *  operation.
+ *
+ *  Uses NSNumber of boolValue.
+ */
+@property(nonatomic, strong, nullable) NSNumber *requestedCancellation;
+
+/** Output only. Human-readable status of the operation, if any. */
+@property(nonatomic, copy, nullable) NSString *statusMessage;
+
+/**
+ *  Output only. Server-defined resource path for the target of the operation.
+ */
+@property(nonatomic, copy, nullable) NSString *target;
+
+/** Output only. Name of the verb executed by the operation. */
+@property(nonatomic, copy, nullable) NSString *verb;
+
+@end
+
+
+/**
+ *  Output only. Partial errors for the requests in the batch, keyed by the
+ *  zero-based index of the failed item in `requests`.
+ *
+ *  @note This class is documented as having more properties of
+ *        GTLRVMMigrationService_Status. Use @c -additionalJSONKeys and @c
+ *        -additionalPropertyForName: to get the list of properties and then
+ *        fetch them; or @c -additionalProperties to fetch them all at once.
+ */
+@interface GTLRVMMigrationService_BatchOperationMetadata_FailedRequests : GTLRObject
+@end
+
+
+/**
+ *  Request message for 'BatchStartMigrations' request.
+ */
+@interface GTLRVMMigrationService_BatchStartMigrationsRequest : GTLRObject
+
+/**
+ *  Optional. A request ID to identify the batch request. Specify a unique
+ *  request ID so that if you must retry your request, the server will know to
+ *  ignore the request if it has already been completed. The request ID must be
+ *  a valid UUID with the exception that the zero UUID
+ *  `00000000-0000-0000-0000-000000000000` is not supported.
+ */
+@property(nonatomic, copy, nullable) NSString *requestId;
+
+/**
+ *  Required. The request messages specifying the MigratingVms to start
+ *  migration for. A maximum of 50 requests can be sent in a batch.
+ */
+@property(nonatomic, strong, nullable) NSArray<GTLRVMMigrationService_StartMigrationRequest *> *requests;
+
+@end
+
+
+/**
  *  BootDiskDefaults hold information about the boot disk of a VM.
  */
 @interface GTLRVMMigrationService_BootDiskDefaults : GTLRObject
@@ -3034,7 +3213,10 @@ FOUNDATION_EXTERN NSString * const kGTLRVMMigrationService_VmwareVmDetails_Power
  */
 @property(nonatomic, strong, nullable) NSNumber *secureBoot;
 
-/** Optional. The service account to associate the VM with. */
+/**
+ *  Optional. The service account to associate the VM with. The caller must have
+ *  the `iam.serviceAccounts.actAs` permission on this service account.
+ */
 @property(nonatomic, copy, nullable) NSString *serviceAccount;
 
 /**
@@ -3238,7 +3420,10 @@ FOUNDATION_EXTERN NSString * const kGTLRVMMigrationService_VmwareVmDetails_Power
  */
 @property(nonatomic, strong, nullable) NSNumber *secureBoot;
 
-/** The service account to associate the VM with. */
+/**
+ *  The service account to associate the VM with. The caller must have the
+ *  `iam.serviceAccounts.actAs` permission on this service account.
+ */
 @property(nonatomic, copy, nullable) NSString *serviceAccount;
 
 /**
@@ -3354,6 +3539,99 @@ FOUNDATION_EXTERN NSString * const kGTLRVMMigrationService_VmwareVmDetails_Power
  *  CopyingSourceDiskSnapshotStep contains specific step details.
  */
 @interface GTLRVMMigrationService_CopyingSourceDiskSnapshotStep : GTLRObject
+@end
+
+
+/**
+ *  Request message for 'CreateCloneJob' request.
+ */
+@interface GTLRVMMigrationService_CreateCloneJobRequest : GTLRObject
+
+/** Required. The clone request body. */
+@property(nonatomic, strong, nullable) GTLRVMMigrationService_CloneJob *cloneJob;
+
+/** Required. The clone job identifier. */
+@property(nonatomic, copy, nullable) NSString *cloneJobId;
+
+/** Required. The Clone's parent. */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  A request ID to identify requests. Specify a unique request ID so that if
+ *  you must retry your request, the server will know to ignore the request if
+ *  it has already been completed. The server will guarantee that for at least
+ *  60 minutes since the first request. For example, consider a situation where
+ *  you make an initial request and the request times out. If you make the
+ *  request again with the same request ID, the server can check if original
+ *  operation with the same request ID was received, and if so, will ignore the
+ *  second request. This prevents clients from accidentally creating duplicate
+ *  commitments. The request ID must be a valid UUID with the exception that
+ *  zero UUID is not supported (00000000-0000-0000-0000-000000000000).
+ */
+@property(nonatomic, copy, nullable) NSString *requestId;
+
+@end
+
+
+/**
+ *  Request message for 'CreateCutoverJob' request.
+ */
+@interface GTLRVMMigrationService_CreateCutoverJobRequest : GTLRObject
+
+/** Required. The cutover request body. */
+@property(nonatomic, strong, nullable) GTLRVMMigrationService_CutoverJob *cutoverJob;
+
+/** Required. The cutover job identifier. */
+@property(nonatomic, copy, nullable) NSString *cutoverJobId;
+
+/** Required. The Cutover's parent. */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  A request ID to identify requests. Specify a unique request ID so that if
+ *  you must retry your request, the server will know to ignore the request if
+ *  it has already been completed. The server will guarantee that for at least
+ *  60 minutes since the first request. For example, consider a situation where
+ *  you make an initial request and the request times out. If you make the
+ *  request again with the same request ID, the server can check if original
+ *  operation with the same request ID was received, and if so, will ignore the
+ *  second request. This prevents clients from accidentally creating duplicate
+ *  commitments. The request ID must be a valid UUID with the exception that
+ *  zero UUID is not supported (00000000-0000-0000-0000-000000000000).
+ */
+@property(nonatomic, copy, nullable) NSString *requestId;
+
+@end
+
+
+/**
+ *  Request message for 'CreateMigratingVm' request.
+ */
+@interface GTLRVMMigrationService_CreateMigratingVmRequest : GTLRObject
+
+/** Required. The create request body. */
+@property(nonatomic, strong, nullable) GTLRVMMigrationService_MigratingVm *migratingVm;
+
+/** Required. The migratingVm identifier. */
+@property(nonatomic, copy, nullable) NSString *migratingVmId;
+
+/** Required. The MigratingVm's parent. */
+@property(nonatomic, copy, nullable) NSString *parent;
+
+/**
+ *  A request ID to identify requests. Specify a unique request ID so that if
+ *  you must retry your request, the server will know to ignore the request if
+ *  it has already been completed. The server will guarantee that for at least
+ *  60 minutes since the first request. For example, consider a situation where
+ *  you make an initial request and the request times out. If you make the
+ *  request again with the same request ID, the server can check if original
+ *  operation with the same request ID was received, and if so, will ignore the
+ *  second request. This prevents clients from accidentally creating duplicate
+ *  commitments. The request ID must be a valid UUID with the exception that
+ *  zero UUID is not supported (00000000-0000-0000-0000-000000000000).
+ */
+@property(nonatomic, copy, nullable) NSString *requestId;
+
 @end
 
 
@@ -3566,7 +3844,8 @@ FOUNDATION_EXTERN NSString * const kGTLRVMMigrationService_VmwareVmDetails_Power
 
 /**
  *  The service account to use in the connector when communicating with the
- *  cloud.
+ *  cloud. The caller must have the `iam.serviceAccounts.actAs` permission on
+ *  this service account.
  */
 @property(nonatomic, copy, nullable) NSString *serviceAccount;
 
@@ -3939,7 +4218,10 @@ FOUNDATION_EXTERN NSString * const kGTLRVMMigrationService_VmwareVmDetails_Power
  */
 @property(nonatomic, strong, nullable) NSNumber *secureBoot;
 
-/** Optional. The service account to associate the VM with. */
+/**
+ *  Optional. The service account to associate the VM with. The caller must have
+ *  the `iam.serviceAccounts.actAs` permission on this service account.
+ */
 @property(nonatomic, copy, nullable) NSString *serviceAccount;
 
 /** Required. The name of the VM to create. */
@@ -4104,6 +4386,10 @@ FOUNDATION_EXTERN NSString * const kGTLRVMMigrationService_VmwareVmDetails_Power
  *  Request message for 'FinalizeMigration' request.
  */
 @interface GTLRVMMigrationService_FinalizeMigrationRequest : GTLRObject
+
+/** Required. The name of the MigratingVm. */
+@property(nonatomic, copy, nullable) NSString *migratingVm;
+
 @end
 
 
@@ -4968,7 +5254,8 @@ FOUNDATION_EXTERN NSString * const kGTLRVMMigrationService_VmwareVmDetails_Power
 
 /**
  *  Optional. The service account to assign to the instance created by the
- *  machine image.
+ *  machine image. The caller must have the `iam.serviceAccounts.actAs`
+ *  permission on this service account.
  */
 @property(nonatomic, strong, nullable) GTLRVMMigrationService_ServiceAccount *serviceAccount;
 
@@ -5944,6 +6231,10 @@ FOUNDATION_EXTERN NSString * const kGTLRVMMigrationService_VmwareVmDetails_Power
  *  Request message for 'StartMigrationRequest' request.
  */
 @interface GTLRVMMigrationService_StartMigrationRequest : GTLRObject
+
+/** Required. The name of the MigratingVm. */
+@property(nonatomic, copy, nullable) NSString *migratingVm;
+
 @end
 
 

@@ -73,6 +73,7 @@
 @class GTLRThreatIntelligenceService_Operation_Response;
 @class GTLRThreatIntelligenceService_PriorityAnalysis;
 @class GTLRThreatIntelligenceService_ProductFix;
+@class GTLRThreatIntelligenceService_ProfileMatch;
 @class GTLRThreatIntelligenceService_PublicExploit;
 @class GTLRThreatIntelligenceService_Relationships;
 @class GTLRThreatIntelligenceService_RelevanceAnalysis;
@@ -3314,6 +3315,20 @@ FOUNDATION_EXTERN NSString * const kGTLRThreatIntelligenceService_VulnerabilityM
 
 
 /**
+ *  Verified match against the organization profile.
+ */
+@interface GTLRThreatIntelligenceService_ProfileMatch : GTLRObject
+
+/** Verbatim threat text that matched profile_entry. */
+@property(nonatomic, copy, nullable) NSString *postIndicator;
+
+/** Matched organization profile entry. */
+@property(nonatomic, copy, nullable) NSString *profileEntry;
+
+@end
+
+
+/**
  *  Contains details about a public exploit.
  */
 @interface GTLRThreatIntelligenceService_PublicExploit : GTLRObject
@@ -3414,6 +3429,9 @@ FOUNDATION_EXTERN NSString * const kGTLRThreatIntelligenceService_VulnerabilityM
 
 /** Evidence supporting the verdict, including matched and unmatched items. */
 @property(nonatomic, strong, nullable) GTLRThreatIntelligenceService_Evidence *evidence;
+
+/** Verified organization profile match. */
+@property(nonatomic, strong, nullable) GTLRThreatIntelligenceService_ProfileMatch *profileMatch;
 
 /**
  *  Human-readable explanation from the matcher, detailing why a particular

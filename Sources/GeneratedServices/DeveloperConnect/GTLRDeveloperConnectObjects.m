@@ -25,6 +25,7 @@ NSString * const kGTLRDeveloperConnect_DeploymentEvent_State_StateInactive = @"S
 NSString * const kGTLRDeveloperConnect_DeploymentEvent_State_StateUnspecified = @"STATE_UNSPECIFIED";
 
 // GTLRDeveloperConnect_GitHubConfig.githubApp
+NSString * const kGTLRDeveloperConnect_GitHubConfig_GithubApp_CxAgentStudio = @"CX_AGENT_STUDIO";
 NSString * const kGTLRDeveloperConnect_GitHubConfig_GithubApp_Dataform = @"DATAFORM";
 NSString * const kGTLRDeveloperConnect_GitHubConfig_GithubApp_DeveloperConnect = @"DEVELOPER_CONNECT";
 NSString * const kGTLRDeveloperConnect_GitHubConfig_GithubApp_Firebase = @"FIREBASE";
@@ -71,6 +72,11 @@ NSString * const kGTLRDeveloperConnect_PullRequest_Mergeability_Computing = @"CO
 NSString * const kGTLRDeveloperConnect_PullRequest_Mergeability_Conflicting = @"CONFLICTING";
 NSString * const kGTLRDeveloperConnect_PullRequest_Mergeability_MergeabilityUnspecified = @"MERGEABILITY_UNSPECIFIED";
 NSString * const kGTLRDeveloperConnect_PullRequest_Mergeability_Mergeable = @"MERGEABLE";
+
+// GTLRDeveloperConnect_PullRequest.sourceBranchDeletionPolicy
+NSString * const kGTLRDeveloperConnect_PullRequest_SourceBranchDeletionPolicy_DeleteOnMerge = @"DELETE_ON_MERGE";
+NSString * const kGTLRDeveloperConnect_PullRequest_SourceBranchDeletionPolicy_KeepOnMerge = @"KEEP_ON_MERGE";
+NSString * const kGTLRDeveloperConnect_PullRequest_SourceBranchDeletionPolicy_SourceBranchDeletionPolicyUnspecified = @"SOURCE_BRANCH_DELETION_POLICY_UNSPECIFIED";
 
 // GTLRDeveloperConnect_PullRequest.state
 NSString * const kGTLRDeveloperConnect_PullRequest_State_Closed = @"CLOSED";
@@ -1358,7 +1364,8 @@ NSString * const kGTLRDeveloperConnect_StartOAuthResponse_SystemProviderId_Syste
 
 @implementation GTLRDeveloperConnect_PullRequest
 @dynamic author, baseRef, body, closeTime, createTime, declineTime, headRef,
-         htmlUrl, identifier, mergeability, mergeTime, state, title, updateTime;
+         htmlUrl, identifier, mergeability, mergeTime,
+         sourceBranchDeletionPolicy, state, title, updateTime;
 
 + (NSDictionary<NSString *, NSString *> *)propertyToJSONKeyMap {
   return @{ @"identifier" : @"id" };

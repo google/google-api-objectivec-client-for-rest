@@ -112,6 +112,19 @@ FOUNDATION_EXTERN NSString * const kGTLRAuthScopeGoogleHealthAPIGooglehealthMind
  */
 FOUNDATION_EXTERN NSString * const kGTLRAuthScopeGoogleHealthAPIGooglehealthNutritionWriteonly;
 /**
+ *  Authorization scope: See your Google Health pregnancy data
+ *
+ *  Value "https://www.googleapis.com/auth/googlehealth.pregnancy.readonly"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAuthScopeGoogleHealthAPIGooglehealthPregnancyReadonly;
+/**
+ *  Authorization scope: Add pregnancy data to Google Health, and edit or delete
+ *  the data it adds
+ *
+ *  Value "https://www.googleapis.com/auth/googlehealth.pregnancy.writeonly"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAuthScopeGoogleHealthAPIGooglehealthPregnancyWriteonly;
+/**
  *  Authorization scope: See your Google Health profile data
  *
  *  Value "https://www.googleapis.com/auth/googlehealth.profile.readonly"
@@ -150,6 +163,19 @@ FOUNDATION_EXTERN NSString * const kGTLRAuthScopeGoogleHealthAPIGooglehealthSett
  *  Value "https://www.googleapis.com/auth/googlehealth.settings.writeonly"
  */
 FOUNDATION_EXTERN NSString * const kGTLRAuthScopeGoogleHealthAPIGooglehealthSettingsWriteonly;
+/**
+ *  Authorization scope: See your Google Health sexual health data
+ *
+ *  Value "https://www.googleapis.com/auth/googlehealth.sexual_health.readonly"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAuthScopeGoogleHealthAPIGooglehealthSexualHealthReadonly;
+/**
+ *  Authorization scope: Add sexual health data to Google Health, and edit or
+ *  delete the data it adds
+ *
+ *  Value "https://www.googleapis.com/auth/googlehealth.sexual_health.writeonly"
+ */
+FOUNDATION_EXTERN NSString * const kGTLRAuthScopeGoogleHealthAPIGooglehealthSexualHealthWriteonly;
 /**
  *  Authorization scope: See your Google Health sleep data
  *

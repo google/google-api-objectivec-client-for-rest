@@ -15,6 +15,8 @@
 
 // datasetView
 NSString * const kGTLRBigqueryDatasetViewAcl                   = @"ACL";
+NSString * const kGTLRBigqueryDatasetViewBasic                 = @"BASIC";
+NSString * const kGTLRBigqueryDatasetViewBasicReplicaMetadataView = @"BASIC_REPLICA_METADATA_VIEW";
 NSString * const kGTLRBigqueryDatasetViewDatasetViewUnspecified = @"DATASET_VIEW_UNSPECIFIED";
 NSString * const kGTLRBigqueryDatasetViewFull                  = @"FULL";
 NSString * const kGTLRBigqueryDatasetViewMetadata              = @"METADATA";
