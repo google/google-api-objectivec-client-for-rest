@@ -350,6 +350,17 @@ static NSUInteger const kGTLRDateComponentBits = (NSCalendarUnitYear | NSCalenda
                                  fromDate:offsetDate];
   }
 
+  if (milliseconds == 1000) {
+    // The fraction rounded up to the next second, so carry it into the date
+    // components, the same as setFromDate: does.
+    NSCalendar *calendar = [[self class] calendar];
+    NSDate *nextSecondDate = [[calendar dateFromComponents:dateComponents]
+        dateByAddingTimeInterval:1.0];
+    dateComponents = [calendar components:kGTLRDateComponentBits
+                                 fromDate:nextSecondDate];
+    milliseconds = 0;
+  }
+
   self.dateComponents = dateComponents;
   self.milliseconds = milliseconds;
 }

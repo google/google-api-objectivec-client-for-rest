@@ -159,6 +159,10 @@
     { @"2011-05-03T23:14:20.000Z", @"2011-05-03T23:14:20Z" },
     { @"2011-05-03T23:14:20.00Z", @"2011-05-03T23:14:20Z" },
     { @"2011-05-03T23:14:20.0Z", @"2011-05-03T23:14:20Z" },
+    // Within half a millisecond of the next second rounds up to that second.
+    { @"2011-05-03T23:14:20.9994Z", @"2011-05-03T23:14:20.999Z" },
+    { @"2011-05-03T23:14:20.9996Z", @"2011-05-03T23:14:21Z" },
+    { @"2011-12-31T23:59:59.999999Z", @"2012-01-01T00:00:00Z" },
     // Done
     { nil, nil }
   };
@@ -178,7 +182,13 @@
     XCTAssertEqualObjects(dateTimeFromDate, dateTimeOriginal, @"idx %d", idx);
 
     XCTAssertEqualObjects(dateTimeFromDate.RFC3339String, expectedString);
+    XCTAssertEqualObjects(dateTimeOriginal.RFC3339String, expectedString, @"idx %d", idx);
   }
+
+  // The carry also has to work along with an offset.
+  GTLRDateTime *offsetDateTime =
+      [GTLRDateTime dateTimeWithRFC3339String:@"2011-12-31T23:59:59.9999-08:00"];
+  XCTAssertEqualObjects(offsetDateTime.RFC3339String, @"2012-01-01T00:00:00-08:00");
 }
 
 - (void)testFractionalSecondsBeforeEpoch {
