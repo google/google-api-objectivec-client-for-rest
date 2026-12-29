@@ -333,6 +333,7 @@ static NSUInteger const kGTLRDateComponentBits = (NSCalendarUnitYear | NSCalenda
   [dateComponents setMinute:minute];
   [dateComponents setSecond:sec];
 
+  NSTimeInterval deltaSeconds = 0.0;
   BOOL isMinusOffset = [sign isEqual:@"-"];
   if (isMinusOffset || [sign isEqual:@"+"]) {
     NSInteger totalOffsetMinutes = ((offsetHour * 60) + offsetMinute) * (isMinusOffset ? -1 : 1);
@@ -341,13 +342,24 @@ static NSUInteger const kGTLRDateComponentBits = (NSCalendarUnitYear | NSCalenda
     // Minus offset means Universal time is that many hours and minutes ahead.
     //
     // This is the inverse of the adjustment done above in RFC3339String.
-    NSTimeInterval deltaOffsetSeconds = -totalOffsetMinutes * 60;
-    NSCalendar *calendar = [[self class] calendar];
-    NSDate *scannedDate = [calendar dateFromComponents:dateComponents];
-    NSDate *offsetDate = [scannedDate dateByAddingTimeInterval:deltaOffsetSeconds];
+    deltaSeconds = -totalOffsetMinutes * 60;
+  }
 
-    dateComponents = [calendar components:kGTLRDateComponentBits
-                                 fromDate:offsetDate];
+  if (milliseconds == 1000) {
+    // The fraction rounded up to the next second, so carry it into the date
+    // components, the same as setFromDate: does.
+    deltaSeconds += 1.0;
+    milliseconds = 0;
+  }
+
+  if (deltaSeconds != 0.0) {
+    NSCalendar *calendar = [[self class] calendar];
+    NSDate *adjustedDate = [[calendar dateFromComponents:dateComponents]
+        dateByAddingTimeInterval:deltaSeconds];
+    if (adjustedDate != nil) {
+      dateComponents = [calendar components:kGTLRDateComponentBits
+                                   fromDate:adjustedDate];
+    }
   }
 
   self.dateComponents = dateComponents;

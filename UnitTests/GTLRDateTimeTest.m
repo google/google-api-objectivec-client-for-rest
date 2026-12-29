@@ -159,6 +159,12 @@
     { @"2011-05-03T23:14:20.000Z", @"2011-05-03T23:14:20Z" },
     { @"2011-05-03T23:14:20.00Z", @"2011-05-03T23:14:20Z" },
     { @"2011-05-03T23:14:20.0Z", @"2011-05-03T23:14:20Z" },
+    // Within half a millisecond of the next second rounds up to that second.
+    { @"2011-05-03T23:14:20.9994Z", @"2011-05-03T23:14:20.999Z" },
+    { @"2011-05-03T23:14:20.9996Z", @"2011-05-03T23:14:21Z" },
+    { @"2011-12-31T23:59:59.999999Z", @"2012-01-01T00:00:00Z" },
+    { @"2011-12-31T23:59:59.999999999Z", @"2012-01-01T00:00:00Z" },
+    { @"1969-12-31T23:59:59.9996Z", @"1970-01-01T00:00:00Z" },
     // Done
     { nil, nil }
   };
@@ -178,6 +184,32 @@
     XCTAssertEqualObjects(dateTimeFromDate, dateTimeOriginal, @"idx %d", idx);
 
     XCTAssertEqualObjects(dateTimeFromDate.RFC3339String, expectedString);
+    XCTAssertEqualObjects(dateTimeOriginal.RFC3339String, expectedString, @"idx %d", idx);
+  }
+
+  // The carry also has to work along with negative, positive, and zero offsets.
+  struct FractionalSecondsTestRecord offsetTests[] = {
+    // Negative offset rolling over local year.
+    { @"2011-12-31T23:59:59.9999-08:00", @"2012-01-01T00:00:00-08:00" },
+    // Positive offset rolling over UTC year.
+    { @"2012-01-01T07:59:59.9999+08:00", @"2012-01-01T08:00:00+08:00" },
+    // Explicit zero offset (skips offset re-adjustment in -RFC3339String).
+    { @"2011-12-31T23:59:59.9999+00:00", @"2012-01-01T00:00:00+00:00" },
+    // Done
+    { nil, nil }
+  };
+
+  for (int idx = 0; offsetTests[idx].input != nil; idx++) {
+    GTLRDateTime *offsetDateTime =
+        [GTLRDateTime dateTimeWithRFC3339String:offsetTests[idx].input];
+    XCTAssertEqualObjects(offsetDateTime.RFC3339String, offsetTests[idx].expected, @"idx %d", idx);
+    XCTAssertEqual(offsetDateTime.milliseconds, 0, @"idx %d", idx);
+    XCTAssertNotNil(offsetDateTime.offsetMinutes, @"idx %d", idx);
+
+    GTLRDateTime *roundTripped =
+        [GTLRDateTime dateTimeWithDate:offsetDateTime.date
+                         offsetMinutes:offsetDateTime.offsetMinutes.integerValue];
+    XCTAssertEqualObjects(roundTripped, offsetDateTime, @"idx %d", idx);
   }
 }
 
