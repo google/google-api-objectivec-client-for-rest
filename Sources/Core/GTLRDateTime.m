@@ -333,6 +333,7 @@ static NSUInteger const kGTLRDateComponentBits = (NSCalendarUnitYear | NSCalenda
   [dateComponents setMinute:minute];
   [dateComponents setSecond:sec];
 
+  NSTimeInterval deltaSeconds = 0.0;
   BOOL isMinusOffset = [sign isEqual:@"-"];
   if (isMinusOffset || [sign isEqual:@"+"]) {
     NSInteger totalOffsetMinutes = ((offsetHour * 60) + offsetMinute) * (isMinusOffset ? -1 : 1);
@@ -341,24 +342,24 @@ static NSUInteger const kGTLRDateComponentBits = (NSCalendarUnitYear | NSCalenda
     // Minus offset means Universal time is that many hours and minutes ahead.
     //
     // This is the inverse of the adjustment done above in RFC3339String.
-    NSTimeInterval deltaOffsetSeconds = -totalOffsetMinutes * 60;
-    NSCalendar *calendar = [[self class] calendar];
-    NSDate *scannedDate = [calendar dateFromComponents:dateComponents];
-    NSDate *offsetDate = [scannedDate dateByAddingTimeInterval:deltaOffsetSeconds];
-
-    dateComponents = [calendar components:kGTLRDateComponentBits
-                                 fromDate:offsetDate];
+    deltaSeconds = -totalOffsetMinutes * 60;
   }
 
   if (milliseconds == 1000) {
     // The fraction rounded up to the next second, so carry it into the date
     // components, the same as setFromDate: does.
-    NSCalendar *calendar = [[self class] calendar];
-    NSDate *nextSecondDate = [[calendar dateFromComponents:dateComponents]
-        dateByAddingTimeInterval:1.0];
-    dateComponents = [calendar components:kGTLRDateComponentBits
-                                 fromDate:nextSecondDate];
+    deltaSeconds += 1.0;
     milliseconds = 0;
+  }
+
+  if (deltaSeconds != 0.0) {
+    NSCalendar *calendar = [[self class] calendar];
+    NSDate *adjustedDate = [[calendar dateFromComponents:dateComponents]
+        dateByAddingTimeInterval:deltaSeconds];
+    if (adjustedDate != nil) {
+      dateComponents = [calendar components:kGTLRDateComponentBits
+                                   fromDate:adjustedDate];
+    }
   }
 
   self.dateComponents = dateComponents;
